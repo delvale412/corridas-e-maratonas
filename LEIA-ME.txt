@@ -1,0 +1,38 @@
+CORRIDAS E MARATONAS
+====================
+
+Página que lista corridas de rua e maratonas do Brasil, com filtros por
+estado, cidade, mês e distância (5K, 10K, 21K, 42K) e o botão "Perto de mim".
+Só mostra provas futuras, em ordem de data.
+
+O que tem aqui
+--------------
+index.html, estilo.css, app.js   A página (claro e escuro automático).
+dados/corridas.json              As provas coletadas (a página lê este arquivo).
+coletar.py                       Coletor em Python puro (sem instalar nada).
+
+Como atualizar os dados
+-----------------------
+Rode:  python coletar.py
+(ou, para testar com poucos estados:  python coletar.py SP RJ)
+Depois envie o dados/corridas.json novo para o GitHub. A página mostra a
+data da coleta no topo.
+
+Como o coletor se comporta
+--------------------------
+- Lê só o calendário público do CorridasBR (corridasbr.com.br).
+- Respeita o robots.txt e espera 3 segundos entre um acesso e outro.
+- Guarda só fatos: nome da prova, data, cidade/UF, distâncias e o link da
+  página da prova. Não copia fotos nem textos longos.
+- As coordenadas das cidades vêm de dados públicos do IBGE (repositório
+  kelvins/municipios-brasileiros, licença MIT).
+
+Privacidade
+-----------
+O "Perto de mim" calcula tudo no navegador. A localização nunca sai do
+aparelho.
+
+Aviso
+-----
+Confirme sempre no site do organizador: datas, distâncias e inscrições
+podem mudar.

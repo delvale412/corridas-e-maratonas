@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Calendário de corridas de rua e maratonas no Brasil, com filtros por estado, cidade, distância e mês.">
+<title>Corridas e maratonas</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <div class="conteudo topo-linha">
+    <div>
+      <h1>Corridas e maratonas</h1>
+      <p class="sub">Provas de rua no Brasil, por local, distância e mês.</p>
+    </div>
+    <button id="tema" class="botao-icone" type="button" aria-label="Alternar tema claro/escuro" title="Alternar tema">◐</button>
+  </div>
+</header>
+
+<main class="conteudo">
+  <section class="aviso" aria-live="polite">
+    <strong>Confirme no site do organizador.</strong>
+    Datas, distâncias e inscrições podem mudar.
+    <span id="coleta">Carregando dados…</span>
+  </section>
+
+  <section class="filtros" aria-label="Filtros">
+    <div class="grade">
+      <label>Estado
+        <select id="f-uf"><option value="">Todos</option></select>
+      </label>
+      <label>Cidade
+        <select id="f-cidade"><option value="">Todas</option></select>
+      </label>
+      <label>Mês
+        <select id="f-mes"><option value="">Todos</option></select>
+      </label>
+      <label>Buscar pelo nome
+        <input id="f-busca" type="search" placeholder="ex.: maratona, noturna" autocomplete="off">
+      </label>
+    </div>
+
+    <fieldset class="distancias">
+      <legend>Distância</legend>
+      <div id="f-dist" class="chips" role="group" aria-label="Distâncias">
+        <button type="button" class="chip" data-faixa="5K" aria-pressed="false">5K</button>
+        <button type="button" class="chip" data-faixa="10K" aria-pressed="false">10K</button>
+        <button type="button" class="chip" data-faixa="21K" aria-pressed="false">21K</button>
+        <button type="button" class="chip" data-faixa="42K" aria-pressed="false">42K</button>
+        <button type="button" class="chip" data-faixa="outras" aria-pressed="false">Outras</button>
+      </div>
+    </fieldset>
+
+    <div class="perto">
+      <button id="btn-perto" type="button" class="botao">📍 Perto de mim</button>
+      <label id="raio-rotulo" hidden>Raio
+        <select id="f-raio">
+          <option value="25">25 km</option>
+          <option value="50" selected>50 km</option>
+          <option value="100">100 km</option>
+          <option value="200">200 km</option>
+          <option value="500">500 km</option>
+        </select>
+      </label>
+      <label id="ordem-rotulo" hidden>Ordenar por
+        <select id="f-ordem">
+          <option value="data">Data</option>
+          <option value="distancia">Distância até mim</option>
+        </select>
+      </label>
+      <button id="btn-limpar" type="button" class="botao secundario">Limpar filtros</button>
+      <span id="perto-msg" class="nota" role="status"></span>
+    </div>
+    <p class="nota">A localização é usada só no seu aparelho, para calcular a distância. Ela não é enviada a ninguém.</p>
+  </section>
+
+  <p id="contagem" class="contagem" role="status" aria-live="polite"></p>
+  <ul id="lista" class="lista"></ul>
+</main>
+
+<footer class="rodape conteudo">
+  <p>Dados coletados da página pública <a id="fonte" href="https://www.corridasbr.com.br/" rel="noopener noreferrer" target="_blank">CorridasBR</a>
+  respeitando o robots.txt do site. Guardamos só fatos (nome, data, local e distâncias) e o link da página da prova.
+  Coordenadas das cidades: dados públicos do IBGE. Sempre confirme no site do organizador.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
