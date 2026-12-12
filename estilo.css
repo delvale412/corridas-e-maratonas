@@ -553,3 +553,9 @@ a.acao { text-decoration: none; display: inline-flex; align-items: center; }
   .painel-mapa { height: 220px; }
   .acao.abrir-painel { flex: 1 1 100%; }
 }
+
+/* busca de fotos (quadro do Google) */
+.busca-fotos { grid-column: 1 / -1; }
+.painel-secao:has(.busca-fotos) { grid-column: 1 / -1; }
+.busca-fotos-resultado { min-height: 120px; }
+.busca-fotos-resultado .gsc-control-cse { padding: 0; background: transparent; border: 0; font-family: var(--corpo); }

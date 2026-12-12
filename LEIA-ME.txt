@@ -123,3 +123,14 @@ COMO LIGAR A BUSCA DE MEDALHAS (opcional; hoje está desligada porque pede cart�
 4. Pronto. O robô faz até 30 buscas por dia (cabe no crédito grátis),
    começando pelas provas mais próximas. Para mudar o limite: na mesma tela,
    aba "Variables", crie BRAVE_MAX_POR_DIA com o número desejado.
+
+FOTOS DA MEDALHA NO INSTAGRAM (grátis, pela busca do Google)
+O painel da prova pode mostrar um quadro oficial de busca do Google que
+procura "nome da prova medalha" só em publicações públicas do Instagram.
+Para ligar, crie um mecanismo de busca (grátis, só com conta Google):
+1. Abra https://programmablesearchengine.google.com e clique em "Adicionar".
+2. Nome: Medalhas. Em "O que pesquisar": "Pesquisar sites específicos" e
+   coloque  instagram.com/*  e  www.instagram.com/*
+3. Ligue "Pesquisa de imagens" e "SafeSearch". Clique em Criar.
+4. Copie o "ID do mecanismo de pesquisa" e coloque em app.js, na linha
+   const GOOGLE_CX = "";  (entre as aspas). O ID é público, não é senha.

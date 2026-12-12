@@ -37,6 +37,9 @@ const TEMPO_CODIGOS = [
   [86, "❄️", "neve"], [99, "⛈️", "tempestade"],
 ];
 const POR_PAGINA = 40;
+// ID do mecanismo de busca do Google (Programmable Search Engine) que procura só no
+// Instagram. É público (não é senha). Vazio = a busca de fotos fica escondida.
+const GOOGLE_CX = "";
 const reais = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
 const inteiro = new Intl.NumberFormat("pt-BR");
 const ordemAlfabetica = new Intl.Collator("pt-BR").compare; // criado uma vez só (rápido)
@@ -484,6 +487,50 @@ function figuraMedalha(p, li, pular = 0) {
   fig.append(b, criar("figcaption", "", TIPO_FOTO[tipo]));
   return fig;
 }
+// Quadro oficial de busca do Google (só Instagram), carregado só quando alguém pede
+let googlePronto = null;
+function carregarGoogle() {
+  if (!googlePronto) {
+    googlePronto = new Promise((ok, erro) => {
+      window.__gcse = { parsetags: "explicit", callback: ok };
+      const sc = document.createElement("script");
+      sc.src = `https://cse.google.com/cse.js?cx=${encodeURIComponent(GOOGLE_CX)}`;
+      sc.async = true;
+      sc.onerror = () => { googlePronto = null; erro(new Error("sem conexão com o Google")); };
+      document.head.appendChild(sc);
+    });
+  }
+  return googlePronto;
+}
+let contadorBusca = 0;
+function secaoBuscaFotos(p, secao) {
+  const caixa = criar("div", "busca-fotos");
+  const b = botaoAcao("🔎 Mostrar fotos da medalha publicadas no Instagram", null, async () => {
+    b.disabled = true;
+    b.textContent = "Carregando…";
+    try {
+      await carregarGoogle();
+      const id = "gbusca-" + (++contadorBusca);
+      const alvo = criar("div", "busca-fotos-resultado");
+      alvo.id = id;
+      caixa.replaceChildren(alvo);
+      window.google.search.cse.element.render({
+        div: id, tag: "searchresults-only", gname: id,
+        attributes: { enableImageSearch: true, defaultToImageSearch: true, disableWebSearch: true,
+          imageSearchLayout: "popup", linkTarget: "_blank", safeSearch: "active" },
+      });
+      window.google.search.cse.element.getElement(id).execute(`${p.nome} medalha`);
+    } catch (e) {
+      b.disabled = false;
+      b.textContent = "Não consegui carregar a busca. Tentar de novo";
+    }
+  }, "acao");
+  caixa.appendChild(b);
+  caixa.appendChild(criar("p", "nota", "Resultados da busca do Google em publicações públicas do Instagram. " +
+    "Confira se a medalha é desta edição."));
+  return secao("Fotos da medalha no Instagram", caixa);
+}
+
 // Painel dentro da página: fotos (medalha, kit, cartaz), itens do kit, valores e mapa do local
 function montarPainel(p, painel) {
   const secao = (titulo, ...filhos) => {
@@ -514,6 +561,7 @@ function montarPainel(p, painel) {
     fotos.appendChild(b);
   }
   painel.appendChild(secao("Fotos", fotos));
+  if (GOOGLE_CX) painel.appendChild(secaoBuscaFotos(p, secao));
 
   // kit
   const kit = criar("ul", "painel-kit");
