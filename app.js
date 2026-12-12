@@ -410,7 +410,9 @@ function enquadrar(img, p, tipo) {
   const r = recorteDe(p, tipo);
   if (!r) return img;
   const q = criar("span", "recorte");
-  posicionar(img, r);
+  // só desloca depois de carregar: fora do quadro, o navegador não baixaria a foto "lazy"
+  img.classList.add("esperando");
+  img.addEventListener("load", () => { img.classList.remove("esperando"); posicionar(img, r); }, { once: true });
   q.appendChild(img);
   return q;
 }
