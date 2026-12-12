@@ -19,7 +19,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import urllib.robotparser
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 BASE = "https://www.corridasbr.com.br"
@@ -34,6 +34,14 @@ ESTADOS_URL = (
 UFS = ["AC", "AL", "AM", "AP", "BA", "CE", "DF", "ES", "GO", "MA", "MG", "MS", "MT",
        "PA", "PB", "PE", "PI", "PR", "RJ", "RN", "RO", "RR", "RS", "SC", "SE", "SP", "TO"]
 SAIDA = Path(__file__).resolve().parent / "dados" / "corridas.json"
+
+BRASILIA = timezone(timedelta(hours=-3))  # o Brasil não tem mais horário de verão
+
+
+def hoje_brasil():
+    """Data de hoje em Brasília (o robô do GitHub roda em UTC)."""
+    return datetime.now(BRASILIA).date()
+
 
 _ultimo_acesso = {}
 _robots = {}
@@ -234,7 +242,7 @@ def gravar_cache(cache):
 def completar_detalhes(provas, limite=None):
     """Abre a página de cada prova (só as novas ou antigas no cache), com intervalo."""
     cache = carregar_cache()
-    hoje = date.today()
+    hoje = hoje_brasil()
     ids = {p["id"] for p in provas}
     cache = {k: v for k, v in cache.items() if k in ids}  # esquece provas que saíram
     faltam = []
@@ -415,7 +423,7 @@ def completar_inscricoes(provas, limite=None):
         cache = json.loads(CACHE_INSCRICOES.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         cache = {}
-    hoje = date.today()
+    hoje = hoje_brasil()
     ids = {p["id"] for p in provas}
     cache = {k: v for k, v in cache.items() if k in ids}
     faltam = [p for p in provas if p.get("site") and (
@@ -460,7 +468,7 @@ def main():
         if a.startswith("--max-inscricoes="):
             limite_insc = int(a.split("=", 1)[1])
     ufs = [a.upper() for a in args if not a.startswith("--")] or UFS
-    hoje = date.today()
+    hoje = hoje_brasil()
     print("Baixando coordenadas dos municípios...")
     coords = carregar_coordenadas()
     todas, erros, vistos = [], [], set()
@@ -488,10 +496,34 @@ def main():
         completar_detalhes(todas, limite)
         if "--sem-inscricoes" not in args:
             completar_inscricoes(todas, limite_insc)
+
+    # Tira do banco o que não serve mais: prova que já aconteceu e prova com
+    # inscrições encerradas/esgotadas (se reabrir, volta na próxima conferência).
+    antes = len(todas)
+    passadas = [p for p in todas if p["data"] < hoje.isoformat()]
+    encerradas = [p for p in todas if p["data"] >= hoje.isoformat() and p.get("encerradas")]
+    todas = [p for p in todas if p["data"] >= hoje.isoformat() and not p.get("encerradas")]
+    print(f"Retiradas: {len(passadas)} já aconteceram, {len(encerradas)} com inscrições encerradas.")
+
+    # Trava de segurança: se o site mudou e a coleta veio muito menor, não publica.
+    try:
+        anterior = json.loads(SAIDA.read_text(encoding="utf-8")).get("total", 0)
+    except (OSError, ValueError):
+        anterior = 0
+    if len(ufs) == len(UFS) and anterior and antes < anterior * 0.5:
+        sys.exit(f"Coleta suspeita: {antes} provas contra {anterior} da última vez. Nada foi publicado.")
+
     saida = {
         "coletado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "fonte": {"nome": "CorridasBR", "url": BASE + "/"},
         "total": len(todas),
+        "retiradas": {"ja_aconteceram": len(passadas), "inscricoes_encerradas": len(encerradas)},
+        "cobertura": {
+            "com_link_inscricao": sum(1 for p in todas if p.get("site")),
+            "com_valor": sum(1 for p in todas if p.get("preco_min") is not None or p.get("gratuita")),
+            "com_kit": sum(1 for p in todas if p.get("kit")),
+            "com_foto_medalha": sum(1 for p in todas if p.get("medalha_foto")),
+        },
         "estados_com_erro": erros,
         "provas": todas,
     }

@@ -4,15 +4,20 @@ CORRIDAS E MARATONAS
 Site: https://delvale412.github.io/corridas-e-maratonas/
 
 Página que lista corridas de rua e maratonas do Brasil.
-- Filtros: estado, cidade, mês, nome, distância (5K, 10K, 21K, 42K),
-  "este fim de semana", "próximos 30 dias", valor máximo,
-  "com foto da medalha", "inscrições não encerradas" e "minhas favoritas".
+- Filtros: busca por nome/cidade/organizador, estado, cidade, mês, valor
+  máximo (ou só gratuitas), distância (5K, 10K, 21K, 42K), "este fim de
+  semana", "próximos 7/30 dias", tipo de prova (noturna, trail, caminhada,
+  kids, pet, feminina, solidária, Natal/fim de ano, revezamento, ultra),
+  "com foto da medalha", "com valor", "com kit" e "minhas favoritas".
+- Ordenar por data, menor valor ou mais perto de mim.
 - "Perto de mim": calcula a distância no navegador; a localização nunca sai
   do aparelho.
-- Em cada prova: valor da inscrição, itens do kit citados (camiseta,
-  medalha, chip...), foto da medalha quando o site do organizador a mostra,
-  local da largada com link para o mapa, link da inscrição, botão para
-  adicionar à agenda do celular e botão de compartilhar.
+- Cada prova mostra a medalha ao lado (toque para ampliar), quanto falta
+  ("amanhã", "em 5 dias"), valor, distâncias, tipo, itens do kit, largada
+  com link para o mapa, organizador, botão de inscrição, agenda (com lembrete
+  um dia antes), compartilhar e previsão do tempo (até 15 dias antes; só é
+  consultada quando você toca no botão).
+- Modo "Medalhas": galeria só com as provas que têm foto da medalha.
 - Favoritas (estrela) ficam guardadas só neste navegador.
 - Os filtros ficam no endereço da página: salve nos favoritos do navegador.
 
@@ -25,7 +30,12 @@ página de cada prova só é reaberta quando a prova é nova ou a informação
 tem mais de 7 dias (valor e kit) ou 10 dias (largada e link).
 Para atualizar na hora, sem terminal: no GitHub, abra o repositório,
 aba "Actions" > "Atualizar corridas" > botão "Run workflow".
-A primeira coleta completa demora cerca de 2 horas; as seguintes são mais
+Provas que já aconteceram e provas com inscrições encerradas/esgotadas
+saem do banco (dados/corridas.json) na atualização diária. Se a inscrição
+reabrir, a prova volta na conferência seguinte.
+Trava de segurança: se o site de origem mudar e a coleta vier com menos da
+metade das provas da última vez, nada é publicado.
+A primeira coleta completa demora cerca de 3 horas; as seguintes são mais
 rápidas, porque só abrem as páginas de provas novas ou antigas.
 
 O que tem aqui

@@ -13,25 +13,50 @@ const UF_NOMES = {
   RN: "Rio Grande do Norte", RO: "Rondônia", RR: "Roraima", RS: "Rio Grande do Sul",
   SC: "Santa Catarina", SE: "Sergipe", SP: "São Paulo", TO: "Tocantins",
 };
+// Tipos de prova reconhecidos pelo nome (e pela distância, no caso de Ultra)
+const TIPOS = [
+  ["noturna", "🌙 Noturna", /noturn|night|\bnoite|luar/],
+  ["trail", "⛰️ Trail/montanha", /trail|trilha|montanha|mountain|\bcross\b|off.?road/],
+  ["caminhada", "🚶 Caminhada", /caminhada/],
+  ["kids", "🧒 Kids", /\bkids?\b|infantil|crianc|mirim/],
+  ["pet", "🐕 Pet", /\bpet\b|\bdogs?\b|cachorr|\bcaes\b|canin/],
+  ["feminina", "💗 Feminina", /delas\b|mulher|feminin|ladies|girls|outubro rosa/],
+  ["solidaria", "🤝 Solidária", /solidari|beneficen|do bem\b|doacao|social\b/],
+  ["fimdeano", "🎄 Natal/fim de ano", /natal|noel|santa claus|reveillon|virada|sao silvestre|natalin/],
+  ["revezamento", "🔁 Revezamento", /revezamento|\bduplas?\b|equipes?\b/],
+  ["ultra", "🔥 Ultra (+42 km)", null],
+];
+const KIT_ICONES = {
+  "Camiseta": "👕", "Medalha": "🏅", "Número de peito": "🔢", "Chip": "⏱️",
+  "Sacola/mochila": "🎒", "Boné/viseira": "🧢", "Squeeze/garrafa": "🥤",
+  "Hidratação": "💧", "Frutas/lanche": "🍌", "Seguro": "🛡️",
+};
+const TEMPO_CODIGOS = [
+  [0, "☀️", "céu limpo"], [2, "🌤️", "poucas nuvens"], [3, "☁️", "nublado"], [48, "🌫️", "neblina"],
+  [57, "🌦️", "garoa"], [67, "🌧️", "chuva"], [77, "❄️", "neve"], [82, "🌧️", "pancadas de chuva"],
+  [86, "❄️", "neve"], [99, "⛈️", "tempestade"],
+];
 const LIMITE_INICIAL = 60;
 const reais = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
+const inteiro = new Intl.NumberFormat("pt-BR");
 
 const $ = (id) => document.getElementById(id);
 const el = {
   uf: $("f-uf"), cidade: $("f-cidade"), mes: $("f-mes"), busca: $("f-busca"),
-  dist: $("f-dist"), quando: $("f-quando"), so: $("f-so"), valor: $("f-valor"),
-  perto: $("btn-perto"), raio: $("f-raio"),
-  raioRotulo: $("raio-rotulo"), ordem: $("f-ordem"), ordemRotulo: $("ordem-rotulo"),
-  msg: $("perto-msg"), limpar: $("btn-limpar"), contagem: $("contagem"),
-  lista: $("lista"), coleta: $("coleta"), tema: $("tema"),
+  dist: $("f-dist"), quando: $("f-quando"), so: $("f-so"), tipo: $("f-tipo"), valor: $("f-valor"),
+  perto: $("btn-perto"), raio: $("f-raio"), raioRotulo: $("raio-rotulo"), ordem: $("f-ordem"),
+  msg: $("perto-msg"), limpar: $("btn-limpar"), contagem: $("contagem"), lista: $("lista"),
+  coleta: $("coleta"), tema: $("tema"), numeros: $("numeros"), painel: $("painel"),
+  btnFiltros: $("btn-filtros"), nFiltros: $("n-filtros"), cobertura: $("cobertura"),
+  foto: $("foto"), topo: $("topo"),
 };
 
 const estado = {
-  provas: [], faixas: new Set(), so: new Set(), quando: "",
-  minhaPos: null, mostrarTudo: false, favoritas: new Set(),
+  provas: [], faixas: new Set(), so: new Set(), tipos: new Set(), quando: "",
+  vista: "lista", minhaPos: null, mostrarTudo: false, favoritas: new Set(),
 };
 
-const semAcento = (s) => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const semAcento = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 
 // ---------- armazenamento local (tema e favoritas; nada sai do aparelho) ----------
 function ler(chave) { try { return localStorage.getItem(chave); } catch (e) { return null; } }
@@ -54,7 +79,7 @@ el.tema.addEventListener("click", () => {
   gravar("tema", novo);
 });
 
-// ---------- utilidades ----------
+// ---------- datas e utilidades ----------
 const p2 = (n) => String(n).padStart(2, "0");
 function isoLocal(d) { return `${d.getFullYear()}-${p2(d.getMonth() + 1)}-${p2(d.getDate())}`; }
 function hojeISO() { return isoLocal(new Date()); }
@@ -62,10 +87,13 @@ function somarDias(iso, n) {
   const [a, m, d] = iso.split("-").map(Number);
   return isoLocal(new Date(a, m - 1, d + n));
 }
+function diasAte(iso) {
+  const [a, m, d] = iso.split("-").map(Number);
+  const h = new Date(); h.setHours(0, 0, 0, 0);
+  return Math.round((new Date(a, m - 1, d) - h) / 86400000);
+}
 function fimDeSemana() {
-  // de hoje (se já for fim de semana) ou do próximo sábado até domingo
-  const hoje = new Date();
-  const dia = hoje.getDay();
+  const dia = new Date().getDay();
   if (dia === 0) return [hojeISO(), hojeISO()];
   const sabado = somarDias(hojeISO(), 6 - dia);
   return [sabado, somarDias(sabado, 1)];
@@ -73,6 +101,14 @@ function fimDeSemana() {
 function partesData(iso) {
   const [a, m, d] = iso.split("-").map(Number);
   return { a, m, d, sem: new Date(a, m - 1, d).getDay() };
+}
+function textoFalta(iso) {
+  const n = diasAte(iso);
+  if (n <= 0) return "hoje";
+  if (n === 1) return "amanhã";
+  if (n < 7) return `em ${n} dias`;
+  if (n < 14) return "semana que vem";
+  return `em ${n} dias`;
 }
 function distanciaKm(lat1, lon1, lat2, lon2) {
   const R = 6371, rad = Math.PI / 180;
@@ -100,23 +136,37 @@ function preencher(select, itens, primeiro) {
   for (const [v, t] of itens) select.appendChild(opcao(v, t));
   if ([...select.options].some((o) => o.value === atual)) select.value = atual;
 }
+function gratuita(p) { return p.gratuita === true || /gratuit|gr[aá]tis/i.test(p.nome); }
+function precoBase(p) { return gratuita(p) && p.preco_min == null ? 0 : p.preco_min; }
 function textoPreco(p) {
-  if (p.preco_min == null) return "";
+  if (p.preco_min == null) return gratuita(p) ? "Gratuita" : "";
   if (p.preco_max != null && p.preco_max !== p.preco_min) {
     return `${reais.format(p.preco_min)} a ${reais.format(p.preco_max)}`;
   }
   return reais.format(p.preco_min);
 }
-function gratuita(p) { return p.gratuita === true || /gratuit|gr[aá]tis/i.test(p.nome); }
+function tiposDa(p) {
+  if (p._tipos) return p._tipos;
+  const nome = semAcento(`${p.nome} ${p.distancias || ""}`);
+  const t = [];
+  for (const [id, , re] of TIPOS) {
+    if (re && re.test(nome)) t.push(id);
+  }
+  if ((p.km || []).some((k) => k > 42.5)) t.push("ultra");
+  p._tipos = t;
+  return t;
+}
+const rotuloTipo = Object.fromEntries(TIPOS.map(([id, rot]) => [id, rot]));
 
 // ---------- endereço da página guarda os filtros ----------
 function lerEndereco() {
   const q = new URLSearchParams(location.search);
+  const lista = (k) => (q.get(k) || "").split(",").filter(Boolean);
   return {
     uf: q.get("uf") || "", cidade: q.get("cidade") || "", mes: q.get("mes") || "",
     busca: q.get("q") || "", valor: q.get("valor") || "", quando: q.get("quando") || "",
-    faixas: (q.get("dist") || "").split(",").filter(Boolean),
-    so: (q.get("so") || "").split(",").filter(Boolean),
+    ordem: q.get("ordem") || "", vista: q.get("vista") || "",
+    faixas: lista("dist"), so: lista("so"), tipos: lista("tipo"),
   };
 }
 function gravarEndereco() {
@@ -128,7 +178,10 @@ function gravarEndereco() {
   if (el.valor.value) q.set("valor", el.valor.value);
   if (estado.quando) q.set("quando", estado.quando);
   if (estado.faixas.size) q.set("dist", [...estado.faixas].join(","));
+  if (estado.tipos.size) q.set("tipo", [...estado.tipos].join(","));
   if (estado.so.size) q.set("so", [...estado.so].join(","));
+  if (el.ordem.value === "preco") q.set("ordem", "preco");
+  if (estado.vista === "galeria") q.set("vista", "galeria");
   const novo = location.pathname + (q.toString() ? "?" + q : "");
   if (novo !== location.pathname + location.search) history.replaceState(null, "", novo);
 }
@@ -136,11 +189,18 @@ function marcarChips(container, attr, ativos) {
   container.querySelectorAll(`button[data-${attr}]`).forEach((b) =>
     b.setAttribute("aria-pressed", String(ativos.has(b.dataset[attr]))));
 }
+function contarFiltros() {
+  let n = estado.faixas.size + estado.so.size + estado.tipos.size + (estado.quando ? 1 : 0);
+  for (const s of [el.uf, el.cidade, el.mes, el.valor]) if (s.value) n++;
+  if (estado.minhaPos) n++;
+  el.nFiltros.hidden = n === 0;
+  el.nFiltros.textContent = String(n);
+}
 
 // ---------- filtros ----------
 function futuras() {
   const hoje = hojeISO();
-  return estado.provas.filter((p) => p.data >= hoje);
+  return estado.provas.filter((p) => p.data >= hoje && !p.encerradas);
 }
 function atualizarOpcoes() {
   const base = futuras();
@@ -156,6 +216,20 @@ function atualizarOpcoes() {
     return [ym, `${MESES[m - 1]} de ${a}`];
   }), "Todos");
 }
+function criarChipsTipo() {
+  const contagem = {};
+  for (const p of futuras()) for (const t of tiposDa(p)) contagem[t] = (contagem[t] || 0) + 1;
+  const botoes = [];
+  for (const [id, rot] of TIPOS) {
+    if (!contagem[id]) continue;
+    const b = criar("button", "chip", `${rot} (${contagem[id]})`);
+    b.type = "button";
+    b.dataset.tipo = id;
+    b.setAttribute("aria-pressed", "false");
+    botoes.push(b);
+  }
+  el.tipo.replaceChildren(...botoes);
+}
 function filtrar() {
   const uf = el.uf.value, cidade = el.cidade.value, mes = el.mes.value;
   const termo = semAcento(el.busca.value.trim());
@@ -164,6 +238,7 @@ function filtrar() {
   const valorMax = el.valor.value === "" ? null : Number(el.valor.value);
   let ate = null, desde = null;
   if (estado.quando === "fds") [desde, ate] = fimDeSemana();
+  else if (estado.quando === "7") ate = somarDias(hojeISO(), 7);
   else if (estado.quando === "30") ate = somarDias(hojeISO(), 30);
   let r = futuras().filter((p) => {
     if (uf && p.uf !== uf) return false;
@@ -172,32 +247,36 @@ function filtrar() {
     if (desde && p.data < desde) return false;
     if (ate && p.data > ate) return false;
     if (estado.faixas.size && !p.faixas.some((f) => estado.faixas.has(f))) return false;
-    if (termo && !semAcento(`${p.nome} ${p.cidade} ${p.organizador || ""}`).includes(termo)) return false;
-    if (estado.so.has("medalha") && !p.medalha_foto) return false;
-    if (estado.so.has("valor") && p.preco_min == null) return false;
-    if (estado.so.has("abertas") && p.encerradas) return false;
+    if (estado.tipos.size && !tiposDa(p).some((t) => estado.tipos.has(t))) return false;
+    if (termo && !semAcento(`${p.nome} ${p.cidade} ${p.uf} ${p.organizador || ""}`).includes(termo)) return false;
+    if ((estado.so.has("medalha") || estado.vista === "galeria") && !p.medalha_foto) return false;
+    if (estado.so.has("valor") && p.preco_min == null && !gratuita(p)) return false;
+    if (estado.so.has("kit") && !(p.kit && p.kit.length)) return false;
     if (estado.so.has("favoritas") && !estado.favoritas.has(p.id)) return false;
     if (valorMax !== null) {
-      if (valorMax === 0) { if (!(gratuita(p) || p.preco_min === 0)) return false; }
-      else if (p.preco_min == null || p.preco_min > valorMax) return false;
+      const v = precoBase(p);
+      if (v == null || v > valorMax) return false;
     }
     return true;
   });
-  r = r.map((p) => {
-    const km = perto && p.lat != null
-      ? distanciaKm(perto.lat, perto.lon, p.lat, p.lon) : null;
-    return { p, km };
-  });
+  r = r.map((p) => ({
+    p,
+    km: perto && p.lat != null ? distanciaKm(perto.lat, perto.lon, p.lat, p.lon) : null,
+  }));
   if (perto) r = r.filter((x) => x.km !== null && x.km <= raio);
+  const porData = (a, b) => a.p.data.localeCompare(b.p.data) || a.p.nome.localeCompare(b.p.nome, "pt-BR");
   if (perto && el.ordem.value === "distancia") {
-    r.sort((a, b) => a.km - b.km || a.p.data.localeCompare(b.p.data));
+    r.sort((a, b) => a.km - b.km || porData(a, b));
+  } else if (el.ordem.value === "preco") {
+    const v = (x) => { const b = precoBase(x.p); return b == null ? Infinity : b; };
+    r.sort((a, b) => v(a) - v(b) || porData(a, b));
   } else {
-    r.sort((a, b) => a.p.data.localeCompare(b.p.data) || a.p.nome.localeCompare(b.p.nome, "pt-BR"));
+    r.sort(porData);
   }
   return r;
 }
 
-// ---------- ações dos cartões ----------
+// ---------- ações ----------
 function baixarAgenda(p) {
   const limpa = (s) => String(s).replace(/[\\;,]/g, (c) => "\\" + c).replace(/[\r\n]+/g, " ");
   const d = p.data.replace(/-/g, "");
@@ -211,7 +290,9 @@ function baixarAgenda(p) {
     `DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${fim}`,
     `SUMMARY:${limpa(p.nome)}`, `LOCATION:${limpa(local)}`,
     `DESCRIPTION:${limpa(`Distâncias: ${p.distancias || "a confirmar"}. Confirme no site do organizador. ${link}`)}`,
-    link ? `URL:${link}` : "", "END:VEVENT", "END:VCALENDAR",
+    link ? `URL:${link}` : "",
+    "BEGIN:VALARM", "TRIGGER:-P1D", "ACTION:DISPLAY", `DESCRIPTION:${limpa("Amanhã: " + p.nome)}`, "END:VALARM",
+    "END:VEVENT", "END:VCALENDAR",
   ].filter(Boolean);
   const blob = new Blob([linhas.join("\r\n")], { type: "text/calendar;charset=utf-8" });
   const a = document.createElement("a");
@@ -225,14 +306,69 @@ function baixarAgenda(p) {
 async function compartilhar(p, botao) {
   const url = linkSeguro(p.site) || linkSeguro(p.link) || location.href;
   const { d, m } = partesData(p.data);
-  const texto = `${p.nome} – ${d} de ${MESES[m - 1]}, ${p.cidade}/${p.uf}`;
+  const preco = textoPreco(p);
+  const texto = `${p.nome} – ${d} de ${MESES[m - 1]}, ${p.cidade}/${p.uf}` +
+    (p.distancias ? ` · ${p.distancias}` : "") + (preco ? ` · ${preco}` : "");
   try {
     if (navigator.share) { await navigator.share({ title: p.nome, text: texto, url }); return; }
     await navigator.clipboard.writeText(`${texto}\n${url}`);
-    botao.textContent = "Copiado!";
-    setTimeout(() => { botao.textContent = "Compartilhar"; }, 1800);
+    botao.textContent = "✔ Copiado";
+    setTimeout(() => { botao.textContent = "↗ Compartilhar"; }, 1800);
   } catch (e) { /* cancelado */ }
 }
+// Previsão do tempo: só quando a pessoa toca no botão; usa a cidade da prova.
+const cacheTempo = new Map();
+async function previsao(p, caixa, botao) {
+  botao.disabled = true;
+  botao.textContent = "Consultando…";
+  try {
+    const chave = `${p.lat},${p.lon},${p.data}`;
+    let dia = cacheTempo.get(chave);
+    if (!dia) {
+      const q = new URLSearchParams({
+        latitude: p.lat, longitude: p.lon, timezone: "America/Sao_Paulo",
+        daily: "temperature_2m_max,temperature_2m_min,precipitation_probability_max,weather_code",
+        start_date: p.data, end_date: p.data,
+      });
+      const r = await fetch(`https://api.open-meteo.com/v1/forecast?${q}`, { referrerPolicy: "no-referrer" });
+      if (!r.ok) throw new Error();
+      const j = await r.json();
+      dia = {
+        max: j.daily.temperature_2m_max[0], min: j.daily.temperature_2m_min[0],
+        chuva: j.daily.precipitation_probability_max[0], cod: j.daily.weather_code[0],
+      };
+      cacheTempo.set(chave, dia);
+    }
+    const [, icone, desc] = TEMPO_CODIGOS.find(([lim]) => dia.cod <= lim) || [0, "🌡️", ""];
+    caixa.textContent = `${icone} Previsão para ${p.cidade}: ${desc}, ` +
+      `${Math.round(dia.min)}° a ${Math.round(dia.max)}°` +
+      (dia.chuva != null ? `, chance de chuva ${dia.chuva}%` : "") + ".";
+    caixa.hidden = false;
+    botao.remove();
+  } catch (e) {
+    botao.disabled = false;
+    botao.textContent = "🌤️ Previsão do tempo";
+    caixa.textContent = "Não consegui consultar a previsão agora.";
+    caixa.hidden = false;
+  }
+}
+function abrirFoto(p) {
+  const foto = linkSeguro(p.medalha_foto, true);
+  if (!foto) return;
+  const { d, m } = partesData(p.data);
+  $("foto-img").src = foto;
+  $("foto-img").alt = `Medalha da prova ${p.nome}`;
+  $("foto-titulo").textContent = p.nome;
+  $("foto-info").textContent = `${d} de ${MESES[m - 1]} · ${p.cidade} – ${p.uf}` +
+    (p.distancias ? ` · ${p.distancias}` : "");
+  const link = $("foto-link");
+  const site = linkSeguro(p.site) || linkSeguro(p.link, true);
+  link.hidden = !site;
+  if (site) link.href = site;
+  if (typeof el.foto.showModal === "function") el.foto.showModal();
+  else window.open(foto, "_blank", "noopener");
+}
+el.foto.addEventListener("click", (ev) => { if (ev.target === el.foto) el.foto.close(); });
 
 // ---------- desenho ----------
 function criar(tag, classe, texto) {
@@ -248,133 +384,171 @@ function linkExterno(href, classe, texto) {
   a.rel = "noopener noreferrer";
   return a;
 }
-function botaoAcao(texto, rotulo, acao) {
-  const b = criar("button", "acao", texto);
+function botaoAcao(texto, rotulo, acao, classe) {
+  const b = criar("button", classe || "acao", texto);
   b.type = "button";
   if (rotulo) b.setAttribute("aria-label", rotulo);
   b.addEventListener("click", acao);
   return b;
 }
-function cartao({ p, km }) {
+function blocoData(p) {
   const { m, d, sem } = partesData(p.data);
-  const li = criar("li", "cartao");
   const bloco = criar("div", "data-bloco");
   bloco.append(criar("div", "data-dia", String(d)), criar("div", "data-mes", MESES[m - 1].slice(0, 3)),
     criar("div", "data-sem", SEMANA[sem]));
-
-  const corpo = criar("div", "prova");
-  const titulo = criar("div", "titulo-linha");
-  titulo.appendChild(criar("h2", "", p.nome));
+  return bloco;
+}
+function figuraMedalha(p, li) {
+  const foto = linkSeguro(p.medalha_foto, true);
+  const fig = criar("figure", "medalha");
+  if (!foto) {
+    fig.classList.add("vazia");
+    const disco = criar("div", "disco");
+    disco.append(criar("span", "", "🏅"), criar("span", "", "medalha sem foto"));
+    disco.setAttribute("aria-hidden", "true");
+    fig.appendChild(disco);
+    return fig;
+  }
+  const img = document.createElement("img");
+  img.src = foto;
+  img.alt = `Medalha da prova ${p.nome}`;
+  img.loading = "lazy";
+  img.decoding = "async";
+  img.referrerPolicy = "no-referrer";
+  img.addEventListener("error", () => {
+    const vazia = figuraMedalha({ ...p, medalha_foto: null }, li);
+    fig.replaceWith(vazia);
+  });
+  const b = botaoAcao("", "Ampliar a foto da medalha", () => abrirFoto(p), "medalha-botao");
+  b.appendChild(img);
+  fig.append(b, criar("figcaption", "", "foto do organizador"));
+  return fig;
+}
+function estrelaDe(p) {
   const fav = estado.favoritas.has(p.id);
-  const estrela = botaoAcao(fav ? "★" : "☆", fav ? "Tirar das favoritas" : "Salvar nas favoritas", () => {
+  const b = botaoAcao(fav ? "★" : "☆", fav ? "Tirar das favoritas" : "Salvar nas favoritas", () => {
     if (estado.favoritas.has(p.id)) estado.favoritas.delete(p.id); else estado.favoritas.add(p.id);
     salvarFavoritas();
     const agora = estado.favoritas.has(p.id);
-    estrela.textContent = agora ? "★" : "☆";
-    estrela.setAttribute("aria-label", agora ? "Tirar das favoritas" : "Salvar nas favoritas");
-    estrela.setAttribute("aria-pressed", String(agora));
+    b.textContent = agora ? "★" : "☆";
+    b.setAttribute("aria-label", agora ? "Tirar das favoritas" : "Salvar nas favoritas");
+    b.setAttribute("aria-pressed", String(agora));
+    atualizarNumeros();
     if (estado.so.has("favoritas")) desenhar();
-  });
-  estrela.classList.add("estrela");
-  estrela.setAttribute("aria-pressed", String(fav));
-  titulo.appendChild(estrela);
+  }, "acao estrela");
+  b.setAttribute("aria-pressed", String(fav));
+  return b;
+}
+function etiquetas(p, completo) {
+  const et = criar("div", "etiquetas");
+  if (p.faixas.length && p.faixas[0] !== "outras") {
+    for (const f of p.faixas) et.appendChild(criar("span", "etiqueta distancia", f));
+  }
+  const dist = (p.distancias || "").trim();
+  et.appendChild(criar("span", "etiqueta", dist || "distância a confirmar"));
+  const preco = textoPreco(p);
+  if (preco) et.appendChild(criar("span", "etiqueta preco", preco));
+  if (completo) for (const t of tiposDa(p)) et.appendChild(criar("span", "etiqueta tipo", rotuloTipo[t]));
+  return et;
+}
+function cartao({ p, km }) {
+  const li = criar("li", "cartao");
+
+  const corpo = criar("div", "prova");
+  const titulo = criar("div", "titulo-linha");
+  titulo.append(criar("h2", "", p.nome), estrelaDe(p));
   corpo.appendChild(titulo);
 
-  let local = `${p.cidade} – ${p.uf}`;
-  if (km !== null) local += ` · a ${Math.round(km)} km de você`;
-  corpo.appendChild(criar("div", "local", local));
+  const local = criar("div", "local", `${p.cidade} – ${p.uf}` + (km !== null ? ` · a ${Math.round(km)} km de você` : ""));
+  const falta = diasAte(p.data);
+  local.appendChild(criar("span", "falta" + (falta <= 2 ? " logo" : ""), textoFalta(p.data)));
+  corpo.appendChild(local);
+  corpo.appendChild(etiquetas(p, true));
+
   if (p.largada || p.horario) {
     const linha = criar("div", "detalhe");
-    const partes = [];
-    if (p.largada) partes.push(`Largada: ${p.largada}`);
-    if (p.horario) partes.push(`às ${p.horario}`);
-    linha.appendChild(document.createTextNode(partes.join(" ") + " "));
+    linha.appendChild(document.createTextNode(
+      "📍 " + [p.largada ? `Largada: ${p.largada}` : "", p.horario ? `às ${p.horario}` : ""].filter(Boolean).join(" ") + " "));
     if (p.largada) {
       const q = encodeURIComponent(`${p.largada}, ${p.cidade} - ${p.uf}`);
-      linha.appendChild(linkExterno(`https://www.google.com/maps/search/?api=1&query=${q}`, "mapa", "ver no mapa ↗"));
+      linha.appendChild(linkExterno(`https://www.google.com/maps/search/?api=1&query=${q}`, "link-sutil", "ver no mapa ↗"));
     }
     corpo.appendChild(linha);
   }
-  if (p.organizador) corpo.appendChild(criar("div", "detalhe", `Organização: ${p.organizador}`));
-
-  const et = criar("div", "etiquetas");
-  if (p.faixas.length && p.faixas[0] !== "outras") {
-    for (const f of p.faixas) et.appendChild(criar("span", "etiqueta destaque", f));
-  }
-  const dist = (p.distancias || "").trim();
-  et.appendChild(criar("span", "etiqueta", dist || "distância não informada"));
-  const preco = textoPreco(p);
-  if (preco) et.appendChild(criar("span", "etiqueta preco", preco));
-  else if (gratuita(p)) et.appendChild(criar("span", "etiqueta preco", "Gratuita"));
-  if (p.encerradas) et.appendChild(criar("span", "etiqueta encerrada", "Inscrições encerradas"));
-  corpo.appendChild(et);
-
+  if (p.organizador) corpo.appendChild(criar("div", "detalhe", `🏢 Organização: ${p.organizador}`));
   if (p.kit && p.kit.length) {
     const kit = criar("div", "kit");
-    kit.appendChild(criar("span", "kit-rotulo", "Citado na página da inscrição: "));
-    kit.appendChild(document.createTextNode(p.kit.join(" · ")));
+    kit.setAttribute("aria-label", "Itens citados na página de inscrição");
+    kit.title = "Itens citados na página de inscrição";
+    for (const item of p.kit) kit.appendChild(criar("span", "kit-item", `${KIT_ICONES[item] || "•"} ${item}`));
     corpo.appendChild(kit);
   }
+  const tempo = criar("div", "tempo");
+  tempo.hidden = true;
+  tempo.setAttribute("role", "status");
+  corpo.appendChild(tempo);
 
   const acoes = criar("div", "acoes");
   const site = linkSeguro(p.site);
-  if (site) acoes.appendChild(linkExterno(site, "ver principal", "Inscrição / site do evento ↗"));
-  const pag = linkSeguro(p.link, true);
-  if (pag) acoes.appendChild(linkExterno(pag, "ver", site ? "Detalhes no CorridasBR ↗" : "Ver página da prova ↗"));
-  acoes.appendChild(botaoAcao("Adicionar à agenda", null, () => baixarAgenda(p)));
-  const comp = botaoAcao("Compartilhar", null, () => compartilhar(p, comp));
+  if (site) acoes.appendChild(linkExterno(site, "botao", "Inscrição ↗"));
+  acoes.appendChild(botaoAcao("📅 Agenda", "Adicionar à agenda", () => baixarAgenda(p)));
+  const comp = botaoAcao("↗ Compartilhar", null, () => compartilhar(p, comp));
   acoes.appendChild(comp);
-  corpo.appendChild(acoes);
-
-  li.append(bloco, corpo);
-
-  const foto = linkSeguro(p.medalha_foto, true);
-  if (foto) {
-    li.classList.add("com-foto");
-    const fig = criar("figure", "medalha");
-    const img = document.createElement("img");
-    img.src = foto;
-    img.alt = `Medalha da prova ${p.nome}`;
-    img.loading = "lazy";
-    img.decoding = "async";
-    img.referrerPolicy = "no-referrer";
-    img.addEventListener("error", () => { fig.remove(); li.classList.remove("com-foto"); });
-    const ir = linkExterno(site || foto, "", "");
-    ir.setAttribute("aria-label", "Abrir a página da medalha no site do organizador");
-    ir.appendChild(img);
-    fig.append(ir, criar("figcaption", "", "Medalha · foto do site do organizador"));
-    li.appendChild(fig);
+  if (p.lat != null && falta >= 0 && falta <= 15) {
+    const bt = botaoAcao("🌤️ Previsão do tempo", null, () => previsao(p, tempo, bt));
+    acoes.appendChild(bt);
   }
+  const pag = linkSeguro(p.link, true);
+  if (pag) acoes.appendChild(linkExterno(pag, "link-sutil", site ? "Detalhes no CorridasBR" : "Ver página da prova ↗"));
+
+  li.append(blocoData(p), corpo, figuraMedalha(p, li), acoes);
+  return li;
+}
+function ficha({ p, km }) {
+  const li = criar("li", "ficha");
+  li.appendChild(figuraMedalha(p, li));
+  const { d, m } = partesData(p.data);
+  li.appendChild(criar("h2", "", p.nome));
+  li.appendChild(criar("div", "local", `${d} de ${MESES[m - 1]} · ${p.cidade} – ${p.uf}` +
+    (km !== null ? ` · ${Math.round(km)} km` : "")));
+  li.appendChild(etiquetas(p, false));
+  const site = linkSeguro(p.site);
+  if (site) li.appendChild(linkExterno(site, "link-sutil", "Inscrição ↗"));
   return li;
 }
 function desenhar() {
   gravarEndereco();
+  contarFiltros();
   const r = filtrar();
+  const galeria = estado.vista === "galeria";
   const mostrar = estado.mostrarTudo ? r : r.slice(0, LIMITE_INICIAL);
-  el.contagem.textContent = r.length === 1 ? "1 prova encontrada" : `${r.length} provas encontradas`;
+  el.contagem.textContent = (r.length === 1 ? "1 prova" : `${inteiro.format(r.length)} provas`) +
+    (galeria ? " com foto da medalha" : "");
+  el.lista.classList.toggle("galeria", galeria);
   const itens = [];
   let mesAnterior = "";
-  const porData = !(estado.minhaPos && el.ordem.value === "distancia");
+  const titulos = !galeria && !(estado.minhaPos && el.ordem.value === "distancia") && el.ordem.value !== "preco";
   for (const x of mostrar) {
     const ym = x.p.data.slice(0, 7);
-    if (porData && ym !== mesAnterior) {
+    if (titulos && ym !== mesAnterior) {
       const [a, m] = ym.split("-").map(Number);
       const h = criar("li", "mes-titulo", `${MESES[m - 1]} de ${a}`);
       h.setAttribute("role", "presentation");
       itens.push(h);
       mesAnterior = ym;
     }
-    itens.push(cartao(x));
+    itens.push(galeria ? ficha(x) : cartao(x));
   }
   el.lista.replaceChildren(...itens);
   if (!r.length) {
     el.lista.appendChild(criar("li", "vazio",
       estado.so.has("favoritas") && !estado.favoritas.size
         ? "Você ainda não salvou nenhuma favorita. Toque na ☆ de uma prova para salvar."
-        : "Nenhuma prova com esses filtros. Tente outro mês, outra distância ou um raio maior."));
+        : galeria ? "Nenhuma prova com foto da medalha com esses filtros."
+          : "Nenhuma prova com esses filtros. Tente outro mês, outra distância ou um raio maior."));
   } else if (r.length > mostrar.length) {
     const li = criar("li", "vazio");
-    const b = criar("button", "botao secundario", `Mostrar as outras ${r.length - mostrar.length}`);
+    const b = criar("button", "botao secundario", `Mostrar as outras ${inteiro.format(r.length - mostrar.length)}`);
     b.type = "button";
     b.addEventListener("click", () => { estado.mostrarTudo = true; desenhar(); });
     li.appendChild(b);
@@ -383,13 +557,30 @@ function desenhar() {
 }
 function mudou() { estado.mostrarTudo = false; desenhar(); }
 
+function atualizarNumeros() {
+  const base = futuras();
+  const [ini, fim] = fimDeSemana();
+  const itens = [
+    [inteiro.format(base.length), "provas"],
+    [String(new Set(base.map((p) => p.uf)).size), "estados"],
+    [inteiro.format(base.filter((p) => p.data >= ini && p.data <= fim).length), "neste fim de semana"],
+    [inteiro.format(base.filter((p) => p.medalha_foto).length), "com foto da medalha"],
+  ];
+  if (estado.favoritas.size) itens.push([String(estado.favoritas.size), "favoritas"]);
+  el.numeros.replaceChildren(...itens.map(([n, t]) => {
+    const li = criar("li");
+    li.append(criar("strong", "", n), document.createTextNode(" " + t));
+    return li;
+  }));
+}
+
 // ---------- perto de mim ----------
 function desligarPerto(mensagem) {
   estado.minhaPos = null;
   el.perto.setAttribute("aria-pressed", "false");
   el.raioRotulo.hidden = true;
-  el.ordemRotulo.hidden = true;
-  el.ordem.value = "data";
+  el.ordem.querySelector('[value="distancia"]').hidden = true;
+  if (el.ordem.value === "distancia") el.ordem.value = "data";
   el.msg.textContent = mensagem || "";
 }
 el.perto.addEventListener("click", () => {
@@ -400,9 +591,9 @@ el.perto.addEventListener("click", () => {
     estado.minhaPos = { lat: pos.coords.latitude, lon: pos.coords.longitude };
     el.perto.setAttribute("aria-pressed", "true");
     el.raioRotulo.hidden = false;
-    el.ordemRotulo.hidden = false;
+    el.ordem.querySelector('[value="distancia"]').hidden = false;
     el.ordem.value = "distancia";
-    el.msg.textContent = "Mostrando provas perto de você. Clique de novo para desligar.";
+    el.msg.textContent = "Mostrando provas perto de você. Toque de novo para desligar.";
     mudou();
   }, (err) => {
     desligarPerto(err.code === 1
@@ -418,7 +609,8 @@ el.mes.addEventListener("change", () => {
   if (el.mes.value && estado.quando) { estado.quando = ""; marcarChips(el.quando, "quando", new Set()); }
   mudou();
 });
-el.busca.addEventListener("input", mudou);
+let esperaBusca;
+el.busca.addEventListener("input", () => { clearTimeout(esperaBusca); esperaBusca = setTimeout(mudou, 150); });
 el.raio.addEventListener("change", mudou);
 el.ordem.addEventListener("change", mudou);
 el.valor.addEventListener("change", mudou);
@@ -434,6 +626,7 @@ function alternar(conjunto, container, attr) {
 }
 alternar(estado.faixas, el.dist, "faixa");
 alternar(estado.so, el.so, "so");
+alternar(estado.tipos, el.tipo, "tipo");
 el.quando.addEventListener("click", (ev) => {
   const b = ev.target.closest("button[data-quando]");
   if (!b) return;
@@ -442,16 +635,29 @@ el.quando.addEventListener("click", (ev) => {
   marcarChips(el.quando, "quando", new Set([estado.quando]));
   mudou();
 });
+document.querySelectorAll(".vista").forEach((b) => b.addEventListener("click", () => {
+  estado.vista = b.dataset.vista;
+  document.querySelectorAll(".vista").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  mudou();
+}));
 el.limpar.addEventListener("click", () => {
   el.uf.value = ""; el.cidade.value = ""; el.mes.value = ""; el.busca.value = ""; el.valor.value = "";
-  estado.faixas.clear(); estado.so.clear(); estado.quando = "";
+  el.ordem.value = "data";
+  estado.faixas.clear(); estado.so.clear(); estado.tipos.clear(); estado.quando = "";
   marcarChips(el.dist, "faixa", estado.faixas);
   marcarChips(el.so, "so", estado.so);
+  marcarChips(el.tipo, "tipo", estado.tipos);
   marcarChips(el.quando, "quando", new Set());
   desligarPerto("");
   atualizarOpcoes();
   mudou();
 });
+el.btnFiltros.addEventListener("click", () => {
+  const aberto = el.painel.classList.toggle("aberto");
+  el.btnFiltros.setAttribute("aria-expanded", String(aberto));
+});
+window.addEventListener("scroll", () => { el.topo.hidden = window.scrollY < 900; }, { passive: true });
+el.topo.addEventListener("click", () => window.scrollTo({ top: 0 }));
 
 // ---------- início ----------
 function aplicarEndereco() {
@@ -463,11 +669,17 @@ function aplicarEndereco() {
   el.mes.value = f.mes;
   el.busca.value = f.busca;
   if ([...el.valor.options].some((o) => o.value === f.valor)) el.valor.value = f.valor;
-  estado.quando = ["fds", "30"].includes(f.quando) ? f.quando : "";
+  if (f.ordem === "preco") el.ordem.value = "preco";
+  estado.quando = ["fds", "7", "30"].includes(f.quando) ? f.quando : "";
   f.faixas.forEach((x) => estado.faixas.add(x));
   f.so.forEach((x) => estado.so.add(x));
+  f.tipos.forEach((x) => estado.tipos.add(x));
+  estado.vista = f.vista === "galeria" ? "galeria" : "lista";
+  document.querySelectorAll(".vista").forEach((x) =>
+    x.setAttribute("aria-pressed", String(x.dataset.vista === estado.vista)));
   marcarChips(el.dist, "faixa", estado.faixas);
   marcarChips(el.so, "so", estado.so);
+  marcarChips(el.tipo, "tipo", estado.tipos);
   marcarChips(el.quando, "quando", new Set([estado.quando]));
 }
 
@@ -477,13 +689,19 @@ fetch("dados/corridas.json", { cache: "no-cache" })
     estado.provas = Array.isArray(dados.provas) ? dados.provas : [];
     const dt = new Date(dados.coletado_em);
     el.coleta.textContent = isNaN(dt) ? "" :
-      "Dados coletados em " + dt.toLocaleString("pt-BR", { dateStyle: "long", timeStyle: "short" }) + ".";
+      "Atualizado em " + dt.toLocaleString("pt-BR", { dateStyle: "long", timeStyle: "short" }) +
+      "; a lista é atualizada todo dia às 22h.";
     const fonte = linkSeguro(dados.fonte && dados.fonte.url, true);
     if (fonte) $("fonte").href = fonte;
-    const fotos = estado.provas.filter((p) => p.medalha_foto).length;
-    const btnMedalha = el.so.querySelector('[data-so="medalha"]');
-    if (btnMedalha) btnMedalha.textContent = `🏅 Com foto da medalha (${fotos})`;
+    const c = dados.cobertura;
+    if (c && dados.total) {
+      const pct = (n) => `${Math.round((100 * n) / dados.total)}%`;
+      el.cobertura.textContent = `Das ${inteiro.format(dados.total)} provas: ${pct(c.com_link_inscricao)} com link de inscrição, ` +
+        `${pct(c.com_valor)} com valor, ${pct(c.com_kit)} com kit e ${pct(c.com_foto_medalha)} com foto da medalha.`;
+    }
+    criarChipsTipo();
     aplicarEndereco();
+    atualizarNumeros();
     desenhar();
   })
   .catch(() => {

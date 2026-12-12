@@ -1,10 +1,20 @@
 {
- "coletado_em": "2026-12-12T01:26:06+00:00",
+ "coletado_em": "2026-12-12T01:37:50+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
  },
- "total": 1526,
+ "total": 1491,
+ "retiradas": {
+  "ja_aconteceram": 0,
+  "inscricoes_encerradas": 35
+ },
+ "cobertura": {
+  "com_link_inscricao": 65,
+  "com_valor": 13,
+  "com_kit": 18,
+  "com_foto_medalha": 1
+ },
  "estados_com_erro": [],
  "provas": [
   {
@@ -125,29 +135,6 @@
    "kit": [
     "Camiseta"
    ]
-  },
-  {
-   "id": "al-64033",
-   "nome": "Fox Summer Run 2026",
-   "data": "2026-12-12",
-   "cidade": "Maceió",
-   "uf": "AL",
-   "distancias": "10/5km",
-   "km": [
-    10.0,
-    5.0
-   ],
-   "faixas": [
-    "5K",
-    "10K"
-   ],
-   "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=64033",
-   "lat": -9.666,
-   "lon": -35.735,
-   "largada": "Estacionamento da Pajuçara",
-   "organizador": "FOX + Done Sports",
-   "site": "https://www.ticketsports.com.br/e/FOX+SUMMER+RUN+2026-88556",
-   "encerradas": true
   },
   {
    "id": "al-66344",
@@ -345,66 +332,6 @@
    "site": "https://www.sympla.com.br/evento/beach-run-areia-mar/3648262"
   },
   {
-   "id": "ce-66104",
-   "nome": "Corrida 1 Ano do Cajazeiras Run",
-   "data": "2026-12-12",
-   "cidade": "Iguatu",
-   "uf": "CE",
-   "distancias": "5/3km",
-   "km": [
-    5.0,
-    3.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=66104",
-   "lat": -6.3628,
-   "lon": -39.2892,
-   "largada": "Praça das Cajazeiras",
-   "organizador": "Breno Cardoso",
-   "site": "https://cronoscentrosul.com.br/eventos/v-corrida-unific",
-   "preco_min": 79.9,
-   "preco_max": 79.9,
-   "encerradas": true,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Hidratação"
-   ]
-  },
-  {
-   "id": "df-66511",
-   "nome": "Fórmula Run",
-   "data": "2026-12-12",
-   "cidade": "Brasília",
-   "uf": "DF",
-   "distancias": "10/5km",
-   "km": [
-    10.0,
-    5.0
-   ],
-   "faixas": [
-    "5K",
-    "10K"
-   ],
-   "link": "https://www.corridasbr.com.br/DF/mostracorrida.asp?escolha=66511",
-   "lat": -15.7795,
-   "lon": -47.9297,
-   "largada": "Autódromo de Brasília",
-   "organizador": "Conta Passos Produções e Eventos",
-   "site": "https://www.contapassos.com.br/eventos/formularun",
-   "preco_min": 159.9,
-   "preco_max": 159.9,
-   "encerradas": true,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip"
-   ]
-  },
-  {
    "id": "df-65765",
    "nome": "Pontão Run - Christmas Edition",
    "data": "2026-12-12",
@@ -422,27 +349,6 @@
    "lon": -47.9297,
    "largada": "Pontão do Lago Sul",
    "site": "https://centraldacorrida.com.br/evento/pontaorun-christmas-edition"
-  },
-  {
-   "id": "es-64850",
-   "nome": "Corrida do Samba - Etapa Boa Vista",
-   "data": "2026-12-12",
-   "cidade": "Cariacica",
-   "uf": "ES",
-   "distancias": "6,2km",
-   "km": [
-    6.2
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/ES/mostracorrida.asp?escolha=64850",
-   "lat": -20.2632,
-   "lon": -40.4165,
-   "largada": "Escola de Samba Independentes da Boa Vista",
-   "organizador": "Cluster",
-   "site": "https://www.ticketsports.com.br/e/CORRIDA+DO+SAMBA+-+ETAPA+BOA+VISTA+EXTRABOM-88619",
-   "encerradas": true
   },
   {
    "id": "es-64161",
@@ -467,27 +373,6 @@
     "Medalha"
    ],
    "medalha_foto": "https://i.postimg.cc/QdF3GdQw/medalha-corrida-daiane.jpg"
-  },
-  {
-   "id": "es-65188",
-   "nome": "Mahalo Run 2026",
-   "data": "2026-12-12",
-   "cidade": "Marataízes",
-   "uf": "ES",
-   "distancias": "5km",
-   "km": [
-    5.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/ES/mostracorrida.asp?escolha=65188",
-   "lat": -21.0398,
-   "lon": -40.8384,
-   "largada": "Av Atlântica",
-   "organizador": "Backstage Eventos",
-   "site": "https://www.ticketsports.com.br/e/Mahalo+Run+2026-88911",
-   "encerradas": true
   },
   {
    "id": "go-66363",
@@ -678,28 +563,6 @@
    "site": "https://www.sympla.com.br/evento/run-music-gv-treinao-com-confraternizacao-lagoa-santa/3655411"
   },
   {
-   "id": "mg-61999",
-   "nome": "Café Energy Run",
-   "data": "2026-12-12",
-   "cidade": "Guaxupé",
-   "uf": "MG",
-   "distancias": "15/7km",
-   "km": [
-    15.0,
-    7.0
-   ],
-   "faixas": [
-    "outras"
-   ],
-   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=61999",
-   "lat": -21.305,
-   "lon": -46.7081,
-   "largada": "Em frente à Fepasa",
-   "organizador": "BackStage Hub",
-   "site": "https://www.ticketsports.com.br/e/CAF%C3%89+ENERGY+RUN+2026-88046",
-   "encerradas": true
-  },
-  {
    "id": "mg-65066",
    "nome": "Corre & Bebe",
    "data": "2026-12-12",
@@ -744,123 +607,6 @@
    "site": "https://www.inscricaodecorrida.com.br/evento/sexta-edicao-trilhas-da-virada"
   },
   {
-   "id": "mg-64073",
-   "nome": "Bahamas Muriaé Night Run",
-   "data": "2026-12-12",
-   "cidade": "Muriaé",
-   "uf": "MG",
-   "distancias": "5km",
-   "km": [
-    5.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=64073",
-   "lat": -21.13,
-   "lon": -42.3693,
-   "largada": "Praça da Estação",
-   "site": "https://www.corridao.com.br/site/corrida/index/bahamas-muriae-night-run-nova-data-12-12.html?utm_source=corridinhas&utm_medium=site&utm_campaign=race-bahamas-muriae-night-run-nova-data-12-12-2026&utm_content=cupom",
-   "preco_min": 30.0,
-   "preco_max": 60.0,
-   "encerradas": true,
-   "kit": [
-    "Medalha",
-    "Número de peito",
-    "Sacola/mochila",
-    "Frutas/lanche"
-   ]
-  },
-  {
-   "id": "mg-61257",
-   "nome": "Corrida da Guarda Municipal de Ouro Branco",
-   "data": "2026-12-12",
-   "cidade": "Ouro Branco",
-   "uf": "MG",
-   "distancias": "10/5km",
-   "km": [
-    10.0,
-    5.0
-   ],
-   "faixas": [
-    "5K",
-    "10K"
-   ],
-   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=61257",
-   "lat": -20.5263,
-   "lon": -43.6962,
-   "organizador": "Corre 031",
-   "site": "https://www.inscricaodecorrida.com.br/evento/i-corrida-da-guarda-municipal-de-ouro-branco",
-   "preco_min": 50.0,
-   "preco_max": 95.0,
-   "encerradas": true,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Frutas/lanche"
-   ]
-  },
-  {
-   "id": "mg-61959",
-   "nome": "1ª Corrida da Polícia Civil",
-   "data": "2026-12-12",
-   "cidade": "Poços de Caldas",
-   "uf": "MG",
-   "distancias": "10/5km",
-   "km": [
-    10.0,
-    5.0
-   ],
-   "faixas": [
-    "5K",
-    "10K"
-   ],
-   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=61959",
-   "lat": -21.78,
-   "lon": -46.5692,
-   "organizador": "ASSEEMG",
-   "site": "https://www.portaldascorridas.com.br/event-details/1-corrida-da-policia-civil-pocos-de-caldas",
-   "preco_min": 113.66,
-   "preco_max": 284.32,
-   "encerradas": true,
-   "kit": [
-    "Medalha"
-   ]
-  },
-  {
-   "id": "mg-66508",
-   "nome": "Santa Claus Run & Kids 2026",
-   "data": "2026-12-12",
-   "cidade": "Uberlândia",
-   "uf": "MG",
-   "distancias": "10/5km",
-   "km": [
-    10.0,
-    5.0
-   ],
-   "faixas": [
-    "5K",
-    "10K"
-   ],
-   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66508",
-   "lat": -18.9141,
-   "lon": -48.2749,
-   "largada": "Parque Sul",
-   "site": "https://www.timeticket.com.br/evento/santa-claus-run-kids-2026-2-edicao-mubh8jwj",
-   "preco_min": 60.0,
-   "preco_max": 140.0,
-   "encerradas": true,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Sacola/mochila"
-   ]
-  },
-  {
    "id": "mg-65309",
    "nome": "Move Day Varginha",
    "data": "2026-12-12",
@@ -883,35 +629,6 @@
    "site": "https://www.tfsports.com.br/eventos/05311a79-1383-4548-9eea-33237aec6af9"
   },
   {
-   "id": "ms-63676",
-   "nome": "4ª Corrida de Aniversário de Caarapó",
-   "data": "2026-12-12",
-   "cidade": "Caarapó",
-   "uf": "MS",
-   "distancias": "5km",
-   "km": [
-    5.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/MS/mostracorrida.asp?escolha=63676",
-   "lat": -22.6368,
-   "lon": -54.8209,
-   "largada": "Praça Central",
-   "organizador": "Associação de Atletismo Caarapoense",
-   "site": "https://www.kmaisclube.com.br/eventos/4-corrida-de-aniversario-de-caarapo-68-anos-aac-runners/86tTSPgM9bIeZhb0uwZz",
-   "preco_min": 30.0,
-   "preco_max": 500.0,
-   "encerradas": true,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip"
-   ]
-  },
-  {
    "id": "ms-63144",
    "nome": "5ª Corrida de Natal",
    "data": "2026-12-12",
@@ -929,63 +646,6 @@
    "lon": -54.6295,
    "organizador": "MR Sports",
    "site": "https://www.kmaisclube.com.br/eventos/5-corrida-do-natal-informacoes-gerais/ppV0WOtKOQ8CODGfplp7"
-  },
-  {
-   "id": "ms-64487",
-   "nome": "Corrida da Engenharia, Agronomia e Geociências de MS",
-   "data": "2026-12-12",
-   "cidade": "Campo Grande",
-   "uf": "MS",
-   "distancias": "10/5km",
-   "km": [
-    10.0,
-    5.0
-   ],
-   "faixas": [
-    "5K",
-    "10K"
-   ],
-   "link": "https://www.corridasbr.com.br/MS/mostracorrida.asp?escolha=64487",
-   "lat": -20.4486,
-   "lon": -54.6295,
-   "largada": "Rua Sebastião Taveira",
-   "organizador": "VO2 Corrida de Rua",
-   "site": "https://www.kmaisclube.com.br/eventos/3-corrida-da-engenharia-agronomia-e-geociencias-de-ms/D9wbxVdSAjB2naULM21U",
-   "encerradas": true,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Hidratação",
-    "Seguro"
-   ]
-  },
-  {
-   "id": "ms-64899",
-   "nome": "SESC em Movimento - Ladário",
-   "data": "2026-12-12",
-   "cidade": "Ladário",
-   "uf": "MS",
-   "distancias": "5km",
-   "km": [
-    5.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/MS/mostracorrida.asp?escolha=64899",
-   "lat": -19.0089,
-   "lon": -57.5973,
-   "largada": "Rua 14 de Março",
-   "organizador": "Pantanal Race",
-   "site": "https://www.kmaisclube.com.br/eventos/sesc-em-movimento-ladario/YxcLTgOEtktVfX9mDirg",
-   "encerradas": true,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Hidratação"
-   ]
   },
   {
    "id": "mt-64949",
@@ -1090,46 +750,6 @@
    ]
   },
   {
-   "id": "pa-65270",
-   "nome": "Treinão Solidário Juntos e Misturados no Natal",
-   "data": "2026-12-12",
-   "cidade": "Ananindeua",
-   "uf": "PA",
-   "distancias": "3km",
-   "km": [
-    3.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=65270",
-   "lat": -1.3639,
-   "lon": -48.3743,
-   "largada": "Praça da Bíblia",
-   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2885",
-   "encerradas": true
-  },
-  {
-   "id": "pa-58949",
-   "nome": "2ª Corrida Da Bíblia",
-   "data": "2026-12-12",
-   "cidade": "Belém",
-   "uf": "PA",
-   "distancias": "7km",
-   "km": [
-    7.0
-   ],
-   "faixas": [
-    "outras"
-   ],
-   "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=58949",
-   "lat": -1.4554,
-   "lon": -48.4898,
-   "organizador": "Clube de Oficiais do Corpo de Bombeiros",
-   "site": "https://www.ticketsports.com.br/e/2%C2%AA+CORRIDA+DA+BIBLIA-86441",
-   "encerradas": true
-  },
-  {
    "id": "pa-65283",
    "nome": "Treinão do Cardoso Anos 80",
    "data": "2026-12-12",
@@ -1207,28 +827,6 @@
    "site": "https://doity.com.br/corrida-de-bar-em-bar--2-edio"
   },
   {
-   "id": "pe-62287",
-   "nome": "14ª Family Run",
-   "data": "2026-12-12",
-   "cidade": "Recife",
-   "uf": "PE",
-   "distancias": "7/5km",
-   "km": [
-    7.0,
-    5.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=62287",
-   "lat": -8.0467,
-   "lon": -34.8771,
-   "largada": "Rua da Aurora",
-   "organizador": "Acope - Associação dos Corredores de Pernambuco",
-   "site": "https://www.ticketsports.com.br/e/14%C2%AA+FAMILY+RUN-88138",
-   "encerradas": true
-  },
-  {
    "id": "pr-65519",
    "nome": "1ª Beer Run",
    "data": "2026-12-12",
@@ -1247,57 +845,6 @@
    "lon": -51.4259,
    "largada": "Dom Pedro Pub — Rua Uirapuru",
    "site": "https://disposicao.com.br/1-beer-run-de-arapongas"
-  },
-  {
-   "id": "pr-64450",
-   "nome": "2ª Corrida e Caminhada Noturna SINDARUC",
-   "data": "2026-12-12",
-   "cidade": "Curitiba",
-   "uf": "PR",
-   "distancias": "5km",
-   "km": [
-    5.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=64450",
-   "lat": -25.4195,
-   "lon": -49.2646,
-   "largada": "CEASA - Unidade Curitiba",
-   "organizador": "Assessocor Assessoria Esportiva",
-   "site": "https://app.assessocor.online/evento/corrida-e-caminhada-sindaruc/937",
-   "preco_min": 25.0,
-   "preco_max": 59.9,
-   "encerradas": true,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Hidratação",
-    "Frutas/lanche"
-   ],
-   "medalha_foto": "https://storage-assessocor.imgix.net/uploads/event_edition_file/0b24b85eea76c855b6ca53bd0abe19b4.jpg"
-  },
-  {
-   "id": "pr-63399",
-   "nome": "Maratona Kids Boulevard - Natal",
-   "data": "2026-12-12",
-   "cidade": "Curitiba",
-   "uf": "PR",
-   "distancias": "",
-   "km": [],
-   "faixas": [
-    "outras"
-   ],
-   "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=63399",
-   "lat": -25.4195,
-   "lon": -49.2646,
-   "largada": "Shopping Boulevard",
-   "organizador": "Amigos da Corrida",
-   "site": "https://www.ticketsports.com.br/e/maratona+kids+boulevard+-+etapa+natal-88370",
-   "encerradas": true
   },
   {
    "id": "rj-64893",
@@ -1359,27 +906,6 @@
    ]
   },
   {
-   "id": "rj-63407",
-   "nome": "3ª Corrida e Caminhada Maricá Night Run",
-   "data": "2026-12-12",
-   "cidade": "Maricá",
-   "uf": "RJ",
-   "distancias": "5km",
-   "km": [
-    5.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=63407",
-   "lat": -22.9354,
-   "lon": -42.8246,
-   "largada": "Avenida Beira-Mar",
-   "organizador": "Maricá Runners",
-   "site": "https://www.ticketsports.com.br/e/3%C2%AA+CORRIDA+E+CAMINHADA+MARIC%C3%81+NIGHT+RUN+2026-88353",
-   "encerradas": true
-  },
-  {
    "id": "rj-66333",
    "nome": "Sprint Run Edição Natal 2026",
    "data": "2026-12-12",
@@ -1419,28 +945,6 @@
    "preco_max": 24.99
   },
   {
-   "id": "rj-66474",
-   "nome": "Corre UCL – LAECEL",
-   "data": "2026-12-12",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "distancias": "4km",
-   "km": [
-    4.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66474",
-   "lat": -22.9129,
-   "lon": -43.2003,
-   "largada": "Parque de Madureira",
-   "organizador": "Ananda Campelo Silva dos Santos",
-   "site": "https://viaesporte.com/evento/corrida-ucl-1-edicao-laecel",
-   "gratuita": true,
-   "encerradas": true
-  },
-  {
    "id": "rj-65368",
    "nome": "Corrida para Família – Especial de Fim de Ano",
    "data": "2026-12-12",
@@ -1467,28 +971,6 @@
    ]
   },
   {
-   "id": "rj-63096",
-   "nome": "Rei e Rainha do Mar Copacabana - Beach Run",
-   "data": "2026-12-12",
-   "cidade": "Rio de Janeiro",
-   "uf": "RJ",
-   "distancias": "5/2,5km",
-   "km": [
-    5.0,
-    2.5
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=63096",
-   "lat": -22.9129,
-   "lon": -43.2003,
-   "largada": "Praia de Copacabana - Posto 5",
-   "organizador": "Effect Sports",
-   "site": "https://www.ticketsports.com.br/e/REI+E+RAINHA+DO+MAR+COPACABANA+2026-88117",
-   "encerradas": true
-  },
-  {
    "id": "rj-63332",
    "nome": "Nerd Run Kids Pokémon",
    "data": "2026-12-12",
@@ -1504,55 +986,6 @@
    "lon": -44.0996,
    "largada": "Arena de Atletismo",
    "site": "https://www.cronovr.com.br/corrida/275/nerd-run-pokemon"
-  },
-  {
-   "id": "rn-64516",
-   "nome": "16k Ginga com Tapioca",
-   "data": "2026-12-12",
-   "cidade": "Natal",
-   "uf": "RN",
-   "distancias": "16km",
-   "km": [
-    16.0
-   ],
-   "faixas": [
-    "outras"
-   ],
-   "link": "https://www.corridasbr.com.br/RN/mostracorrida.asp?escolha=64516",
-   "lat": -5.7936,
-   "lon": -35.1986,
-   "largada": "Posto Policial da Via Costeira",
-   "organizador": "Go Runners",
-   "site": "https://www.movnow.com.br/eventos/401-16k-ginga-com-tapioca",
-   "preco_min": 149.0,
-   "preco_max": 154.0,
-   "encerradas": true,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Hidratação",
-    "Seguro"
-   ]
-  },
-  {
-   "id": "rn-65508",
-   "nome": "Maratona Kids – Etapa Natal",
-   "data": "2026-12-12",
-   "cidade": "Natal",
-   "uf": "RN",
-   "distancias": "",
-   "km": [],
-   "faixas": [
-    "outras"
-   ],
-   "link": "https://www.corridasbr.com.br/RN/mostracorrida.asp?escolha=65508",
-   "lat": -5.7936,
-   "lon": -35.1986,
-   "largada": "Shopping Boulevard",
-   "organizador": "Amigos da Corrida e ciclismo",
-   "site": "https://www.ticketsports.com.br/e/MARATONA+KIDS+BOULEVARD+-+ETAPA+NATAL-88370",
-   "encerradas": true
   },
   {
    "id": "rn-64662",
@@ -1650,32 +1083,6 @@
    "site": "https://app.sprinta.com.br/e/corrida-noturna-unimed-serra-gaucha_1f13"
   },
   {
-   "id": "rs-63114",
-   "nome": "Corrida MEA",
-   "data": "2026-12-12",
-   "cidade": "Horizontina",
-   "uf": "RS",
-   "distancias": "5km",
-   "km": [
-    5.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=63114",
-   "lat": -27.6282,
-   "lon": -54.3053,
-   "largada": "MEA - Memorial da Evolução Agrícola",
-   "site": "https://www.mea.org.br/programacao/corrida-mea-comemoracao-do-aniversario-de-3-anos-do-memorial-da-evolucao-agricola",
-   "encerradas": true,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Boné/viseira",
-    "Squeeze/garrafa"
-   ]
-  },
-  {
    "id": "rs-65248",
    "nome": "3ª Mariana Night Run",
    "data": "2026-12-12",
@@ -1694,56 +1101,6 @@
    "largada": "Parque de Eventos – Ginásio de Esporte",
    "organizador": "Japur Daniel Conter de Almeida",
    "site": "https://app.sprinta.com.br/e/3-mariana-night-run---2026_223a"
-  },
-  {
-   "id": "rs-66473",
-   "nome": "1º Corre Solidário",
-   "data": "2026-12-12",
-   "cidade": "Porto Alegre",
-   "uf": "RS",
-   "distancias": "4km",
-   "km": [
-    4.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66473",
-   "lat": -30.0318,
-   "lon": -51.2065,
-   "largada": "Praça dos Canhões, no Parque Marinha",
-   "organizador": "Priscila Amaral Bengua",
-   "site": "https://viaesporte.com/evento/1-corrida-solidaria",
-   "encerradas": true,
-   "kit": [
-    "Medalha",
-    "Hidratação",
-    "Frutas/lanche"
-   ]
-  },
-  {
-   "id": "rs-63618",
-   "nome": "6ª Corrida da Advocacia",
-   "data": "2026-12-12",
-   "cidade": "Porto Alegre",
-   "uf": "RS",
-   "distancias": "12/8/4km",
-   "km": [
-    12.0,
-    8.0,
-    4.0
-   ],
-   "faixas": [
-    "5K",
-    "10K"
-   ],
-   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=63618",
-   "lat": -30.0318,
-   "lon": -51.2065,
-   "largada": "Rótula das Cuias",
-   "organizador": "Voa Esportes",
-   "site": "https://www.ticketsports.com.br/e/6%C2%AA+CORRIDA+DA+ADVOCACIA-88376",
-   "encerradas": true
   },
   {
    "id": "rs-64657",
@@ -1809,37 +1166,6 @@
    "largada": "Praça Itália",
    "organizador": "RS Eventos Esportivos",
    "site": "https://nexteventosbrasil.com/evento/mamonas-assassinas-run-etapa-porto-alegre"
-  },
-  {
-   "id": "rs-62353",
-   "nome": "VIII Portão Night Run",
-   "data": "2026-12-12",
-   "cidade": "Portão",
-   "uf": "RS",
-   "distancias": "4km",
-   "km": [
-    4.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=62353",
-   "lat": -29.7015,
-   "lon": -51.2429,
-   "largada": "Ginasio Municipal",
-   "organizador": "VQV Corridas",
-   "site": "https://vqvcorridas.com.br/resultados/viii-portao-night-run-individual",
-   "preco_min": 5.0,
-   "preco_max": 99.9,
-   "encerradas": true,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Sacola/mochila",
-    "Hidratação"
-   ]
   },
   {
    "id": "rs-66186",
@@ -1909,29 +1235,6 @@
    "site": "https://app.sprinta.com.br/e/santa-cruz-night-run-7-corrida-de-final-de-ano_221f"
   },
   {
-   "id": "rs-66184",
-   "nome": "1ª Corrida Power House",
-   "data": "2026-12-12",
-   "cidade": "Sapucaia do Sul",
-   "uf": "RS",
-   "distancias": "5km",
-   "km": [
-    5.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66184",
-   "lat": -29.8276,
-   "lon": -51.145,
-   "largada": "Academia Power Hose",
-   "site": "https://www.chip5.com.br/corridapowerhouse/",
-   "encerradas": true,
-   "kit": [
-    "Chip"
-   ]
-  },
-  {
    "id": "rs-63708",
    "nome": "2ª MODAMAR Volta da Lagoa",
    "data": "2026-12-12",
@@ -1995,57 +1298,6 @@
    "site": "https://www.ticketsports.com.br/e/ECOSSISTEMA+NJR+RUN-86988"
   },
   {
-   "id": "sc-63606",
-   "nome": "2ª Corrida de Natal",
-   "data": "2026-12-12",
-   "cidade": "Brusque",
-   "uf": "SC",
-   "distancias": "10/5/3km",
-   "km": [
-    10.0,
-    5.0,
-    3.0
-   ],
-   "faixas": [
-    "5K",
-    "10K"
-   ],
-   "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=63606",
-   "lat": -27.0977,
-   "lon": -48.9107,
-   "largada": "RiverMall",
-   "organizador": "Foppa Studio e Performance",
-   "site": "https://www.ticketsports.com.br/e/2%C2%AA+CORRIDA+DE+NATAL+DE+BRUSQUE-88428",
-   "encerradas": true
-  },
-  {
-   "id": "sc-64932",
-   "nome": "2º Desafio 5k Jaborá",
-   "data": "2026-12-12",
-   "cidade": "Jaborá",
-   "uf": "SC",
-   "distancias": "5km",
-   "km": [
-    5.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=64932",
-   "lat": -27.1782,
-   "lon": -51.7279,
-   "largada": "Em frente a Prefeitura Municipal",
-   "organizador": "Prefeitura Municipal",
-   "site": "https://www.quedasadventure.com.br/EVENTOS/index.php?id=102",
-   "encerradas": true,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip"
-   ]
-  },
-  {
    "id": "sc-55886",
    "nome": "Ponta do Papagaio Beach Run - 7ª Edição",
    "data": "2026-12-12",
@@ -2066,34 +1318,6 @@
    "largada": "Ponta do Papagaio",
    "organizador": "PDA Esportes",
    "site": "https://site.blueticket.com.br/evento/39871/ponta-do-papagaio-beach-run-7a-edicao-2026"
-  },
-  {
-   "id": "sc-62638",
-   "nome": "3ª Alles Park Night Run",
-   "data": "2026-12-12",
-   "cidade": "Pomerode",
-   "uf": "SC",
-   "distancias": "10/5km",
-   "km": [
-    10.0,
-    5.0
-   ],
-   "faixas": [
-    "5K",
-    "10K"
-   ],
-   "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=62638",
-   "lat": -26.7384,
-   "lon": -49.1785,
-   "largada": "Alles Park",
-   "organizador": "FTA Sports",
-   "site": "https://vemcorrer.com/evento/391-3o-alles-park-night-run",
-   "encerradas": true,
-   "kit": [
-    "Medalha",
-    "Número de peito",
-    "Sacola/mochila"
-   ]
   },
   {
    "id": "sc-63986",
@@ -2143,28 +1367,6 @@
    ]
   },
   {
-   "id": "sc-63967",
-   "nome": "Corrida Magia de Natal",
-   "data": "2026-12-12",
-   "cidade": "São José",
-   "uf": "SC",
-   "distancias": "6/3km",
-   "km": [
-    6.0,
-    3.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=63967",
-   "lat": -27.6136,
-   "lon": -48.6366,
-   "largada": "Centro Histórico de São José",
-   "organizador": "ACORSJ",
-   "site": "https://www.ticketsports.com.br/e/CORRIDA+MAGIA+DO+NATAL-88554",
-   "encerradas": true
-  },
-  {
    "id": "se-64460",
    "nome": "2ª Corrida Amigos do HU",
    "data": "2026-12-12",
@@ -2205,27 +1407,6 @@
    "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9969"
   },
   {
-   "id": "sp-64185",
-   "nome": "Women's Night Run - 3ª Edição",
-   "data": "2026-12-12",
-   "cidade": "Campinas",
-   "uf": "SP",
-   "distancias": "5km",
-   "km": [
-    5.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64185",
-   "lat": -22.9053,
-   "lon": -47.0659,
-   "largada": "Parque Taquaral",
-   "organizador": "Bravos Marketing Esportivo",
-   "site": "https://www.ticketsports.com.br/e/WOMEN%27S+NIGHT+RUN+-+3%C2%AA+EDI%C3%87%C3%83O+%7C+2026-88547",
-   "encerradas": true
-  },
-  {
    "id": "sp-64046",
    "nome": "1º Xtreme Beat - Corre na Batida",
    "data": "2026-12-12",
@@ -2244,51 +1425,6 @@
    "largada": "Av Dr. Arthur da Costa Filho",
    "organizador": "Xtreme Company",
    "site": "https://giroingressos.com.br/e/xtreme-beat"
-  },
-  {
-   "id": "sp-64971",
-   "nome": "Circuito Vaiê! - Etapa Indaiatuba",
-   "data": "2026-12-12",
-   "cidade": "Indaiatuba",
-   "uf": "SP",
-   "distancias": "",
-   "km": [],
-   "faixas": [
-    "outras"
-   ],
-   "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64971",
-   "lat": -23.0816,
-   "lon": -47.2101,
-   "largada": "Polo Shopping",
-   "organizador": "Davelo",
-   "site": "https://www.ticketsports.com.br/e/CIRCUITO+VAI%C3%8A!+Etapa+polo+shopping+indaiatuba-88769",
-   "encerradas": true
-  },
-  {
-   "id": "sp-66067",
-   "nome": "46ª Volta do Campus - Unesp Jaboticabal",
-   "data": "2026-12-12",
-   "cidade": "Jaboticabal",
-   "uf": "SP",
-   "distancias": "8km",
-   "km": [
-    8.0
-   ],
-   "faixas": [
-    "10K"
-   ],
-   "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66067",
-   "lat": -21.252,
-   "lon": -48.3252,
-   "largada": "Setor de Esportes",
-   "site": "https://myrunning.com.br/Corridas/DetalheEvento?nomeEvento=46%C2%AA-Volta-do-Campus-Unesp-%2F-60-anos-da-FCAV%20-%20Faculdade-de-Ci%C3%AAncias-Agr%C3%A1rias-e-Veterin%C3%A1rias",
-   "encerradas": true,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip"
-   ]
   },
   {
    "id": "sp-66006",

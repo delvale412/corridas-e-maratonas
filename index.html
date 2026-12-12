@@ -4,29 +4,49 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Calendário de corridas de rua e maratonas no Brasil, com filtros por estado, cidade, distância e mês.">
+<meta name="theme-color" content="#0b5fd0">
+<meta name="description" content="Calendário de corridas de rua e maratonas no Brasil: valor, kit, foto da medalha e filtros por estado, cidade, distância e data.">
 <title>Corridas e maratonas</title>
-<link rel="stylesheet" href="estilo.css?v=2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%85%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css?v=4">
 </head>
 <body>
+<a class="pular" href="#lista">Pular para a lista de provas</a>
+
 <header class="topo">
-  <div class="conteudo topo-linha">
-    <div>
-      <h1>Corridas e maratonas</h1>
-      <p class="sub">Provas de rua no Brasil, por local, distância e mês.</p>
+  <div class="conteudo">
+    <div class="topo-linha">
+      <div class="marca">
+        <span class="marca-icone" aria-hidden="true">🏅</span>
+        <div>
+          <h1>Corridas e maratonas</h1>
+          <p class="sub">Provas de rua no Brasil com valor, kit e medalha</p>
+        </div>
+      </div>
+      <button id="tema" class="botao-icone" type="button" aria-label="Alternar tema claro/escuro" title="Alternar tema">◐</button>
     </div>
-    <button id="tema" class="botao-icone" type="button" aria-label="Alternar tema claro/escuro" title="Alternar tema">◐</button>
+    <ul class="numeros" id="numeros" aria-label="Resumo"></ul>
   </div>
 </header>
 
 <main class="conteudo">
   <section class="aviso" aria-live="polite">
     <strong>Confirme no site do organizador.</strong>
-    Datas, distâncias e inscrições podem mudar.
+    Datas, valores, kits e inscrições podem mudar.
     <span id="coleta">Carregando dados…</span>
   </section>
 
-  <section class="filtros" aria-label="Filtros">
+  <div class="barra">
+    <label class="busca">
+      <span class="sr">Buscar prova, cidade ou organizador</span>
+      <input id="f-busca" type="search" placeholder="Buscar prova, cidade ou organizador" autocomplete="off">
+    </label>
+    <button id="btn-filtros" type="button" class="botao secundario so-celular" aria-expanded="false" aria-controls="painel">
+      Filtros <span id="n-filtros" class="contador" hidden></span>
+    </button>
+  </div>
+
+  <section id="painel" class="filtros" aria-label="Filtros">
     <div class="grade">
       <label>Estado
         <select id="f-uf"><option value="">Todos</option></select>
@@ -37,52 +57,55 @@
       <label>Mês
         <select id="f-mes"><option value="">Todos</option></select>
       </label>
-      <label>Buscar pelo nome
-        <input id="f-busca" type="search" placeholder="ex.: maratona, noturna" autocomplete="off">
-      </label>
-    </div>
-
-    <fieldset class="distancias">
-      <legend>Distância</legend>
-      <div id="f-dist" class="chips" role="group" aria-label="Distâncias">
-        <button type="button" class="chip" data-faixa="5K" aria-pressed="false">5K</button>
-        <button type="button" class="chip" data-faixa="10K" aria-pressed="false">10K</button>
-        <button type="button" class="chip" data-faixa="21K" aria-pressed="false">21K</button>
-        <button type="button" class="chip" data-faixa="42K" aria-pressed="false">42K</button>
-        <button type="button" class="chip" data-faixa="outras" aria-pressed="false">Outras</button>
-      </div>
-    </fieldset>
-
-    <fieldset class="distancias">
-      <legend>Quando</legend>
-      <div id="f-quando" class="chips" role="group" aria-label="Período">
-        <button type="button" class="chip" data-quando="fds" aria-pressed="false">Este fim de semana</button>
-        <button type="button" class="chip" data-quando="30" aria-pressed="false">Próximos 30 dias</button>
-      </div>
-    </fieldset>
-
-    <fieldset class="distancias">
-      <legend>Mostrar só</legend>
-      <div id="f-so" class="chips" role="group" aria-label="Mostrar só">
-        <button type="button" class="chip" data-so="medalha" aria-pressed="false">🏅 Com foto da medalha</button>
-        <button type="button" class="chip" data-so="valor" aria-pressed="false">R$ Com valor informado</button>
-        <button type="button" class="chip" data-so="abertas" aria-pressed="false">Inscrições não encerradas</button>
-        <button type="button" class="chip" data-so="favoritas" aria-pressed="false">★ Minhas favoritas</button>
-      </div>
-      <label class="valor-max">Valor até
+      <label>Valor até
         <select id="f-valor">
           <option value="">Qualquer valor</option>
-          <option value="0">Gratuitas</option>
+          <option value="0">Só gratuitas</option>
           <option value="50">R$ 50</option>
           <option value="100">R$ 100</option>
           <option value="150">R$ 150</option>
           <option value="250">R$ 250</option>
         </select>
       </label>
-    </fieldset>
+    </div>
+
+    <div class="grupo">
+      <span class="grupo-titulo" id="t-dist">Distância</span>
+      <div id="f-dist" class="chips" role="group" aria-labelledby="t-dist">
+        <button type="button" class="chip" data-faixa="5K" aria-pressed="false">5K</button>
+        <button type="button" class="chip" data-faixa="10K" aria-pressed="false">10K</button>
+        <button type="button" class="chip" data-faixa="21K" aria-pressed="false">21K</button>
+        <button type="button" class="chip" data-faixa="42K" aria-pressed="false">42K</button>
+        <button type="button" class="chip" data-faixa="outras" aria-pressed="false">Outras</button>
+      </div>
+    </div>
+
+    <div class="grupo">
+      <span class="grupo-titulo" id="t-quando">Quando</span>
+      <div id="f-quando" class="chips" role="group" aria-labelledby="t-quando">
+        <button type="button" class="chip" data-quando="fds" aria-pressed="false">Este fim de semana</button>
+        <button type="button" class="chip" data-quando="7" aria-pressed="false">Próximos 7 dias</button>
+        <button type="button" class="chip" data-quando="30" aria-pressed="false">Próximos 30 dias</button>
+      </div>
+    </div>
+
+    <div class="grupo">
+      <span class="grupo-titulo" id="t-tipo">Tipo de prova</span>
+      <div id="f-tipo" class="chips" role="group" aria-labelledby="t-tipo"></div>
+    </div>
+
+    <div class="grupo">
+      <span class="grupo-titulo" id="t-so">Mostrar só</span>
+      <div id="f-so" class="chips" role="group" aria-labelledby="t-so">
+        <button type="button" class="chip" data-so="medalha" aria-pressed="false">🏅 Com foto da medalha</button>
+        <button type="button" class="chip" data-so="valor" aria-pressed="false">💲 Com valor informado</button>
+        <button type="button" class="chip" data-so="kit" aria-pressed="false">🎽 Com kit informado</button>
+        <button type="button" class="chip" data-so="favoritas" aria-pressed="false">★ Minhas favoritas</button>
+      </div>
+    </div>
 
     <div class="perto">
-      <button id="btn-perto" type="button" class="botao">📍 Perto de mim</button>
+      <button id="btn-perto" type="button" class="botao" aria-pressed="false">📍 Perto de mim</button>
       <label id="raio-rotulo" hidden>Raio
         <select id="f-raio">
           <option value="25">25 km</option>
@@ -92,30 +115,53 @@
           <option value="500">500 km</option>
         </select>
       </label>
-      <label id="ordem-rotulo" hidden>Ordenar por
-        <select id="f-ordem">
-          <option value="data">Data</option>
-          <option value="distancia">Distância até mim</option>
-        </select>
-      </label>
       <button id="btn-limpar" type="button" class="botao secundario">Limpar filtros</button>
       <span id="perto-msg" class="nota" role="status"></span>
     </div>
-    <p class="nota">A localização é usada só no seu aparelho, para calcular a distância. Ela não é enviada a ninguém.
+    <p class="nota">A localização é usada só no seu aparelho para calcular a distância; ela não é enviada a ninguém.
     Os filtros ficam no endereço da página: salve nos favoritos do navegador para voltar direto a eles.</p>
   </section>
 
-  <p id="contagem" class="contagem" role="status" aria-live="polite"></p>
-  <ul id="lista" class="lista"></ul>
+  <div class="resultado">
+    <p id="contagem" class="contagem" role="status" aria-live="polite"></p>
+    <div class="controles">
+      <label class="ordem">Ordenar
+        <select id="f-ordem">
+          <option value="data">Data</option>
+          <option value="preco">Menor valor</option>
+          <option value="distancia" hidden>Mais perto de mim</option>
+        </select>
+      </label>
+      <div class="alternar-vista" role="group" aria-label="Modo de exibição">
+        <button type="button" class="vista" data-vista="lista" aria-pressed="true">☰ Lista</button>
+        <button type="button" class="vista" data-vista="galeria" aria-pressed="false">🏅 Medalhas</button>
+      </div>
+    </div>
+  </div>
+  <ul id="lista" class="lista" tabindex="-1"></ul>
 </main>
 
+<dialog id="foto" class="foto-ampliada" aria-labelledby="foto-titulo">
+  <form method="dialog"><button class="fechar" aria-label="Fechar">✕</button></form>
+  <img id="foto-img" alt="">
+  <h2 id="foto-titulo"></h2>
+  <p id="foto-info"></p>
+  <p class="nota">Foto exibida direto do site do organizador.</p>
+  <a id="foto-link" class="botao" target="_blank" rel="noopener noreferrer">Ver inscrição ↗</a>
+</dialog>
+
+<button id="topo" class="ir-topo" type="button" aria-label="Voltar ao topo" hidden>↑</button>
+
 <footer class="rodape conteudo">
+  <p id="cobertura"></p>
   <p>Calendário coletado da página pública <a id="fonte" href="https://www.corridasbr.com.br/" rel="noopener noreferrer" target="_blank">CorridasBR</a>;
   valor, itens do kit e foto da medalha vêm da página de inscrição de cada prova, quando o site permite (robots.txt).
-  Guardamos só fatos e links: as fotos de medalha são exibidas direto do site do organizador, não são copiadas.
+  Provas que já aconteceram ou com inscrições encerradas saem da lista na atualização diária (22h).
+  As fotos de medalha são exibidas direto do site do organizador, não são copiadas.
   Valores e kits são lidos automaticamente e podem estar incompletos ou desatualizados.
+  A previsão do tempo (Open-Meteo) só é pedida quando você toca no botão, e usa a cidade da prova.
   Coordenadas das cidades: dados públicos do IBGE. Sempre confirme no site do organizador.</p>
 </footer>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
