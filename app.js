@@ -414,9 +414,9 @@ function abrirFoto(p, tipo, foto) {
   $("foto-info").textContent = `${d} de ${MESES[m - 1]} · ${p.cidade} – ${p.uf}` +
     (p.distancias ? ` · ${p.distancias}` : "");
   $("foto-nota").textContent = tipo === "medalha" && p.medalha_origem === "busca"
-    ? `Foto encontrada na internet${p.medalha_fonte ? " (" + p.medalha_fonte + ")" : ""}; pode ser de outra edição. Confirme com o organizador.`
-    : tipo === "medalha" && p.medalha_origem === "manual" ? "Foto adicionada à lista de medalhas do site."
-    : "Foto exibida a partir do site do organizador.";
+    ? `Foto encontrada na internet${p.medalha_fonte ? " (" + p.medalha_fonte + ")" : ""}; pode ser de outra edição.`
+    : tipo === "medalha" && p.medalha_origem === "manual" ? ""
+    : "Foto: site do organizador";
   const link = $("foto-link");
   const site = linkSeguro(p.site) || linkSeguro(p.link, true);
   link.hidden = !site;
@@ -526,7 +526,7 @@ function secaoBuscaFotos(p, secao) {
       const id = "gbusca-" + (++contadorBusca);
       const alvo = criar("div", "busca-fotos-resultado");
       alvo.id = id;
-      caixa.replaceChildren(alvo);
+      caixa.replaceChildren(alvo, criar("p", "nota", "Pode ser de outra edição."));
       window.google.search.cse.element.render({
         div: id, tag: "searchresults-only", gname: id,
         attributes: { enableImageSearch: true, defaultToImageSearch: true, disableWebSearch: true,
@@ -535,16 +535,14 @@ function secaoBuscaFotos(p, secao) {
       window.google.search.cse.element.getElement(id).execute(termoMedalha(p));
     } catch (e) {
       b.disabled = false;
-      b.textContent = "Não consegui carregar a busca. Tentar de novo";
+      b.textContent = "Tentar de novo";
     }
   };
-  const b = botaoAcao("🔎 Mostrar fotos da medalha publicadas no Instagram", null, buscar, "acao");
+  const b = botaoAcao("🔎 Ver fotos da medalha", null, buscar, "acao");
   caixa.appendChild(b);
-  caixa.appendChild(criar("p", "nota", "Resultados da busca do Google em publicações públicas do Instagram; toque numa foto para abrir a publicação. " +
-    "Confira se a medalha é desta edição."));
   // sem foto oficial da medalha, a busca já abre sozinha junto com o painel
   if (!p.medalha_foto) setTimeout(buscar, 0);
-  return secao("Fotos da medalha no Instagram", caixa);
+  return secao("Medalha no Instagram", caixa);
 }
 
 // Painel dentro da página: fotos (medalha, kit, cartaz), itens do kit, valores e mapa do local
@@ -563,7 +561,7 @@ function montarPainel(p, painel) {
     if (!par) {
       if (t === "cartaz") continue;
       fotos.appendChild(criar("div", "painel-foto vazia",
-        t === "medalha" ? "🏅 O site da prova ainda não mostra a medalha" + (GOOGLE_CX ? ": veja as fotos do Instagram abaixo" : "") : "🎽 Foto do kit ainda não divulgada"));
+        t === "medalha" ? "🏅 Sem foto oficial" : "🎽 Sem foto do kit"));
       continue;
     }
     const b = botaoAcao("", `Ampliar: ${TIPO_FOTO[t]}`, () => abrirFoto(p, t, par[1]), "painel-foto");
@@ -583,13 +581,12 @@ function montarPainel(p, painel) {
   const kit = criar("ul", "painel-kit");
   for (const item of p.kit || []) kit.appendChild(criar("li", "", `${KIT_ICONES[item] || "•"} ${item}`));
   painel.appendChild(secao("O que vem no kit", (p.kit && p.kit.length) ? kit
-    : criar("p", "nota", "Os itens do kit ainda não foram informados na página de inscrição.")));
+    : criar("p", "nota", "Não informado")));
 
   // valores e inscrição
   const val = criar("div", "painel-valores");
   const preco = textoPreco(p);
-  val.appendChild(criar("p", "valor-grande" + (preco ? "" : " vazio"), preco || "Valor não informado"));
-  if (!preco) val.appendChild(criar("p", "nota", "O organizador não publicou o valor de forma que dê para ler; confira na inscrição."));
+  val.appendChild(criar("p", "valor-grande" + (preco ? "" : " vazio"), preco || "Não informado"));
   const sit = situacao(p);
   if (sit) val.appendChild(criar("p", "nota", AVISO[sit]));
   else if (p.inscricoes_ate) {
@@ -597,7 +594,7 @@ function montarPainel(p, painel) {
     val.appendChild(criar("p", "nota", `Inscrições até ${p2(d)}/${p2(m)}`));
   }
   if (preco && p.preco_max && p.preco_max !== p.preco_min) {
-    val.appendChild(criar("p", "nota", "O valor muda conforme a distância, o kit ou o lote."));
+    val.appendChild(criar("p", "nota", "Varia por distância, kit ou lote."));
   }
   painel.appendChild(secao("Valores", val));
 
@@ -917,14 +914,14 @@ fetch("dados/corridas.json", { cache: "no-cache" })
     cacheFuturas = { dia: "", lista: [] };
     const dt = new Date(dados.coletado_em);
     el.coleta.textContent = isNaN(dt) ? "" :
-      "Atualizado em " + dt.toLocaleString("pt-BR", { dateStyle: "long", timeStyle: "short" }) +
-      "; a lista é atualizada todo dia às 22h.";
+      "Atualizado em " + dt.toLocaleString("pt-BR", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }) +
+      ".";
     const fonte = linkSeguro(dados.fonte && dados.fonte.url, true);
     if (fonte) $("fonte").href = fonte;
     const c = dados.cobertura;
     if (c && dados.total) {
       const pct = (n) => `${Math.round((100 * n) / dados.total)}%`;
-      el.cobertura.textContent = `Das ${inteiro.format(dados.total)} provas: ${pct(c.com_link_inscricao)} com link de inscrição, ` +
+      el.cobertura.textContent = `${inteiro.format(dados.total)} provas: ` +
         `${pct(c.com_valor)} com valor, ${pct(c.com_kit)} com kit e ${pct(c.com_foto_medalha)} com foto da medalha.`;
     }
     criarChipsTipo();

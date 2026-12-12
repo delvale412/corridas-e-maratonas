@@ -570,6 +570,8 @@ a.acao { text-decoration: none; display: inline-flex; align-items: center; }
 body.gsc-overflow-hidden { overflow: visible !important; }
 .busca-fotos-resultado .sem-previa .gs-imagePreview { display: none !important; }
 .busca-fotos-resultado a.sem-previa::before {
-  content: "📷 Ver a foto grande no Instagram ↗"; display: inline-block; margin: 48px 16px; padding: 12px 18px;
+  content: "Ver no Instagram ↗"; display: inline-block; margin: 56px 16px 24px; padding: 12px 18px;
   border-radius: 10px; background: #ff5a1f; color: #fff; font: 700 1rem var(--corpo);
 }
+.busca-fotos-resultado .gsc-result-info-container { display: none; }
+.busca-fotos-resultado a.sem-previa ~ .gs-previewDescription, .busca-fotos-resultado a.sem-previa ~ .gs-previewSnippet { display: none !important; }

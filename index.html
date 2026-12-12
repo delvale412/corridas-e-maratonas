@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="estilo.css?v=14">
+<link rel="stylesheet" href="estilo.css?v=15">
 </head>
 <body>
 <a class="pular" href="#lista">Pular para a lista de provas</a>
@@ -30,7 +30,7 @@
       </div>
       <button id="tema" class="botao-icone" type="button" aria-label="Alternar tema claro/escuro" title="Alternar tema">◐</button>
     </div>
-    <p class="sub">Encontre sua próxima largada: valor, kit e medalha de cada prova, do 5K à maratona.</p>
+    <p class="sub">Valor, kit e medalha de cada prova.</p>
     <ul class="numeros" id="numeros" aria-label="Resumo"></ul>
   </div>
   <div class="chegada" aria-hidden="true"></div>
@@ -39,7 +39,6 @@
 <main class="conteudo">
   <section class="aviso" aria-live="polite">
     <strong>Confirme no site do organizador.</strong>
-    Datas, valores, kits e inscrições podem mudar.
     <span id="coleta">Carregando dados…</span>
   </section>
 
@@ -165,15 +164,10 @@
   <div class="chegada" aria-hidden="true"></div>
   <div class="conteudo">
   <p id="cobertura"></p>
-  <p>Calendário coletado da página pública <a id="fonte" href="https://www.corridasbr.com.br/" rel="noopener noreferrer" target="_blank">CorridasBR</a>;
-  valor, itens do kit e foto da medalha vêm da página de inscrição de cada prova, quando o site permite (robots.txt).
-  Provas com inscrições encerradas, canceladas/adiadas ou já realizadas (últimos 60 dias) continuam na lista com um aviso; o filtro "Só inscrições abertas" as esconde. A situação é conferida no texto da página de inscrição; provas dos próximos 15 dias são reconferidas todo dia às 22h.
-  Fotos de medalha e kit e o cartaz de divulgação são exibidos aqui a partir do site do organizador (não são copiados). Quando o organizador ainda não publicou a foto da medalha, o painel da prova mostra fotos de publicações públicas do Instagram, que podem ser de outra edição. O mapa do local (Google Maps) só carrega quando você abre o painel da prova. Essas fotos vêm do quadro oficial de busca do Google, que pode mostrar anúncios e só carrega quando você abre o painel.
-  Valores e kits são lidos automaticamente e podem estar incompletos ou desatualizados.
-  A previsão do tempo (Open-Meteo) só é pedida quando você toca no botão, e usa a cidade da prova.
-  Coordenadas das cidades: dados públicos do IBGE. Sempre confirme no site do organizador.</p>
+  <p>Calendário: <a id="fonte" href="https://www.corridasbr.com.br/" rel="noopener noreferrer" target="_blank">CorridasBR</a>. Valores, kits e fotos: sites dos organizadores, lidos automaticamente.
+  Fotos do Instagram: busca do Google (pode ter anúncios). Mapa: Google Maps. Previsão: Open-Meteo. Cidades: IBGE.</p>
   </div>
 </footer>
-<script src="app.js?v=14"></script>
+<script src="app.js?v=15"></script>
 </body>
 </html>
