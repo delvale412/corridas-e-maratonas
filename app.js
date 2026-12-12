@@ -36,9 +36,10 @@ const TEMPO_CODIGOS = [
   [57, "🌦️", "garoa"], [67, "🌧️", "chuva"], [77, "❄️", "neve"], [82, "🌧️", "pancadas de chuva"],
   [86, "❄️", "neve"], [99, "⛈️", "tempestade"],
 ];
-const LIMITE_INICIAL = 60;
+const POR_PAGINA = 40;
 const reais = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
 const inteiro = new Intl.NumberFormat("pt-BR");
+const ordemAlfabetica = new Intl.Collator("pt-BR").compare; // criado uma vez só (rápido)
 
 const $ = (id) => document.getElementById(id);
 const el = {
@@ -53,7 +54,7 @@ const el = {
 
 const estado = {
   provas: [], faixas: new Set(), so: new Set(), tipos: new Set(), quando: "",
-  vista: "lista", minhaPos: null, mostrarTudo: false, favoritas: new Set(),
+  vista: "lista", minhaPos: null, mostrando: POR_PAGINA, favoritas: new Set(),
 };
 
 const semAcento = (s) => String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -198,9 +199,13 @@ function contarFiltros() {
 }
 
 // ---------- filtros ----------
+let cacheFuturas = { dia: "", lista: [] };
 function futuras() {
   const hoje = hojeISO();
-  return estado.provas.filter((p) => p.data >= hoje && !p.encerradas);
+  if (cacheFuturas.dia !== hoje) {
+    cacheFuturas = { dia: hoje, lista: estado.provas.filter((p) => p.data >= hoje && !p.encerradas) };
+  }
+  return cacheFuturas.lista;
 }
 function atualizarOpcoes() {
   const base = futuras();
@@ -208,7 +213,7 @@ function atualizarOpcoes() {
   preencher(el.uf, ufs.map((u) => [u, `${u} – ${UF_NOMES[u] || u}`]), "Todos");
   const daUf = base.filter((p) => !el.uf.value || p.uf === el.uf.value);
   const cidades = [...new Set(daUf.map((p) => p.cidade))]
-    .sort((a, b) => a.localeCompare(b, "pt-BR"));
+    .sort(ordemAlfabetica);
   preencher(el.cidade, cidades.map((c) => [c, c]), "Todas");
   const meses = [...new Set(base.map((p) => p.data.slice(0, 7)))].sort();
   preencher(el.mes, meses.map((ym) => {
@@ -248,8 +253,9 @@ function filtrar() {
     if (ate && p.data > ate) return false;
     if (estado.faixas.size && !p.faixas.some((f) => estado.faixas.has(f))) return false;
     if (estado.tipos.size && !tiposDa(p).some((t) => estado.tipos.has(t))) return false;
-    if (termo && !semAcento(`${p.nome} ${p.cidade} ${p.uf} ${p.organizador || ""}`).includes(termo)) return false;
-    if ((estado.so.has("medalha") || estado.vista === "galeria") && !p.medalha_foto) return false;
+    if (termo && !p._busca.includes(termo)) return false;
+    if (estado.so.has("medalha") && !p.medalha_foto) return false;
+    if (estado.vista === "galeria" && !fotosDa(p).length) return false;
     if (estado.so.has("valor") && p.preco_min == null && !gratuita(p)) return false;
     if (estado.so.has("kit") && !(p.kit && p.kit.length)) return false;
     if (estado.so.has("favoritas") && !estado.favoritas.has(p.id)) return false;
@@ -264,7 +270,7 @@ function filtrar() {
     km: perto && p.lat != null ? distanciaKm(perto.lat, perto.lon, p.lat, p.lon) : null,
   }));
   if (perto) r = r.filter((x) => x.km !== null && x.km <= raio);
-  const porData = (a, b) => a.p.data.localeCompare(b.p.data) || a.p.nome.localeCompare(b.p.nome, "pt-BR");
+  const porData = (a, b) => (a.p.data < b.p.data ? -1 : a.p.data > b.p.data ? 1 : ordemAlfabetica(a.p.nome, b.p.nome));
   if (perto && el.ordem.value === "distancia") {
     r.sort((a, b) => a.km - b.km || porData(a, b));
   } else if (el.ordem.value === "preco") {
@@ -352,13 +358,17 @@ async function previsao(p, caixa, botao) {
     caixa.hidden = false;
   }
 }
-function abrirFoto(p) {
-  const foto = linkSeguro(p.medalha_foto, true);
-  if (!foto) return;
+const TIPO_FOTO = { medalha: "Medalha", kit: "Kit", cartaz: "Cartaz da prova" };
+function fotosDa(p) {
+  return [["medalha", p.medalha_foto], ["kit", p.kit_foto], ["cartaz", p.cartaz]]
+    .map(([tipo, url]) => [tipo, linkSeguro(url, true)])
+    .filter(([, url]) => url);
+}
+function abrirFoto(p, tipo, foto) {
   const { d, m } = partesData(p.data);
   $("foto-img").src = foto;
-  $("foto-img").alt = `Medalha da prova ${p.nome}`;
-  $("foto-titulo").textContent = p.nome;
+  $("foto-img").alt = `${TIPO_FOTO[tipo]} – ${p.nome}`;
+  $("foto-titulo").textContent = `${TIPO_FOTO[tipo]} · ${p.nome}`;
   $("foto-info").textContent = `${d} de ${MESES[m - 1]} · ${p.cidade} – ${p.uf}` +
     (p.distancias ? ` · ${p.distancias}` : "");
   const link = $("foto-link");
@@ -398,30 +408,37 @@ function blocoData(p) {
     criar("div", "data-sem", SEMANA[sem]));
   return bloco;
 }
-function figuraMedalha(p, li) {
-  const foto = linkSeguro(p.medalha_foto, true);
+function buscaFotos(p) {
+  const q = encodeURIComponent(`${p.nome} ${p.cidade} medalha kit`);
+  return `https://www.google.com/search?tbm=isch&q=${q}`;
+}
+// Quadro ao lado da prova: medalha > kit > cartaz > Instagram > procurar fotos
+function figuraMedalha(p, li, pular = 0) {
+  const fotos = fotosDa(p).slice(pular);
   const fig = criar("figure", "medalha");
-  if (!foto) {
+  if (!fotos.length) {
     fig.classList.add("vazia");
-    const disco = criar("div", "disco");
-    disco.append(criar("span", "", "🏅"), criar("span", "", "medalha sem foto"));
-    disco.setAttribute("aria-hidden", "true");
-    fig.appendChild(disco);
+    const ig = (p.instagram || []).map((u) => linkSeguro(u, true)).find(Boolean);
+    const destino = ig || buscaFotos(p);
+    const a = linkExterno(destino, "disco", "");
+    a.append(criar("span", "disco-icone", ig ? "📸" : "🔎"),
+      criar("span", "disco-texto", ig ? "Ver medalha e kit no Instagram" : "Procurar fotos da medalha"));
+    a.setAttribute("aria-label", ig ? `Abrir o Instagram da prova ${p.nome}` : `Procurar fotos da medalha de ${p.nome}`);
+    fig.appendChild(a);
     return fig;
   }
+  const [tipo, foto] = fotos[0];
   const img = document.createElement("img");
   img.src = foto;
-  img.alt = `Medalha da prova ${p.nome}`;
+  img.alt = `${TIPO_FOTO[tipo]} – ${p.nome}`;
   img.loading = "lazy";
   img.decoding = "async";
   img.referrerPolicy = "no-referrer";
-  img.addEventListener("error", () => {
-    const vazia = figuraMedalha({ ...p, medalha_foto: null }, li);
-    fig.replaceWith(vazia);
-  });
-  const b = botaoAcao("", "Ampliar a foto da medalha", () => abrirFoto(p), "medalha-botao");
+  img.addEventListener("error", () => fig.replaceWith(figuraMedalha(p, li, pular + 1)));
+  const b = botaoAcao("", `Ampliar: ${TIPO_FOTO[tipo]}`, () => abrirFoto(p, tipo, foto), "medalha-botao");
   b.appendChild(img);
-  fig.append(b, criar("figcaption", "", "foto do organizador"));
+  fig.classList.add("foto-" + tipo);
+  fig.append(b, criar("figcaption", "", TIPO_FOTO[tipo]));
   return fig;
 }
 function estrelaDe(p) {
@@ -498,6 +515,8 @@ function cartao({ p, km }) {
     const bt = botaoAcao("🌤️ Previsão do tempo", null, () => previsao(p, tempo, bt));
     acoes.appendChild(bt);
   }
+  const ig = (p.instagram || []).map((u) => linkSeguro(u, true)).find(Boolean);
+  if (ig) acoes.appendChild(linkExterno(ig, "acao", "📸 Instagram"));
   const pag = linkSeguro(p.link, true);
   if (pag) acoes.appendChild(linkExterno(pag, "link-sutil", site ? "Detalhes no CorridasBR" : "Ver página da prova ↗"));
 
@@ -521,9 +540,9 @@ function desenhar() {
   contarFiltros();
   const r = filtrar();
   const galeria = estado.vista === "galeria";
-  const mostrar = estado.mostrarTudo ? r : r.slice(0, LIMITE_INICIAL);
+  const mostrar = r.slice(0, estado.mostrando);
   el.contagem.textContent = (r.length === 1 ? "1 prova" : `${inteiro.format(r.length)} provas`) +
-    (galeria ? " com foto da medalha" : "");
+    (galeria ? " com foto (medalha, kit ou cartaz)" : "");
   el.lista.classList.toggle("galeria", galeria);
   const itens = [];
   let mesAnterior = "";
@@ -544,18 +563,19 @@ function desenhar() {
     el.lista.appendChild(criar("li", "vazio",
       estado.so.has("favoritas") && !estado.favoritas.size
         ? "Você ainda não salvou nenhuma favorita. Toque na ☆ de uma prova para salvar."
-        : galeria ? "Nenhuma prova com foto da medalha com esses filtros."
+        : galeria ? "Nenhuma prova com foto com esses filtros."
           : "Nenhuma prova com esses filtros. Tente outro mês, outra distância ou um raio maior."));
   } else if (r.length > mostrar.length) {
     const li = criar("li", "vazio");
-    const b = criar("button", "botao secundario", `Mostrar as outras ${inteiro.format(r.length - mostrar.length)}`);
+    const faltam = r.length - mostrar.length;
+    const b = criar("button", "botao secundario", `Mostrar mais ${Math.min(POR_PAGINA, faltam)} (faltam ${inteiro.format(faltam)})`);
     b.type = "button";
-    b.addEventListener("click", () => { estado.mostrarTudo = true; desenhar(); });
+    b.addEventListener("click", () => { estado.mostrando += POR_PAGINA; desenhar(); });
     li.appendChild(b);
     el.lista.appendChild(li);
   }
 }
-function mudou() { estado.mostrarTudo = false; desenhar(); }
+function mudou() { estado.mostrando = POR_PAGINA; desenhar(); }
 
 function atualizarNumeros() {
   const base = futuras();
@@ -564,7 +584,7 @@ function atualizarNumeros() {
     [inteiro.format(base.length), "provas"],
     [String(new Set(base.map((p) => p.uf)).size), "estados"],
     [inteiro.format(base.filter((p) => p.data >= ini && p.data <= fim).length), "neste fim de semana"],
-    [inteiro.format(base.filter((p) => p.medalha_foto).length), "com foto da medalha"],
+    [inteiro.format(base.filter((p) => fotosDa(p).length).length), "com foto"],
   ];
   if (estado.favoritas.size) itens.push([String(estado.favoritas.size), "favoritas"]);
   el.numeros.replaceChildren(...itens.map(([n, t]) => {
@@ -687,6 +707,11 @@ fetch("dados/corridas.json", { cache: "no-cache" })
   .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
   .then((dados) => {
     estado.provas = Array.isArray(dados.provas) ? dados.provas : [];
+    for (const p of estado.provas) { // prepara uma vez o texto de busca e os tipos
+      p._busca = semAcento(`${p.nome} ${p.cidade} ${p.uf} ${p.organizador || ""}`);
+      tiposDa(p);
+    }
+    cacheFuturas = { dia: "", lista: [] };
     const dt = new Date(dados.coletado_em);
     el.coleta.textContent = isNaN(dt) ? "" :
       "Atualizado em " + dt.toLocaleString("pt-BR", { dateStyle: "long", timeStyle: "short" }) +

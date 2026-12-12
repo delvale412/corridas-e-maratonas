@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-12T01:37:50+00:00",
+ "coletado_em": "2026-12-12T01:54:10+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -13,7 +13,10 @@
   "com_link_inscricao": 65,
   "com_valor": 13,
   "com_kit": 18,
-  "com_foto_medalha": 1
+  "com_foto_medalha": 1,
+  "com_foto_kit": 0,
+  "com_cartaz": 38,
+  "com_instagram": 16
  },
  "estados_com_erro": [],
  "provas": [
@@ -35,7 +38,8 @@
    "organizador": "Mariel Youpydys",
    "site": "https://giroingressos.com.br/e/corrida-natal-luz-mariel-youpydys",
    "preco_min": 40.0,
-   "preco_max": 60.0
+   "preco_max": 60.0,
+   "cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/og/corrida-natal-luz---mariel-youpydys-1794431294676.webp"
   },
   {
    "id": "pi-65672",
@@ -82,6 +86,10 @@
    "kit": [
     "Camiseta",
     "Medalha"
+   ],
+   "cartaz": "https://img.atletis.com.br/800x800,fit/eventos/c2d/a01/aa3/HTMDIG5CUEY-D1M5.jpg",
+   "instagram": [
+    "https://www.instagram.com/corridasm1running/"
    ]
   },
   {
@@ -108,6 +116,9 @@
    "kit": [
     "Medalha",
     "Número de peito"
+   ],
+   "instagram": [
+    "https://www.instagram.com/acrerunning/"
    ]
   },
   {
@@ -134,6 +145,11 @@
    "preco_max": 89.25,
    "kit": [
     "Camiseta"
+   ],
+   "cartaz": "https://sportingcrono.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-09-at-19.16.57.jpeg",
+   "instagram": [
+    "https://www.instagram.com/corridadaimaculada_fg/",
+    "https://www.instagram.com/sporting.crono/"
    ]
   },
   {
@@ -159,6 +175,11 @@
    "kit": [
     "Medalha",
     "Sacola/mochila"
+   ],
+   "cartaz": "https://sportingcrono.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-30-at-19.39.04.jpeg",
+   "instagram": [
+    "https://www.instagram.com/sescalagoas/",
+    "https://www.instagram.com/sporting.crono/"
    ]
   },
   {
@@ -178,7 +199,10 @@
    "lat": 0.7124,
    "lon": -51.4155,
    "largada": "Cross Araguari",
-   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2874"
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2874",
+   "instagram": [
+    "https://www.instagram.com/esportecorrida/"
+   ]
   },
   {
    "id": "ba-63217",
@@ -199,7 +223,8 @@
    "lon": -41.8535,
    "largada": "Av Atacadão",
    "organizador": "Mario Czarnobai",
-   "site": "https://centraldacorrida.com.br/evento/black-bull-night-run"
+   "site": "https://centraldacorrida.com.br/evento/black-bull-night-run",
+   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1796853509591x890291448513595100/1001743851.jpg"
   },
   {
    "id": "ba-66329",
@@ -219,7 +244,12 @@
    "lon": -38.9959,
    "largada": "Mirante do Xaréu",
    "organizador": "Gabriela Castro",
-   "site": "https://www.sympla.com.br/evento/corrida-maluca-jazz/3670754"
+   "site": "https://www.sympla.com.br/evento/corrida-maluca-jazz/3670754",
+   "cartaz": "https://images.sympla.com.br/6b1067bcc2384-lg.jpg",
+   "instagram": [
+    "https://www.instagram.com/cacaujazz/",
+    "https://www.instagram.com/corridaecaminhadadelas/"
+   ]
   },
   {
    "id": "ba-63584",
@@ -267,7 +297,8 @@
    "site": "https://www.sympla.com.br/evento/downwind-run-12-12-sabado/3655836",
    "kit": [
     "Frutas/lanche"
-   ]
+   ],
+   "cartaz": "https://images.sympla.com.br/69d5477c79eaf-lg.jpg"
   },
   {
    "id": "ce-65258",
@@ -309,7 +340,8 @@
    "kit": [
     "Medalha",
     "Número de peito"
-   ]
+   ],
+   "cartaz": "https://images.sympla.com.br/6a3d991d84b07-lg.png"
   },
   {
    "id": "ce-65405",
@@ -329,7 +361,8 @@
    "lat": -3.7166,
    "lon": -38.5423,
    "largada": "Praia do Futuro",
-   "site": "https://www.sympla.com.br/evento/beach-run-areia-mar/3648262"
+   "site": "https://www.sympla.com.br/evento/beach-run-areia-mar/3648262",
+   "cartaz": "https://images.sympla.com.br/6af205ab5942b-lg.png"
   },
   {
    "id": "df-65765",
@@ -348,7 +381,8 @@
    "lat": -15.7795,
    "lon": -47.9297,
    "largada": "Pontão do Lago Sul",
-   "site": "https://centraldacorrida.com.br/evento/pontaorun-christmas-edition"
+   "site": "https://centraldacorrida.com.br/evento/pontaorun-christmas-edition",
+   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1794868712101x233415514844812500/Central_da_Corrida_Banner_1920x640_1.png"
   },
   {
    "id": "es-64161",
@@ -372,7 +406,11 @@
     "Camiseta",
     "Medalha"
    ],
-   "medalha_foto": "https://i.postimg.cc/QdF3GdQw/medalha-corrida-daiane.jpg"
+   "medalha_foto": "https://i.postimg.cc/QdF3GdQw/medalha-corrida-daiane.jpg",
+   "cartaz": "https://img.atletis.com.br/800x800,fit/eventos/d4f/a4e/4cb/A10K6IH73TX-4R7F.jpg",
+   "instagram": [
+    "https://www.instagram.com/dianesilvapersonal/"
+   ]
   },
   {
    "id": "go-66363",
@@ -408,7 +446,8 @@
    "lon": -47.9252,
    "largada": "Orla do Lago Jacob",
    "organizador": "Carlos César Inocêncio",
-   "site": "https://centraldacorrida.com.br/evento/9corridadesafiodolago"
+   "site": "https://centraldacorrida.com.br/evento/9corridadesafiodolago",
+   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1792200842533x120335901139985600/53527E0B-080B-4C9B-BAE7-719F52C623C0.jpeg"
   },
   {
    "id": "go-65409",
@@ -450,7 +489,8 @@
    "lon": -49.2643,
    "largada": "Shopping Cerrado",
    "organizador": "República da Saúde",
-   "site": "https://centraldacorrida.com.br/evento/corrida-do-papai-noel-2026"
+   "site": "https://centraldacorrida.com.br/evento/corrida-do-papai-noel-2026",
+   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1793369426107x621357079520057600/site%20banner.png"
   },
   {
    "id": "go-65426",
@@ -490,7 +530,8 @@
    "lon": -44.2825,
    "largada": "Avenida dos Holandeses",
    "organizador": "Mansur Sports",
-   "site": "https://www.sympla.com.br/evento/longao-mansur-sports-e-rt-corridas/3651867"
+   "site": "https://www.sympla.com.br/evento/longao-mansur-sports-e-rt-corridas/3651867",
+   "cartaz": "https://images.sympla.com.br/6af5da09acbfc-lg.jpg"
   },
   {
    "id": "mg-65372",
@@ -515,6 +556,11 @@
     "Medalha",
     "Número de peito",
     "Chip"
+   ],
+   "cartaz": "https://storage.googleapis.com/corridinhas-production/race-images/unauthorized/Inscri-o-de-Corrida-desafio-h2-team-night-run-7a-etapa-abre-campo-5d39d846.png",
+   "instagram": [
+    "https://www.instagram.com/brunoluvizotto/",
+    "https://www.instagram.com/priscilla.luvizotto.dermato/"
    ]
   },
   {
@@ -542,6 +588,10 @@
     "Medalha",
     "Hidratação",
     "Frutas/lanche"
+   ],
+   "cartaz": "https://viaesporte.com/assets/upload/evento/0eaf2d5dfc7f2fff6dc7801b68833fb8.webp",
+   "instagram": [
+    "https://www.instagram.com/viaesporteoficial/"
    ]
   },
   {
@@ -560,7 +610,8 @@
    "lon": -41.9555,
    "largada": "Churrasquinho SP Lagoa",
    "organizador": "Pedro Maciel",
-   "site": "https://www.sympla.com.br/evento/run-music-gv-treinao-com-confraternizacao-lagoa-santa/3655411"
+   "site": "https://www.sympla.com.br/evento/run-music-gv-treinao-com-confraternizacao-lagoa-santa/3655411",
+   "cartaz": "https://images.sympla.com.br/6af8c9b61232d-lg.png"
   },
   {
    "id": "mg-65066",
@@ -582,7 +633,8 @@
    "site": "https://www.sympla.com.br/evento/corre-bebe/3633777",
    "kit": [
     "Medalha"
-   ]
+   ],
+   "cartaz": "https://images.sympla.com.br/6ae0cde70af5a-lg.jpg"
   },
   {
    "id": "mg-53238",
@@ -626,7 +678,11 @@
    "lon": -45.4364,
    "largada": "Verdant Ilha Urbana",
    "organizador": "TF Sports",
-   "site": "https://www.tfsports.com.br/eventos/05311a79-1383-4548-9eea-33237aec6af9"
+   "site": "https://www.tfsports.com.br/eventos/05311a79-1383-4548-9eea-33237aec6af9",
+   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
+   "instagram": [
+    "https://www.instagram.com/tfsportsoficial/"
+   ]
   },
   {
    "id": "ms-63144",
@@ -645,7 +701,10 @@
    "lat": -20.4486,
    "lon": -54.6295,
    "organizador": "MR Sports",
-   "site": "https://www.kmaisclube.com.br/eventos/5-corrida-do-natal-informacoes-gerais/ppV0WOtKOQ8CODGfplp7"
+   "site": "https://www.kmaisclube.com.br/eventos/5-corrida-do-natal-informacoes-gerais/ppV0WOtKOQ8CODGfplp7",
+   "instagram": [
+    "https://www.instagram.com/kmaisclube/"
+   ]
   },
   {
    "id": "mt-64949",
@@ -672,6 +731,10 @@
     "Medalha",
     "Número de peito",
     "Chip"
+   ],
+   "cartaz": "https://morro-br.com/storage/cache/1200x443/events/803/6adfa31dc93f4.jpg",
+   "instagram": [
+    "https://www.instagram.com/morro_mt/"
    ]
   },
   {
@@ -699,7 +762,8 @@
     "Camiseta",
     "Medalha",
     "Número de peito"
-   ]
+   ],
+   "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/12F7376B-D562-4165-B01A-D1CCC03DED43.jpg"
   },
   {
    "id": "mt-65929",
@@ -747,6 +811,10 @@
     "Medalha",
     "Número de peito",
     "Chip"
+   ],
+   "cartaz": "https://rogeriocustela.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-11-26-at-16.24.19.jpeg",
+   "instagram": [
+    "https://www.instagram.com/assessoriarogeriocustela/"
    ]
   },
   {
@@ -788,7 +856,11 @@
    "lon": -34.8641,
    "largada": "Mag Shopping",
    "organizador": "Matheus Higino",
-   "site": "https://www.tfsports.com.br/eventos/2781125f-da26-459b-8ceb-fc30cf1698de"
+   "site": "https://www.tfsports.com.br/eventos/2781125f-da26-459b-8ceb-fc30cf1698de",
+   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
+   "instagram": [
+    "https://www.instagram.com/tfsportsoficial/"
+   ]
   },
   {
    "id": "pb-62077",
@@ -824,7 +896,12 @@
    "lat": -9.1748,
    "lon": -38.2607,
    "largada": "Pátio de Eventos",
-   "site": "https://doity.com.br/corrida-de-bar-em-bar--2-edio"
+   "site": "https://doity.com.br/corrida-de-bar-em-bar--2-edio",
+   "cartaz": "https://grcmlesydpcd.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/OQwcvnO-c63O08Gc2Kv4OTbJttj5ik60dguiDIyyQ0wuo5SWn-jHOLW9wNbylNqI/n/grcmlesydpcd/b/dtysppobjmntbkp01/o/media/doity/fb001122.png",
+   "instagram": [
+    "https://www.instagram.com/corridadebarembarofc/",
+    "https://www.instagram.com/doitybrasil/"
+   ]
   },
   {
    "id": "pr-65519",
@@ -880,7 +957,8 @@
    "lat": -22.764,
    "lon": -43.3992,
    "largada": "Praça do Wona",
-   "site": "https://giroingressos.com.br/e/night-run-do-corre-das-amigas-2/regulamento"
+   "site": "https://giroingressos.com.br/e/night-run-do-corre-das-amigas-2/regulamento",
+   "cartaz": "https://giroingressos.com.br/api/og-rules/6fd82cf5-76eb-4c0d-9a50-c4d8b5c9ecf9?v=1kerhmt-2.0.1"
   },
   {
    "id": "rj-65023",
@@ -903,7 +981,8 @@
    "kit": [
     "Camiseta",
     "Medalha"
-   ]
+   ],
+   "cartaz": "https://images.sympla.com.br/6b1754d6d9617-lg.png"
   },
   {
    "id": "rj-66333",
@@ -921,7 +1000,8 @@
    "lon": -42.5377,
    "largada": "Via Expressa de Olaria",
    "organizador": "Prefeitura Municipal",
-   "site": "https://www.sympla.com.br/evento/sprint-run-edicao-natal-2026/3672174"
+   "site": "https://www.sympla.com.br/evento/sprint-run-edicao-natal-2026/3672174",
+   "cartaz": "https://images.sympla.com.br/6b0edf960ce02-lg.jpg"
   },
   {
    "id": "rj-64912",
@@ -942,7 +1022,8 @@
    "largada": "Praça de Cabuçu",
    "site": "https://giroingressos.com.br/e/corre-noel",
    "preco_min": 24.99,
-   "preco_max": 24.99
+   "preco_max": 24.99,
+   "cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/og/treinao-do-outubro-rosa-copia-1792659241160.webp"
   },
   {
    "id": "rj-65368",
@@ -968,7 +1049,8 @@
     "Medalha",
     "Número de peito",
     "Hidratação"
-   ]
+   ],
+   "cartaz": "https://images.sympla.com.br/6aedfa5d5d431-lg.jpg"
   },
   {
    "id": "rj-63332",
@@ -1007,7 +1089,11 @@
    "organizador": "Prefeitura Municipal",
    "site": "https://www.mccrono.com.br/event-details/4-corrida-de-emacipacao-de-rafael-godeiro",
    "preco_min": 27.42,
-   "preco_max": 49.35
+   "preco_max": 49.35,
+   "cartaz": "https://static.wixstatic.com/media/ae6cb7_6b113f95605c499fb443c3467f4b9345~mv2.jpeg/v1/fill/w_844,h_844,al_c,q_85/ae6cb7_6b113f95605c499fb443c3467f4b9345~mv2.jpeg",
+   "instagram": [
+    "https://www.instagram.com/wix/"
+   ]
   },
   {
    "id": "ro-65454",
@@ -1038,7 +1124,8 @@
     "Número de peito",
     "Chip",
     "Hidratação"
-   ]
+   ],
+   "cartaz": "https://images.sympla.com.br/6af78a39d6c45-lg.png"
   },
   {
    "id": "rr-66060",
@@ -1058,7 +1145,8 @@
    "lon": -60.6753,
    "largada": "Parque Anauá",
    "organizador": "Eventos Roraima",
-   "site": "https://inscricoesroraima.com.br/corridas/fogo-11-edicao"
+   "site": "https://inscricoesroraima.com.br/corridas/fogo-11-edicao",
+   "cartaz": "https://inscricoesroraima.com.br/__l5e/assets-v1/9667bdc7-b2be-448b-ac23-4007b4278456/og-image-1200x630.png"
   },
   {
    "id": "rs-60123",
@@ -1123,7 +1211,8 @@
    "lon": -51.2065,
    "largada": "Parque Redenção",
    "organizador": "CA da Escola de Administração UFRGS",
-   "site": "https://www.sympla.com.br/evento/caea-run-1-corrida-do-centro-academico-da-escola-de-administracao-da-ufrgs/3614901"
+   "site": "https://www.sympla.com.br/evento/caea-run-1-corrida-do-centro-academico-da-escola-de-administracao-da-ufrgs/3614901",
+   "cartaz": "https://images.sympla.com.br/6acbd3ccd5ca3-lg.png"
   },
   {
    "id": "rs-66185",
@@ -1145,7 +1234,8 @@
    "lon": -51.2065,
    "largada": "Sede da Federação Gaúcha de Futebol",
    "organizador": "RS Eventos",
-   "site": "https://nexteventosbrasil.com/evento/corrida-dos-jornalistas-2026"
+   "site": "https://nexteventosbrasil.com/evento/corrida-dos-jornalistas-2026",
+   "cartaz": "https://nexteventosbrasil.com/og-image.png"
   },
   {
    "id": "rs-64702",
@@ -1165,7 +1255,8 @@
    "lon": -51.2065,
    "largada": "Praça Itália",
    "organizador": "RS Eventos Esportivos",
-   "site": "https://nexteventosbrasil.com/evento/mamonas-assassinas-run-etapa-porto-alegre"
+   "site": "https://nexteventosbrasil.com/evento/mamonas-assassinas-run-etapa-porto-alegre",
+   "cartaz": "https://nexteventosbrasil.com/og-image.png"
   },
   {
    "id": "rs-66186",
@@ -1295,7 +1386,8 @@
    "lat": -26.9926,
    "lon": -48.6352,
    "largada": "Barra Norte",
-   "site": "https://www.ticketsports.com.br/e/ECOSSISTEMA+NJR+RUN-86988"
+   "site": "https://www.ticketsports.com.br/e/ECOSSISTEMA+NJR+RUN-86988",
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/06S5KGYB6UJITOX2UU9EQ3QVKSCWVSLQBNA44VIYGP53X571KN.png"
   },
   {
    "id": "sc-55886",
@@ -1364,7 +1456,8 @@
     "Medalha",
     "Número de peito",
     "Chip"
-   ]
+   ],
+   "cartaz": "https://www.quedasadventure.com.br/PUBLIC/img/thumb.jpg"
   },
   {
    "id": "se-64460",
@@ -1424,7 +1517,8 @@
    "lon": -45.4125,
    "largada": "Av Dr. Arthur da Costa Filho",
    "organizador": "Xtreme Company",
-   "site": "https://giroingressos.com.br/e/xtreme-beat"
+   "site": "https://giroingressos.com.br/e/xtreme-beat",
+   "cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/site-assets//og_image_giro-ingressos.webp"
   },
   {
    "id": "sp-66006",

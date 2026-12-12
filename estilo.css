@@ -60,7 +60,7 @@
 
 /* ---------- base ---------- */
 * { box-sizing: border-box; }
-html { color-scheme: light dark; scroll-behavior: smooth; }
+html { color-scheme: light dark; }
 body {
   margin: 0;
   font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
@@ -185,6 +185,7 @@ input[type="search"] { background: var(--cartao); box-shadow: var(--sombra); }
 .mes-titulo::after { content: ""; flex: 1; height: 1px; background: var(--borda); }
 
 /* ---------- cartão: data | informações | medalha ---------- */
+.cartao, .ficha { content-visibility: auto; contain-intrinsic-size: auto 230px; }
 .cartao {
   display: grid;
   grid-template-columns: 72px 1fr 150px;
@@ -256,10 +257,13 @@ input[type="search"] { background: var(--cartao); box-shadow: var(--sombra); }
 .medalha.vazia .disco {
   width: 100%; aspect-ratio: 1; border-radius: 14px;
   border: 1px dashed var(--borda);
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
-  color: var(--suave); font-size: .72rem; text-align: center; padding: 8px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  color: var(--suave); font-size: .74rem; line-height: 1.25; text-align: center; padding: 8px;
+  text-decoration: none; background: var(--fundo);
 }
-.medalha.vazia .disco span:first-child { font-size: 1.8rem; filter: grayscale(1); opacity: .45; }
+.medalha.vazia .disco:hover { border-color: var(--destaque); color: var(--destaque); }
+.disco-icone { font-size: 1.6rem; }
+.foto-cartaz img { object-fit: contain; }
 
 /* ---------- galeria de medalhas ---------- */
 .lista.galeria { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
@@ -303,7 +307,8 @@ input[type="search"] { background: var(--cartao); box-shadow: var(--sombra); }
   .data-bloco { padding: 6px 2px; }
   .data-dia { font-size: 1.4rem; }
   .titulo-linha .estrela { min-width: 36px; min-height: 36px; padding: 4px; font-size: 1.15rem; }
-  .medalha.vazia .disco span:last-child { display: none; }
+  .medalha.vazia .disco { font-size: .6rem; padding: 4px; }
+  .disco-icone { font-size: 1.3rem; }
   .medalha figcaption { display: none; }
   .titulo-linha { gap: 4px; }
   .prova h2 { font-size: 1rem; }
@@ -315,3 +320,4 @@ input[type="search"] { background: var(--cartao); box-shadow: var(--sombra); }
   .lista.galeria { grid-template-columns: repeat(2, 1fr); gap: 10px; }
   .perto .botao { flex: 1 1 100%; }
 }
+a.acao { text-decoration: none; display: inline-flex; align-items: center; }

@@ -12,12 +12,19 @@ Página que lista corridas de rua e maratonas do Brasil.
 - Ordenar por data, menor valor ou mais perto de mim.
 - "Perto de mim": calcula a distância no navegador; a localização nunca sai
   do aparelho.
-- Cada prova mostra a medalha ao lado (toque para ampliar), quanto falta
+- Ao lado de cada prova: foto da medalha; se não houver, foto do kit; se
+  não houver, o cartaz de divulgação da prova; se não houver nenhuma, um
+  botão para o Instagram da prova ou para procurar fotos da medalha.
+  Toque na foto para ampliar.
+- Instagram: o Instagram proíbe coleta automática (robots.txt) e exige
+  login, então o site não copia fotos de lá; mostra o link do perfil da
+  prova quando a página de inscrição o informa.
+- Cada prova mostra também quanto falta
   ("amanhã", "em 5 dias"), valor, distâncias, tipo, itens do kit, largada
   com link para o mapa, organizador, botão de inscrição, agenda (com lembrete
   um dia antes), compartilhar e previsão do tempo (até 15 dias antes; só é
   consultada quando você toca no botão).
-- Modo "Medalhas": galeria só com as provas que têm foto da medalha.
+- Modo "Fotos": galeria só com as provas que têm foto (medalha, kit ou cartaz).
 - Favoritas (estrela) ficam guardadas só neste navegador.
 - Os filtros ficam no endereço da página: salve nos favoritos do navegador.
 

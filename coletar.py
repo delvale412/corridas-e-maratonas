@@ -275,6 +275,7 @@ def completar_detalhes(provas, limite=None):
 # ---------- página de inscrição (site do organizador) ----------
 CACHE_INSCRICOES = SAIDA.parent / "inscricoes.json"
 DIAS_VALIDADE_INSCRICAO = 7  # valores mudam por lote
+VERSAO_INSCRICAO = 2  # aumente quando o leitor mudar, para reler todas as páginas
 ITENS_KIT = [  # (rótulo mostrado, padrão procurado no texto, sem acento)
     ("Camiseta", r"camiset|camisa (?:oficial|da prova|tecnica)|regata"),
     ("Medalha", r"medalha"),
@@ -339,13 +340,14 @@ def _precos_texto(texto):
     return valores
 
 
-def _foto_medalha(t, base):
-    """Endereço de uma imagem que o próprio site apresenta como medalha (não é copiada).
+def _fotos(t, base):
+    """Endereços das imagens que o próprio site apresenta como medalha e como kit
+    (não são copiadas: a página mostra direto do site do organizador).
 
-    1) a imagem tem "medalha" no nome do arquivo, no alt ou no title;
-    2) ou o texto logo antes dela (legenda/título) fala em medalha.
+    Vale quando a imagem tem "medalha"/"kit" no nome do arquivo, no alt ou no
+    title, ou quando o texto logo antes dela (legenda/título) fala nisso.
     """
-    candidatas = []
+    achadas = {"medalha": [], "kit": []}
     for m in re.finditer(r"<img\b[^>]*>", t, re.I):
         tag = m.group(0)
         attrs = dict((k.lower(), html.unescape(v)) for k, _, v in
@@ -354,19 +356,63 @@ def _foto_medalha(t, base):
         if not src or src.startswith("data:"):
             continue
         rotulo = sem_acento(" ".join([src.rsplit("/", 1)[-1], attrs.get("alt", ""), attrs.get("title", "")]))
-        if re.search(r"logo|icon|sprite|patrocin|apoio|banner-site|percurso|mapa|trajeto|altimetria", rotulo):
-            continue
-        antes = sem_acento(_texto_pagina(t[max(0, m.start() - 600):m.start()])).strip()[-90:]
-        if "medal" in rotulo:
-            nota = 2
-        elif "medalha" in antes and not re.search(r"patrocin|apoio|realizac|percurso|mapa", antes):
-            nota = 1
-        else:
+        if re.search(r"logo|icon|sprite|patrocin|apoio|banner-site|percurso|mapa|trajeto|altimetria|avatar|perfil", rotulo):
             continue
         url = urllib.parse.urljoin(base, src)
-        if url.startswith("https://") and not re.search(r"\.svg(\?|$)", url, re.I):
-            candidatas.append((nota, -m.start(), url))
-    return max(candidatas)[2] if candidatas else None
+        if not url.startswith("https://") or re.search(r"\.svg(\?|$)", url, re.I):
+            continue
+        antes = sem_acento(_texto_pagina(t[max(0, m.start() - 600):m.start()])).strip()[-90:]
+        ruim_antes = re.search(r"patrocin|apoio|realizac|percurso|mapa", antes)
+        if "medal" in rotulo:
+            achadas["medalha"].append((2, -m.start(), url))
+        elif "medalha" in antes and not ruim_antes:
+            achadas["medalha"].append((1, -m.start(), url))
+        elif re.search(r"\bkit", rotulo):
+            achadas["kit"].append((2, -m.start(), url))
+        elif re.search(r"\bkit (?:do |de |para o )?(?:atleta|corredor|participante|da prova|oficial|completo|premium|basico)|\bkit\s*:", antes) and not ruim_antes:
+            achadas["kit"].append((1, -m.start(), url))
+    return tuple(max(achadas[k])[2] if achadas[k] else None for k in ("medalha", "kit"))
+
+
+def _cartaz(t, base):
+    """Imagem de divulgação que o site publica para aparecer quando o link é
+    compartilhado (og:image / twitter:image / schema.org image)."""
+    achados = re.findall(
+        r"<meta[^>]+(?:property|name)=[\"'](?:og:image(?::secure_url)?|twitter:image)[\"'][^>]*content=[\"']([^\"']+)", t, re.I)
+    achados += re.findall(
+        r"<meta[^>]+content=[\"']([^\"']+)[\"'][^>]*(?:property|name)=[\"'](?:og:image|twitter:image)[\"']", t, re.I)
+    achados += re.findall(r'\\?"image\\?"\s*:\s*\[?\s*\\?"(https://[^"\\]+)', t)
+    for u in achados:
+        url = urllib.parse.urljoin(base, html.unescape(u).strip())
+        nome = sem_acento(url.rsplit("/", 1)[-1])
+        if (url.startswith("https://") and not re.search(r"\.svg(\?|$)", url, re.I)
+                and not re.search(r"logo|empty|icon|favicon|placeholder|default|sem-imagem|no-image", nome)):
+            return url
+    return None
+
+
+# Perfis de plataformas de inscrição (não são da prova)
+IG_PLATAFORMAS = {
+    "sympla", "ticket.sports", "ticketsports", "minhas_inscricoes", "minhasinscricoes", "even3",
+    "even3oficial", "doity", "eventbrite", "eventbritebr", "ingresse", "atletisoficial",
+    "centraldacorrida", "centraldasinscricoes", "corridasbr", "p", "reel", "explore", "accounts",
+}
+
+
+def _instagram(t, nome):
+    """Perfis do Instagram citados na página, o mais parecido com o nome da prova primeiro."""
+    perfis = []
+    for h in re.findall(r"https?://(?:www\.)?instagram\.com/([A-Za-z0-9_.]{2,30})", t):
+        h = h.strip(".").lower()
+        if h and h not in IG_PLATAFORMAS and h not in perfis:
+            perfis.append(h)
+    palavras = {w for w in re.findall(r"[a-z0-9]{4,}", sem_acento(nome))
+                if w not in ("corrida", "corridas", "caminhada", "edicao", "etapa", "noturna")}
+
+    def nota(h):
+        return sum(1 for w in palavras if w in h.replace(".", "").replace("_", ""))
+    perfis.sort(key=lambda h: -nota(h))
+    return [f"https://www.instagram.com/{h}/" for h in perfis[:2]]
 
 
 def _html_embutido(t):
@@ -393,7 +439,7 @@ def _html_embutido(t):
     return "\n".join(extra), fechado
 
 
-def analisar_inscricao(t, url):
+def analisar_inscricao(t, url, nome=""):
     extra, fechado = _html_embutido(t)
     pagina = t + "\n" + extra
     texto = _texto_pagina(pagina)
@@ -412,9 +458,17 @@ def analisar_inscricao(t, url):
     kit = [rot for rot, pad in ITENS_KIT if re.search(pad, plano)]
     if kit:
         info["kit"] = kit
-    foto = _foto_medalha(pagina, url)
-    if foto:
-        info["medalha_foto"] = foto
+    medalha, kit_foto = _fotos(pagina, url)
+    if medalha:
+        info["medalha_foto"] = medalha
+    if kit_foto and kit_foto != medalha:
+        info["kit_foto"] = kit_foto
+    cartaz = _cartaz(t, url)
+    if cartaz and cartaz not in (medalha, kit_foto):
+        info["cartaz"] = cartaz
+    ig = _instagram(pagina, nome)
+    if ig:
+        info["instagram"] = ig
     return info
 
 
@@ -428,15 +482,16 @@ def completar_inscricoes(provas, limite=None):
     cache = {k: v for k, v in cache.items() if k in ids}
     faltam = [p for p in provas if p.get("site") and (
         p["id"] not in cache or cache[p["id"]].get("site") != p["site"] or
+        cache[p["id"]].get("versao", 1) < VERSAO_INSCRICAO or
         (hoje - date.fromisoformat(cache[p["id"]].get("visto", "2000-01-01"))).days >= DIAS_VALIDADE_INSCRICAO)]
     if limite is not None:
         faltam = faltam[:limite]
     print(f"Inscrições: {len(faltam)} páginas de organizadores para abrir.")
     bloqueados = 0
     for i, p in enumerate(faltam, 1):
-        info = {"site": p["site"], "visto": hoje.isoformat()}
+        info = {"site": p["site"], "visto": hoje.isoformat(), "versao": VERSAO_INSCRICAO}
         try:
-            info.update(analisar_inscricao(baixar(p["site"]), p["site"]))
+            info.update(analisar_inscricao(baixar(p["site"]), p["site"], p["nome"]))
         except PermissionError:
             bloqueados += 1
             info["bloqueado"] = True
@@ -453,7 +508,8 @@ def completar_inscricoes(provas, limite=None):
         c = cache.get(p["id"], {})
         if c.get("site") != p.get("site"):
             continue
-        for campo in ("preco_min", "preco_max", "gratuita", "encerradas", "kit", "medalha_foto"):
+        for campo in ("preco_min", "preco_max", "gratuita", "encerradas", "kit", "medalha_foto",
+                      "kit_foto", "cartaz", "instagram"):
             if campo in c:
                 p[campo] = c[campo]
 
@@ -523,6 +579,9 @@ def main():
             "com_valor": sum(1 for p in todas if p.get("preco_min") is not None or p.get("gratuita")),
             "com_kit": sum(1 for p in todas if p.get("kit")),
             "com_foto_medalha": sum(1 for p in todas if p.get("medalha_foto")),
+            "com_foto_kit": sum(1 for p in todas if p.get("kit_foto")),
+            "com_cartaz": sum(1 for p in todas if p.get("cartaz")),
+            "com_instagram": sum(1 for p in todas if p.get("instagram")),
         },
         "estados_com_erro": erros,
         "provas": todas,
