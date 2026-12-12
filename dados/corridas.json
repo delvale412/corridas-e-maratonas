@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-12T10:21:54+00:00",
+ "coletado_em": "2026-12-12T10:38:51+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -8,16 +8,16 @@
  "com_aviso": {
   "realizadas": 3,
   "canceladas": 4,
-  "inscricoes_encerradas": 254
+  "inscricoes_encerradas": 258
  },
  "cobertura": {
-  "com_link_inscricao": 1521,
-  "com_valor": 467,
-  "com_kit": 463,
-  "com_foto_medalha": 3,
-  "com_foto_kit": 0,
-  "com_cartaz": 806,
-  "com_instagram": 464
+  "com_link_inscricao": 1524,
+  "com_valor": 464,
+  "com_kit": 458,
+  "com_foto_medalha": 9,
+  "com_foto_kit": 54,
+  "com_cartaz": 816,
+  "com_instagram": 460
  },
  "estados_com_erro": [],
  "provas": [
@@ -465,16 +465,10 @@
    "largada": "Autódromo de Brasília",
    "organizador": "Conta Passos Produções e Eventos",
    "site": "https://www.contapassos.com.br/eventos/formularun",
-   "preco_min": 159.9,
-   "preco_max": 159.9,
-   "encerradas": true,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip"
-   ],
-   "cartaz": "https://pub-f82f16f6ede440929600be014d00acc2.r2.dev/eventos/cmulil36j08jdlpg5en7j0167/card/1790706700419-thumbnail-800x800px.webp"
+   "preco_min": 54.95,
+   "preco_max": 109.9,
+   "kit_foto": "https://www.contapassos.com.br/_next/image?url=%2Fnovidades%2Fteladadosinscricao-recorte.png&w=1920&q=75&dpl=dpl_CX4NHmkC5ESmNiNhNDvauou3DGr1",
+   "cartaz": "https://contapassos.com.br/foto-link.jpeg"
   },
   {
    "id": "df-65765",
@@ -543,6 +537,7 @@
     "Camiseta",
     "Medalha"
    ],
+   "medalha_foto": "https://i.postimg.cc/QdF3GdQw/medalha-corrida-daiane.jpg",
    "cartaz": "https://img.atletis.com.br/800x800,fit/eventos/d4f/a4e/4cb/A10K6IH73TX-4R7F.jpg",
    "instagram": [
     "https://www.instagram.com/dianesilvapersonal/"
@@ -1154,20 +1149,7 @@
    "lat": -15.601,
    "lon": -56.0974,
    "largada": "Condomínio Belvedere",
-   "site": "https://www.morro-mt.com.br/eventos/4a-edicao-corrida-belvedere-803",
-   "preco_min": 60.0,
-   "preco_max": 60.0,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip"
-   ],
-   "cartaz": "https://morro-br.com/storage/cache/1200x443/events/803/6adfa31dc93f4.jpg",
-   "instagram": [
-    "https://www.instagram.com/morro_mt/"
-   ],
-   "endereco": "Cuiabá - MT, Cuiabá, MT"
+   "site": "https://www.morro-mt.com.br/eventos/4a-edicao-corrida-belvedere-803"
   },
   {
    "id": "mt-65396",
@@ -1456,6 +1438,7 @@
     "Hidratação",
     "Frutas/lanche"
    ],
+   "medalha_foto": "https://storage-assessocor.imgix.net/uploads/event_edition_file/0b24b85eea76c855b6ca53bd0abe19b4.jpg",
    "instagram": [
     "https://www.instagram.com/sindaruc/",
     "https://www.instagram.com/assessocor/"
@@ -1953,6 +1936,7 @@
     "Hidratação",
     "Frutas/lanche"
    ],
+   "kit_foto": "https://viaesporte.com/assets/upload/evento/05f549aa6478a0808a9598ac45014ccd.webp",
    "cartaz": "https://viaesporte.com/assets/upload/evento/1a5c1bccaab0344d3047e3a8d33f1ea3.webp",
    "instagram": [
     "https://www.instagram.com/viaesporteoficial/"
@@ -2241,6 +2225,7 @@
    "lon": -48.6352,
    "largada": "Barra Norte",
    "site": "https://www.ticketsports.com.br/e/ECOSSISTEMA+NJR+RUN-86988",
+   "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/06S5KGYB6UJITOX2UU9EQ3QVKSCWVSLQBNA44VIYGP53X571KN.png",
    "endereco": "Barra Sul, na orla da Praia Central - calçadão altura do numero 4900: Rua 4600, Balneário Camboriú, SC, Brasil"
   },
@@ -2346,6 +2331,7 @@
     "Número de peito",
     "Sacola/mochila"
    ],
+   "kit_foto": "https://www.vemcorrer.com/arquivo/evento/391/kit/3cef7abc-93c4-40eb-982d-d66597d4f29a.png",
    "cartaz": "https://www.vemcorrer.com/arquivo/evento/391/capa/c95b91f8-df0c-4e68-97ac-3ecd9455778f.png",
    "instagram": [
     "https://www.instagram.com/vemcorrercom/"
@@ -2461,7 +2447,8 @@
    "lat": -23.1067,
    "lon": -48.9251,
    "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9969",
-   "encerradas": true
+   "encerradas": true,
+   "kit_foto": "https://www.runnerbrasil.com.br/Calendario/Imagens/261212Avare.jpg"
   },
   {
    "id": "sp-64185",
@@ -3153,6 +3140,7 @@
     "Chip",
     "Hidratação"
    ],
+   "kit_foto": "https://corridasantaluzia.com/__l5e/assets-v1/c7d471bc-f099-416b-aa7f-a99207d16b9f/kit-v2.png",
    "cartaz": "https://corridasantaluzia.com/__l5e/assets-v1/9f5fa099-2d33-4715-8ee7-f8338f934176/hero-desktop-v6.png"
   },
   {
@@ -4070,6 +4058,7 @@
    "preco_min": 49.9,
    "preco_max": 49.9,
    "encerradas": true,
+   "kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/3610/119588/105581/-UEXEn1.png",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/8398A3B4-2D6D-4246-873B-6A81BFD26F7F.jpg",
    "instagram": [
     "https://www.instagram.com/circuitocaixaseguridade/"
@@ -4962,6 +4951,7 @@
     "Medalha",
     "Frutas/lanche"
    ],
+   "cartaz": "https://images.sympla.com.br/6adab992f2999-lg.jpg",
    "endereco": "Elektra Mais Máquinas, Avenida João Vaz Sobrinho Trecho II 1149, Arcos - MG",
    "local_lat": -20.28356,
    "local_lon": -45.53486
@@ -4993,6 +4983,7 @@
     "Número de peito",
     "Chip"
    ],
+   "cartaz": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1619_858023820261021.jpeg",
    "instagram": [
     "https://www.instagram.com/corridaobr/"
    ]
@@ -5146,6 +5137,7 @@
    "site": "https://www.noevento.com.br/eventossite/eventosdetalhes?evento=32",
    "encerradas": true,
    "inscricoes_ate": "2026-12-11",
+   "kit_foto": "https://www.noevento.com.br/eventos/upload/4bb75cfe93668fe353ff52003f04d1d5.png",
    "cartaz": "https://www.noevento.com.br/eventos/upload/conectarun-domjoaquim.jpeg"
   },
   {
@@ -5344,13 +5336,7 @@
    "lat": -20.2572,
    "lon": -42.028,
    "largada": "Igreja Senhor Bom Jesus",
-   "site": "https://www.ecorumos.com.br/event-details/1-corrida-rustica-de-bom-jesus-manhuacu",
-   "preco_min": 40.0,
-   "preco_max": 65.0,
-   "kit": [
-    "Medalha"
-   ],
-   "cartaz": "https://static.wixstatic.com/media/5af269_6ca78e55d0ac40b294b6e9ecd2b66e0c~mv2.jpg/v1/fill/w_1600,h_887,al_c,q_85/5af269_6ca78e55d0ac40b294b6e9ecd2b66e0c~mv2.jpg"
+   "site": "https://www.ecorumos.com.br/event-details/1-corrida-rustica-de-bom-jesus-manhuacu"
   },
   {
    "id": "mg-65269",
@@ -5392,7 +5378,13 @@
    "lon": -48.7027,
    "largada": "Parque Ecológico Canindé",
    "organizador": "Prefeitura Municipal",
-   "site": "https://www.rnsports.com.br/event-details/2-pira-runners-pirajuba-mg"
+   "site": "https://www.rnsports.com.br/event-details/2-pira-runners-pirajuba-mg",
+   "encerradas": true,
+   "cartaz": "https://static.wixstatic.com/media/668663_76d6a2aec3d54bd2a23eefabf5289177~mv2.jpg/v1/fill/w_690,h_533,al_c/668663_76d6a2aec3d54bd2a23eefabf5289177~mv2.jpg",
+   "instagram": [
+    "https://www.instagram.com/rnsports.oficial/"
+   ],
+   "endereco": "Parque Ecológico Canindé, Pirajuba-MG, Pirajuba, MG, 38210-000, Brasil"
   },
   {
    "id": "mg-66258",
@@ -5979,20 +5971,7 @@
    "lat": -15.601,
    "lon": -56.0974,
    "largada": "Avenida das Torres – Rotatória do Tijucal",
-   "site": "https://www.morro-mt.com.br/eventos/1a-corrida-das-gemeas-788",
-   "preco_min": 120.0,
-   "preco_max": 120.0,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Frutas/lanche"
-   ],
-   "cartaz": "https://morro-br.com/storage/cache/1200x443/events/788/6ad90f334a5a9.jpg",
-   "instagram": [
-    "https://www.instagram.com/morro_mt/"
-   ],
-   "endereco": "Cuiabá - MT, Cuiabá, MT"
+   "site": "https://www.morro-mt.com.br/eventos/1a-corrida-das-gemeas-788"
   },
   {
    "id": "mt-65926",
@@ -6076,7 +6055,7 @@
    "lon": -54.6372,
    "largada": "Campo do Bairro Jardim Atlântico",
    "site": "https://rogeriocustela.com.br/produto/2a-corrida-natalina-rondonopolis-mt/",
-   "preco_min": 88.0,
+   "preco_min": 108.9,
    "preco_max": 121.0,
    "kit": [
     "Camiseta",
@@ -6749,6 +6728,7 @@
    "site": "https://www.atletis.com.br/evento/1-corrida-corre-matuto-6335",
    "preco_min": 40.0,
    "preco_max": 40.0,
+   "kit_foto": "https://i.postimg.cc/3wZFjSBZ/Retirada-de-Kits-(Corre-Matuto).jpg",
    "cartaz": "https://img.atletis.com.br/800x800,fit/eventos/ef8/48d/4dc/2RYSZK615MG-23K4.jpg",
    "instagram": [
     "https://www.instagram.com/corrematuto/"
@@ -7047,14 +7027,12 @@
    "largada": "Em frente a Prefeitura Municipal",
    "organizador": "Prefeitura Municipal",
    "site": "https://tvcomrunning.com.br/1-corrida-rustica-rainha-da-amizade-astorga-pr",
-   "preco_min": 19.5,
-   "preco_max": 99.99,
+   "preco_min": 24.99,
+   "preco_max": 175.99,
    "encerradas": true,
    "inscricoes_ate": "2026-12-02",
    "kit": [
-    "Camiseta",
-    "Medalha",
-    "Boné/viseira"
+    "Camiseta"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/629/1772703122026085235.jpeg",
    "instagram": [
@@ -7442,6 +7420,7 @@
     "Hidratação",
     "Frutas/lanche"
    ],
+   "kit_foto": "https://storage-assessocor.imgix.net/uploads/event_edition_file/684d52b567644cc87d8d92db96b776a9.jpg",
    "instagram": [
     "https://www.instagram.com/assessocor/"
    ]
@@ -7578,13 +7557,12 @@
    "organizador": "Ative Assessoria Esportiva",
    "site": "https://tvcomrunning.com.br/3-corrida-santa-fest",
    "preco_min": 6.0,
-   "preco_max": 134.9,
+   "preco_max": 175.99,
    "encerradas": true,
    "inscricoes_ate": "2026-12-08",
    "kit": [
     "Camiseta",
-    "Medalha",
-    "Boné/viseira"
+    "Medalha"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/547/1564701062026104441.jpeg",
    "instagram": [
@@ -7613,6 +7591,7 @@
    "kit": [
     "Medalha"
    ],
+   "cartaz": "https://foureventos.com/uploads/c2cf799b-55b0-439a-a9fc-2913bb9cb547.png",
    "instagram": [
     "https://www.instagram.com/foureventosesportivos/"
    ]
@@ -8072,7 +8051,8 @@
     "Medalha",
     "Número de peito",
     "Chip"
-   ]
+   ],
+   "kit_foto": "https://corre.sfo3.cdn.digitaloceanspaces.com/19b9e447fa03842101c5f1bfc71c2b8a5.webp"
   },
   {
    "id": "rj-62013",
@@ -8945,7 +8925,7 @@
    "largada": "Barracão da Escola de Samba da Vila Operária",
    "site": "https://tvcomrunning.com.br/43-corrida-pedestre-padre-beline-assis-sp",
    "preco_min": 6.0,
-   "preco_max": 106.99,
+   "preco_max": 99.99,
    "inscricoes_ate": "2026-12-12",
    "kit": [
     "Camiseta",
@@ -9026,7 +9006,8 @@
    "largada": "Rua Manoel da Silva",
    "organizador": "AAF",
    "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9960",
-   "encerradas": true
+   "encerradas": true,
+   "kit_foto": "https://www.runnerbrasil.com.br/Calendario/Imagens/261213BotucatuK.jpg"
   },
   {
    "id": "sp-62388",
@@ -9104,7 +9085,8 @@
    "kit": [
     "Camiseta",
     "Medalha"
-   ]
+   ],
+   "medalha_foto": "https://www.tccrono.com.br/eventos/2026/oabcapaobonito/medalha-site.jpg"
   },
   {
    "id": "sp-62159",
@@ -9230,6 +9212,7 @@
    "largada": "Internacional Shopping Guarulhos",
    "organizador": "Gustavo Boaretto Gonzaga",
    "site": "https://www.sympla.com.br/evento/holi-run-connect/3644532",
+   "cartaz": "https://images.sympla.com.br/6afba4cd16393-lg.jpg",
    "endereco": "Internacional Shopping Guarulhos, Rodovia Presidente Dutra 225, Vila Itapegica, Guarulhos - SP",
    "local_lat": -23.48837,
    "local_lon": -46.54937
@@ -9714,6 +9697,7 @@
    "largada": "Tivoli Shopping",
    "organizador": "Davelo",
    "site": "https://www.ticketsports.com.br/e/CIRCUITO+VAI%C3%8A!+Etapa+TIVOLI+SHOPPING-88893",
+   "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/70QF0483P82CLU4FVPZE6IC0U56NFPSTEPUAPMXU3C0XMVVG23.png",
    "endereco": "TIVOLI SHOPPING: Rua do Ósmio, 699, SP, Brasil"
   },
@@ -9746,6 +9730,7 @@
     "Número de peito",
     "Chip"
    ],
+   "kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/3797/119614/-rZpKh1.png",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/EA1DE1D6-3BDC-448E-8E30-574137ACCCCD.jpg"
   },
   {
@@ -9788,6 +9773,7 @@
    "preco_min": 60.0,
    "preco_max": 120.0,
    "encerradas": true,
+   "kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/18/119671/-mft6q1.png",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/93DE075D-7F0E-4C01-88C3-4A9727C47466.jpg"
   },
   {
@@ -9892,6 +9878,7 @@
     "Camiseta",
     "Medalha"
    ],
+   "cartaz": "https://images.sympla.com.br/6b175a371d334-lg.jpg",
    "endereco": "Arena Pôr do Sol - São José dos Campos, Rua Manoel Borba Gato 350, São José dos Campos - SP",
    "local_lat": -23.19211,
    "local_lon": -45.89861
@@ -10041,6 +10028,7 @@
     "Hidratação",
     "Frutas/lanche"
    ],
+   "kit_foto": "https://corridasargentogonzaguinha.com.br/assets/images/kit/kit-sargento-gonzaguinha-2026.webp",
    "cartaz": "https://corridasargentogonzaguinha.com.br/assets/images/sargento-gonzaguinha-2026.png"
   },
   {
@@ -10389,7 +10377,8 @@
    "largada": "Ginásio Municipal Acácio Ferraz",
    "organizador": "ECORT - Equipe de Corredores de Rua de Tietê",
    "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9965",
-   "encerradas": true
+   "encerradas": true,
+   "kit_foto": "https://www.runnerbrasil.com.br/Calendario/Imagens/261213TieteK.jpg"
   },
   {
    "id": "to-66469",
@@ -10419,6 +10408,7 @@
     "Medalha",
     "Número de peito"
    ],
+   "kit_foto": "https://viaesporte.com/assets/upload/evento/bb917492ef5602f357dfdd95b11c5765.webp",
    "cartaz": "https://viaesporte.com/assets/upload/evento/16a4c0e9a25d65ac7b800f6550d8703d.webp",
    "instagram": [
     "https://www.instagram.com/viaesporteoficial/"
@@ -11443,6 +11433,7 @@
     "Medalha",
     "Número de peito"
    ],
+   "kit_foto": "https://beta.runningland.com.br/web/image/event.type/7/x_studio_foto_do_kit_1/1024x0?unique=e11799d",
    "cartaz": "https://beta.runningland.com.br/web/image/event.type/7/x_studio_euvoucorrer_compartilhamento/768x0?unique=6c65c78",
    "instagram": [
     "https://www.instagram.com/runningland_o2/"
@@ -11502,21 +11493,7 @@
    "lon": -56.0974,
    "largada": "Centro de Distribuição Verdão - Parque Industrial",
    "organizador": "Circuito Mais Quilômetros",
-   "site": "https://www.morro-mt.com.br/eventos/3a-maratona-meia-maratona-de-cuiaba-731",
-   "preco_min": 400.0,
-   "preco_max": 1000.0,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Hidratação"
-   ],
-   "cartaz": "https://morro-br.com/storage/cache/1200x443/events/731/69f90e0875658.jpg",
-   "instagram": [
-    "https://www.instagram.com/morro_mt/"
-   ],
-   "endereco": "Cuiabá - MT, Cuiabá, MT"
+   "site": "https://www.morro-mt.com.br/eventos/3a-maratona-meia-maratona-de-cuiaba-731"
   },
   {
    "id": "mt-64331",
@@ -11881,6 +11858,7 @@
     "Chip",
     "Hidratação"
    ],
+   "cartaz": "https://foureventos.com/uploads/1794075428200.jpg",
    "instagram": [
     "https://www.instagram.com/foureventosesportivos/"
    ]
@@ -12382,7 +12360,8 @@
    "largada": "Praça Municipal",
    "organizador": "Prefeitura Municipal",
    "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9994",
-   "encerradas": true
+   "encerradas": true,
+   "kit_foto": "https://www.runnerbrasil.com.br/Calendario/Imagens/261219Arandu.jpg"
   },
   {
    "id": "sp-66379",
@@ -12404,12 +12383,14 @@
    "organizador": "Prefeitura Municipal",
    "site": "https://tvcomrunning.com.br/corrida-de-rua-de-avanhandava-sp",
    "preco_min": 6.0,
-   "preco_max": 134.9,
+   "preco_max": 99.99,
    "inscricoes_ate": "2026-12-15",
    "kit": [
     "Camiseta",
-    "Número de peito",
-    "Boné/viseira"
+    "Medalha",
+    "Boné/viseira",
+    "Squeeze/garrafa",
+    "Hidratação"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/628/5345627112026171723.jpeg",
    "instagram": [
@@ -12590,13 +12571,10 @@
    "organizador": "Prefeitura Municipal",
    "site": "https://tvcomrunning.com.br/63-corrida-pedestre-de-parapua-sp",
    "preco_min": 6.0,
-   "preco_max": 134.9,
+   "preco_max": 185.99,
    "inscricoes_ate": "2026-12-15",
    "kit": [
-    "Camiseta",
-    "Boné/viseira",
-    "Squeeze/garrafa",
-    "Hidratação"
+    "Camiseta"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/592/7631624082026144747.jpeg",
    "instagram": [
@@ -12678,6 +12656,7 @@
     "Medalha",
     "Frutas/lanche"
    ],
+   "cartaz": "https://images.sympla.com.br/6ace5284bc465-lg.png",
    "endereco": "Emissário Submarino de Santos, Avenida Presidente Wilson 170, Santos - SP",
    "local_lat": -23.968,
    "local_lon": -46.35078
@@ -12783,7 +12762,6 @@
     "Sacola/mochila",
     "Hidratação"
    ],
-   "cartaz": "https://www.yescom.com.br/barbierun/img/og-image.jpg",
    "medalha_foto": "https://www.yescom.com.br/barbierun/2026/sp/img/kits/inscr_promo.png",
    "medalha_origem": "manual"
   },
@@ -13982,6 +13960,7 @@
     "Chip",
     "Hidratação"
    ],
+   "kit_foto": "https://static.wixstatic.com/media/d4bbc0_74b24bd57a6248838915bb3200711f57~mv2.png/v1/fill/w_252,h_280,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/kits%20popeye%20-%20final.png",
    "cartaz": "https://static.wixstatic.com/media/d4bbc0_1de9bfa2f240452e960d24f93e7bd207~mv2.png/v1/fill/w_2001,h_411,al_c/d4bbc0_1de9bfa2f240452e960d24f93e7bd207~mv2.png",
    "instagram": [
     "https://www.instagram.com/resultadofinal/"
@@ -14605,21 +14584,7 @@
    "lon": -56.0974,
    "largada": "Centro de Distribuição Verdão - Parque Industrial",
    "organizador": "Circuito Mais Quilômetros",
-   "site": "https://www.morro-mt.com.br/eventos/3a-maratona-meia-maratona-de-cuiaba-731",
-   "preco_min": 400.0,
-   "preco_max": 1000.0,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Hidratação"
-   ],
-   "cartaz": "https://morro-br.com/storage/cache/1200x443/events/731/69f90e0875658.jpg",
-   "instagram": [
-    "https://www.instagram.com/morro_mt/"
-   ],
-   "endereco": "Cuiabá - MT, Cuiabá, MT"
+   "site": "https://www.morro-mt.com.br/eventos/3a-maratona-meia-maratona-de-cuiaba-731"
   },
   {
    "id": "mt-66500",
@@ -15645,6 +15610,8 @@
     "Chip",
     "Boné/viseira"
    ],
+   "medalha_foto": "https://esportecorrida.com.br/upload_diversos/04_08_2026_10_34_15.jpeg",
+   "kit_foto": "https://esportecorrida.com.br/upload_diversos/04_08_2026_10_34_00.jpeg",
    "instagram": [
     "https://www.instagram.com/esportecorrida/"
    ]
@@ -15908,6 +15875,7 @@
     "Número de peito",
     "Chip"
    ],
+   "cartaz": "https://images.sympla.com.br/6afb6656da1b9-lg.jpg",
    "endereco": "Sicoob Credip - Pimenta Bueno (centro), Avenida Presidente Kennedy 775, Centro, Pimenta Bueno - RO",
    "local_lat": -11.67385,
    "local_lon": -61.18887
@@ -16271,7 +16239,8 @@
    "lon": -47.0608,
    "largada": "Parque da Mina",
    "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9998",
-   "encerradas": true
+   "encerradas": true,
+   "kit_foto": "https://www.runnerbrasil.com.br/Calendario/Imagens/261220Aracariguama.jpg"
   },
   {
    "id": "sp-55259",
@@ -16397,6 +16366,7 @@
     "Medalha",
     "Número de peito"
    ],
+   "kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/2493/118887/-GndB31.png",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/80645EB5-9F10-4EBA-A9DC-5FB95A236753.jpg"
   },
   {
@@ -16443,12 +16413,12 @@
    "organizador": "TVCom Running",
    "site": "https://tvcomrunning.com.br/5-corrida-historica-de-guararapes-rumo-ao-centenario",
    "preco_min": 6.0,
-   "preco_max": 185.99,
+   "preco_max": 54.9,
    "inscricoes_ate": "2026-12-14",
    "kit": [
-    "Camiseta",
-    "Boné/viseira"
+    "Camiseta"
    ],
+   "kit_foto": "https://tvcomrunning.com.br/uploads/eventos/614/1677711122026175845.jpeg",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/614/2365722102026164639.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -16526,13 +16496,14 @@
    "organizador": "Prefeitura Municipal",
    "site": "https://tvcomrunning.com.br/3-corrida-pedestre-de-ibirarema-sp",
    "preco_min": 6.0,
-   "preco_max": 134.9,
+   "preco_max": 185.99,
    "inscricoes_ate": "2026-12-18",
    "kit": [
     "Camiseta",
     "Medalha",
     "Boné/viseira"
    ],
+   "kit_foto": "https://tvcomrunning.com.br/uploads/eventos/627/4242902122026091148.jpeg",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/627/7051927112026163614.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -16592,6 +16563,7 @@
     "Medalha",
     "Número de peito"
    ],
+   "kit_foto": "https://aorbr.s3.sa-east-1.amazonaws.com/etapas/4etapa_fazendocampeoes2026/anexos/A5E5EBD9C92D11A43DBC972D510AE297-eaoh.jpeg_20261015T101915.jpeg",
    "cartaz": "https://aorbr.s3.sa-east-1.amazonaws.com/etapas/4etapa_fazendocampeoes2026/anexos/A569270BB95F0176FD38E51E20DBE9C4-ssxu.jpeg_20261057T101857.jpeg",
    "instagram": [
     "https://www.instagram.com/agendaoffroad/"
@@ -16728,11 +16700,10 @@
    "largada": "Quadra do Grêmio",
    "site": "https://tvcomrunning.com.br/1-corrida-da-esperanca-igreja-adventista-promissao-sp",
    "preco_min": 6.0,
-   "preco_max": 134.9,
+   "preco_max": 64.9,
    "inscricoes_ate": "2026-12-16",
    "kit": [
-    "Camiseta",
-    "Boné/viseira"
+    "Camiseta"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/620/3060904112026170551.jpeg",
    "instagram": [
@@ -17167,6 +17138,7 @@
     "Número de peito",
     "Chip"
    ],
+   "cartaz": "https://images.sympla.com.br/6b04779bd509b-lg.jpg",
    "endereco": "Av. Mal. Castelo Branco, 781, Avenida Marechal Castelo Branco 781, Parque Araras, Taboão da Serra - SP",
    "local_lat": -23.61133,
    "local_lon": -46.7954
@@ -17250,7 +17222,8 @@
    "largada": "Bairro das Mirandas",
    "organizador": "Prefeitura Municipal",
    "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9973",
-   "encerradas": true
+   "encerradas": true,
+   "kit_foto": "https://www.runnerbrasil.com.br/Calendario/Imagens/261220Tatui.jpg"
   },
   {
    "id": "pb-65931",
@@ -17586,13 +17559,13 @@
    "lon": -50.1842,
    "organizador": "Prefeitura Municipal",
    "site": "https://tvcomrunning.com.br/23-corrida-edson-romeu-dutra-barra-do-jacare-pr",
-   "preco_min": 19.5,
-   "preco_max": 80.0,
+   "preco_min": 24.99,
+   "preco_max": 185.99,
    "encerradas": true,
    "inscricoes_ate": "2026-12-05",
    "kit": [
     "Camiseta",
-    "Medalha"
+    "Boné/viseira"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/626/4476317112026174844.jpeg",
    "instagram": [
@@ -18212,7 +18185,8 @@
    "lat": -21.78,
    "lon": -46.5692,
    "largada": "Praça Getúlio Vargas",
-   "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9980"
+   "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9980",
+   "kit_foto": "https://www.runnerbrasil.com.br/Calendario/Imagens/261227Pocos.jpg"
   },
   {
    "id": "ms-64343",
@@ -18558,7 +18532,8 @@
    "preco_max": 30.0,
    "kit": [
     "Medalha"
-   ]
+   ],
+   "cartaz": "https://papaleguas.org/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-10.02.55.jpeg"
   },
   {
    "id": "rj-66646",
@@ -18622,8 +18597,7 @@
    "site": "https://giroingressos.com.br/e/corrida-turbo-kids",
    "kit": [
     "Frutas/lanche"
-   ],
-   "cartaz": "https://giroingressos.com.br/api/og-image?url=aHR0cHM6Ly9hcGkuZ2lyb2luZ3Jlc3Nvcy5jb20uYnIvc3RvcmFnZS92MS9vYmplY3QvcHVibGljL2V2ZW50LWltYWdlcy9jb3Zlci9jb3JyaWRhLXR1cmJvLWtpZHMtMTc4NTE2NDExMjkwNi5hdmlm&v=2.0.1"
+   ]
   },
   {
    "id": "rj-65645",
@@ -20132,7 +20106,8 @@
    "lon": -46.1396,
    "largada": "Quiosque Pé na Areia",
    "organizador": "Denis K Lima",
-   "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9970"
+   "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9970",
+   "kit_foto": "https://www.runnerbrasil.com.br/Calendario/Imagens/261231Bertioga.jpg"
   },
   {
    "id": "sp-65920",
@@ -20335,6 +20310,7 @@
     "Camiseta",
     "Medalha"
    ],
+   "cartaz": "https://images.sympla.com.br/6afb997b3c9f7-lg.jpg",
    "endereco": "Parque Cidade de Toronto, Avenida Cardeal Motta 84, City América, São Paulo - SP",
    "local_lat": -23.50354,
    "local_lon": -46.727
@@ -20989,6 +20965,7 @@
     "Medalha",
     "Número de peito"
    ],
+   "cartaz": "https://images.sympla.com.br/6aca88df1ac1e-lg.png",
    "endereco": "Avenida José Pedro Vasconcelos, Avenida José Pedro Vasconcelos, Centro, Bom Jardim - MA",
    "local_lat": -3.53029,
    "local_lon": -45.62334
@@ -21044,11 +21021,10 @@
    "organizador": "TVCom Running",
    "site": "https://tvcomrunning.com.br/1-br-summer-run-jardim-alegre-pr",
    "preco_min": 6.0,
-   "preco_max": 89.9,
+   "preco_max": 175.99,
    "inscricoes_ate": "2027-01-07",
    "kit": [
     "Camiseta",
-    "Número de peito",
     "Boné/viseira"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/612/365419102026175311.jpeg",
@@ -21607,19 +21583,7 @@
    "lat": -15.7795,
    "lon": -47.9297,
    "organizador": "HT Sports Marketing",
-   "site": "https://circuitocaixa.com/2026-brasilia/",
-   "preco_min": 45.0,
-   "preco_max": 2000.0,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Sacola/mochila"
-   ],
-   "instagram": [
-    "https://www.instagram.com/circuitocaixa/"
-   ]
+   "site": "https://circuitocaixa.com/2026-brasilia/"
   },
   {
    "id": "es-65884",
@@ -21731,6 +21695,7 @@
     "Hidratação",
     "Seguro"
    ],
+   "kit_foto": "https://suainscricao.com/organizador/uploads/eventos/cdb04c1d01ea689377ee8229dfbc0e868cf8e56a.jpg",
    "cartaz": "https://suainscricao.com/organizador/uploads/eventos/0d9c06297e97079220d053064cc9aa5ce57e2004.jpg?v=1792595820",
    "endereco": "São Mateus - ES, São Mateus, ES"
   },
@@ -22470,6 +22435,7 @@
    "lon": -42.0286,
    "largada": "Praça do Guta",
    "site": "https://mi.minhasinscricoes.com.br/Evento/CircuitoEnergiaemMovimento-Portal",
+   "kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/55/119668/-SyCba1.png",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/EB64A996-B877-4123-9D6D-DCD1F30A0899.jpg"
   },
   {
@@ -22589,6 +22555,7 @@
    "lon": -41.9475,
    "largada": "Em frente a Panobianco Mariléia",
    "site": "https://www.sympla.com.br/evento/treinao-panobianco-marileia-5km/3670124",
+   "cartaz": "https://images.sympla.com.br/6b0c7da591998-lg.jpg",
    "endereco": "Academia Panobianco Mariléia, Avenida Jane Maria Martins Figueira 1547, Mariléia, Rio das Ostras - RJ",
    "local_lat": -22.50037,
    "local_lon": -41.92279
@@ -23076,13 +23043,14 @@
    "organizador": "Prefeitura Municipal",
    "site": "https://tvcomrunning.com.br/2-corrida-off-road-de-varpa",
    "preco_min": 6.0,
-   "preco_max": 99.99,
+   "preco_max": 99.9,
    "inscricoes_ate": "2027-01-07",
    "kit": [
     "Camiseta",
     "Medalha",
     "Boné/viseira"
    ],
+   "kit_foto": "https://tvcomrunning.com.br/uploads/eventos/622/3553810122026142223.png",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/622/5706905112026092420.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -23717,6 +23685,7 @@
     "Chip",
     "Sacola/mochila"
    ],
+   "kit_foto": "https://www.vemcorrer.com/arquivo/evento/403/kit/750efb47-ce80-42ee-a5b7-a9a6fb4d15b7.png",
    "cartaz": "https://www.vemcorrer.com/arquivo/evento/403/capa/59411876-bfcb-4b71-aa0a-50c1c17252be.jpeg",
    "instagram": [
     "https://www.instagram.com/vemcorrercom/"
@@ -24072,6 +24041,7 @@
     "Número de peito",
     "Boné/viseira"
    ],
+   "kit_foto": "https://corridasdemontanha.com.br/storage/kits/fotos/056b0fad-5847-4410-b6b8-83448e73c571.webp",
    "cartaz": "https://corridasdemontanha.com.br/eventos/taboquinha-2027/compartilhamento?v=e2e5b1afc67027e5890f7bb1b68045d1bb70d842457c371d7b8de255732498ca",
    "endereco": "FAZENDA TABOQUINHA, SÃO SEBASTIÃO, BRASÍLIA, DF"
   },
@@ -25202,6 +25172,7 @@
     "Camiseta",
     "Medalha"
    ],
+   "kit_foto": "https://corre.sfo3.cdn.digitaloceanspaces.com/4846175e10925e79cff5361ea861077617.webp",
    "cartaz": "https://corre.sfo3.cdn.digitaloceanspaces.com/869c866f107a3919718a5e1ea52b71bc6.webp"
   },
   {
@@ -25472,11 +25443,10 @@
    "organizador": "TVCom Running",
    "site": "https://tvcomrunning.com.br/1-corrida-de-sao-sebastiao-de-andradina-sp",
    "preco_min": 6.0,
-   "preco_max": 106.99,
+   "preco_max": 134.9,
    "inscricoes_ate": "2027-01-10",
    "kit": [
-    "Camiseta",
-    "Boné/viseira"
+    "Camiseta"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/605/2378215092026115007.jpeg",
    "instagram": [
@@ -25501,6 +25471,7 @@
    "site": "https://giroingressos.com.br/e/movimento-saude-corrida-e-caminhada",
    "preco_min": 65.0,
    "preco_max": 70.0,
+   "cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/og/movimento-saude-corrida-e-caminhada-1794600554041.webp",
    "endereco": "Parque Linear próximo ao Corpo de Bombeiros Barueri sp., Barueri, SP",
    "local_lat": -23.4954172,
    "local_lon": -46.8690444
@@ -27136,7 +27107,18 @@
    "lat": -19.3434,
    "lon": -47.2963,
    "largada": "Av. Jerônimo Augusto de Araújo",
-   "site": "https://www.rnsports.com.br/event-details/corrida-do-peixe-2027"
+   "site": "https://www.rnsports.com.br/event-details/corrida-do-peixe-2027",
+   "preco_min": 47.49,
+   "preco_max": 94.97,
+   "encerradas": true,
+   "kit": [
+    "Medalha"
+   ],
+   "cartaz": "https://static.wixstatic.com/media/568e8b_5b9c7972ab8e44398b972d6576645e58~mv2.jpeg/v1/fill/w_980,h_552,al_c,q_85/568e8b_5b9c7972ab8e44398b972d6576645e58~mv2.jpeg",
+   "instagram": [
+    "https://www.instagram.com/rnsports.oficial/"
+   ],
+   "endereco": "Av. Jerônimo Augusto de Araújo, Perdizes - MG, 38170-000, Brasil"
   },
   {
    "id": "mg-62625",
@@ -27911,7 +27893,7 @@
    "organizador": "Alan Jones",
    "site": "https://tvcomrunning.com.br/1-corrida-ac-arena-caiua",
    "preco_min": 6.0,
-   "preco_max": 99.9,
+   "preco_max": 185.99,
    "inscricoes_ate": "2027-01-19",
    "kit": [
     "Camiseta",
@@ -28454,11 +28436,13 @@
    "organizador": "Prefeitura Municipal",
    "site": "https://tvcomrunning.com.br/10-corrida-da-floresta-assis-sp-7k-em-2027",
    "preco_min": 6.0,
-   "preco_max": 134.9,
+   "preco_max": 119.9,
    "inscricoes_ate": "2027-01-20",
    "kit": [
-    "Camiseta"
+    "Camiseta",
+    "Medalha"
    ],
+   "kit_foto": "https://tvcomrunning.com.br/uploads/eventos/609/9390510122026142514.png",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/609/3431507102026155737.png",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -28484,11 +28468,12 @@
    "organizador": "Prefeitura Municipal",
    "site": "https://tvcomrunning.com.br/2-barbosa-run-5k-67-anos",
    "preco_min": 6.0,
-   "preco_max": 99.99,
+   "preco_max": 134.9,
    "inscricoes_ate": "2027-01-20",
    "kit": [
     "Camiseta",
-    "Medalha"
+    "Medalha",
+    "Boné/viseira"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/615/7853323102026164433.jpeg",
    "instagram": [
@@ -28593,11 +28578,13 @@
    "organizador": "TVCom Running",
    "site": "https://tvcomrunning.com.br/connecta-run-dracena-sp-2027",
    "preco_min": 6.0,
-   "preco_max": 106.99,
+   "preco_max": 99.99,
    "inscricoes_ate": "2027-01-20",
    "kit": [
     "Camiseta",
-    "Medalha"
+    "Medalha",
+    "Squeeze/garrafa",
+    "Hidratação"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/566/4196710072026144914.jpeg",
    "instagram": [
@@ -28734,7 +28721,8 @@
    "lon": -47.487,
    "largada": "Praça Cornélio Procópio",
    "organizador": "Porto Run",
-   "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9991"
+   "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9991",
+   "kit_foto": "https://www.runnerbrasil.com.br/Calendario/Imagens/270124PortoFerreira.jpg"
   },
   {
    "id": "sp-66456",
@@ -28858,6 +28846,8 @@
     "Chip",
     "Hidratação"
    ],
+   "medalha_foto": "https://circuitodosol.com.br/_media/praca/meta/medalha.webp?v=f9424714a1",
+   "kit_foto": "https://circuitodosol.com.br/_media/praca/kit/foto.webp?v=52f5b6896d",
    "cartaz": "https://www.circuitodosol.com.br/_media/seo/compartilhar.jpg",
    "instagram": [
     "https://www.instagram.com/poweradebrasil/",
@@ -29048,6 +29038,7 @@
     "Número de peito",
     "Sacola/mochila"
    ],
+   "kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/81/119436/whatsapp-image-2026-10-27-at-11.57.49-(2)-lK9mH1.jpg",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/6E76CB44-2F48-4FFD-9483-6A90E5DB0FED.jpg"
   },
   {
@@ -29069,7 +29060,16 @@
    "lon": -39.2892,
    "largada": "Desnu",
    "organizador": "Cangaceiros Run Club",
-   "site": "https://cronoscentrosul.com.br/eventos/aniversario-dos-cangaceiros-5-anos"
+   "site": "https://cronoscentrosul.com.br/eventos/aniversario-dos-cangaceiros-5-anos",
+   "preco_min": 49.9,
+   "preco_max": 69.9,
+   "inscricoes_ate": "2027-01-10",
+   "kit": [
+    "Medalha",
+    "Hidratação"
+   ],
+   "cartaz": "https://cronoscentrosul.com.br/uploads/events/cmwny1neq020f8x8yu9z1mz37/banner-5d35acfa-abf9-4b0d-882a-9d095ba1d3e1-original.webp",
+   "endereco": "Iguatu - CE, Praça da Matriz, 0 - Centro, Iguatu, CE"
   },
   {
    "id": "go-61990",
@@ -29220,6 +29220,7 @@
     "Hidratação",
     "Frutas/lanche"
    ],
+   "kit_foto": "https://suainscricao.com/organizador/uploads/eventos/442f003953a9458dc13e6558ef1e989a35344ad9.jpg",
    "cartaz": "https://suainscricao.com/organizador/uploads/eventos/43f2a57b6c6e67b8d918cf823fb06462b6acfd69.jpg?v=1795522283",
    "endereco": "Guriri / São Mateus. - ES, Guriri / São Mateus., ES"
   },
@@ -29337,22 +29338,7 @@
    "lon": -56.3432,
    "largada": "Parque Municipal Maria Joana da Conceição",
    "organizador": "Auriany Godoy",
-   "site": "https://www.morro-mt.com.br/eventos/corrida-do-amor-rumo-ao-altar-770",
-   "preco_min": 70.0,
-   "preco_max": 80.0,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Hidratação",
-    "Seguro"
-   ],
-   "cartaz": "https://morro-br.com/storage/cache/1200x443/events/770/6b1ae67d8ae65.jpg",
-   "instagram": [
-    "https://www.instagram.com/morro_mt/"
-   ],
-   "endereco": "Nossa Senhora do Livramento - MT, Nossa Senhora do Livramento, MT"
+   "site": "https://www.morro-mt.com.br/eventos/corrida-do-amor-rumo-ao-altar-770"
   },
   {
    "id": "pa-66323",
@@ -29621,7 +29607,6 @@
    "lon": -49.7333,
    "largada": "Praça Claudino Nunes",
    "site": "https://boraeventosmkt.com.br/corridas/carna-run",
-   "cartaz": "https://boraeventosmkt.com.br/og-image.png",
    "instagram": [
     "https://www.instagram.com/boraeventosmkt/"
    ],
@@ -29708,6 +29693,7 @@
     "Número de peito",
     "Sacola/mochila"
    ],
+   "kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/3797/119661/-Te7tE1.png",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/A967BE37-ED6B-459B-A7E7-4EDBC06D231C.jpg"
   },
   {
@@ -30386,7 +30372,8 @@
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66252",
    "lat": -21.78,
    "lon": -46.5692,
-   "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9999"
+   "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9999",
+   "kit_foto": "https://www.runnerbrasil.com.br/Calendario/Imagens/270131VoltaAoCristoK.jpg"
   },
   {
    "id": "mg-66491",
@@ -30578,6 +30565,7 @@
     "Medalha",
     "Número de peito"
    ],
+   "cartaz": "https://evantos.com.br/uploads/banners/banner_13_1792681183.png",
    "instagram": [
     "https://www.instagram.com/evantosbr/"
    ],
@@ -31034,7 +31022,16 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66649",
    "lat": -22.52,
-   "lon": -43.1926
+   "lon": -43.1926,
+   "largada": "Cervejaria Bohemia",
+   "organizador": "FF Eventos Esportivos",
+   "site": "https://www.movnow.com.br/eventos/441-circuito-cervejeiro-de-corrida-etapa-fantasy",
+   "preco_min": 65.0,
+   "preco_max": 139.0,
+   "inscricoes_ate": "2027-01-30",
+   "kit": [
+    "Medalha"
+   ]
   },
   {
    "id": "rj-66343",
@@ -31054,6 +31051,7 @@
    "lon": -43.1926,
    "largada": "Palácio de Cristal",
    "site": "https://mi.minhasinscricoes.com.br/Evento/CircuitoEnergiaemMovimento-Portal",
+   "kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/55/119668/-SyCba1.png",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/EB64A996-B877-4123-9D6D-DCD1F30A0899.jpg"
   },
   {
@@ -31132,6 +31130,7 @@
     "Squeeze/garrafa",
     "Hidratação"
    ],
+   "kit_foto": "https://corre.sfo3.cdn.digitaloceanspaces.com/9b63e949ec54bab8af87fb11016104cd81.webp",
    "cartaz": "https://corre.sfo3.cdn.digitaloceanspaces.com/31e86fc52cd7f43f16171c17c62604101.webp"
   },
   {
@@ -31162,6 +31161,7 @@
     "Chip",
     "Sacola/mochila"
    ],
+   "kit_foto": "https://img.jp1.com.br/imagens/6aacc5af39e73.jpg",
    "instagram": [
     "https://www.instagram.com/korrida.karioca/"
    ]
@@ -31435,6 +31435,7 @@
     "Número de peito",
     "Boné/viseira"
    ],
+   "kit_foto": "https://www.corridasdemontanha.com.br/storage/kits/fotos/e1fc1041-f82d-4cd7-9a41-3e1b6f8b8616.webp",
    "cartaz": "https://corridasdemontanha.com.br/eventos/campos-do-jordao-2027/compartilhamento?v=d8c87a336c51b1b367399bda1717e30572af4c11423c13685eae21e66ea287de",
    "endereco": "HOTEL RECANTO SÃO CRISTÓVÃO, ROD. FLORIANO RODRIGUES PINHEIRO, KM 45, CAMPOS DO JORDÃO, SP"
   },
@@ -32615,7 +32616,15 @@
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=65541",
    "lat": -19.5902,
    "lon": -46.9438,
-   "site": "https://www.rnsports.com.br/event-details/9-corrida-e-caminhada-de-carnaval-2027"
+   "site": "https://www.rnsports.com.br/event-details/9-corrida-e-caminhada-de-carnaval-2027",
+   "preco_min": 39.1,
+   "preco_max": 122.9,
+   "encerradas": true,
+   "cartaz": "https://static.wixstatic.com/media/568e8b_0ad37837e2e9475ba16d1e973b5805d1~mv2.jpeg/v1/fill/w_980,h_552,al_c,q_85/568e8b_0ad37837e2e9475ba16d1e973b5805d1~mv2.jpeg",
+   "instagram": [
+    "https://www.instagram.com/rnsports.oficial/"
+   ],
+   "endereco": "Barreiro, Araxá - MG, Brasil"
   },
   {
    "id": "mg-65963",
@@ -32993,7 +33002,7 @@
    "site": "https://giroingressos.com.br/e/corrida-do-network-10km",
    "preco_min": 125.0,
    "preco_max": 125.0,
-   "cartaz": "https://giroingressos.com.br/api/og-image?url=aHR0cHM6Ly9hcGkuZ2lyb2luZ3Jlc3Nvcy5jb20uYnIvc3RvcmFnZS92MS9vYmplY3QvcHVibGljL2V2ZW50LWltYWdlcy9jb3Zlci9jb3JyaWRhLWRvLW5ldHdvcmstMTBrbS0tMTc4MTU2NTM4NDA1Ny53ZWJw&v=2.0.1",
+   "cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/cover/corrida-do-network-10km--1781565384057.webp",
    "endereco": "Shopping Villagio , Caxias do Sul, RS",
    "local_lat": -29.178086531602,
    "local_lon": -51.2369338210864
@@ -33096,6 +33105,7 @@
     "Hidratação",
     "Frutas/lanche"
    ],
+   "kit_foto": "https://viaesporte.com/assets/upload/evento/7845ea1c482c7a1cf7368f16ab692b06.webp",
    "cartaz": "https://viaesporte.com/assets/upload/evento/6c42161586c4b07cd375288abc5a2ab6.webp",
    "instagram": [
     "https://www.instagram.com/madruga_run1/",
@@ -33196,6 +33206,7 @@
    "kit": [
     "Medalha"
    ],
+   "cartaz": "https://images.sympla.com.br/6ac7c2f40b8e3-lg.png",
    "endereco": "Dona ires 2, Rua Flamboyant 24, Setor Dona Iris II, Trindade - GO",
    "local_lat": -16.62904,
    "local_lon": -49.40672
@@ -33309,21 +33320,7 @@
    "lon": -56.0974,
    "largada": "Em frente ao Batalhão de Operações Policiais Espec",
    "organizador": "Batalhão de Operações Policiais Especiais de Mato",
-   "site": "https://www.morro-mt.com.br/eventos/11a-corrida-do-bope-caveira-713",
-   "preco_min": 140.0,
-   "preco_max": 1700.0,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Sacola/mochila"
-   ],
-   "cartaz": "https://morro-br.com/storage/cache/1200x443/events/713/69ab2ba235e26.jpg",
-   "instagram": [
-    "https://www.instagram.com/morro_mt/"
-   ],
-   "endereco": "Cuiabá - MT, Cuiabá, MT"
+   "site": "https://www.morro-mt.com.br/eventos/11a-corrida-do-bope-caveira-713"
   },
   {
    "id": "pa-66478",
@@ -33555,6 +33552,7 @@
     "Chip",
     "Hidratação"
    ],
+   "kit_foto": "https://vqvcorridas.com.br/uploads/kits/kit_100_1794492885.png",
    "cartaz": "https://vqvcorridas.com.br/uploads/5ª%20VQV%20Race_%20Obstáculos%202027capa%20site.png",
    "instagram": [
     "https://www.instagram.com/vqvcorridas/",
@@ -33871,7 +33869,20 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66656",
    "lat": -22.4675,
-   "lon": -46.144
+   "lon": -46.144,
+   "site": "https://www.portaldascorridas.com.br/event-details/1-circuito-escudo-lilas-etapa-bom-repouso",
+   "preco_min": 45.51,
+   "preco_max": 91.02,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Chip"
+   ],
+   "cartaz": "https://static.wixstatic.com/media/72b0e3_ab0ea0a26e684dc8b31efd5a0255f2dd~mv2.png/v1/fill/w_629,h_356,al_c/72b0e3_ab0ea0a26e684dc8b31efd5a0255f2dd~mv2.png",
+   "instagram": [
+    "https://www.instagram.com/portaldascorridas/"
+   ],
+   "endereco": "Bom Repouso, MG, 37610-000, Brasil"
   },
   {
    "id": "mg-63720",
@@ -33916,10 +33927,7 @@
    "lon": -42.0313,
    "largada": "R. Mal. Deodoro",
    "organizador": "OAB",
-   "site": "https://www.ecorumos.com.br/event-details/2-oab-move-carangola-2026-publico-geral",
-   "preco_min": 5.0,
-   "preco_max": 700.0,
-   "cartaz": "https://static.wixstatic.com/media/5af269_3b38878a2e184c66a69e0373c07ec405~mv2.jpg/v1/fill/w_1024,h_576,al_c,q_85/5af269_3b38878a2e184c66a69e0373c07ec405~mv2.jpg"
+   "site": "https://www.ecorumos.com.br/event-details/2-oab-move-carangola-2026-publico-geral"
   },
   {
    "id": "mg-63970",
@@ -34418,6 +34426,8 @@
     "Chip",
     "Hidratação"
    ],
+   "medalha_foto": "https://circuitodosol.com.br/_media/praca/meta/medalha.webp?v=f9424714a1",
+   "kit_foto": "https://circuitodosol.com.br/_media/praca/kit/foto.webp?v=52f5b6896d",
    "cartaz": "https://www.circuitodosol.com.br/_media/seo/compartilhar.jpg"
   },
   {
@@ -34710,7 +34720,17 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=66651",
    "lat": -26.7639,
-   "lon": -48.6717
+   "lon": -48.6717,
+   "largada": "Parque Linear Itacolomi",
+   "organizador": "CILL Construtora e Incorporadora",
+   "site": "https://www.movnow.com.br/eventos/443-cill-run-a-cidade-corre-no-ritmo-do-mar",
+   "preco_min": 59.4,
+   "preco_max": 59.4,
+   "inscricoes_ate": "2027-02-14",
+   "kit": [
+    "Camiseta",
+    "Medalha"
+   ]
   },
   {
    "id": "sc-65576",
@@ -34827,6 +34847,7 @@
     "Camiseta",
     "Medalha"
    ],
+   "kit_foto": "https://viaesporte.com/assets/upload/evento/c7dee0d4ed572114c05dacde563481b8.png",
    "cartaz": "https://viaesporte.com/assets/upload/evento/da03cea0d3e4d12237962f2fc57862a9.webp",
    "instagram": [
     "https://www.instagram.com/boracorrerrunning/",
@@ -34936,6 +34957,7 @@
     "Hidratação",
     "Frutas/lanche"
    ],
+   "kit_foto": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/T6v8McYYuk5OqDFB4kSJjdHllCb2QPBdBLdTWxfx.png",
    "cartaz": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/Vuax9tYnQlcUZkiLZctVFuBEIgW2qT07GkdwGvry.png",
    "instagram": [
     "https://www.instagram.com/elasrundf/",
@@ -35366,6 +35388,7 @@
     "Hidratação",
     "Frutas/lanche"
    ],
+   "kit_foto": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/Q5OODFodOUFuMALQtGDHXvhWG4lMqKnQQOPaYMjk.png",
    "cartaz": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/39yqiS60ldLh2eJ73bwWM8u4ysumLDRSopksHYd1.jpg",
    "instagram": [
     "https://www.instagram.com/comunidademeldedeus/",
@@ -36315,15 +36338,7 @@
    "lon": -56.0974,
    "largada": "Comunidade São Gonçalo Beira Rio",
    "organizador": "MP Movimento",
-   "site": "https://www.morro-mt.com.br/eventos/4a-corrida-cultural-sao-goncalo-beira-rio-796",
-   "kit": [
-    "Chip"
-   ],
-   "cartaz": "https://morro-br.com/storage/cache/1200x443/events/796/6aff269fa1d08.png.jpg",
-   "instagram": [
-    "https://www.instagram.com/morro_mt/"
-   ],
-   "endereco": "Cuiabá - MT, Cuiabá, MT"
+   "site": "https://www.morro-mt.com.br/eventos/4a-corrida-cultural-sao-goncalo-beira-rio-796"
   },
   {
    "id": "pb-65972",
@@ -36566,6 +36581,7 @@
     "Hidratação",
     "Frutas/lanche"
    ],
+   "kit_foto": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/pT0mVWN9ThVTsiw722kCYlXEV6h5Nm8p6UxkDCuf.jpg",
    "cartaz": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/8DVLa2MoGolJ8Oa0Obc7uqLJ1tswcbpHxabJ2yBl.png",
    "instagram": [
     "https://www.instagram.com/correndo.com.cristo.df/",
@@ -36625,6 +36641,7 @@
     "Camiseta",
     "Número de peito"
    ],
+   "kit_foto": "https://www.corridasdemontanha.com.br/storage/kits/fotos/61d9153d-05d8-46a3-8e2e-dd509727b24d.webp",
    "cartaz": "https://corridasdemontanha.com.br/eventos/chapada-dos-veadeiros-2027/compartilhamento?v=7c22ea7a3eb11f637d3006f4cecc8bf6164fe5e2552c847c414c14f37e72ab0a",
    "endereco": "COMPLEXO VEREDAS, ESTRADA COLINAS DO SUL, KM 6, CAVALCANTE, GO"
   },
@@ -37285,6 +37302,8 @@
     "Sacola/mochila",
     "Hidratação"
    ],
+   "kit_foto": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/KaJ01wTn822YqT3znnFgVMroK8zaA9bWS6uZnfpy.jpg",
+   "cartaz": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/uGAoXG7YKrySclZhsPVHSoy9s4GnDg7zW6hfYxVX.png",
    "instagram": [
     "https://www.instagram.com/circuitodasflores_/",
     "https://www.instagram.com/arenna_run/"
