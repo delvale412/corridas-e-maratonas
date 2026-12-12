@@ -1,10 +1,12 @@
-# Atualiza dados/corridas.json toda segunda-feira de madrugada (horário de Brasília).
+# Atualiza dados/corridas.json todo dia às 22h (horário de Brasília = 01h UTC).
+# O calendário é lido inteiro todo dia; as páginas de cada prova só são reabertas
+# quando a prova é nova ou a informação está velha (detalhes: 10 dias; valor/kit: 7 dias).
 # Para atualizar na hora: GitHub > aba Actions > "Atualizar corridas" > Run workflow.
 name: Atualizar corridas
 
 on:
   schedule:
-    - cron: "0 6 * * 1"
+    - cron: "0 1 * * *"
   workflow_dispatch:
 
 permissions:

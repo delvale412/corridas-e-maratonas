@@ -18,7 +18,11 @@ Página que lista corridas de rua e maratonas do Brasil.
 
 Atualização automática
 ----------------------
-O GitHub atualiza os dados sozinho toda segunda-feira de madrugada.
+O GitHub atualiza os dados sozinho todo dia às 22h (horário de Brasília).
+O GitHub às vezes atrasa o início em alguns minutos quando está ocupado.
+Todo dia ele lê o calendário inteiro (provas novas, datas mudadas); a
+página de cada prova só é reaberta quando a prova é nova ou a informação
+tem mais de 7 dias (valor e kit) ou 10 dias (largada e link).
 Para atualizar na hora, sem terminal: no GitHub, abra o repositório,
 aba "Actions" > "Atualizar corridas" > botão "Run workflow".
 A primeira coleta completa demora cerca de 2 horas; as seguintes são mais
