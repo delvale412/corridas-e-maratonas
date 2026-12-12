@@ -124,6 +124,20 @@ COMO LIGAR A BUSCA DE MEDALHAS (opcional; hoje está desligada porque pede cart�
    começando pelas provas mais próximas. Para mudar o limite: na mesma tela,
    aba "Variables", crie BRAVE_MAX_POR_DIA com o número desejado.
 
+CRAWLER DE MEDALHAS (crawler.py, grátis)
+Roda todo dia depois da coleta, no próprio GitHub:
+1. Abre as páginas das provas num navegador sem janela (muitos sites só
+   montam a página com JavaScript). De quebra, lê valor, kit e prazo delas.
+2. Olha as imagens da página com um modelo aberto de reconhecimento (CLIP,
+   licença MIT) e procura a medalha, até num canto do cartaz. O site mostra
+   só esse pedaço, ampliado.
+3. Só guarda o endereço da imagem; nenhuma foto é copiada.
+Respeita o robots.txt, não passa por login nem bloqueio. Sites que não
+permitem robôs (Sympla nas imagens, Sporttimer, Instagram...) ficam de fora.
+O reconhecimento pode errar de vez em quando. Para trocar uma foto errada,
+use fotos-medalhas.txt, que vale mais que o crawler (ou escreva "nenhuma"
+no lugar do link para só tirar a foto).
+
 FOTOS DA MEDALHA NO INSTAGRAM (grátis, pela busca do Google)
 O painel da prova pode mostrar um quadro oficial de busca do Google que
 procura "nome da prova medalha" só em publicações públicas do Instagram.

@@ -8,6 +8,7 @@ Uso:  python coletar.py            (coleta todos os estados)
       python coletar.py SP RJ      (só alguns estados, para teste)
 """
 import csv
+import hashlib
 import html
 import io
 import json
@@ -37,6 +38,7 @@ ESTADOS_URL = (
 UFS = ["AC", "AL", "AM", "AP", "BA", "CE", "DF", "ES", "GO", "MA", "MG", "MS", "MT",
        "PA", "PB", "PE", "PI", "PR", "RJ", "RN", "RO", "RR", "RS", "SC", "SE", "SP", "TO"]
 SAIDA = Path(__file__).resolve().parent / "dados" / "corridas.json"
+CACHE_CRAWLER = SAIDA.parent / "crawler.json"  # o que o crawler.py achou
 DIAS_REALIZADAS = 60  # provas já realizadas ficam na lista (com aviso) por este tempo
 
 BRASILIA = timezone(timedelta(hours=-3))  # o Brasil não tem mais horário de verão
@@ -83,7 +85,7 @@ def _robots_de(raiz, partes):
             with urllib.request.urlopen(req, timeout=30) as r:
                 rp.parse(r.read().decode("utf-8", "replace").splitlines())
         except urllib.error.HTTPError as e:
-            if e.code in (404, 410):  # sem robots.txt = sem restrições (padrão do protocolo)
+            if e.code in (400, 404, 410):  # sem robots.txt = sem restrições (padrão do protocolo, RFC 9309)
                 rp.parse([])
             else:
                 print(f"  aviso: robots.txt de {raiz} deu erro {e.code}; não vou coletar", file=sys.stderr)
@@ -301,7 +303,7 @@ def completar_detalhes(provas, limite=None):
 # ---------- página de inscrição (site do organizador) ----------
 CACHE_INSCRICOES = SAIDA.parent / "inscricoes.json"
 DIAS_VALIDADE_INSCRICAO = 7  # valores mudam por lote
-VERSAO_INSCRICAO = 6  # aumente quando o leitor mudar, para reler todas as páginas
+VERSAO_INSCRICAO = 7  # aumente quando o leitor mudar, para reler todas as páginas
 ITENS_KIT = [  # (rótulo mostrado, padrão procurado no texto, sem acento)
     ("Camiseta", r"camiset|camisa (?:oficial|da prova|tecnica)|regata"),
     ("Medalha", r"medalha"),
@@ -314,9 +316,12 @@ ITENS_KIT = [  # (rótulo mostrado, padrão procurado no texto, sem acento)
     ("Frutas/lanche", r"fruta|lanche|cafe da manha|kit pos.prova"),
     ("Seguro", r"seguro atleta|seguro de vida|seguro pessoal|seguro contra acidente"),
 ]
-RE_REAIS = re.compile(r"R\$\s?(\d{1,3}(?:\.\d{3})*(?:,\d{2})?|\d+(?:,\d{2})?)")
+RE_REAIS = re.compile(r"R\$\s?(\d{1,3}(?:\.\d{3})+(?:,\d{2})?|\d+(?:[.,]\d{2}(?!\d))?)")
 RE_CONTEXTO_PRECO = re.compile(r"inscri|lote|valor|taxa|categoria|ingresso|pacote|kit|investimento|r\$")
 RE_CONTEXTO_RUIM = re.compile(r"premia|premio|bonus|recompensa|meta|arrecad|doac|multa|reembols|desconto de|acrescimo|adicional|frete")
+# antes do valor: prêmio por colocação, seguro ou taxa mínima, e não preço de inscrição
+RE_NAO_PRECO = re.compile(r"\blugar\b|colocad|colocac|maior(?:es)? (?:equipe|grupo)|despesas|indeniz|cobertura|apolice|"
+                          r"inferior a|totalizando|\btotal:? ?$|distribui\w*|\b\d{1,2}[oa°º]\W{0,3}$|\+ ?$|taxa (?:adm\w*|de servico|de conveniencia|do site|extra|operacional|bancaria):? ?(?:de )?$")
 
 
 def _texto_pagina(t):
@@ -324,6 +329,13 @@ def _texto_pagina(t):
     t = re.sub(r"<br\s*/?>|</p>|</li>|</div>|</h\d>", "\n", t, flags=re.I)
     t = html.unescape(re.sub(r"<[^>]+>", " ", t))
     return re.sub(r"[ \t\r\f\v ]+", " ", t)
+
+
+def valor_reais(s):
+    """"1.234,50", "69,90" ou "69.90" -> número."""
+    if not re.search(r"\.\d{2}$", s):
+        s = s.replace(".", "").replace(",", ".")
+    return float(s)
 
 
 def _precos_jsonld(t):
@@ -353,15 +365,16 @@ def _precos_jsonld(t):
 def _lotes_texto(texto):
     """[(rótulo, valor)] dos preços citados no texto; o rótulo é o que vem antes na mesma linha."""
     lotes = []
-    plano = sem_acento(texto)
     for m in RE_REAIS.finditer(texto):
-        antes = plano[max(0, m.start() - 90):m.start()]
-        depois = plano[m.end():m.end() + 40]
+        antes = sem_acento(texto[max(0, m.start() - 90):m.start()])
+        depois = sem_acento(texto[m.end():m.end() + 40])
         if RE_CONTEXTO_RUIM.search(antes[-60:] + " " + depois):
+            continue
+        if RE_NAO_PRECO.search(re.sub(r"\s+", " ", antes[-60:])) or re.match(r"\s*(?:\(|de )?\s*taxa|\s*comprar|\s*\+ ?(?:trofeu|medalha)|\s*em dinheiro|\s*(?:para|ao) (?:o |a )?\d{1,2}[oa](?! lote)", depois):
             continue
         if not RE_CONTEXTO_PRECO.search(antes + depois):
             continue
-        v = float(m.group(1).replace(".", "").replace(",", "."))
+        v = valor_reais(m.group(1))
         if not 5 <= v <= 3000:
             continue
         linha = texto[max(0, m.start() - 80):m.start()].split("\n")[-1]
@@ -428,7 +441,7 @@ RE_IMG_VAZIA = re.compile(r"^(?:nd|na|sem[-_ ]?(?:foto|imagem)|indisponivel|plac
 # Nunca são foto da medalha/kit da prova: emoji, pixel de rastreio, banco de imagens e
 # produtos de loja (porta-medalhas, faixa de cabelo...) anunciados na página.
 RE_FOTO_LIXO = re.compile(
-    r"emoji|facebook\.com/tr\b|dribbble\.com|tcdn\.com\.br/img/img_prod|porta[-_ %20]*medalh|"
+    r"x-amz-expires|/images/app/|tela-feed|emoji|facebook\.com/tr\b|dribbble\.com|tcdn\.com\.br/img/img_prod|porta[-_ %20]*medalh|"
     r"faixa[-_ ]de[-_ ]cabelo|testeira|headband|og-image|mapbox|staticmap|maps\.google")
 RE_MEDALHA = re.compile(r"(?<!porta )(?<!porta-)(?<!porta_)medalha|(?<![a-z])medals?(?![a-z])|finisher")
 RE_KIT = re.compile(r"(?<![a-z])kits?(?![a-z])")
@@ -531,10 +544,50 @@ def _fotos(t, base):
     return tuple(max(achadas[k])[2] if achadas[k] else None for k in ("medalha", "kit"))
 
 
+def chave_imagem(url):
+    """Mesma imagem em tamanhos diferentes = mesma chave."""
+    p = urllib.parse.urlsplit(url)
+    caminho = re.sub(r"-\d{2,4}x\d{2,4}(?=\.\w+$)|[-_](?:thumb|scaled|lg|sm|md)(?=\.\w+$)|thumb(?=\.\w+$)", "", p.path)
+    consulta = p.query if re.search(r"(?:^|&)(?:id|url|img|file|path|src)=", p.query) else ""
+    return hashlib.md5(f"{p.netloc}{caminho}?{consulta}".encode()).hexdigest()[:10]
+
+
+def aplicar_crawler(provas):
+    """Junta o que o crawler.py achou: medalha reconhecida na imagem e os dados das
+    páginas montadas com JavaScript (só preenche o que faltava)."""
+    try:
+        cache = json.loads(CACHE_CRAWLER.read_text(encoding="utf-8"))
+        paginas, vistas = cache["paginas"], cache["imagens"]
+    except (OSError, ValueError, KeyError):
+        return 0
+    n = 0
+    for p in provas:
+        a = paginas.get(p["id"], {})
+        if not a or a.get("site") != p.get("site"):
+            continue
+        for k, v in a.get("campos", {}).items():
+            p.setdefault(k, v)
+        # a página chamava de medalha, mas o reconhecimento olhou e não é (cartaz, tabela de medidas)
+        if p.get("medalha_foto") and 0 < vistas.get(chave_imagem(p["medalha_foto"]), [0])[0] < 0.7:
+            del p["medalha_foto"]
+        if a.get("foto"):
+            p["medalha_foto"], p["medalha_origem"] = a["foto"], "reconhecida"
+            if a.get("recorte"):
+                p["medalha_recorte"] = a["recorte"]
+            n += 1
+    return n
+
+
 def limpar_fotos_repetidas(provas):
     """Mesma imagem em 3 ou mais provas sem nada em comum no nome é arte da plataforma
     de inscrição, não da prova."""
     for campo in ("medalha_foto", "kit_foto", "cartaz"):
+        for p in provas:  # link que vence em horas ou figura do próprio site, vindos de leituras antigas
+            if p.get("medalha_origem") != "manual" and RE_FOTO_LIXO.search(sem_acento(p.get(campo) or "")):
+                del p[campo]
+                if campo == "medalha_foto":
+                    p.pop("medalha_recorte", None)
+                    p.pop("medalha_origem", None)
         usos = {}
         for p in provas:
             if p.get(campo) and p.get("medalha_origem") != "manual":
@@ -543,6 +596,8 @@ def limpar_fotos_repetidas(provas):
             if len(lista) >= 3 and not set.intersection(*(set(_palavras(p["nome"])) for p in lista)):
                 for p in lista:
                     del p[campo]
+                    if campo == "medalha_foto":
+                        p.pop("medalha_recorte", None)
 
 
 def _links_fotos(t, base):
@@ -611,12 +666,20 @@ def _encerrada(plano, t, fechado):
     return esgotados > 0 and precos > 0 and esgotados * 2 >= precos
 
 
-def _cancelada(plano, t):
+def _cancelada(plano, t, data_prova=""):
     if re.search(r'eventStatus\\?"\s*:\s*\\?"https?://schema\.org/Event(?:Cancelled|Postponed)', t):
         return True
-    return bool(re.search(r"(?:evento|prova|corrida|maratona)\s+(?:foi\s+)?(?:cancelad|adiad|transferid|suspens)\w*"
-                          r"(?!\s+(?:pela|por|caso|se|em caso))", plano)) and not re.search(
-        r"(?:podera|poderao|pode)\s+ser\s+(?:adiad|cancelad|transferid|suspens)", plano)
+    if re.search(r"(?:podera|poderao|pode)\s+ser\s+(?:adiad|cancelad|transferid|suspens)", plano):
+        return False
+    dia = f"{data_prova[8:10]}/{data_prova[5:7]}" if data_prova else None
+    for m in re.finditer(r"(?:evento|prova|corrida|maratona)\s+(?:foi\s+)?(?:cancelad|adiad|transferid|suspens)\w*"
+                         r"(?!\s+(?:pela|por|caso|se|em caso))", plano):
+        if re.search(r"\b(?:d[aeo]|n[ao]|se [ao]|caso [ao]|outr[ao])\s+$", plano[:m.start()][-12:]):
+            continue  # "cadastro usado na inscrição do evento cancelado": fala de outra prova ou de regra
+        if dia and "cancelad" not in m.group(0) and dia in plano[m.end():m.end() + 80]:
+            continue  # adiada, mas a data da lista já é a nova
+        return True
+    return False
 
 
 def _cartaz(t, base):
@@ -693,6 +756,9 @@ def analisar_inscricao(t, url, nome="", data_prova=""):
     info = {}
     valores = _precos_jsonld(t)
     lotes = [] if valores else _lotes_texto(texto)
+    if lotes:  # valor muito acima dos outros, ou só valores altos, é prêmio e não inscrição
+        menor = min(v for _, v in lotes)
+        lotes = [(r, v) for r, v in lotes if v < 700 or (menor < 1000 and v <= 6 * menor)]
     valores = valores or [v for _, v in lotes]
     if valores:
         info["preco_min"] = min(valores)
@@ -703,7 +769,7 @@ def analisar_inscricao(t, url, nome="", data_prova=""):
         info["inscricoes_ate"] = prazo.isoformat()
     if _encerrada(plano, t, fechado) or (prazo and prazo < hoje_brasil()):
         info["encerradas"] = True
-    if _cancelada(plano, t):
+    if _cancelada(plano, t, data_prova):
         info["cancelada"] = True
     if not valores and re.search(r"inscric\w* (?:e |sao )?gratuit|evento gratuito|corrida gratuita|entrada gratuita|participacao gratuita", plano):
         info["gratuita"] = True
@@ -831,13 +897,19 @@ def aplicar_fotos_manuais(provas):
         if linha.strip().startswith("#") or "|" not in linha:
             continue
         nome, url = (x.strip() for x in linha.split("|", 1))
-        if not nome or not url.startswith("https://"):
+        sem_foto = sem_acento(url) == "nenhuma"
+        if not nome or not (sem_foto or url.startswith("https://")):
             continue
         alvo = sem_acento(nome)
         for p in provas:
             if alvo in sem_acento(p["nome"]):
+                if sem_foto:
+                    for k in ("medalha_foto", "medalha_origem", "medalha_fonte", "medalha_recorte"):
+                        p.pop(k, None)
+                    continue
                 p["medalha_foto"], p["medalha_origem"] = url, "manual"
                 p.pop("medalha_fonte", None)
+                p.pop("medalha_recorte", None)
                 if p.get("kit_foto") == url:
                     del p["kit_foto"]
                 n += 1
@@ -978,6 +1050,9 @@ def main():
         if "--sem-inscricoes" not in args:
             completar_inscricoes(todas, limite_insc)
 
+    n_rec = aplicar_crawler(todas)
+    if n_rec:
+        print(f"Medalhas reconhecidas pelo crawler: {n_rec}")
     limpar_fotos_repetidas(todas)
     # Fotos de medalha: a lista manual vale mais; depois a busca de imagens (se houver chave)
     n_man = aplicar_fotos_manuais(todas)

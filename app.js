@@ -395,19 +395,40 @@ function fotosDa(p) {
     .map(([tipo, url]) => [tipo, linkSeguro(url, true)])
     .filter(([, url]) => url);
 }
+// Medalha que aparece num canto do cartaz ou do kit: mostra só esse pedaço, ampliado.
+// medalha_recorte = [largura da imagem, x, y], medidos em "lados do quadrado" do recorte.
+function recorteDe(p, tipo) {
+  const r = p.medalha_recorte;
+  return tipo === "medalha" && Array.isArray(r) && r.length === 3 && r.every(Number.isFinite) && r[0] >= 1 ? r : null;
+}
+function posicionar(img, r) {
+  img.style.width = r ? `${r[0] * 100}%` : "";
+  img.style.left = r ? `${-r[1] * 100}%` : "";
+  img.style.top = r ? `${-r[2] * 100}%` : "";
+}
+function enquadrar(img, p, tipo) {
+  const r = recorteDe(p, tipo);
+  if (!r) return img;
+  const q = criar("span", "recorte");
+  posicionar(img, r);
+  q.appendChild(img);
+  return q;
+}
 function abrirFoto(p, tipo, foto) {
   const { d, m } = partesData(p.data);
   // miniaturas para trocar entre medalha, kit e cartaz sem sair da página
   const minis = $("foto-miniaturas");
   const todas = fotosDa(p);
   minis.replaceChildren(...(todas.length > 1 ? todas.map(([t, u]) => {
-    const b = botaoAcao("", `Ver ${TIPO_FOTO[t]}`, () => abrirFoto(p, t, u), "mini" + (u === foto ? " ativa" : ""));
+    const b = botaoAcao("", `Ver ${TIPO_FOTO[t]}`, () => abrirFoto(p, t, u), "mini" + (t === tipo ? " ativa" : ""));
     const im = document.createElement("img");
     im.src = u; im.alt = ""; im.referrerPolicy = "no-referrer"; im.loading = "lazy";
-    b.append(im, criar("span", "", TIPO_FOTO[t]));
+    b.append(enquadrar(im, p, t), criar("span", "mini-nome", TIPO_FOTO[t]));
     return b;
   }) : []));
   $("foto-img").referrerPolicy = "no-referrer";
+  $("foto-quadro").classList.toggle("recorte", !!recorteDe(p, tipo));
+  posicionar($("foto-img"), recorteDe(p, tipo));
   $("foto-img").src = foto;
   $("foto-img").alt = `${TIPO_FOTO[tipo]} – ${p.nome}`;
   $("foto-titulo").textContent = `${TIPO_FOTO[tipo]} · ${p.nome}`;
@@ -482,7 +503,7 @@ function figuraMedalha(p, li, pular = 0) {
     else fig.replaceWith(figuraMedalha(p, li, pular + 1));
   });
   const b = botaoAcao("", `Ampliar: ${TIPO_FOTO[tipo]}`, () => abrirFoto(p, tipo, foto), "medalha-botao");
-  b.appendChild(img);
+  b.appendChild(enquadrar(img, p, tipo));
   fig.classList.add("foto-" + tipo);
   fig.append(b, criar("figcaption", "", TIPO_FOTO[tipo]));
   return fig;
@@ -571,7 +592,7 @@ function montarPainel(p, painel) {
       const reserva = t === "medalha" && linkSeguro(p.medalha_reserva, true);
       if (reserva && im.src !== reserva) im.src = reserva; else b.remove();
     });
-    b.append(im, criar("span", "painel-foto-rotulo", TIPO_FOTO[t]));
+    b.append(enquadrar(im, p, t), criar("span", "painel-foto-rotulo", TIPO_FOTO[t]));
     fotos.appendChild(b);
   }
   painel.appendChild(secao("Fotos", fotos));

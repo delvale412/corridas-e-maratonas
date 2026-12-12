@@ -401,7 +401,7 @@ a.acao { text-decoration: none; display: inline-flex; align-items: center; }
 .foto-cartaz img { object-fit: contain; }
 
 /* situação da prova */
-.cartao.fechada .data-mes, .ficha.fechada .medalha img { filter: grayscale(1); }
+.cartao.fechada .data-mes, .ficha.realizada .medalha img { filter: grayscale(1); }
 .cartao.fechada .data-mes { background: #8a929c; }
 .cartao.realizada, .ficha.realizada { opacity: .82; }
 .etiqueta.aviso { font: 800 .8rem/1 var(--titulo); letter-spacing: .1em; text-transform: uppercase; padding: 6px 10px; border-style: solid; }
@@ -575,3 +575,13 @@ body.gsc-overflow-hidden { overflow: visible !important; }
 }
 .busca-fotos-resultado .gsc-result-info-container { display: none; }
 .busca-fotos-resultado a.sem-previa ~ .gs-previewDescription, .busca-fotos-resultado a.sem-previa ~ .gs-previewSnippet { display: none !important; }
+
+/* medalha recortada do cartaz ou da foto do kit */
+.recorte { position: relative; display: block; width: 100%; aspect-ratio: 1; overflow: hidden; border-radius: 14px; border: 1px solid var(--borda); background: var(--fundo); }
+.recorte img, .medalha .recorte img, .painel-foto .recorte img, .mini .recorte img, #foto-quadro.recorte img {
+  position: absolute; height: auto; max-width: none; max-height: none; aspect-ratio: auto; object-fit: fill;
+  border: 0; border-radius: 0; background: none; margin: 0;
+}
+.painel-foto .recorte { border: 0; border-radius: 0; }
+.mini .recorte { width: 64px; border-radius: 6px; }
+#foto-quadro.recorte { width: min(100%, 60vh); margin: 0 auto; }

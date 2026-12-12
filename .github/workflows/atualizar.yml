@@ -36,6 +36,22 @@ jobs:
           # chave da busca de imagens (Brave Search API); sem ela, a busca de medalhas fica desligada
           BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
           BRAVE_MAX_POR_DIA: ${{ vars.BRAVE_MAX_POR_DIA || '30' }}
+      - name: Publicar os detalhes
+        run: bash .github/gravar.sh "Atualiza detalhes das corridas"
+      # Crawler de medalhas: abre as páginas num navegador e reconhece a medalha nas imagens.
+      # Se falhar, o resto da coleta continua valendo.
+      - name: Guardar o modelo de reconhecimento entre as rodadas
+        uses: actions/cache@v4
+        with:
+          path: modelo/clip-visao.onnx
+          key: clip-visao-583fd1110a51
+      - name: Procurar medalhas nas páginas e imagens
+        continue-on-error: true
+        run: |
+          pip install -q -r requirements-crawler.txt
+          python -u crawler.py --minutos=90
+      - name: Juntar as medalhas à lista
+        run: python -u coletar.py --max-detalhes=0 --max-inscricoes=0
       - name: Gravar se mudou
         if: always()
-        run: bash .github/gravar.sh "Atualiza detalhes das corridas"
+        run: bash .github/gravar.sh "Atualiza medalhas das corridas"

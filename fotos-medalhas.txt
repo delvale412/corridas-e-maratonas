@@ -7,9 +7,20 @@
 # O link precisa ser da imagem (termina em .jpg, .png ou .webp, de preferência).
 # Links copiados do Instagram param de funcionar depois de alguns dias.
 #
+# Foto errada? Escreva "nenhuma" no lugar do link e ela sai do site:
+# Nome da prova | nenhuma
+#
 # Exemplo (tire o # do começo para valer):
 # Corrida do Samba - Etapa Boa Vista | https://site-do-organizador.com.br/medalha.jpg
 
 Barbie Run São Paulo | https://www.yescom.com.br/barbierun/2026/sp/img/kits/inscr_promo.png
 UD Série Passa Quatro | https://mi-sites.minhasinscricoes.com.br/siteimages/177/119332/-ZdioI1.png
 1ª Corrida Passos de Solidariedade | https://viaesporte.com/assets/upload/evento/139950713f09bebdbe2da991b0a93361.webp
+
+# O robô pegou foto de gente ou só da fita nestas:
+Corrida 1 Anos JR Consultoria | nenhuma
+Corrida Campeão Run - 2ª Edição | nenhuma
+1ª Corrida Oficial do Vitória Futebol Clube | nenhuma
+Corrida Rock Running | nenhuma
+XXIX Troféu Cidade de São Paulo | nenhuma
+Corrida de Aniversário de Juara | nenhuma
