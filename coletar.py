@@ -95,6 +95,9 @@ def _robots_de(raiz, partes):
     return _robots[raiz]
 
 
+URL_FINAL = {}  # endereço pedido -> endereço depois dos redirecionamentos
+
+
 def baixar(url, codificacao=None, max_bytes=3_000_000):
     if not permitido(url):
         raise PermissionError(f"robots.txt não permite: {url}")
@@ -104,6 +107,7 @@ def baixar(url, codificacao=None, max_bytes=3_000_000):
     with urllib.request.urlopen(req, timeout=40) as r:
         if not permitido(r.geturl()):  # redirecionou para um lugar proibido
             raise PermissionError(f"robots.txt não permite: {r.geturl()}")
+        URL_FINAL[url] = r.geturl()
         tipo = r.headers.get_content_type()
         if tipo not in ("text/html", "application/xhtml+xml", "text/plain", "text/csv"):
             raise ValueError(f"conteúdo {tipo} ignorado")
@@ -297,7 +301,7 @@ def completar_detalhes(provas, limite=None):
 # ---------- página de inscrição (site do organizador) ----------
 CACHE_INSCRICOES = SAIDA.parent / "inscricoes.json"
 DIAS_VALIDADE_INSCRICAO = 7  # valores mudam por lote
-VERSAO_INSCRICAO = 5  # aumente quando o leitor mudar, para reler todas as páginas
+VERSAO_INSCRICAO = 6  # aumente quando o leitor mudar, para reler todas as páginas
 ITENS_KIT = [  # (rótulo mostrado, padrão procurado no texto, sem acento)
     ("Camiseta", r"camiset|camisa (?:oficial|da prova|tecnica)|regata"),
     ("Medalha", r"medalha"),
@@ -421,74 +425,124 @@ RE_IMG_RUIM = re.compile(r"logo|icon|sprite|patrocin|apoio|banner-site|percurso|
 RE_IMG_VAZIA = re.compile(r"^(?:nd|na|sem[-_ ]?(?:foto|imagem)|indisponivel|placeholder|default|blank|empty|no[-_]?image)\.")
 
 
+# Nunca são foto da medalha/kit da prova: emoji, pixel de rastreio, banco de imagens e
+# produtos de loja (porta-medalhas, faixa de cabelo...) anunciados na página.
+RE_FOTO_LIXO = re.compile(
+    r"emoji|facebook\.com/tr\b|dribbble\.com|tcdn\.com\.br/img/img_prod|porta[-_ %20]*medalh|"
+    r"faixa[-_ ]de[-_ ]cabelo|testeira|headband|og-image|mapbox|staticmap|maps\.google")
+RE_MEDALHA = re.compile(r"(?<!porta )(?<!porta-)(?<!porta_)medalha|(?<![a-z])medals?(?![a-z])|finisher")
+RE_KIT = re.compile(r"(?<![a-z])kits?(?![a-z])")
+# rótulo de uma foto que mostra outra coisa, mesmo citando a medalha
+RE_NAO_MEDALHA = re.compile(r"camis|trofeu|premiac|corredor|atleta sorri|mostrando|retirada|quadro de|medalhista|medalhoes")
+
+
 def _fotos(t, base):
     """Endereços das imagens que o próprio site apresenta como medalha e como kit
     (não são copiadas: a página mostra direto do site do organizador).
 
-    Pontos para cada sinal: "medalha"/"kit" no nome do arquivo, alt, title, id ou
-    class da imagem (3); no id/class da seção onde ela está (2); no texto logo
-    antes ou logo depois dela, como título ou legenda (1).
+    Só vale o que o site identifica de verdade:
+      3   "medalha"/"kit" no nome do arquivo, alt, title, id ou class da imagem;
+      2.5 "medalha"/"kit" no endereço de uma imagem fora de <img> (galeria, fundo);
+      2   "medalha"/"kit" no id/class da seção, ou no título logo antes da imagem;
+      1   legenda logo depois da imagem (se não for o título da imagem seguinte).
+    Foto com o kit completo (camiseta, medalha, sacola...) conta como kit. A imagem de
+    compartilhamento da página (og:image) é o cartaz, nunca a medalha.
     """
     achadas = {"medalha": [], "kit": []}
-    for m in re.finditer(r"<img\b[^>]*>", t, re.I):
-        tag = m.group(0)
+    m = re.search(r"<base\b[^>]*href=[\"']([^\"']+)", t, re.I)
+    if m:
+        base = urllib.parse.urljoin(base, html.unescape(m.group(1)))
+    cartazes = {urllib.parse.urlsplit(html.unescape(u)).path for u in re.findall(
+        r"<meta[^>]+(?:og:image|twitter:image)[^>]*content=[\"'](https?://[^\"']+)", t, re.I)}
+    t = re.sub(r"<!--.*?-->|<meta\b[^>]*>|<(?:script|style)\b(?![^>]*ld\+json)[^>]*>.*?</(?:script|style)>",
+               " ", t, flags=re.S | re.I).replace("\\/", "/")
+    ignorar = {urllib.parse.urlsplit(u).path for u in re.findall(r'"logoUrl"\s*:\s*"([^"]+)', t)}
+
+    def serve(url, nome):
+        return (url.startswith("https://") and not re.search(r"\.svg(\?|$)", url, re.I)
+                and not RE_IMG_RUIM.search(nome) and not RE_FOTO_LIXO.search(sem_acento(url))
+                and urllib.parse.urlsplit(url).path not in ignorar)
+
+    def tipo_de(rotulo):
+        if RE_KIT.search(rotulo):
+            return None if re.search(r"retirada|retire|entrega d[eo]s? kit", rotulo) else "kit"
+        if RE_MEDALHA.search(rotulo):
+            return None if RE_NAO_MEDALHA.search(rotulo) else "medalha"
+        return None
+
+    imagens = list(re.finditer(r"<img\b[^>]*>", t, re.I))
+    for i, m in enumerate(imagens):
         attrs = dict((k.lower(), html.unescape(v)) for k, _, v in
-                     re.findall(r"([\w-]+)\s*=\s*([\"'])(.*?)\2", tag, re.S))
+                     re.findall(r"([\w-]+)\s*=\s*([\"'])(.*?)\2", m.group(0), re.S))
         src = attrs.get("data-src") or attrs.get("data-lazy-src") or attrs.get("src") or ""
         if not src or src.startswith("data:"):
             continue
-        arquivo = sem_acento(src.split("?")[0].rsplit("/", 1)[-1])
-        rotulo = sem_acento(" ".join([arquivo, attrs.get("alt", ""), attrs.get("title", ""),
-                                      attrs.get("id", ""), attrs.get("class", "")]))
-        if RE_IMG_RUIM.search(rotulo) or RE_IMG_VAZIA.search(arquivo):
-            continue
-        url = urllib.parse.urljoin(base, src)
-        if not url.startswith("https://") or re.search(r"\.svg(\?|$)", url, re.I):
-            continue
-        html_antes = t[max(0, m.start() - 400):m.start()]
-        secao = sem_acento(" ".join(re.findall(r"(?:id|class)\s*=\s*[\"']([^\"']+)", html_antes)[-4:]))
-        antes = sem_acento(_texto_pagina(t[max(0, m.start() - 600):m.start()])).strip()[-90:]
-        depois = sem_acento(_texto_pagina(t[m.end():m.end() + 400])).strip()[:70]
-        perto = antes + " | " + depois
-        ruim_perto = re.search(r"patrocin|apoio|realizac|percurso|mapa|trofeu", perto)
-        for tipo, pad in (("medalha", r"medalh|medal\b|medals?[-_ ]|finisher"),
-                          ("kit", r"\bkit")):
-            if re.search(pad, rotulo):
-                nota = 3
-            elif re.search(pad, secao):
-                nota = 2
-            elif re.search(pad, perto) and not ruim_perto:
-                nota = 1
-            else:
-                continue
-            achadas[tipo].append((nota, -m.start(), url))
-            break
-    # Além das <img>: endereços de imagem em qualquer lugar da página (galerias com
-    # link para a foto, imagem de fundo, srcset, dados embutidos em JSON).
-    ja = {u for lista in achadas.values() for _, _, u in lista}
-    bruto = t.replace("\\/", "/")
-    for m in RE_URL_IMAGEM.finditer(bruto):
-        url = html.unescape(m.group(0))
-        if url.startswith("//"):
-            url = "https:" + url
-        url = urllib.parse.urljoin(base, url)
-        if not url.startswith("https://") or url in ja:
-            continue
+        url = urllib.parse.urljoin(base, src.strip())
         caminho = sem_acento(urllib.parse.unquote(urllib.parse.urlsplit(url).path))
-        if RE_IMG_RUIM.search(caminho) or RE_IMG_VAZIA.search(caminho.rsplit("/", 1)[-1]):
+        arquivo = caminho.rsplit("/", 1)[-1]
+        rotulo = " ".join([arquivo] + [sem_acento(attrs.get(k, "")) for k in ("alt", "title", "id", "class")])
+        if not serve(url, rotulo) or RE_IMG_VAZIA.search(arquivo):
             continue
-        perto = sem_acento(_texto_pagina(bruto[max(0, m.start() - 160):m.start()]) + " " +
-                           _texto_pagina(bruto[m.end():m.end() + 120]))
-        for tipo, pad in (("medalha", r"medalh|medal\b|medals?[-_ /]|finisher"), ("kit", r"\bkit")):
-            if re.search(pad, caminho):
-                nota = 2.5
-            elif re.search(pad, perto) and not re.search(r"patrocin|apoio|percurso|mapa|trofeu", perto):
-                nota = 0.5
-            else:
-                continue
-            achadas[tipo].append((nota, -m.start(), url))
-            break
+        # texto entre a imagem anterior e esta (título) e entre esta e a próxima (legenda)
+        ini = max(imagens[i - 1].end() if i else 0, m.start() - 700)
+        fim = min(imagens[i + 1].start() if i + 1 < len(imagens) else len(t), m.end() + 400)
+        antes = sem_acento(re.sub(r"\s+", " ", _texto_pagina(t[ini:m.start()].partition(">")[2] or t[ini:m.start()]))).strip()
+        depois = sem_acento(re.sub(r"\s+", " ", _texto_pagina(t[m.end():fim].rpartition("<")[0]))).strip()
+        if re.search(r"r\$ ?\d", depois[:60]) and re.search(r"comprar|carrinho|adicionar", depois[:160]):
+            continue  # produto de loja
+        secao = sem_acento(" ".join(re.findall(r"(?:id|class)\s*=\s*[\"']([^\"']+)", t[ini:m.start()])[-4:]))
+        # vitrine de loja dentro da página do evento
+        if re.search(r"href=[\"'][^\"']*(?:marketplace|/loja|/shop|/produto)", t[max(ini, m.start() - 400):m.start()], re.I):
+            continue
+        titulo = antes[-32:]
+        if tipo_de(titulo) == "medalha" and re.search(r"kit|camis", antes[-70:]) and "medalhas" not in titulo:
+            titulo = "kit"  # lista do que vem no kit, não título da foto
+        ultima_img = i + 1 == len(imagens) or imagens[i + 1].start() - m.end() > 400
+        tipo = tipo_de(rotulo)
+        if tipo:
+            nota = 3
+        elif (re.search(r"camis|trofeu|premiac|toalha|sacola|banner", rotulo)
+              or urllib.parse.urlsplit(url).path in cartazes):
+            continue
+        elif tipo_de(secao):
+            tipo, nota = tipo_de(secao), 2
+        elif tipo_de(titulo):
+            tipo, nota = tipo_de(titulo), 2
+        elif tipo_de(depois[:24]) and (ultima_img or len(depois) > 60):
+            tipo, nota = tipo_de(depois[:24]), 1
+        elif RE_KIT.search(caminho):
+            tipo, nota = "kit", 2
+        else:
+            continue
+        if nota < 3 and re.search(r"r\$ ?\d", antes[-40:] + " " + depois[:50]):
+            continue  # tabela de preços ou produto à venda, não a foto em si
+        achadas[tipo].append((nota, -m.start(), url))
+    # Além das <img>: endereços de imagem em qualquer lugar da página (galerias com
+    # link para a foto, imagem de fundo, srcset, dados embutidos), só pelo próprio endereço.
+    for m in RE_URL_IMAGEM.finditer(t):
+        url = html.unescape(m.group(0))
+        url = urllib.parse.urljoin(base, "https:" + url if url.startswith("//") else url)
+        caminho = sem_acento(urllib.parse.unquote(urllib.parse.urlsplit(url).path))
+        if not serve(url, caminho) or RE_IMG_VAZIA.search(caminho.rsplit("/", 1)[-1]):
+            continue
+        tipo = tipo_de(caminho.rsplit("/", 1)[-1]) or tipo_de(caminho)
+        if tipo:
+            achadas[tipo].append((2.5, -m.start(), url))
     return tuple(max(achadas[k])[2] if achadas[k] else None for k in ("medalha", "kit"))
+
+
+def limpar_fotos_repetidas(provas):
+    """Mesma imagem em 3 ou mais provas sem nada em comum no nome é arte da plataforma
+    de inscrição, não da prova."""
+    for campo in ("medalha_foto", "kit_foto", "cartaz"):
+        usos = {}
+        for p in provas:
+            if p.get(campo) and p.get("medalha_origem") != "manual":
+                usos.setdefault(p[campo], []).append(p)
+        for lista in usos.values():
+            if len(lista) >= 3 and not set.intersection(*(set(_palavras(p["nome"])) for p in lista)):
+                for p in lista:
+                    del p[campo]
 
 
 def _links_fotos(t, base):
@@ -577,6 +631,7 @@ def _cartaz(t, base):
         url = urllib.parse.urljoin(base, html.unescape(u).strip())
         nome = sem_acento(url.rsplit("/", 1)[-1])
         if (url.startswith("https://") and not re.search(r"\.svg(\?|$)", url, re.I)
+                and not RE_FOTO_LIXO.search(sem_acento(url))
                 and not re.search(r"logo|empty|icon|favicon|placeholder|default|sem-imagem|no-image", nome)):
             return url
     return None
@@ -693,12 +748,13 @@ def completar_inscricoes(provas, limite=None):
         info = {"site": p["site"], "visto": hoje.isoformat(), "versao": VERSAO_INSCRICAO}
         try:
             pagina = baixar(p["site"])
-            info.update(analisar_inscricao(pagina, p["site"], p["nome"], p["data"]))
+            info.update(analisar_inscricao(pagina, URL_FINAL.get(p["site"], p["site"]), p["nome"], p["data"]))
             if not info.get("medalha_foto"):
                 # procura a medalha em até 2 subpáginas "kit"/"medalha"/"premiação" do mesmo site
                 for sub in _links_fotos(pagina, p["site"]):
                     try:
-                        med, kit_f = _fotos(baixar(sub), sub)
+                        pag_sub = baixar(sub)
+                        med, kit_f = _fotos(pag_sub, URL_FINAL.get(sub, sub))
                     except Exception:
                         continue
                     if kit_f and not info.get("kit_foto"):
@@ -741,6 +797,8 @@ def completar_inscricoes(provas, limite=None):
         for campo in ("preco_min", "preco_max", "gratuita", "encerradas", "cancelada", "inscricoes_ate",
                       "kit", "medalha_foto", "kit_foto", "cartaz", "instagram", "endereco",
                       "local_lat", "local_lon"):
+            if campo in ("medalha_foto", "kit_foto") and c.get("versao", 1) < 6:
+                continue  # fotos do leitor antigo, que trocava medalha por cartaz e anúncio
             if campo in c:
                 p[campo] = c[campo]
 
@@ -780,6 +838,8 @@ def aplicar_fotos_manuais(provas):
             if alvo in sem_acento(p["nome"]):
                 p["medalha_foto"], p["medalha_origem"] = url, "manual"
                 p.pop("medalha_fonte", None)
+                if p.get("kit_foto") == url:
+                    del p["kit_foto"]
                 n += 1
     return n
 
@@ -918,6 +978,7 @@ def main():
         if "--sem-inscricoes" not in args:
             completar_inscricoes(todas, limite_insc)
 
+    limpar_fotos_repetidas(todas)
     # Fotos de medalha: a lista manual vale mais; depois a busca de imagens (se houver chave)
     n_man = aplicar_fotos_manuais(todas)
     if n_man:
@@ -934,7 +995,10 @@ def main():
     except (OSError, ValueError):
         provas_anteriores = []
     # a partir do meio-dia, as provas do próprio dia contam como realizadas
-    limite_dia = hoje if datetime.now(BRASILIA).hour >= 12 else hoje - timedelta(days=1)
+    # (data e hora lidas juntas: a coleta começa às 22h e pode terminar depois da meia-noite)
+    agora = datetime.now(BRASILIA)
+    hoje = agora.date()
+    limite_dia = hoje if agora.hour >= 12 else hoje - timedelta(days=1)
     corte = hoje - timedelta(days=DIAS_REALIZADAS)
     ids_agora = {p["id"] for p in todas}
     for p in provas_anteriores:
