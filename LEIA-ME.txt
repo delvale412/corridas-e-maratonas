@@ -27,6 +27,8 @@ rápidas, porque só abrem as páginas de provas novas ou antigas.
 O que tem aqui
 --------------
 index.html, estilo.css, app.js   A página (claro e escuro automático).
+                                 Ao mudar app.js ou estilo.css, aumente o
+                                 número "?v=" no index.html (evita cache).
 dados/corridas.json              As provas (a página lê este arquivo).
 dados/detalhes.json              Memória dos detalhes já lidos (largada, site).
 dados/inscricoes.json            Memória do que foi lido nas inscrições.

@@ -35,5 +35,7 @@ jobs:
             echo "Nada mudou."
           else
             git commit -m "Atualiza calendário de corridas ($(date -u +%Y-%m-%d))"
+            # alguém pode ter mudado o site enquanto a coleta rodava: junta antes de enviar
+            git pull --rebase -X theirs origin main
             git push
           fi
