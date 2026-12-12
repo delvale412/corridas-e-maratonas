@@ -19,6 +19,9 @@ Página que lista corridas de rua e maratonas do Brasil.
 - Foto da medalha: o coletor procura na página de inscrição imagens com
   "medalha"/"kit" no nome do arquivo, na descrição (alt), no id/classe da
   imagem ou da seção, ou no texto logo antes/depois (título ou legenda).
+  Também procura endereços de imagem em qualquer parte da página (galerias,
+  imagem de fundo, dados embutidos) e, se não achar, abre até 2 subpáginas
+  do mesmo site com "kit", "medalha" ou "premiação" no link.
   Sympla e Ticket Sports só publicam abertamente o cartaz da prova (e a
   Ticket Sports bloqueia o resto no robots.txt); nesses casos aparece o
   cartaz, o Instagram e o botão "Fotos da medalha" (busca no Google).

@@ -432,7 +432,8 @@ function botaoAcao(texto, rotulo, acao, classe) {
 function blocoData(p) {
   const { m, d, sem } = partesData(p.data);
   const bloco = criar("div", "data-bloco");
-  bloco.append(criar("div", "data-dia", String(d)), criar("div", "data-mes", MESES[m - 1].slice(0, 3)),
+  // estilo "número de peito": mês na faixa de cima, dia grande, dia da semana
+  bloco.append(criar("div", "data-mes", MESES[m - 1].slice(0, 3)), criar("div", "data-dia", p2(d)),
     criar("div", "data-sem", SEMANA[sem]));
   return bloco;
 }
@@ -487,7 +488,7 @@ function estrelaDe(p) {
 function etiquetas(p, completo) {
   const et = criar("div", "etiquetas");
   if (p.faixas.length && p.faixas[0] !== "outras") {
-    for (const f of p.faixas) et.appendChild(criar("span", "etiqueta distancia", f));
+    for (const f of p.faixas) et.appendChild(criar("span", "etiqueta distancia d" + f.replace("K", ""), f));
   }
   const dist = (p.distancias || "").trim();
   et.appendChild(criar("span", "etiqueta", dist || "distância a confirmar"));

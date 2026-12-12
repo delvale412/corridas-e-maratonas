@@ -4,11 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#0b5fd0">
+<meta name="theme-color" content="#11161d">
 <meta name="description" content="Calendário de corridas de rua e maratonas no Brasil: valor, kit, foto da medalha e filtros por estado, cidade, distância e data.">
 <title>Corridas e maratonas</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%85%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="estilo.css?v=9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M14 2h8l4 14h-8z' fill='%23ff5a1f'/%3E%3Cpath d='M34 2h-8l-4 14h8z' fill='%232b6cff'/%3E%3Ccircle cx='24' cy='30' r='14' fill='%23e9b949'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="estilo.css?v=10">
 </head>
 <body>
 <a class="pular" href="#lista">Pular para a lista de provas</a>
@@ -17,16 +20,20 @@
   <div class="conteudo">
     <div class="topo-linha">
       <div class="marca">
-        <span class="marca-icone" aria-hidden="true">🏅</span>
+        <span class="marca-icone" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="44" height="44"><path d="M14 2h8l4 14h-8z" fill="#ff5a1f"/><path d="M34 2h-8l-4 14h8z" fill="#2b6cff"/><circle cx="24" cy="30" r="14" fill="#e9b949"/><circle cx="24" cy="30" r="10.5" fill="none" stroke="#a87a17" stroke-width="2"/><text x="24" y="35" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="800" font-size="13" fill="#5c3f06">42K</text></svg>
+        </span>
         <div>
-          <h1>Corridas e maratonas</h1>
-          <p class="sub">Provas de rua no Brasil com valor, kit e medalha</p>
+          <p class="sobretitulo">Calendário de provas de rua · Brasil</p>
+          <h1>Corridas <span class="e">&amp;</span> Maratonas</h1>
         </div>
       </div>
       <button id="tema" class="botao-icone" type="button" aria-label="Alternar tema claro/escuro" title="Alternar tema">◐</button>
     </div>
+    <p class="sub">Encontre sua próxima largada: valor, kit e medalha de cada prova, do 5K à maratona.</p>
     <ul class="numeros" id="numeros" aria-label="Resumo"></ul>
   </div>
+  <div class="chegada" aria-hidden="true"></div>
 </header>
 
 <main class="conteudo">
@@ -153,7 +160,9 @@
 
 <button id="topo" class="ir-topo" type="button" aria-label="Voltar ao topo" hidden>↑</button>
 
-<footer class="rodape conteudo">
+<footer class="rodape">
+  <div class="chegada" aria-hidden="true"></div>
+  <div class="conteudo">
   <p id="cobertura"></p>
   <p>Calendário coletado da página pública <a id="fonte" href="https://www.corridasbr.com.br/" rel="noopener noreferrer" target="_blank">CorridasBR</a>;
   valor, itens do kit e foto da medalha vêm da página de inscrição de cada prova, quando o site permite (robots.txt).
@@ -162,7 +171,8 @@
   Valores e kits são lidos automaticamente e podem estar incompletos ou desatualizados.
   A previsão do tempo (Open-Meteo) só é pedida quando você toca no botão, e usa a cidade da prova.
   Coordenadas das cidades: dados públicos do IBGE. Sempre confirme no site do organizador.</p>
+  </div>
 </footer>
-<script src="app.js?v=9"></script>
+<script src="app.js?v=10"></script>
 </body>
 </html>

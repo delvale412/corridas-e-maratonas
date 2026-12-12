@@ -276,7 +276,7 @@ def completar_detalhes(provas, limite=None):
 # ---------- página de inscrição (site do organizador) ----------
 CACHE_INSCRICOES = SAIDA.parent / "inscricoes.json"
 DIAS_VALIDADE_INSCRICAO = 7  # valores mudam por lote
-VERSAO_INSCRICAO = 3  # aumente quando o leitor mudar, para reler todas as páginas
+VERSAO_INSCRICAO = 4  # aumente quando o leitor mudar, para reler todas as páginas
 ITENS_KIT = [  # (rótulo mostrado, padrão procurado no texto, sem acento)
     ("Camiseta", r"camiset|camisa (?:oficial|da prova|tecnica)|regata"),
     ("Medalha", r"medalha"),
@@ -341,6 +341,7 @@ def _precos_texto(texto):
     return valores
 
 
+RE_URL_IMAGEM = re.compile(r"(?:https?:)?//[^\s\"'<>()\\]+?\.(?:jpe?g|png|webp)(?:\?[^\s\"'<>()\\]*)?", re.I)
 RE_IMG_RUIM = re.compile(r"logo|icon|sprite|patrocin|apoio|banner-site|percurso|mapa|trajeto|altimetria|avatar|perfil|whatsapp-icon|selo")
 RE_IMG_VAZIA = re.compile(r"^(?:nd|na|sem[-_ ]?(?:foto|imagem)|indisponivel|placeholder|default|blank|empty|no[-_]?image)\.")
 
@@ -387,7 +388,46 @@ def _fotos(t, base):
                 continue
             achadas[tipo].append((nota, -m.start(), url))
             break
+    # Além das <img>: endereços de imagem em qualquer lugar da página (galerias com
+    # link para a foto, imagem de fundo, srcset, dados embutidos em JSON).
+    ja = {u for lista in achadas.values() for _, _, u in lista}
+    bruto = t.replace("\\/", "/")
+    for m in RE_URL_IMAGEM.finditer(bruto):
+        url = html.unescape(m.group(0))
+        if url.startswith("//"):
+            url = "https:" + url
+        url = urllib.parse.urljoin(base, url)
+        if not url.startswith("https://") or url in ja:
+            continue
+        caminho = sem_acento(urllib.parse.unquote(urllib.parse.urlsplit(url).path))
+        if RE_IMG_RUIM.search(caminho) or RE_IMG_VAZIA.search(caminho.rsplit("/", 1)[-1]):
+            continue
+        perto = sem_acento(_texto_pagina(bruto[max(0, m.start() - 160):m.start()]) + " " +
+                           _texto_pagina(bruto[m.end():m.end() + 120]))
+        for tipo, pad in (("medalha", r"medalh|medal\b|medals?[-_ /]|finisher"), ("kit", r"\bkit")):
+            if re.search(pad, caminho):
+                nota = 2.5
+            elif re.search(pad, perto) and not re.search(r"patrocin|apoio|percurso|mapa|trofeu", perto):
+                nota = 0.5
+            else:
+                continue
+            achadas[tipo].append((nota, -m.start(), url))
+            break
     return tuple(max(achadas[k])[2] if achadas[k] else None for k in ("medalha", "kit"))
+
+
+def _links_fotos(t, base):
+    """Subpáginas do mesmo site sobre kit/medalha/premiação (para procurar a foto)."""
+    host = urllib.parse.urlsplit(base).netloc
+    vistos = []
+    for href, texto in re.findall(r"<a\b[^>]*href=[\"']([^\"'#]+)[\"'][^>]*>(.*?)</a>", t, re.S | re.I):
+        rot = sem_acento(html.unescape(href) + " " + re.sub(r"<[^>]+>", " ", texto))
+        if not re.search(r"medalh|\bkits?\b|premiac", rot) or re.search(r"retirada|termo|\.pdf|whatsapp|wa\.me", rot):
+            continue
+        url = urllib.parse.urljoin(base, html.unescape(href))
+        if urllib.parse.urlsplit(url).netloc == host and url.startswith("https://") and url != base and url not in vistos:
+            vistos.append(url)
+    return vistos[:2]
 
 
 MESES_PT = {m: i for i, m in enumerate(["janeiro", "fevereiro", "marco", "abril", "maio", "junho", "julho",
@@ -574,7 +614,20 @@ def completar_inscricoes(provas, limite=None):
     for i, p in enumerate(faltam, 1):
         info = {"site": p["site"], "visto": hoje.isoformat(), "versao": VERSAO_INSCRICAO}
         try:
-            info.update(analisar_inscricao(baixar(p["site"]), p["site"], p["nome"], p["data"]))
+            pagina = baixar(p["site"])
+            info.update(analisar_inscricao(pagina, p["site"], p["nome"], p["data"]))
+            if not info.get("medalha_foto"):
+                # procura a medalha em até 2 subpáginas "kit"/"medalha"/"premiação" do mesmo site
+                for sub in _links_fotos(pagina, p["site"]):
+                    try:
+                        med, kit_f = _fotos(baixar(sub), sub)
+                    except Exception:
+                        continue
+                    if kit_f and not info.get("kit_foto"):
+                        info["kit_foto"] = kit_f
+                    if med:
+                        info["medalha_foto"] = med
+                        break
         except PermissionError:
             bloqueados += 1
             info["bloqueado"] = True
