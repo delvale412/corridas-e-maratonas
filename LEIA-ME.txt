@@ -104,14 +104,15 @@ FOTOS DE MEDALHA: DE ONDE VÊM
 1. Lista manual (fotos-medalhas.txt): você escreve "parte do nome | link da
    foto". Tem prioridade sobre tudo.
 2. Página de inscrição do organizador (quando a foto está lá).
-3. Busca de imagens (Brave Search API), só para provas sem foto: procura
+3. (DESLIGADA, opcional) Busca de imagens (Brave Search API). Só liga se
+   alguém criar o segredo BRAVE_API_KEY; sem ele não há custo nenhum. Procura
    "nome da prova medalha" e aceita a foto só se o título bater com o nome
    (60% das palavras) e não citar outro ano. Na página aparece como "foto
    encontrada na internet; pode ser de outra edição".
 O Instagram e a Ticket Sports proíbem coleta automática (robots.txt), por
 isso não são lidos diretamente.
 
-COMO LIGAR A BUSCA DE MEDALHAS (uma vez só, tudo pelo navegador)
+COMO LIGAR A BUSCA DE MEDALHAS (opcional; hoje está desligada porque pede cartão)
 1. Crie uma conta em https://api-dashboard.search.brave.com e escolha o
    plano "Search". Ele dá US$ 5 de crédito grátis por mês (1.000 buscas) e
    é pré-pago: só cobra se você comprar crédito a mais. Pede cartão.
