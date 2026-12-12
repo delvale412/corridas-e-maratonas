@@ -6849,17 +6849,6 @@
 "versao": 5,
 "visto": "2026-12-12"
 },
-"pb-65227": {
-"cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/og/corrida-natal-luz---mariel-youpydys-1794431294676.webp",
-"endereco": "Praça das 3 ruas, João Pessoa, PB",
-"local_lat": -7.1469128,
-"local_lon": -34.8493561,
-"preco_max": 60.0,
-"preco_min": 40.0,
-"site": "https://giroingressos.com.br/e/corrida-natal-luz-mariel-youpydys",
-"versao": 5,
-"visto": "2026-12-12"
-},
 "pb-65310": {
 "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
 "instagram": [
@@ -7959,11 +7948,6 @@
 },
 "pi-64937": {
 "site": "https://app.sprinta.com.br/e/1-corrida-vibe-run-2027_2239",
-"versao": 5,
-"visto": "2026-12-12"
-},
-"pi-65672": {
-"site": "https://cronusride.com.br/event/4-corrida-de-pedestre-de-assuncao-do-piaui",
 "versao": 5,
 "visto": "2026-12-12"
 },
@@ -11283,24 +11267,6 @@
 "preco_max": 149.9,
 "preco_min": 6.0,
 "site": "https://vqvcorridas.com.br/resultados/vqv-race",
-"versao": 5,
-"visto": "2026-12-12"
-},
-"rs-66128": {
-"cartaz": "https://img.atletis.com.br/800x800,fit/eventos/c2d/a01/aa3/HTMDIG5CUEY-D1M5.jpg",
-"endereco": "Rua Doutor Osvaldo Teixeira, Tucunduva, Rio Grande do Sul",
-"instagram": [
-"https://www.instagram.com/corridasm1running/"
-],
-"kit": [
-"Camiseta",
-"Medalha"
-],
-"local_lat": -27.652085821598213,
-"local_lon": -54.431333529027356,
-"preco_max": 35.0,
-"preco_min": 35.0,
-"site": "https://www.atletis.com.br/evento/corrida-natalina-de-tucunduva-9591",
 "versao": 5,
 "visto": "2026-12-12"
 },

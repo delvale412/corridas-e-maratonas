@@ -1,12 +1,12 @@
 {
- "coletado_em": "2026-12-12T03:22:49+00:00",
+ "coletado_em": "2026-12-12T10:21:54+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
  },
- "total": 1526,
+ "total": 1529,
  "com_aviso": {
-  "realizadas": 0,
+  "realizadas": 3,
   "canceladas": 4,
   "inscricoes_encerradas": 254
  },
@@ -14,9 +14,9 @@
   "com_link_inscricao": 1521,
   "com_valor": 467,
   "com_kit": 463,
-  "com_foto_medalha": 46,
-  "com_foto_kit": 67,
-  "com_cartaz": 884,
+  "com_foto_medalha": 3,
+  "com_foto_kit": 0,
+  "com_cartaz": 806,
   "com_instagram": 464
  },
  "estados_com_erro": [],
@@ -43,7 +43,8 @@
    "cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/og/corrida-natal-luz---mariel-youpydys-1794431294676.webp",
    "endereco": "Praça das 3 ruas, João Pessoa, PB",
    "local_lat": -7.1469128,
-   "local_lon": -34.8493561
+   "local_lon": -34.8493561,
+   "realizada": true
   },
   {
    "id": "pi-65672",
@@ -63,7 +64,8 @@
    "lon": -41.0389,
    "largada": "Praça Municipal",
    "organizador": "Prefeitura Municipal",
-   "site": "https://cronusride.com.br/event/4-corrida-de-pedestre-de-assuncao-do-piaui"
+   "site": "https://cronusride.com.br/event/4-corrida-de-pedestre-de-assuncao-do-piaui",
+   "realizada": true
   },
   {
    "id": "rs-66128",
@@ -97,7 +99,8 @@
    ],
    "endereco": "Rua Doutor Osvaldo Teixeira, Tucunduva, Rio Grande do Sul",
    "local_lat": -27.652085821598213,
-   "local_lon": -54.431333529027356
+   "local_lon": -54.431333529027356,
+   "realizada": true
   },
   {
    "id": "ac-65655",
@@ -471,7 +474,6 @@
     "Número de peito",
     "Chip"
    ],
-   "kit_foto": "https://pub-f82f16f6ede440929600be014d00acc2.r2.dev/eventos/cmulil36j08jdlpg5en7j0167/kit/1790705657013-kit-600x400px.webp",
    "cartaz": "https://pub-f82f16f6ede440929600be014d00acc2.r2.dev/eventos/cmulil36j08jdlpg5en7j0167/card/1790706700419-thumbnail-800x800px.webp"
   },
   {
@@ -541,7 +543,6 @@
     "Camiseta",
     "Medalha"
    ],
-   "medalha_foto": "https://i.postimg.cc/QdF3GdQw/medalha-corrida-daiane.jpg",
    "cartaz": "https://img.atletis.com.br/800x800,fit/eventos/d4f/a4e/4cb/A10K6IH73TX-4R7F.jpg",
    "instagram": [
     "https://www.instagram.com/dianesilvapersonal/"
@@ -1008,7 +1009,6 @@
    "largada": "Verdant Ilha Urbana",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/05311a79-1383-4548-9eea-33237aec6af9",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -1335,7 +1335,6 @@
    "largada": "Mag Shopping",
    "organizador": "Matheus Higino",
    "site": "https://www.tfsports.com.br/eventos/2781125f-da26-459b-8ceb-fc30cf1698de",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -1457,7 +1456,6 @@
     "Hidratação",
     "Frutas/lanche"
    ],
-   "medalha_foto": "https://storage-assessocor.imgix.net/uploads/event_edition_file/0b24b85eea76c855b6ca53bd0abe19b4.jpg",
    "instagram": [
     "https://www.instagram.com/sindaruc/",
     "https://www.instagram.com/assessocor/"
@@ -1546,7 +1544,6 @@
     "Camiseta",
     "Medalha"
    ],
-   "medalha_foto": "https://images.sympla.com.br/6b1754d6d9617.png",
    "cartaz": "https://images.sympla.com.br/6b1754d6d9617-lg.png",
    "endereco": "Rua do Salesiano, em frente ao Malandro Botequim, Rua Padre Romeu Pedruzzi 23, Parque Tamandaré, Campos dos Goytacazes - RJ",
    "local_lat": -21.76037,
@@ -1592,7 +1589,6 @@
    "largada": "Via Expressa de Olaria",
    "organizador": "Prefeitura Municipal",
    "site": "https://www.sympla.com.br/evento/sprint-run-edicao-natal-2026/3672174",
-   "kit_foto": "https://images.sympla.com.br/6b0edf960ce02.jpg",
    "cartaz": "https://images.sympla.com.br/6b0edf960ce02-lg.jpg",
    "endereco": "Via Expressa de Olaria, Avenida José Pires Barroso S/N, Olaria, Nova Friburgo - RJ",
    "local_lat": -22.30259,
@@ -1857,8 +1853,7 @@
    "lon": -60.6753,
    "largada": "Parque Anauá",
    "organizador": "Eventos Roraima",
-   "site": "https://inscricoesroraima.com.br/corridas/fogo-11-edicao",
-   "cartaz": "https://inscricoesroraima.com.br/__l5e/assets-v1/9667bdc7-b2be-448b-ac23-4007b4278456/og-image-1200x630.png"
+   "site": "https://inscricoesroraima.com.br/corridas/fogo-11-edicao"
   },
   {
    "id": "rs-60123",
@@ -1958,7 +1953,6 @@
     "Hidratação",
     "Frutas/lanche"
    ],
-   "kit_foto": "https://viaesporte.com/assets/upload/evento/05f549aa6478a0808a9598ac45014ccd.webp",
    "cartaz": "https://viaesporte.com/assets/upload/evento/1a5c1bccaab0344d3047e3a8d33f1ea3.webp",
    "instagram": [
     "https://www.instagram.com/viaesporteoficial/"
@@ -2012,7 +2006,6 @@
    "largada": "Parque Redenção",
    "organizador": "CA da Escola de Administração UFRGS",
    "site": "https://www.sympla.com.br/evento/caea-run-1-corrida-do-centro-academico-da-escola-de-administracao-da-ufrgs/3614901",
-   "kit_foto": "https://images.sympla.com.br/6ace5be71ee97.jpeg",
    "cartaz": "https://images.sympla.com.br/6acbd3ccd5ca3-lg.png",
    "endereco": "Parque Redenção (Farroupilha), Avenida João Pessoa, Porto Alegre - RS",
    "local_lat": -30.03808,
@@ -2038,8 +2031,7 @@
    "lon": -51.2065,
    "largada": "Sede da Federação Gaúcha de Futebol",
    "organizador": "RS Eventos",
-   "site": "https://nexteventosbrasil.com/evento/corrida-dos-jornalistas-2026",
-   "cartaz": "https://nexteventosbrasil.com/og-image.png"
+   "site": "https://nexteventosbrasil.com/evento/corrida-dos-jornalistas-2026"
   },
   {
    "id": "rs-64702",
@@ -2059,8 +2051,7 @@
    "lon": -51.2065,
    "largada": "Praça Itália",
    "organizador": "RS Eventos Esportivos",
-   "site": "https://nexteventosbrasil.com/evento/mamonas-assassinas-run-etapa-porto-alegre",
-   "cartaz": "https://nexteventosbrasil.com/og-image.png"
+   "site": "https://nexteventosbrasil.com/evento/mamonas-assassinas-run-etapa-porto-alegre"
   },
   {
    "id": "rs-62353",
@@ -2304,8 +2295,7 @@
     "Medalha",
     "Número de peito",
     "Chip"
-   ],
-   "cartaz": "https://www.quedasadventure.com.br/PUBLIC/img/thumb.jpg"
+   ]
   },
   {
    "id": "sc-55886",
@@ -2356,7 +2346,6 @@
     "Número de peito",
     "Sacola/mochila"
    ],
-   "kit_foto": "https://www.vemcorrer.com/arquivo/evento/391/kit/3cef7abc-93c4-40eb-982d-d66597d4f29a.png",
    "cartaz": "https://www.vemcorrer.com/arquivo/evento/391/capa/c95b91f8-df0c-4e68-97ac-3ecd9455778f.png",
    "instagram": [
     "https://www.instagram.com/vemcorrercom/"
@@ -2407,8 +2396,7 @@
     "Medalha",
     "Número de peito",
     "Chip"
-   ],
-   "cartaz": "https://www.quedasadventure.com.br/PUBLIC/img/thumb.jpg"
+   ]
   },
   {
    "id": "sc-63967",
@@ -2566,7 +2554,6 @@
     "Número de peito",
     "Chip"
    ],
-   "cartaz": "https://myrnning.com.br/img/running-brand.png",
    "instagram": [
     "https://www.instagram.com/running.lhgs/"
    ]
@@ -3166,7 +3153,6 @@
     "Chip",
     "Hidratação"
    ],
-   "kit_foto": "https://corridasantaluzia.com/__l5e/assets-v1/c7d471bc-f099-416b-aa7f-a99207d16b9f/kit-v2.png",
    "cartaz": "https://corridasantaluzia.com/__l5e/assets-v1/9f5fa099-2d33-4715-8ee7-f8338f934176/hero-desktop-v6.png"
   },
   {
@@ -3354,7 +3340,6 @@
    "largada": "Parque de Exposição",
    "organizador": "Nilton Reis",
    "site": "https://www.tfsports.com.br/eventos/22e14fbc-f906-467a-9b8b-00653a60f738",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -4085,7 +4070,6 @@
    "preco_min": 49.9,
    "preco_max": 49.9,
    "encerradas": true,
-   "kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/3610/119588/105581/-UEXEn1.png",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/8398A3B4-2D6D-4246-873B-6A81BFD26F7F.jpg",
    "instagram": [
     "https://www.instagram.com/circuitocaixaseguridade/"
@@ -4627,7 +4611,6 @@
    "largada": "Chácara Paquetá",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/tf-experience/experience-300/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -4979,7 +4962,6 @@
     "Medalha",
     "Frutas/lanche"
    ],
-   "medalha_foto": "https://images.sympla.com.br/6adab992f2999-lg.jpg",
    "endereco": "Elektra Mais Máquinas, Avenida João Vaz Sobrinho Trecho II 1149, Arcos - MG",
    "local_lat": -20.28356,
    "local_lon": -45.53486
@@ -5011,7 +4993,6 @@
     "Número de peito",
     "Chip"
    ],
-   "kit_foto": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1619_858023820261021.jpeg",
    "instagram": [
     "https://www.instagram.com/corridaobr/"
    ]
@@ -5165,7 +5146,6 @@
    "site": "https://www.noevento.com.br/eventossite/eventosdetalhes?evento=32",
    "encerradas": true,
    "inscricoes_ate": "2026-12-11",
-   "kit_foto": "https://www.noevento.com.br/eventos/upload/4bb75cfe93668fe353ff52003f04d1d5.png",
    "cartaz": "https://www.noevento.com.br/eventos/upload/conectarun-domjoaquim.jpeg"
   },
   {
@@ -5439,7 +5419,6 @@
    "kit": [
     "Medalha"
    ],
-   "medalha_foto": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/15.1.0/72x72/1f3c5.png",
    "cartaz": "https://activesports.com.br/administrativo/eventos/banner_pequeno/17938125631.png",
    "instagram": [
     "https://www.instagram.com/activesports.com.br/"
@@ -5552,8 +5531,7 @@
    "lon": -44.9176,
    "largada": "Av. Santo Antônio",
    "organizador": "G&B Soluções Esportivas",
-   "site": "https://keepsporting.com/cr/6aee1c8a9a1c794cfeb06bdc/",
-   "cartaz": "https://stage.keepsporting.com/assets/img/ks_fb.jpg"
+   "site": "https://keepsporting.com/cr/6aee1c8a9a1c794cfeb06bdc/"
   },
   {
    "id": "mg-63760",
@@ -5762,7 +5740,6 @@
    "preco_min": 100.55,
    "preco_max": 100.55,
    "encerradas": true,
-   "kit_foto": "https://static.wixstatic.com/media/e8f06e_4a9427970d834b72854c0e111b2d20e6~mv2.jpg",
    "cartaz": "https://static.wixstatic.com/media/e8f06e_4a9427970d834b72854c0e111b2d20e6~mv2.jpg/v1/fill/w_900,h_506,al_c,q_85/e8f06e_4a9427970d834b72854c0e111b2d20e6~mv2.jpg",
    "endereco": "PRAIA CLUBE - UBÁ, R. Altivo Brandão, 155 - Santana, Ubá - MG, 36506-040, Brasil"
   },
@@ -5917,7 +5894,6 @@
    "largada": "Corpo de Bombeiros",
    "organizador": "Bonito Experience",
    "site": "https://www.tfsports.com.br/eventos/23d54056-c095-4463-9c34-a175ee6fe7f1",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -6443,8 +6419,7 @@
    "lon": -47.5712,
    "largada": "Academia Saúde e Performance",
    "organizador": "JR Crono",
-   "site": "https://jrticket.store/eventos/vii-corrida-sp-run-corrida-solidaria-f7z5",
-   "cartaz": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8a8e0d73-06eb-4bfb-9632-64e5caf2dc63/id-preview-3444bacf--79742101-1481-41c2-92ab-bc0993692505.lovable.app-1785007289774.png"
+   "site": "https://jrticket.store/eventos/vii-corrida-sp-run-corrida-solidaria-f7z5"
   },
   {
    "id": "pa-66009",
@@ -6774,7 +6749,6 @@
    "site": "https://www.atletis.com.br/evento/1-corrida-corre-matuto-6335",
    "preco_min": 40.0,
    "preco_max": 40.0,
-   "kit_foto": "https://i.postimg.cc/3wZFjSBZ/Retirada-de-Kits-(Corre-Matuto).jpg",
    "cartaz": "https://img.atletis.com.br/800x800,fit/eventos/ef8/48d/4dc/2RYSZK615MG-23K4.jpg",
    "instagram": [
     "https://www.instagram.com/corrematuto/"
@@ -7082,8 +7056,6 @@
     "Medalha",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://images.tcdn.com.br/img/img_prod/1375415/porta_medalha_porta_numero_lousa_pace_191_1_f2d15626e37a0d303ba1cd4d288b73bd.jpg",
-   "kit_foto": "https://images.tcdn.com.br/img/img_prod/1375415/testeira_headband_branco_liso_hupi_25_1_2b1b2d6ab630b6ce30535d297fcbb9f4.jpg",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/629/1772703122026085235.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -7470,8 +7442,6 @@
     "Hidratação",
     "Frutas/lanche"
    ],
-   "medalha_foto": "https://storage-assessocor.imgix.net/uploads/event_edition_file/684d52b567644cc87d8d92db96b776a9.jpg",
-   "kit_foto": "https://storage-assessocor.imgix.net/uploads/event_edition_file/35de2388fe7a43d5fbc715674454f265.jpg",
    "instagram": [
     "https://www.instagram.com/assessocor/"
    ]
@@ -7587,8 +7557,7 @@
     "Medalha",
     "Número de peito",
     "Chip"
-   ],
-   "cartaz": "https://www.quedasadventure.com.br/PUBLIC/img/thumb.jpg"
+   ]
   },
   {
    "id": "pr-59756",
@@ -7617,8 +7586,6 @@
     "Medalha",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://images.tcdn.com.br/img/img_prod/1375415/porta_medalha_run_masculino_em_mdf_6mm_7_1_edd107f38e30194b094908910707d1fb.png",
-   "kit_foto": "https://images.tcdn.com.br/img/img_prod/1375415/faixa_de_cabelo_hupi_kit_03_rosa_branco_roxo_159_1_deed8bb47d63966940a45fb0cecf24ea.jpg",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/547/1564701062026104441.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -7646,7 +7613,6 @@
    "kit": [
     "Medalha"
    ],
-   "kit_foto": "https://foureventos.com/uploads/c2cf799b-55b0-439a-a9fc-2913bb9cb547.png",
    "instagram": [
     "https://www.instagram.com/foureventosesportivos/"
    ]
@@ -7852,7 +7818,6 @@
     "Medalha",
     "Frutas/lanche"
    ],
-   "medalha_foto": "https://images.sympla.com.br/6b04a6d480613.jpg",
    "cartaz": "https://images.sympla.com.br/6b04a6d480613-lg.jpg",
    "endereco": "Espaço esquadrão saúde, Rua Jabitacá 21, Parque Suécia, Duque de Caxias - RJ",
    "local_lat": -22.73245,
@@ -8107,8 +8072,7 @@
     "Medalha",
     "Número de peito",
     "Chip"
-   ],
-   "medalha_foto": "https://corre.sfo3.cdn.digitaloceanspaces.com/19b9e447fa03842101c5f1bfc71c2b8a5.webp"
+   ]
   },
   {
    "id": "rj-62013",
@@ -8201,7 +8165,6 @@
    "largada": "Boulevard Olímpico",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/5ccec743-d53a-496d-8be1-c08d0f94a1fd",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -8468,8 +8431,7 @@
    "lon": -51.0809,
    "largada": "Av. Getúlio Vargas,",
    "organizador": "Adona",
-   "site": "https://nexteventosbrasil.com/evento/alem-dos-limites-corrida-pela-inclusao",
-   "cartaz": "https://nexteventosbrasil.com/og-image.png"
+   "site": "https://nexteventosbrasil.com/evento/alem-dos-limites-corrida-pela-inclusao"
   },
   {
    "id": "rs-66187",
@@ -8962,8 +8924,7 @@
     "Medalha",
     "Número de peito",
     "Chip"
-   ],
-   "cartaz": "https://www.quedasadventure.com.br/PUBLIC/img/thumb.jpg"
+   ]
   },
   {
    "id": "sp-65009",
@@ -8991,8 +8952,6 @@
     "Medalha",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://images.tcdn.com.br/img/img_prod/1375415/porta_medalha_porta_numero_lousa_pace_193_1_bf9326c8896c9c827c8d38fb4e159ba8.jpg",
-   "kit_foto": "https://images.tcdn.com.br/img/img_prod/1375415/faixa_de_cabelo_hupi_kit_03_preto_preto_rosa_169_1_35fd249f114908bf1819356c69f6a22c.jpg",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/613/9571722102026141428.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -9046,8 +9005,7 @@
    "encerradas": true,
    "kit": [
     "Camiseta"
-   ],
-   "kit_foto": "https://www.gpscontrolcrono.com.br/539/5K-277-277.jpg"
+   ]
   },
   {
    "id": "sp-63191",
@@ -9146,8 +9104,7 @@
    "kit": [
     "Camiseta",
     "Medalha"
-   ],
-   "medalha_foto": "https://www.tccrono.com.br/eventos/2026/oabcapaobonito/medalha-site.jpg"
+   ]
   },
   {
    "id": "sp-62159",
@@ -9273,7 +9230,6 @@
    "largada": "Internacional Shopping Guarulhos",
    "organizador": "Gustavo Boaretto Gonzaga",
    "site": "https://www.sympla.com.br/evento/holi-run-connect/3644532",
-   "kit_foto": "https://images.sympla.com.br/6afba4cd16393-lg.jpg",
    "endereco": "Internacional Shopping Guarulhos, Rodovia Presidente Dutra 225, Vila Itapegica, Guarulhos - SP",
    "local_lat": -23.48837,
    "local_lon": -46.54937
@@ -9443,7 +9399,6 @@
     "Medalha",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://images.tcdn.com.br/img/img_prod/1375415/porta_medalha_porta_numero_lousa_pace_189_1_6a09c00cc7bcd8ae5ef73adfc1d085a8.jpg",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/585/6656319102026115808.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -9791,7 +9746,6 @@
     "Número de peito",
     "Chip"
    ],
-   "kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/3797/119614/-rZpKh1.png",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/EA1DE1D6-3BDC-448E-8E30-574137ACCCCD.jpg"
   },
   {
@@ -9834,7 +9788,6 @@
    "preco_min": 60.0,
    "preco_max": 120.0,
    "encerradas": true,
-   "kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/18/119671/-mft6q1.png",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/93DE075D-7F0E-4C01-88C3-4A9727C47466.jpg"
   },
   {
@@ -9913,7 +9866,6 @@
     "Número de peito",
     "Chip"
    ],
-   "kit_foto": "https://pub-ec2535896a2e4ec5858e51b36d26a931.r2.dev/events/493f6176-cf68-44e6-9d09-6e04d4e9addb/banners/1776090581202.png",
    "cartaz": "https://pub-ec2535896a2e4ec5858e51b36d26a931.r2.dev/events/493f6176-cf68-44e6-9d09-6e04d4e9addb/branding/coverImage.png"
   },
   {
@@ -9940,7 +9892,6 @@
     "Camiseta",
     "Medalha"
    ],
-   "medalha_foto": "https://images.sympla.com.br/6b175a371d334-lg.jpg",
    "endereco": "Arena Pôr do Sol - São José dos Campos, Rua Manoel Borba Gato 350, São José dos Campos - SP",
    "local_lat": -23.19211,
    "local_lon": -45.89861
@@ -9966,7 +9917,6 @@
    "largada": "Av. Dona Gertrudes",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/61852aeb-3055-4714-9f3a-8c988c5dd3bd/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -10091,7 +10041,6 @@
     "Hidratação",
     "Frutas/lanche"
    ],
-   "kit_foto": "https://corridasargentogonzaguinha.com.br/assets/images/kit/kit-sargento-gonzaguinha-2026.webp",
    "cartaz": "https://corridasargentogonzaguinha.com.br/assets/images/sargento-gonzaguinha-2026.png"
   },
   {
@@ -10352,7 +10301,6 @@
    "largada": "Parque CERET",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/tf-experience/parque-ceret-ii-1/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -10471,7 +10419,6 @@
     "Medalha",
     "Número de peito"
    ],
-   "kit_foto": "https://viaesporte.com/assets/upload/evento/bb917492ef5602f357dfdd95b11c5765.webp",
    "cartaz": "https://viaesporte.com/assets/upload/evento/16a4c0e9a25d65ac7b800f6550d8703d.webp",
    "instagram": [
     "https://www.instagram.com/viaesporteoficial/"
@@ -10941,8 +10888,7 @@
    "lat": -12.9568,
    "lon": -38.6153,
    "largada": "Praça José Bonifácio",
-   "site": "https://nexteventosbrasil.com/evento/vera-cruz-night-run-2026-5-corrida-natalina",
-   "cartaz": "https://nexteventosbrasil.com/og-image.png"
+   "site": "https://nexteventosbrasil.com/evento/vera-cruz-night-run-2026-5-corrida-natalina"
   },
   {
    "id": "ce-65260",
@@ -10989,7 +10935,6 @@
    "largada": "Beira Mar - em frente ao Náutico",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/cf173a0d-1892-4c5e-a2da-b54965a2b598",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -11498,8 +11443,6 @@
     "Medalha",
     "Número de peito"
    ],
-   "medalha_foto": "https://beta.runningland.com.br/web/image/event.type/7/x_studio_foto_do_kit_1/1024x0?unique=e11799d",
-   "kit_foto": "https://beta.runningland.com.br/web/image/product.product/3048/image_1024/512x0?unique=d2ba775",
    "cartaz": "https://beta.runningland.com.br/web/image/event.type/7/x_studio_euvoucorrer_compartilhamento/768x0?unique=6c65c78",
    "instagram": [
     "https://www.instagram.com/runningland_o2/"
@@ -11569,7 +11512,6 @@
     "Chip",
     "Hidratação"
    ],
-   "kit_foto": "https://morro-br.com/storage/events/731/6b1c5517371db.jpeg",
    "cartaz": "https://morro-br.com/storage/cache/1200x443/events/731/69f90e0875658.jpg",
    "instagram": [
     "https://www.instagram.com/morro_mt/"
@@ -11790,7 +11732,6 @@
    "lon": -34.8641,
    "largada": "Praia do Bessa",
    "site": "https://www.tfsports.com.br/eventos/9bc5a6b8-708e-48bc-85ab-9a13043ddc67/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -11940,7 +11881,6 @@
     "Chip",
     "Hidratação"
    ],
-   "kit_foto": "https://foureventos.com/uploads/1794075428200.jpg",
    "instagram": [
     "https://www.instagram.com/foureventosesportivos/"
    ]
@@ -12175,8 +12115,7 @@
    "lat": 2.8238,
    "lon": -60.6753,
    "largada": "Âmbar Energia",
-   "site": "https://inscricoesroraima.com.br/corridas/ambar-energia-roraima-2026",
-   "cartaz": "https://inscricoesroraima.com.br/__l5e/assets-v1/9667bdc7-b2be-448b-ac23-4007b4278456/og-image-1200x630.png"
+   "site": "https://inscricoesroraima.com.br/corridas/ambar-energia-roraima-2026"
   },
   {
    "id": "rr-66061",
@@ -12196,8 +12135,7 @@
    "lon": -60.9096,
    "largada": "Cidade Cenográfica da Paixão de Cristo",
    "organizador": "Leo Mucajaí",
-   "site": "https://inscricoesroraima.com.br/corridas/natal-solidaria-2026",
-   "cartaz": "https://inscricoesroraima.com.br/__l5e/assets-v1/9667bdc7-b2be-448b-ac23-4007b4278456/og-image-1200x630.png"
+   "site": "https://inscricoesroraima.com.br/corridas/natal-solidaria-2026"
   },
   {
    "id": "rs-61422",
@@ -12240,8 +12178,7 @@
    "lon": -51.8043,
    "largada": "Prainha",
    "organizador": "Allende Bueno",
-   "site": "https://nexteventosbrasil.com/evento/ii-runcross-experience-night-edition",
-   "cartaz": "https://nexteventosbrasil.com/og-image.png"
+   "site": "https://nexteventosbrasil.com/evento/ii-runcross-experience-night-edition"
   },
   {
    "id": "rs-64110",
@@ -12367,7 +12304,6 @@
    "largada": "Rótula Das Cuias",
    "organizador": "Taura CrossFit",
    "site": "https://www.tfsports.com.br/eventos/633a4771-4e54-4bab-9300-4ce59e52b69e/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -12397,7 +12333,6 @@
     "Medalha",
     "Chip"
    ],
-   "cartaz": "https://www.quedasadventure.com.br/PUBLIC/img/thumb.jpg",
    "instagram": [
     "https://www.instagram.com/noelnightrun/"
    ]
@@ -12476,7 +12411,6 @@
     "Número de peito",
     "Boné/viseira"
    ],
-   "kit_foto": "https://images.tcdn.com.br/img/img_prod/1375415/faixa_de_cabelo_hupi_kit_03_preto_preto_rosa_169_1_35fd249f114908bf1819356c69f6a22c.jpg",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/628/5345627112026171723.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -12744,7 +12678,6 @@
     "Medalha",
     "Frutas/lanche"
    ],
-   "medalha_foto": "https://images.sympla.com.br/6ace5284bc465-lg.png",
    "endereco": "Emissário Submarino de Santos, Avenida Presidente Wilson 170, Santos - SP",
    "local_lat": -23.968,
    "local_lon": -46.35078
@@ -12814,7 +12747,6 @@
    "largada": "Golden Square Shopping",
    "organizador": "GR Sports",
    "site": "https://www.tfsports.com.br/eventos/6b737e84-76b6-46f7-9733-03dded66515f",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -12851,8 +12783,9 @@
     "Sacola/mochila",
     "Hidratação"
    ],
-   "kit_foto": "https://www.yescom.com.br/barbierun/2026/sp/img/kits/inscr_promo.png",
-   "cartaz": "https://www.yescom.com.br/barbierun/img/og-image.jpg"
+   "cartaz": "https://www.yescom.com.br/barbierun/img/og-image.jpg",
+   "medalha_foto": "https://www.yescom.com.br/barbierun/2026/sp/img/kits/inscr_promo.png",
+   "medalha_origem": "manual"
   },
   {
    "id": "sp-64378",
@@ -13296,7 +13229,6 @@
     "Medalha",
     "Número de peito"
    ],
-   "kit_foto": "https://www.facebook.com/tr?id=28569568939304178&ev=PageView&noscript=1",
    "instagram": [
     "https://www.instagram.com/movimenta_prado/",
     "https://www.instagram.com/sigoinscricao/"
@@ -14050,7 +13982,6 @@
     "Chip",
     "Hidratação"
    ],
-   "kit_foto": "https://static.wixstatic.com/media/d4bbc0_74b24bd57a6248838915bb3200711f57~mv2.png/v1/fill/w_252,h_280,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/kits%20popeye%20-%20final.png",
    "cartaz": "https://static.wixstatic.com/media/d4bbc0_1de9bfa2f240452e960d24f93e7bd207~mv2.png/v1/fill/w_2001,h_411,al_c/d4bbc0_1de9bfa2f240452e960d24f93e7bd207~mv2.png",
    "instagram": [
     "https://www.instagram.com/resultadofinal/"
@@ -14076,8 +14007,7 @@
    "lon": -43.9266,
    "largada": "Praça da Estação",
    "organizador": "TBH Esportes",
-   "site": "https://ticketez.com.br/events/corrida-bob-esponja-de-natal",
-   "cartaz": "https://ticketez.com.br/ticketez.png"
+   "site": "https://ticketez.com.br/events/corrida-bob-esponja-de-natal"
   },
   {
    "id": "mg-64278",
@@ -14387,8 +14317,7 @@
    "lon": -45.235,
    "largada": "Centro de Eventos",
    "organizador": "G&B Soluções Esportivas",
-   "site": "https://keepsporting.com/cr/6b101ad89a1c794cfeb5eeb7/",
-   "cartaz": "https://stage.keepsporting.com/assets/img/ks_fb.jpg"
+   "site": "https://keepsporting.com/cr/6b101ad89a1c794cfeb5eeb7/"
   },
   {
    "id": "mg-65276",
@@ -14686,7 +14615,6 @@
     "Chip",
     "Hidratação"
    ],
-   "kit_foto": "https://morro-br.com/storage/events/731/6b1c5517371db.jpeg",
    "cartaz": "https://morro-br.com/storage/cache/1200x443/events/731/69f90e0875658.jpg",
    "instagram": [
     "https://www.instagram.com/morro_mt/"
@@ -14985,8 +14913,7 @@
    "lat": -0.7789,
    "lon": -47.452,
    "organizador": "JR Crono",
-   "site": "https://jrticket.store/eventos/corrida-campeao-run-2-edicao-rgg1",
-   "cartaz": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8a8e0d73-06eb-4bfb-9632-64e5caf2dc63/id-preview-3444bacf--79742101-1481-41c2-92ab-bc0993692505.lovable.app-1785007289774.png"
+   "site": "https://jrticket.store/eventos/corrida-campeao-run-2-edicao-rgg1"
   },
   {
    "id": "pa-64869",
@@ -15718,8 +15645,6 @@
     "Chip",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://esportecorrida.com.br/upload_diversos/04_08_2026_10_34_12.jpeg",
-   "kit_foto": "https://esportecorrida.com.br/upload_diversos/04_08_2026_10_34_00.jpeg",
    "instagram": [
     "https://www.instagram.com/esportecorrida/"
    ]
@@ -15834,7 +15759,6 @@
    "largada": "Arena Midas",
    "organizador": "Cid Barbosa",
    "site": "https://www.tfsports.com.br/eventos/d1b0bea7-51be-45bf-b14c-b9ceafafe56c",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -15984,7 +15908,6 @@
     "Número de peito",
     "Chip"
    ],
-   "kit_foto": "https://images.sympla.com.br/6afb6656da1b9-lg.jpg",
    "endereco": "Sicoob Credip - Pimenta Bueno (centro), Avenida Presidente Kennedy 775, Centro, Pimenta Bueno - RO",
    "local_lat": -11.67385,
    "local_lon": -61.18887
@@ -16064,8 +15987,7 @@
    "lon": -51.4679,
    "largada": "Em frente a Câmara de Vereadores de Montenegro",
    "organizador": "Line Sports Brasil",
-   "site": "https://nexteventosbrasil.com/evento/mamonas-assassinas-run-etapa-montenegro",
-   "cartaz": "https://nexteventosbrasil.com/og-image.png"
+   "site": "https://nexteventosbrasil.com/evento/mamonas-assassinas-run-etapa-montenegro"
   },
   {
    "id": "rs-64125",
@@ -16475,7 +16397,6 @@
     "Medalha",
     "Número de peito"
    ],
-   "medalha_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/2493/118887/-GndB31.png",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/80645EB5-9F10-4EBA-A9DC-5FB95A236753.jpg"
   },
   {
@@ -16528,7 +16449,6 @@
     "Camiseta",
     "Boné/viseira"
    ],
-   "kit_foto": "https://tvcomrunning.com.br/uploads/eventos/614/1677711122026175845.jpeg",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/614/2365722102026164639.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -16613,8 +16533,6 @@
     "Medalha",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://images.tcdn.com.br/img/img_prod/1375415/porta_medalha_porta_numero_lousa_pace_187_1_11d02ccff57d59c87b8614a4eb2b88e7.jpg",
-   "kit_foto": "https://tvcomrunning.com.br/uploads/eventos/627/4242902122026091148.jpeg",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/627/7051927112026163614.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -16648,7 +16566,6 @@
     "Número de peito",
     "Chip"
    ],
-   "cartaz": "https://myrnning.com.br/img/running-brand.png",
    "instagram": [
     "https://www.instagram.com/running.lhgs/"
    ]
@@ -16675,7 +16592,6 @@
     "Medalha",
     "Número de peito"
    ],
-   "medalha_foto": "https://aorbr.s3.sa-east-1.amazonaws.com/etapas/4etapa_fazendocampeoes2026/anexos/A5E5EBD9C92D11A43DBC972D510AE297-eaoh.jpeg",
    "cartaz": "https://aorbr.s3.sa-east-1.amazonaws.com/etapas/4etapa_fazendocampeoes2026/anexos/A569270BB95F0176FD38E51E20DBE9C4-ssxu.jpeg_20261057T101857.jpeg",
    "instagram": [
     "https://www.instagram.com/agendaoffroad/"
@@ -17251,7 +17167,6 @@
     "Número de peito",
     "Chip"
    ],
-   "kit_foto": "https://images.sympla.com.br/6b04779bd509b-lg.jpg",
    "endereco": "Av. Mal. Castelo Branco, 781, Avenida Marechal Castelo Branco 781, Parque Araras, Taboão da Serra - SP",
    "local_lat": -23.61133,
    "local_lon": -46.7954
@@ -17679,7 +17594,6 @@
     "Camiseta",
     "Medalha"
    ],
-   "medalha_foto": "https://images.tcdn.com.br/img/img_prod/1375415/porta_medalha_run_masculino_em_mdf_6mm_7_1_edd107f38e30194b094908910707d1fb.png",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/626/4476317112026174844.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -17748,8 +17662,7 @@
    "lon": -60.6753,
    "largada": "Bar da Brahma",
    "organizador": "Norte Run Eventos",
-   "site": "https://inscricoesroraima.com.br/corridas/bar-da-brahma-2026",
-   "cartaz": "https://inscricoesroraima.com.br/__l5e/assets-v1/9667bdc7-b2be-448b-ac23-4007b4278456/og-image-1200x630.png"
+   "site": "https://inscricoesroraima.com.br/corridas/bar-da-brahma-2026"
   },
   {
    "id": "sp-66515",
@@ -18577,8 +18490,7 @@
     "Medalha",
     "Número de peito",
     "Sacola/mochila"
-   ],
-   "medalha_foto": "https://cdn.movnow.com.br/events/descriptions/431a17f8-f851-4bbf-8c40-dd353994d53e.png"
+   ]
   },
   {
    "id": "pe-65336",
@@ -18646,8 +18558,7 @@
    "preco_max": 30.0,
    "kit": [
     "Medalha"
-   ],
-   "medalha_foto": "https://papaleguas.org/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-10.02.55.jpeg"
+   ]
   },
   {
    "id": "rj-66646",
@@ -18802,7 +18713,6 @@
    "largada": "Engenhão",
    "organizador": "Rabelo´s Run",
    "site": "https://esportecorrida.com.br/v3/evento.php?evt=2933",
-   "medalha_foto": "https://esportecorrida.com.br/upload_diversos/24112026111059.jpeg",
    "instagram": [
     "https://www.instagram.com/esportecorrida/"
    ]
@@ -18873,8 +18783,7 @@
    "lon": -60.6753,
    "largada": "Parque Anauá",
    "organizador": "Fênix Gold",
-   "site": "https://inscricoesroraima.com.br/corridas/naruto-2026",
-   "cartaz": "https://inscricoesroraima.com.br/__l5e/assets-v1/9667bdc7-b2be-448b-ac23-4007b4278456/og-image-1200x630.png"
+   "site": "https://inscricoesroraima.com.br/corridas/naruto-2026"
   },
   {
    "id": "rs-66195",
@@ -18904,8 +18813,7 @@
     "Chip",
     "Hidratação",
     "Frutas/lanche"
-   ],
-   "medalha_foto": "https://42f1d22bf4.clvaw-cdnwnd.com/eed898b5956fc1b18e52059a753aa4c4/200004149-f267bf267d/WhatsApp Image 2026-10-13 at 15.43.38.jpeg"
+   ]
   },
   {
    "id": "rs-65427",
@@ -18959,7 +18867,6 @@
     "Chip",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://windfit.simpleimg.io/@08c41385742c/19c9f7c6624f949ae2fff07141a175e9.1.png",
    "cartaz": "https://windfit.simpleimg.io/@08c41385742c/2d7ea58d44e157d52e404e58ded1fdab.2.jpg",
    "instagram": [
     "https://www.instagram.com/windfitbr/"
@@ -19702,8 +19609,7 @@
    "lon": -43.414,
    "largada": "Lagoa Timbopeba",
    "organizador": "AMC",
-   "site": "https://ticketclub.com.br/evento/sao-silvestre-de-mariana-edicao-comemorativa-de-10-anos",
-   "cartaz": "https://ticketclub.com.br/assets/imagens/banners/ticketclub-share.jpg"
+   "site": "https://ticketclub.com.br/evento/sao-silvestre-de-mariana-edicao-comemorativa-de-10-anos"
   },
   {
    "id": "pa-65285",
@@ -20203,7 +20109,6 @@
     "Medalha",
     "Chip"
    ],
-   "cartaz": "https://myrnning.com.br/img/running-brand.png",
    "instagram": [
     "https://www.instagram.com/running.lhgs/"
    ]
@@ -20430,7 +20335,6 @@
     "Camiseta",
     "Medalha"
    ],
-   "kit_foto": "https://images.sympla.com.br/6afb997b3c9f7-lg.jpg",
    "endereco": "Parque Cidade de Toronto, Avenida Cardeal Motta 84, City América, São Paulo - SP",
    "local_lat": -23.50354,
    "local_lon": -46.727
@@ -20477,7 +20381,6 @@
    "lon": -45.0834,
    "largada": "Praia Itamambuca",
    "site": "https://www.tfsports.com.br/eventos/4610c404-fa1e-4094-8b41-2843d555eb7a/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -21059,8 +20962,7 @@
    "lon": -47.9167,
    "largada": "Salles Jardins",
    "organizador": "JR Crono",
-   "site": "https://jrticket.store/eventos/corrida-10-anos-jr-consultoria-esportiva-12ul",
-   "cartaz": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8a8e0d73-06eb-4bfb-9632-64e5caf2dc63/id-preview-3444bacf--79742101-1481-41c2-92ab-bc0993692505.lovable.app-1785007289774.png"
+   "site": "https://jrticket.store/eventos/corrida-10-anos-jr-consultoria-esportiva-12ul"
   },
   {
    "id": "pe-64605",
@@ -21087,7 +20989,6 @@
     "Medalha",
     "Número de peito"
    ],
-   "medalha_foto": "https://images.sympla.com.br/6aca88df1ac1e-lg.png",
    "endereco": "Avenida José Pedro Vasconcelos, Avenida José Pedro Vasconcelos, Centro, Bom Jardim - MA",
    "local_lat": -3.53029,
    "local_lon": -45.62334
@@ -21150,7 +21051,6 @@
     "Número de peito",
     "Boné/viseira"
    ],
-   "kit_foto": "https://images.tcdn.com.br/img/img_prod/1375415/faixa_de_cabelo_hupi_kit_03_preto_verde_amarelo_181_1_4d51b1d07e549766f261eb325e7ceab6.jpg",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/612/365419102026175311.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -21248,8 +21148,7 @@
    "lon": -51.5046,
    "largada": "Centro Cultural Inubia",
    "organizador": "Allende Bueno Assessoria Esportiva",
-   "site": "https://www.nexteventosbrasil.com/evento/ccdc-etapaarambare",
-   "cartaz": "https://nexteventosbrasil.com/og-image.png"
+   "site": "https://www.nexteventosbrasil.com/evento/ccdc-etapaarambare"
   },
   {
    "id": "rs-66194",
@@ -21718,7 +21617,6 @@
     "Chip",
     "Sacola/mochila"
    ],
-   "kit_foto": "https://circuitocaixa.com/wp-content/uploads/2026/04/kit_novob.jpg",
    "instagram": [
     "https://www.instagram.com/circuitocaixa/"
    ]
@@ -21833,7 +21731,6 @@
     "Hidratação",
     "Seguro"
    ],
-   "kit_foto": "https://suainscricao.com/organizador/uploads/eventos/cdb04c1d01ea689377ee8229dfbc0e868cf8e56a.jpg",
    "cartaz": "https://suainscricao.com/organizador/uploads/eventos/0d9c06297e97079220d053064cc9aa5ce57e2004.jpg?v=1792595820",
    "endereco": "São Mateus - ES, São Mateus, ES"
   },
@@ -22027,8 +21924,7 @@
    "lat": -20.3765,
    "lon": -43.414,
    "organizador": "AMC",
-   "site": "https://ticketclub.com.br/evento/treinao-janeiro-branco",
-   "cartaz": "https://ticketclub.com.br/assets/imagens/banners/ticketclub-share.jpg"
+   "site": "https://ticketclub.com.br/evento/treinao-janeiro-branco"
   },
   {
    "id": "mg-66482",
@@ -22076,8 +21972,7 @@
    "lon": -43.0172,
    "largada": "Praça do bairro Piraubinha",
    "organizador": "DSF Sports",
-   "site": "https://keepsporting.com/cr/6afd93573619925b08716f74/",
-   "cartaz": "https://stage.keepsporting.com/assets/img/ks_fb.jpg"
+   "site": "https://keepsporting.com/cr/6afd93573619925b08716f74/"
   },
   {
    "id": "mg-62980",
@@ -22575,8 +22470,6 @@
    "lon": -42.0286,
    "largada": "Praça do Guta",
    "site": "https://mi.minhasinscricoes.com.br/Evento/CircuitoEnergiaemMovimento-Portal",
-   "medalha_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/55/119668/-SyCba1.png",
-   "kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/55/119668/-KYKNk1.png",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/EB64A996-B877-4123-9D6D-DCD1F30A0899.jpg"
   },
   {
@@ -22696,7 +22589,6 @@
    "lon": -41.9475,
    "largada": "Em frente a Panobianco Mariléia",
    "site": "https://www.sympla.com.br/evento/treinao-panobianco-marileia-5km/3670124",
-   "kit_foto": "https://images.sympla.com.br/6b0c7da591998-lg.jpg",
    "endereco": "Academia Panobianco Mariléia, Avenida Jane Maria Martins Figueira 1547, Mariléia, Rio das Ostras - RJ",
    "local_lat": -22.50037,
    "local_lon": -41.92279
@@ -23109,7 +23001,6 @@
    "largada": "Monumento às Bandeiras",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/d0ac0556-97ed-4f7b-b54e-ab6a08807d49/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -23192,8 +23083,6 @@
     "Medalha",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://images.tcdn.com.br/img/img_prod/1375415/porta_medalha_porta_numero_lousa_pace_189_1_6a09c00cc7bcd8ae5ef73adfc1d085a8.jpg",
-   "kit_foto": "https://tvcomrunning.com.br/uploads/eventos/622/3553810122026142223.png",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/622/5706905112026092420.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -23301,11 +23190,12 @@
     "Medalha",
     "Número de peito"
    ],
-   "medalha_foto": "https://viaesporte.com/assets/upload/evento/139950713f09bebdbe2da991b0a93361.webp",
    "cartaz": "https://viaesporte.com/assets/upload/evento/2d6d1b38c3b5aa749b972f4db5afc38c.webp",
    "instagram": [
     "https://www.instagram.com/viaesporteoficial/"
-   ]
+   ],
+   "medalha_foto": "https://viaesporte.com/assets/upload/evento/139950713f09bebdbe2da991b0a93361.webp",
+   "medalha_origem": "manual"
   },
   {
    "id": "ce-66162",
@@ -23603,7 +23493,6 @@
    "lon": -44.3196,
    "largada": "Shopping Piratas",
    "site": "https://www.tfsports.com.br/eventos/a2032099-85e4-4dd2-bc4b-bae4aefc0a4a",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -23828,8 +23717,6 @@
     "Chip",
     "Sacola/mochila"
    ],
-   "medalha_foto": "https://www.vemcorrer.com/arquivo/evento/403/kit/750efb47-ce80-42ee-a5b7-a9a6fb4d15b7.png",
-   "kit_foto": "https://www.vemcorrer.com/arquivo/evento/403/kit/7ab04d9b-a43b-4be5-bde7-206b0826a4bd.png",
    "cartaz": "https://www.vemcorrer.com/arquivo/evento/403/capa/59411876-bfcb-4b71-aa0a-50c1c17252be.jpeg",
    "instagram": [
     "https://www.instagram.com/vemcorrercom/"
@@ -23859,8 +23746,7 @@
    "cancelada": true,
    "kit": [
     "Chip"
-   ],
-   "cartaz": "https://www.quedasadventure.com.br/PUBLIC/img/thumb.jpg"
+   ]
   },
   {
    "id": "sp-65134",
@@ -24151,8 +24037,6 @@
     "Frutas/lanche",
     "Seguro"
    ],
-   "medalha_foto": "https://sportix.com.vc/static/img/kit3.png",
-   "kit_foto": "https://cdn.dribbble.com/userupload/48607194/file/b7160851b681d992cd13130b02927f98.png?resize=752x501&vertical=center",
    "instagram": [
     "https://www.instagram.com/maratona.kariri/"
    ]
@@ -24188,7 +24072,6 @@
     "Número de peito",
     "Boné/viseira"
    ],
-   "kit_foto": "https://corridasdemontanha.com.br/storage/kits/fotos/056b0fad-5847-4410-b6b8-83448e73c571.webp",
    "cartaz": "https://corridasdemontanha.com.br/eventos/taboquinha-2027/compartilhamento?v=e2e5b1afc67027e5890f7bb1b68045d1bb70d842457c371d7b8de255732498ca",
    "endereco": "FAZENDA TABOQUINHA, SÃO SEBASTIÃO, BRASÍLIA, DF"
   },
@@ -25196,7 +25079,6 @@
    "largada": "Centro de Convenções",
    "organizador": "Triumph Eventos",
    "site": "https://www.tfsports.com.br/eventos/a64ceb0e-8345-47fa-b0eb-ea97bffecd52/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -25320,7 +25202,6 @@
     "Camiseta",
     "Medalha"
    ],
-   "kit_foto": "https://corre.sfo3.cdn.digitaloceanspaces.com/4846175e10925e79cff5361ea861077617.webp",
    "cartaz": "https://corre.sfo3.cdn.digitaloceanspaces.com/869c866f107a3919718a5e1ea52b71bc6.webp"
   },
   {
@@ -25620,7 +25501,6 @@
    "site": "https://giroingressos.com.br/e/movimento-saude-corrida-e-caminhada",
    "preco_min": 65.0,
    "preco_max": 70.0,
-   "medalha_foto": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/og/movimento-saude-corrida-e-caminhada-1794600554041.webp",
    "endereco": "Parque Linear próximo ao Corpo de Bombeiros Barueri sp., Barueri, SP",
    "local_lat": -23.4954172,
    "local_lon": -46.8690444
@@ -25770,7 +25650,6 @@
    "largada": "Shopping Vila Olímpia",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/61e666ee-1f61-419e-98fe-d7076fc21951/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -26227,8 +26106,7 @@
    "lon": -48.4898,
    "largada": "Aldeia Amazônica",
    "organizador": "Produtora Zallut",
-   "site": "https://nexteventosbrasil.com/evento/1-o-corre-do-evento",
-   "cartaz": "https://nexteventosbrasil.com/og-image.png"
+   "site": "https://nexteventosbrasil.com/evento/1-o-corre-do-evento"
   },
   {
    "id": "pr-63978",
@@ -27059,8 +26937,7 @@
    "lon": -43.9266,
    "largada": "Parque Ecológico na Pampulha",
    "organizador": "TBH Esportes",
-   "site": "https://ticketez.com.br/events/park-run-2027",
-   "cartaz": "https://ticketez.com.br/ticketez.png"
+   "site": "https://ticketez.com.br/events/park-run-2027"
   },
   {
    "id": "mg-65017",
@@ -27931,7 +27808,6 @@
    "largada": "Academia VS Gold - Shangri-lá",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/a7186235-5894-4b0e-81d9-4b57dc8405dc/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -28041,7 +27917,6 @@
     "Camiseta",
     "Boné/viseira"
    ],
-   "kit_foto": "https://images.tcdn.com.br/img/img_prod/1375415/faixa_de_cabelo_hupi_kit_03_cinza_pink_roxo_165_1_4eb672f6e98f376c969ac2bfcf34e9e2.jpg",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/541/5691120102026180536.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -28584,7 +28459,6 @@
    "kit": [
     "Camiseta"
    ],
-   "kit_foto": "https://tvcomrunning.com.br/uploads/eventos/609/9390510122026142514.png",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/609/3431507102026155737.png",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -28616,8 +28490,6 @@
     "Camiseta",
     "Medalha"
    ],
-   "medalha_foto": "https://images.tcdn.com.br/img/img_prod/1375415/porta_medalha_porta_numero_lousa_pace_193_1_bf9326c8896c9c827c8d38fb4e159ba8.jpg",
-   "kit_foto": "https://images.tcdn.com.br/img/img_prod/1375415/faixa_de_cabelo_hupi_kit_03_rosa_branco_roxo_159_1_deed8bb47d63966940a45fb0cecf24ea.jpg",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/615/7853323102026164433.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -28644,7 +28516,6 @@
    "largada": "Parque Vitória Régia",
    "organizador": "Diego Morelli De Oliveira",
    "site": "https://www.tfsports.com.br/eventos/b478c029-0e7a-45f4-ad69-0ccc87c0a59b",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -28669,7 +28540,6 @@
    "largada": "Av da Riviera",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/d37fcfbb-e2ae-4cdd-a2c5-c8a43a912cd9/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -28729,7 +28599,6 @@
     "Camiseta",
     "Medalha"
    ],
-   "medalha_foto": "https://images.tcdn.com.br/img/img_prod/1375415/porta_medalha_run_masculino_em_mdf_6mm_7_1_edd107f38e30194b094908910707d1fb.png",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/566/4196710072026144914.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
@@ -28989,7 +28858,6 @@
     "Chip",
     "Hidratação"
    ],
-   "medalha_foto": "https://www.circuitodosol.com.br/sao-paulo/_media/praca/desafio/foto3.webp?v=ba698740c3",
    "cartaz": "https://www.circuitodosol.com.br/_media/seo/compartilhar.jpg",
    "instagram": [
     "https://www.instagram.com/poweradebrasil/",
@@ -29180,7 +29048,6 @@
     "Número de peito",
     "Sacola/mochila"
    ],
-   "kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/81/119436/whatsapp-image-2026-10-27-at-11.57.49-(2)-lK9mH1.jpg",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/6E76CB44-2F48-4FFD-9483-6A90E5DB0FED.jpg"
   },
   {
@@ -29353,7 +29220,6 @@
     "Hidratação",
     "Frutas/lanche"
    ],
-   "kit_foto": "https://suainscricao.com/organizador/uploads/eventos/442f003953a9458dc13e6558ef1e989a35344ad9.jpg",
    "cartaz": "https://suainscricao.com/organizador/uploads/eventos/43f2a57b6c6e67b8d918cf823fb06462b6acfd69.jpg?v=1795522283",
    "endereco": "Guriri / São Mateus. - ES, Guriri / São Mateus., ES"
   },
@@ -29584,8 +29450,7 @@
     "Medalha",
     "Número de peito",
     "Chip"
-   ],
-   "cartaz": "https://www.quedasadventure.com.br/PUBLIC/img/thumb.jpg"
+   ]
   },
   {
    "id": "rj-64394",
@@ -29843,7 +29708,6 @@
     "Número de peito",
     "Sacola/mochila"
    ],
-   "medalha_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/3797/119661/-Te7tE1.png",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/A967BE37-ED6B-459B-A7E7-4EDBC06D231C.jpg"
   },
   {
@@ -30486,8 +30350,7 @@
    "lon": -43.8932,
    "largada": "Praça Filipe Rodrigues",
    "organizador": "TBH Esportes",
-   "site": "https://ticketez.com.br/events/6-ouro-verde-run-2027",
-   "cartaz": "https://ticketez.com.br/ticketez.png"
+   "site": "https://ticketez.com.br/events/6-ouro-verde-run-2027"
   },
   {
    "id": "mg-66231",
@@ -30715,7 +30578,6 @@
     "Medalha",
     "Número de peito"
    ],
-   "kit_foto": "https://evantos.com.br/uploads/banners/banner_13_1792681183.png",
    "instagram": [
     "https://www.instagram.com/evantosbr/"
    ],
@@ -30741,8 +30603,7 @@
    "lon": -47.9167,
    "largada": "Praça do Estrela",
    "organizador": "JR Crono",
-   "site": "https://jrticket.store/eventos/corrida-de-95-anos-de-castanhal-yic3",
-   "cartaz": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8a8e0d73-06eb-4bfb-9632-64e5caf2dc63/id-preview-3444bacf--79742101-1481-41c2-92ab-bc0993692505.lovable.app-1785007289774.png"
+   "site": "https://jrticket.store/eventos/corrida-de-95-anos-de-castanhal-yic3"
   },
   {
    "id": "pa-64453",
@@ -31134,7 +30995,6 @@
     "Número de peito",
     "Chip"
    ],
-   "kit_foto": "https://pub-ec2535896a2e4ec5858e51b36d26a931.r2.dev/events/194bf1b3-83b6-4e0d-9618-54034346f9c9/banners/1792593934190.png",
    "cartaz": "https://pub-ec2535896a2e4ec5858e51b36d26a931.r2.dev/events/194bf1b3-83b6-4e0d-9618-54034346f9c9/branding/coverImage.png"
   },
   {
@@ -31160,6 +31020,23 @@
    "endereco": "Via Light: Centro, Nova Iguaçu, RJ, Brasil"
   },
   {
+   "id": "rj-66649",
+   "nome": "Circuito Cervejeiro de Corrida – Etapa Fantasy",
+   "data": "2027-01-31",
+   "cidade": "Petrópolis",
+   "uf": "RJ",
+   "distancias": "3km",
+   "km": [
+    3.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66649",
+   "lat": -22.52,
+   "lon": -43.1926
+  },
+  {
    "id": "rj-66343",
    "nome": "Circuito Energia em Movimento",
    "data": "2027-01-31",
@@ -31177,8 +31054,6 @@
    "lon": -43.1926,
    "largada": "Palácio de Cristal",
    "site": "https://mi.minhasinscricoes.com.br/Evento/CircuitoEnergiaemMovimento-Portal",
-   "medalha_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/55/119668/-SyCba1.png",
-   "kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/55/119668/-KYKNk1.png",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/EB64A996-B877-4123-9D6D-DCD1F30A0899.jpg"
   },
   {
@@ -31257,7 +31132,6 @@
     "Squeeze/garrafa",
     "Hidratação"
    ],
-   "kit_foto": "https://corre.sfo3.cdn.digitaloceanspaces.com/9b63e949ec54bab8af87fb11016104cd81.webp",
    "cartaz": "https://corre.sfo3.cdn.digitaloceanspaces.com/31e86fc52cd7f43f16171c17c62604101.webp"
   },
   {
@@ -31288,7 +31162,6 @@
     "Chip",
     "Sacola/mochila"
    ],
-   "kit_foto": "https://img.jp1.com.br/imagens/6aacc5af39e73.jpg",
    "instagram": [
     "https://www.instagram.com/korrida.karioca/"
    ]
@@ -31562,7 +31435,6 @@
     "Número de peito",
     "Boné/viseira"
    ],
-   "kit_foto": "https://www.corridasdemontanha.com.br/storage/kits/fotos/e1fc1041-f82d-4cd7-9a41-3e1b6f8b8616.webp",
    "cartaz": "https://corridasdemontanha.com.br/eventos/campos-do-jordao-2027/compartilhamento?v=d8c87a336c51b1b367399bda1717e30572af4c11423c13685eae21e66ea287de",
    "endereco": "HOTEL RECANTO SÃO CRISTÓVÃO, ROD. FLORIANO RODRIGUES PINHEIRO, KM 45, CAMPOS DO JORDÃO, SP"
   },
@@ -31842,7 +31714,6 @@
    "lon": -47.886,
    "largada": "Shopping São Carlos",
    "site": "https://www.tfsports.com.br/eventos/5e108e0e-ef8a-46e9-8ee1-2766d12bdc1e",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -31868,7 +31739,6 @@
    "largada": "Paço Municipal",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/cbdfd4b6-d0c9-43c5-a03c-32440f5766cd/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -32286,7 +32156,6 @@
    "largada": "Cascavel JL Shopping",
    "organizador": "Brucon Eventos",
    "site": "https://www.tfsports.com.br/eventos/4547393a-37ae-4543-8732-fb31faa33ec3/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -32406,7 +32275,6 @@
     "Chip",
     "Frutas/lanche"
    ],
-   "medalha_foto": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/15.1.0/72x72/1f3c5.png",
    "cartaz": "https://activesports.com.br/administrativo/eventos/banner_pequeno/17931198391.png",
    "instagram": [
     "https://www.instagram.com/activesports.com.br/"
@@ -32548,8 +32416,7 @@
    "lon": -51.2065,
    "largada": "Parque Harmonia",
    "organizador": "RS Eventos Esportivos",
-   "site": "https://nexteventosbrasil.com/evento/liquida-poa-run",
-   "cartaz": "https://nexteventosbrasil.com/og-image.png"
+   "site": "https://nexteventosbrasil.com/evento/liquida-poa-run"
   },
   {
    "id": "sc-63513",
@@ -32643,7 +32510,6 @@
    "largada": "Iguatemi Shopping",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/b5a68049-c89b-40c0-ad3f-629b405af8a9/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -32689,7 +32555,6 @@
    "largada": "Jardim Botânico de Goiânia",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/6d7f53e0-4516-4dd3-a83b-a37baa79661d/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -32772,8 +32637,7 @@
    "lon": -43.9266,
    "largada": "Praça Nova da Pampulha",
    "organizador": "TBH Esportes",
-   "site": "https://ticketez.com.br/events/corrida-mano-down-2027",
-   "cartaz": "https://ticketez.com.br/ticketez.png"
+   "site": "https://ticketez.com.br/events/corrida-mano-down-2027"
   },
   {
    "id": "mg-63157",
@@ -33021,7 +32885,6 @@
    "largada": "Shopping Patio Batel",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/10a4ab32-c4a0-456b-8482-4943934c74cb/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -33052,8 +32915,7 @@
     "Camiseta",
     "Número de peito",
     "Chip"
-   ],
-   "cartaz": "https://www.quedasadventure.com.br/PUBLIC/img/thumb.jpg"
+   ]
   },
   {
    "id": "pr-63273",
@@ -33234,7 +33096,6 @@
     "Hidratação",
     "Frutas/lanche"
    ],
-   "kit_foto": "https://viaesporte.com/assets/upload/evento/7845ea1c482c7a1cf7368f16ab692b06.webp",
    "cartaz": "https://viaesporte.com/assets/upload/evento/6c42161586c4b07cd375288abc5a2ab6.webp",
    "instagram": [
     "https://www.instagram.com/madruga_run1/",
@@ -33335,7 +33196,6 @@
    "kit": [
     "Medalha"
    ],
-   "medalha_foto": "https://images.sympla.com.br/6ac7c2f40b8e3-lg.png",
    "endereco": "Dona ires 2, Rua Flamboyant 24, Setor Dona Iris II, Trindade - GO",
    "local_lat": -16.62904,
    "local_lon": -49.40672
@@ -33425,8 +33285,9 @@
     "Boné/viseira",
     "Hidratação"
    ],
+   "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/837A6C51-57F7-4897-A4F8-F0AB05346420.jpg",
    "medalha_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/177/119332/-ZdioI1.png",
-   "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/837A6C51-57F7-4897-A4F8-F0AB05346420.jpg"
+   "medalha_origem": "manual"
   },
   {
    "id": "mt-56856",
@@ -33694,7 +33555,6 @@
     "Chip",
     "Hidratação"
    ],
-   "kit_foto": "https://vqvcorridas.com.br/uploads/5ª VQV Race_ Obstáculos 2027capa site.png",
    "cartaz": "https://vqvcorridas.com.br/uploads/5ª%20VQV%20Race_%20Obstáculos%202027capa%20site.png",
    "instagram": [
     "https://www.instagram.com/vqvcorridas/",
@@ -33969,8 +33829,7 @@
    "lat": -19.9102,
    "lon": -43.9266,
    "largada": "Avenida Levindo Coelho",
-   "site": "https://ticketclub.com.br/evento/jornada-da-familia",
-   "cartaz": "https://ticketclub.com.br/assets/imagens/banners/ticketclub-share.jpg"
+   "site": "https://ticketclub.com.br/evento/jornada-da-familia"
   },
   {
    "id": "mg-66360",
@@ -33996,6 +33855,23 @@
    "instagram": [
     "https://www.instagram.com/tbhesportes/"
    ]
+  },
+  {
+   "id": "mg-66656",
+   "nome": "1ª Circuito Escudo Liás - Etapa Bom Repouso",
+   "data": "2027-02-21",
+   "cidade": "Bom Repouso",
+   "uf": "MG",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66656",
+   "lat": -22.4675,
+   "lon": -46.144
   },
   {
    "id": "mg-63720",
@@ -34114,7 +33990,6 @@
     "Medalha",
     "Número de peito"
    ],
-   "medalha_foto": "https://cdnjs.cloudflare.com/ajax/libs/twemoji/15.1.0/72x72/1f5d3.png",
    "cartaz": "https://activesports.com.br/administrativo/eventos/banner_pequeno/17957209221.jpg",
    "instagram": [
     "https://www.instagram.com/activesports.com.br/"
@@ -34289,8 +34164,7 @@
    "lat": -0.7789,
    "lon": -47.452,
    "organizador": "JR Crono",
-   "site": "https://jrticket.store/eventos/2-corrida-do-capitao-2027-maracana-pa-i1sk",
-   "cartaz": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8a8e0d73-06eb-4bfb-9632-64e5caf2dc63/id-preview-3444bacf--79742101-1481-41c2-92ab-bc0993692505.lovable.app-1785007289774.png"
+   "site": "https://jrticket.store/eventos/2-corrida-do-capitao-2027-maracana-pa-i1sk"
   },
   {
    "id": "pb-66451",
@@ -34419,7 +34293,6 @@
    "largada": "Forte de São João Batista do Brum",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/ba40ad39-6628-40e3-a448-0c7ab6509eef/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -34545,7 +34418,6 @@
     "Chip",
     "Hidratação"
    ],
-   "medalha_foto": "https://circuitodosol.com.br/_media/praca/desafio/foto3.webp?v=ba698740c3",
    "cartaz": "https://www.circuitodosol.com.br/_media/seo/compartilhar.jpg"
   },
   {
@@ -34745,8 +34617,7 @@
    "lon": -60.6753,
    "largada": "Parque Anauá",
    "organizador": "Eventos Roraima",
-   "site": "https://inscricoesroraima.com.br/corridas/mibvb-2027",
-   "cartaz": "https://inscricoesroraima.com.br/__l5e/assets-v1/9667bdc7-b2be-448b-ac23-4007b4278456/og-image-1200x630.png"
+   "site": "https://inscricoesroraima.com.br/corridas/mibvb-2027"
   },
   {
    "id": "rs-63704",
@@ -34765,8 +34636,7 @@
    "lat": -29.3734,
    "lon": -50.8762,
    "largada": "Avenida Borges de Medeiros",
-   "site": "https://nexteventosbrasil.com/evento/circuito-das-hortencias",
-   "cartaz": "https://nexteventosbrasil.com/og-image.png"
+   "site": "https://nexteventosbrasil.com/evento/circuito-das-hortencias"
   },
   {
    "id": "rs-65850",
@@ -34822,6 +34692,25 @@
    "instagram": [
     "https://www.instagram.com/boracompetirsite/"
    ]
+  },
+  {
+   "id": "sc-66651",
+   "nome": "CILL Run - A Cidade Corre no Ritmo do Mar",
+   "data": "2027-02-21",
+   "cidade": "Balneário Piçarras",
+   "uf": "SC",
+   "distancias": "8/4km",
+   "km": [
+    8.0,
+    4.0
+   ],
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=66651",
+   "lat": -26.7639,
+   "lon": -48.6717
   },
   {
    "id": "sc-65576",
@@ -34938,7 +34827,6 @@
     "Camiseta",
     "Medalha"
    ],
-   "medalha_foto": "https://viaesporte.com/assets/upload/evento/c7dee0d4ed572114c05dacde563481b8.png",
    "cartaz": "https://viaesporte.com/assets/upload/evento/da03cea0d3e4d12237962f2fc57862a9.webp",
    "instagram": [
     "https://www.instagram.com/boracorrerrunning/",
@@ -35048,7 +34936,6 @@
     "Hidratação",
     "Frutas/lanche"
    ],
-   "kit_foto": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/T6v8McYYuk5OqDFB4kSJjdHllCb2QPBdBLdTWxfx.png",
    "cartaz": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/Vuax9tYnQlcUZkiLZctVFuBEIgW2qT07GkdwGvry.png",
    "instagram": [
     "https://www.instagram.com/elasrundf/",
@@ -35104,7 +34991,6 @@
     "Número de peito",
     "Chip"
    ],
-   "medalha_foto": "https://activesports.com.br/2027/circuitomirante/camisetameia.jpeg",
    "cartaz": "https://activesports.com.br/administrativo/eventos/banner_pequeno/17951228111.jpeg",
    "instagram": [
     "https://www.instagram.com/activesports.com.br/"
@@ -35270,8 +35156,7 @@
    "lon": -60.6753,
    "largada": "Ministério Público do Estado de Roraima",
    "organizador": "Eventos Roraima",
-   "site": "https://inscricoesroraima.com.br/corridas/corrida-mprr-2027-5-edicao",
-   "cartaz": "https://inscricoesroraima.com.br/__l5e/assets-v1/9667bdc7-b2be-448b-ac23-4007b4278456/og-image-1200x630.png"
+   "site": "https://inscricoesroraima.com.br/corridas/corrida-mprr-2027-5-edicao"
   },
   {
    "id": "rs-62352",
@@ -35428,7 +35313,6 @@
    "largada": "Shopping Del Paseo",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/aedf365a-8d35-4a34-9d5d-ae8bf128a713/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -35482,7 +35366,6 @@
     "Hidratação",
     "Frutas/lanche"
    ],
-   "kit_foto": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/Q5OODFodOUFuMALQtGDHXvhWG4lMqKnQQOPaYMjk.png",
    "cartaz": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/39yqiS60ldLh2eJ73bwWM8u4ysumLDRSopksHYd1.jpg",
    "instagram": [
     "https://www.instagram.com/comunidademeldedeus/",
@@ -35950,7 +35833,6 @@
    "largada": "Fábrica da Alegria Brinquedos",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/208d3e01-96b7-403b-a43a-c5777bde7c26/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -36053,7 +35935,6 @@
     "Número de peito",
     "Chip"
    ],
-   "kit_foto": "https://pub-ec2535896a2e4ec5858e51b36d26a931.r2.dev/events/cc1faf4e-93fa-4e2e-8043-96b26742f0cc/banners/1794433492038.png",
    "cartaz": "https://pub-ec2535896a2e4ec5858e51b36d26a931.r2.dev/events/cc1faf4e-93fa-4e2e-8043-96b26742f0cc/branding/coverImage.png"
   },
   {
@@ -36438,7 +36319,6 @@
    "kit": [
     "Chip"
    ],
-   "kit_foto": "https://morro-br.com/storage/kits/796/6aff050070539.jpeg",
    "cartaz": "https://morro-br.com/storage/cache/1200x443/events/796/6aff269fa1d08.png.jpg",
    "instagram": [
     "https://www.instagram.com/morro_mt/"
@@ -36492,7 +36372,6 @@
    "largada": "Busto de Tamandaré",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/0494f2fa-2962-4a0b-b6f7-b38d491c1d1d/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -36518,7 +36397,6 @@
    "largada": "Manaira Shopping",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/97313773-3dac-4790-932d-58cae88c6de8/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -36688,7 +36566,6 @@
     "Hidratação",
     "Frutas/lanche"
    ],
-   "kit_foto": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/pT0mVWN9ThVTsiw722kCYlXEV6h5Nm8p6UxkDCuf.jpg",
    "cartaz": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/8DVLa2MoGolJ8Oa0Obc7uqLJ1tswcbpHxabJ2yBl.png",
    "instagram": [
     "https://www.instagram.com/correndo.com.cristo.df/",
@@ -36748,7 +36625,6 @@
     "Camiseta",
     "Número de peito"
    ],
-   "kit_foto": "https://www.corridasdemontanha.com.br/storage/kits/fotos/61d9153d-05d8-46a3-8e2e-dd509727b24d.webp",
    "cartaz": "https://corridasdemontanha.com.br/eventos/chapada-dos-veadeiros-2027/compartilhamento?v=7c22ea7a3eb11f637d3006f4cecc8bf6164fe5e2552c847c414c14f37e72ab0a",
    "endereco": "COMPLEXO VEREDAS, ESTRADA COLINAS DO SUL, KM 6, CAVALCANTE, GO"
   },
@@ -37409,8 +37285,6 @@
     "Sacola/mochila",
     "Hidratação"
    ],
-   "medalha_foto": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/uGAoXG7YKrySclZhsPVHSoy9s4GnDg7zW6hfYxVX.png",
-   "kit_foto": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/KaJ01wTn822YqT3znnFgVMroK8zaA9bWS6uZnfpy.jpg",
    "instagram": [
     "https://www.instagram.com/circuitodasflores_/",
     "https://www.instagram.com/arenna_run/"
@@ -37576,7 +37450,6 @@
    "largada": "Av. Americano do Brasil",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/25ab1bcd-0ca2-49cb-850d-615c83ab1ba4/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -37626,7 +37499,6 @@
    "largada": "Cinelândia - Av. Santos Dummont",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/e55fc47b-7bd6-4c27-912f-264b4b791e21/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
@@ -37968,7 +37840,6 @@
    "largada": "Avenida Beira Mar",
    "organizador": "TF Sports",
    "site": "https://www.tfsports.com.br/eventos/8ff34645-7f5f-4f7a-bffa-4c4b642e4a9c/",
-   "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
