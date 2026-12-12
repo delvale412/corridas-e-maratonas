@@ -134,3 +134,4 @@ Para ligar, crie um mecanismo de busca (grátis, só com conta Google):
 3. Ligue "Pesquisa de imagens" e "SafeSearch". Clique em Criar.
 4. Copie o "ID do mecanismo de pesquisa" e coloque em app.js, na linha
    const GOOGLE_CX = "";  (entre as aspas). O ID é público, não é senha.
+   JÁ FEITO em 12/12/2026: a busca está ligada. Para desligar, deixe as aspas vazias.

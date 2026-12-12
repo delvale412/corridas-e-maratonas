@@ -39,7 +39,7 @@ const TEMPO_CODIGOS = [
 const POR_PAGINA = 40;
 // ID do mecanismo de busca do Google (Programmable Search Engine) que procura só no
 // Instagram. É público (não é senha). Vazio = a busca de fotos fica escondida.
-const GOOGLE_CX = "";
+const GOOGLE_CX = "f2f287ea21d7c4f69";
 const reais = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
 const inteiro = new Intl.NumberFormat("pt-BR");
 const ordemAlfabetica = new Intl.Collator("pt-BR").compare; // criado uma vez só (rápido)
@@ -463,8 +463,8 @@ function figuraMedalha(p, li, pular = 0) {
   const fig = criar("figure", "medalha");
   if (!fotos.length) {
     fig.classList.add("vazia");
-    const b = botaoAcao("", `Ver kit, valores e local de ${p.nome}`, () => li.querySelector(".abrir-painel")?.click(), "disco");
-    b.append(criar("span", "disco-icone", "🏅"), criar("span", "disco-texto", "Medalha ainda não divulgada"));
+    const b = botaoAcao("", `Ver fotos da medalha, kit, valores e local de ${p.nome}`, () => li.querySelector(".abrir-painel")?.click(), "disco");
+    b.append(criar("span", "disco-icone", "🏅"), criar("span", "disco-texto", GOOGLE_CX ? "Ver fotos da medalha" : "Medalha ainda não divulgada"));
     fig.appendChild(b);
     return fig;
   }
@@ -502,10 +502,23 @@ function carregarGoogle() {
   }
   return googlePronto;
 }
+// "medalha" obrigatória + nome sem o número da edição + ano; nome genérico ganha a cidade
+const NOME_GENERICO = /^(corridas?|maratona|meia|circuito|night|run|running|etapa|edicao|caminhada|rustica|pedestre|noturna|trail|kids|desafio|prova|treinao|natal|d[aeo]s?|em|n[ao]|\d.*)$/;
+function termoMedalha(p) {
+  const nome = p.nome.replace(/\d+\s*[ªºa°]?\s*(edi[çc][ãa]o|etapa)/gi, " ").replace(/^\s*\d+\s*[ªº°]\s*/, "")
+    .replace(/["\-–—]/g, " ").replace(/\b20\d\d\b/g, " ").replace(/\s+/g, " ").trim();
+  const proprias = semAcento(nome).split(" ").filter((w) => w.length > 1 && !NOME_GENERICO.test(w));
+  return `"medalha" ${nome} ${p.data.slice(0, 4)}${proprias.length < 2 ? " " + p.cidade : ""}`;
+}
 let contadorBusca = 0;
 function secaoBuscaFotos(p, secao) {
   const caixa = criar("div", "busca-fotos");
-  const b = botaoAcao("🔎 Mostrar fotos da medalha publicadas no Instagram", null, async () => {
+  // o Instagram não deixa ver a foto grande fora do site dele: no lugar da imagem
+  // quebrada aparece um convite para abrir a publicação (o link é do próprio quadro)
+  for (const ev of ["error", "load"]) caixa.addEventListener(ev, (e) => {
+    if (e.target.classList?.contains("gs-imagePreview")) e.target.parentElement.classList.toggle("sem-previa", ev === "error");
+  }, true);
+  const buscar = async () => {
     b.disabled = true;
     b.textContent = "Carregando…";
     try {
@@ -519,15 +532,18 @@ function secaoBuscaFotos(p, secao) {
         attributes: { enableImageSearch: true, defaultToImageSearch: true, disableWebSearch: true,
           imageSearchLayout: "popup", linkTarget: "_blank", safeSearch: "active" },
       });
-      window.google.search.cse.element.getElement(id).execute(`${p.nome} medalha`);
+      window.google.search.cse.element.getElement(id).execute(termoMedalha(p));
     } catch (e) {
       b.disabled = false;
       b.textContent = "Não consegui carregar a busca. Tentar de novo";
     }
-  }, "acao");
+  };
+  const b = botaoAcao("🔎 Mostrar fotos da medalha publicadas no Instagram", null, buscar, "acao");
   caixa.appendChild(b);
-  caixa.appendChild(criar("p", "nota", "Resultados da busca do Google em publicações públicas do Instagram. " +
+  caixa.appendChild(criar("p", "nota", "Resultados da busca do Google em publicações públicas do Instagram; toque numa foto para abrir a publicação. " +
     "Confira se a medalha é desta edição."));
+  // sem foto oficial da medalha, a busca já abre sozinha junto com o painel
+  if (!p.medalha_foto) setTimeout(buscar, 0);
   return secao("Fotos da medalha no Instagram", caixa);
 }
 
@@ -547,7 +563,7 @@ function montarPainel(p, painel) {
     if (!par) {
       if (t === "cartaz") continue;
       fotos.appendChild(criar("div", "painel-foto vazia",
-        t === "medalha" ? "🏅 Foto da medalha ainda não divulgada pelo organizador" : "🎽 Foto do kit ainda não divulgada"));
+        t === "medalha" ? "🏅 O site da prova ainda não mostra a medalha" + (GOOGLE_CX ? ": veja as fotos do Instagram abaixo" : "") : "🎽 Foto do kit ainda não divulgada"));
       continue;
     }
     const b = botaoAcao("", `Ampliar: ${TIPO_FOTO[t]}`, () => abrirFoto(p, t, par[1]), "painel-foto");

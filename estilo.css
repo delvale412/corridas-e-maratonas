@@ -559,3 +559,17 @@ a.acao { text-decoration: none; display: inline-flex; align-items: center; }
 .painel-secao:has(.busca-fotos) { grid-column: 1 / -1; }
 .busca-fotos-resultado { min-height: 120px; }
 .busca-fotos-resultado .gsc-control-cse { padding: 0; background: transparent; border: 0; font-family: var(--corpo); }
+/* o Google abre os resultados numa janela por cima; aqui ficam encaixados no painel */
+.busca-fotos-resultado { background: #fff; color-scheme: light; border-radius: 10px; padding: 10px; overflow: hidden; }
+.busca-fotos-resultado .gsc-results-wrapper-overlay {
+  position: static !important; width: auto !important; height: auto !important; max-height: 520px;
+  margin: 0 !important; padding: 0 !important; box-shadow: none !important; overflow-y: auto !important;
+}
+.busca-fotos-resultado .gsc-results-close-btn, .busca-fotos-resultado .gsc-modal-background-image { display: none !important; }
+/* esse modo do Google trava a rolagem da página; aqui não há janela por cima */
+body.gsc-overflow-hidden { overflow: visible !important; }
+.busca-fotos-resultado .sem-previa .gs-imagePreview { display: none !important; }
+.busca-fotos-resultado a.sem-previa::before {
+  content: "📷 Ver a foto grande no Instagram ↗"; display: inline-block; margin: 48px 16px; padding: 12px 18px;
+  border-radius: 10px; background: #ff5a1f; color: #fff; font: 700 1rem var(--corpo);
+}
