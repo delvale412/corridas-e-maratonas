@@ -410,6 +410,10 @@ function abrirFoto(p, tipo, foto) {
   $("foto-titulo").textContent = `${TIPO_FOTO[tipo]} · ${p.nome}`;
   $("foto-info").textContent = `${d} de ${MESES[m - 1]} · ${p.cidade} – ${p.uf}` +
     (p.distancias ? ` · ${p.distancias}` : "");
+  $("foto-nota").textContent = tipo === "medalha" && p.medalha_origem === "busca"
+    ? `Foto encontrada na internet${p.medalha_fonte ? " (" + p.medalha_fonte + ")" : ""}; pode ser de outra edição. Confirme com o organizador.`
+    : tipo === "medalha" && p.medalha_origem === "manual" ? "Foto adicionada à lista de medalhas do site."
+    : "Foto exibida a partir do site do organizador.";
   const link = $("foto-link");
   const site = linkSeguro(p.site) || linkSeguro(p.link, true);
   link.hidden = !site;
@@ -468,7 +472,12 @@ function figuraMedalha(p, li, pular = 0) {
   img.loading = "lazy";
   img.decoding = "async";
   img.referrerPolicy = "no-referrer";
-  img.addEventListener("error", () => fig.replaceWith(figuraMedalha(p, li, pular + 1)));
+  img.addEventListener("error", () => {
+    // foto achada na busca: tenta a cópia reduzida do buscador antes de desistir
+    const reserva = tipo === "medalha" && linkSeguro(p.medalha_reserva, true);
+    if (reserva && img.src !== reserva) img.src = reserva;
+    else fig.replaceWith(figuraMedalha(p, li, pular + 1));
+  });
   const b = botaoAcao("", `Ampliar: ${TIPO_FOTO[tipo]}`, () => abrirFoto(p, tipo, foto), "medalha-botao");
   b.appendChild(img);
   fig.classList.add("foto-" + tipo);
@@ -497,7 +506,10 @@ function montarPainel(p, painel) {
     const b = botaoAcao("", `Ampliar: ${TIPO_FOTO[t]}`, () => abrirFoto(p, t, par[1]), "painel-foto");
     const im = document.createElement("img");
     im.src = par[1]; im.alt = `${TIPO_FOTO[t]} – ${p.nome}`; im.loading = "lazy"; im.referrerPolicy = "no-referrer";
-    im.addEventListener("error", () => b.remove());
+    im.addEventListener("error", () => {
+      const reserva = t === "medalha" && linkSeguro(p.medalha_reserva, true);
+      if (reserva && im.src !== reserva) im.src = reserva; else b.remove();
+    });
     b.append(im, criar("span", "painel-foto-rotulo", TIPO_FOTO[t]));
     fotos.appendChild(b);
   }

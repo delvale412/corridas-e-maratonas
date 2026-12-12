@@ -99,3 +99,26 @@ Painel da prova (botão "Medalha, kit, valores e local"): mostra dentro da
 página as fotos (medalha, kit, cartaz), os itens do kit, o valor, o endereço
 da largada e o mapa. Só a inscrição e "Detalhes no CorridasBR" levam para
 outro site.
+
+FOTOS DE MEDALHA: DE ONDE VÊM
+1. Lista manual (fotos-medalhas.txt): você escreve "parte do nome | link da
+   foto". Tem prioridade sobre tudo.
+2. Página de inscrição do organizador (quando a foto está lá).
+3. Busca de imagens (Brave Search API), só para provas sem foto: procura
+   "nome da prova medalha" e aceita a foto só se o título bater com o nome
+   (60% das palavras) e não citar outro ano. Na página aparece como "foto
+   encontrada na internet; pode ser de outra edição".
+O Instagram e a Ticket Sports proíbem coleta automática (robots.txt), por
+isso não são lidos diretamente.
+
+COMO LIGAR A BUSCA DE MEDALHAS (uma vez só, tudo pelo navegador)
+1. Crie uma conta em https://api-dashboard.search.brave.com e escolha o
+   plano "Search". Ele dá US$ 5 de crédito grátis por mês (1.000 buscas) e
+   é pré-pago: só cobra se você comprar crédito a mais. Pede cartão.
+2. Em "API Keys", crie uma chave e copie.
+3. No GitHub: repositório corridas-e-maratonas > Settings > Secrets and
+   variables > Actions > New repository secret. Nome: BRAVE_API_KEY.
+   Valor: a chave. Salve.
+4. Pronto. O robô faz até 30 buscas por dia (cabe no crédito grátis),
+   começando pelas provas mais próximas. Para mudar o limite: na mesma tela,
+   aba "Variables", crie BRAVE_MAX_POR_DIA com o número desejado.

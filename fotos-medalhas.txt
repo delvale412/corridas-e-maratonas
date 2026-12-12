@@ -1,0 +1,11 @@
+# Fotos de medalha colocadas à mão. Têm prioridade sobre as que o robô encontra.
+# Para editar: abra este arquivo no GitHub, clique no lápis (Edit), escreva e
+# clique em "Commit changes". A foto aparece no site na próxima atualização (22h)
+# ou na hora, em Actions > "Atualizar corridas" > Run workflow.
+#
+# Uma prova por linha:   parte do nome da prova | link da foto (começando com https://)
+# O link precisa ser da imagem (termina em .jpg, .png ou .webp, de preferência).
+# Links copiados do Instagram param de funcionar depois de alguns dias.
+#
+# Exemplo (tire o # do começo para valer):
+# Corrida do Samba - Etapa Boa Vista | https://site-do-organizador.com.br/medalha.jpg

@@ -32,6 +32,10 @@ jobs:
         run: bash .github/gravar.sh "Atualiza calendário de corridas"
       - name: Coletar detalhes, valores, kits e fotos
         run: python -u coletar.py
+        env:
+          # chave da busca de imagens (Brave Search API); sem ela, a busca de medalhas fica desligada
+          BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
+          BRAVE_MAX_POR_DIA: ${{ vars.BRAVE_MAX_POR_DIA || '30' }}
       - name: Gravar se mudou
         if: always()
         run: bash .github/gravar.sh "Atualiza detalhes das corridas"

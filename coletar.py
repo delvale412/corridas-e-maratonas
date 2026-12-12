@@ -11,6 +11,7 @@ import csv
 import html
 import io
 import json
+import os
 import re
 import sys
 import threading
@@ -743,6 +744,140 @@ def completar_inscricoes(provas, limite=None):
             if campo in c:
                 p[campo] = c[campo]
 
+# ---------- fotos de medalha: lista manual e busca de imagens (Brave Search API) ----------
+FOTOS_MANUAIS = SAIDA.parent.parent / "fotos-medalhas.txt"
+CACHE_BUSCA = SAIDA.parent / "medalhas_busca.json"
+BRAVE_URL = "https://api.search.brave.com/res/v1/images/search"
+PALAVRAS_GENERICAS = {
+    "corrida", "corridas", "de", "da", "do", "das", "dos", "e", "a", "o", "em", "no", "na", "run", "running",
+    "etapa", "edicao", "ed", "km", "k", "rustica", "pedestre", "caminhada", "circuito", "trail", "kids",
+    "night", "noturna", "meia", "maratona", "desafio", "prova", "1a", "2a", "3a", "4a", "5a", "6a", "7a",
+    "8a", "9a", "10a", "anual", "tradicional", "oficial", "solidaria",
+}
+HOSTS_QUE_EXPIRAM = re.compile(r"cdninstagram|fbcdn|fbsbx|lookaside", re.I)
+
+
+def _palavras(texto):
+    return [w for w in re.findall(r"[a-z0-9]+", sem_acento(texto)) if w not in PALAVRAS_GENERICAS and len(w) >= 3
+            and not w.isdigit()]
+
+
+def aplicar_fotos_manuais(provas):
+    """Linhas "parte do nome da prova | link da foto" no arquivo fotos-medalhas.txt (editável no GitHub)."""
+    try:
+        linhas = FOTOS_MANUAIS.read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return 0
+    n = 0
+    for linha in linhas:
+        if linha.strip().startswith("#") or "|" not in linha:
+            continue
+        nome, url = (x.strip() for x in linha.split("|", 1))
+        if not nome or not url.startswith("https://"):
+            continue
+        alvo = sem_acento(nome)
+        for p in provas:
+            if alvo in sem_acento(p["nome"]):
+                p["medalha_foto"], p["medalha_origem"] = url, "manual"
+                p.pop("medalha_fonte", None)
+                n += 1
+    return n
+
+
+def _nota_resultado(r, p):
+    """Quanto um resultado da busca de imagens parece ser a medalha desta prova (0 = não é)."""
+    titulo = sem_acento(r.get("title") or "")
+    pagina = sem_acento(urllib.parse.unquote(r.get("url") or ""))
+    imagem = sem_acento(urllib.parse.unquote(((r.get("properties") or {}).get("url")) or ""))
+    tudo = f"{titulo} {pagina} {imagem}"
+    if not re.search(r"medalh|medal|finisher", tudo):
+        return 0
+    if re.search(r"trofeu|camiseta|percurso|mapa|logo|resultado", titulo):
+        return 0
+    chave = _palavras(p["nome"]) or [w for w in re.findall(r"[a-z0-9]+", sem_acento(p["nome"])) if len(w) >= 3]
+    if not chave:
+        return 0
+    achadas = sum(1 for w in chave if w in tudo)
+    fracao = achadas / len(chave)
+    if fracao < 0.6:
+        return 0
+    ano = p["data"][:4]
+    anos = set(re.findall(r"\b20[12]\d\b", f"{titulo} {pagina}"))
+    if anos and ano not in anos:
+        return 0  # foto de outra edição
+    nota = fracao * 2 + (1 if ano in anos else 0) + (0.5 if sem_acento(p["cidade"]) in tudo else 0)
+    nota += {"high": 1, "medium": 0.5}.get(r.get("confidence"), 0)
+    if p.get("site") and urllib.parse.urlsplit(p["site"]).netloc.split(":")[0] in (r.get("url") or ""):
+        nota += 1
+    return nota
+
+
+def buscar_medalhas(provas):
+    """Para provas futuras sem foto da medalha, procura "<nome> medalha" na busca de imagens do Brave.
+    Só roda com a chave BRAVE_API_KEY (segredo do GitHub). Limite diário em BRAVE_MAX_POR_DIA
+    (padrão 30, que cabe nos US$ 5 de crédito grátis por mês)."""
+    chave = os.environ.get("BRAVE_API_KEY", "").strip()
+    try:
+        cache = json.loads(CACHE_BUSCA.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        cache = {}
+    hoje = hoje_brasil()
+    ids = {p["id"] for p in provas}
+    cache = {k: v for k, v in cache.items() if k in ids}
+    if chave:
+        try:
+            limite = int(os.environ.get("BRAVE_MAX_POR_DIA", "30"))
+        except ValueError:
+            limite = 30
+        faltam = [p for p in provas if p["data"] >= hoje.isoformat() and not p.get("medalha_foto")
+                  and not p.get("cancelada") and (
+                      p["id"] not in cache or (not cache[p["id"]].get("foto") and
+                      (hoje - date.fromisoformat(cache[p["id"]]["visto"])).days >= 21))]
+        faltam = faltam[:max(0, limite)]
+        print(f"Busca de medalhas: {len(faltam)} provas.", flush=True)
+        achou = 0
+        for p in faltam:
+            q = f"{p['nome']} medalha"
+            url = BRAVE_URL + "?" + urllib.parse.urlencode(
+                {"q": q, "country": "BR", "search_lang": "pt-br", "count": 40, "safesearch": "strict"})
+            req = urllib.request.Request(url, headers={"X-Subscription-Token": chave, "Accept": "application/json",
+                                                       "User-Agent": USER_AGENT})
+            try:
+                time.sleep(1.1)
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    dados = json.loads(r.read().decode("utf-8", "replace"))
+            except urllib.error.HTTPError as e:
+                print(f"  busca parou: erro {e.code} (crédito acabou ou chave inválida?)")
+                break
+            except Exception as e:
+                print(f"  busca falhou ({e})")
+                continue
+            melhor, nota = None, 0
+            for res in dados.get("results", []):
+                n = _nota_resultado(res, p)
+                if n > nota:
+                    melhor, nota = res, n
+            item = {"visto": hoje.isoformat()}
+            if melhor:
+                original = (melhor.get("properties") or {}).get("url") or ""
+                mini = (melhor.get("thumbnail") or {}).get("src") or ""
+                foto = original if original.startswith("https://") and not HOSTS_QUE_EXPIRAM.search(original) else mini
+                if foto.startswith("https://"):
+                    item.update({"foto": foto, "reserva": mini if mini != foto else "",
+                                 "fonte": melhor.get("source") or urllib.parse.urlsplit(melhor.get("url", "")).netloc})
+                    achou += 1
+            cache[p["id"]] = item
+        print(f"  medalhas encontradas na busca: {achou}")
+    else:
+        print("Busca de medalhas desligada (sem BRAVE_API_KEY).")
+    CACHE_BUSCA.write_text(json.dumps(cache, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+    for p in provas:
+        c = cache.get(p["id"], {})
+        if c.get("foto") and not p.get("medalha_foto"):
+            p["medalha_foto"], p["medalha_origem"], p["medalha_fonte"] = c["foto"], "busca", c.get("fonte", "")
+            if c.get("reserva"):
+                p["medalha_reserva"] = c["reserva"]
+
 
 def main():
     args = sys.argv[1:]
@@ -782,6 +917,13 @@ def main():
         completar_detalhes(todas, limite)
         if "--sem-inscricoes" not in args:
             completar_inscricoes(todas, limite_insc)
+
+    # Fotos de medalha: a lista manual vale mais; depois a busca de imagens (se houver chave)
+    n_man = aplicar_fotos_manuais(todas)
+    if n_man:
+        print(f"Fotos de medalha da lista manual: {n_man}")
+    if "--sem-busca" not in args and not sem_detalhes:
+        buscar_medalhas(todas)
 
     # Nada é retirado por inscrição encerrada, prova realizada ou cancelada: tudo fica
     # na lista com um aviso (pedido do usuário). Provas realizadas que saíram do
