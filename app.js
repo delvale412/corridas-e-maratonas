@@ -922,7 +922,7 @@ fetch("dados/corridas.json", { cache: "no-cache" })
     if (c && dados.total) {
       const pct = (n) => `${Math.round((100 * n) / dados.total)}%`;
       el.cobertura.textContent = `${inteiro.format(dados.total)} provas: ` +
-        `${pct(c.com_valor)} com valor, ${pct(c.com_kit)} com kit e ${pct(c.com_foto_medalha)} com foto da medalha.`;
+        `${pct(c.com_valor)} com valor e ${pct(c.com_kit)} com kit.`;
     }
     criarChipsTipo();
     aplicarEndereco();
