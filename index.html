@@ -53,6 +53,34 @@
       </div>
     </fieldset>
 
+    <fieldset class="distancias">
+      <legend>Quando</legend>
+      <div id="f-quando" class="chips" role="group" aria-label="Período">
+        <button type="button" class="chip" data-quando="fds" aria-pressed="false">Este fim de semana</button>
+        <button type="button" class="chip" data-quando="30" aria-pressed="false">Próximos 30 dias</button>
+      </div>
+    </fieldset>
+
+    <fieldset class="distancias">
+      <legend>Mostrar só</legend>
+      <div id="f-so" class="chips" role="group" aria-label="Mostrar só">
+        <button type="button" class="chip" data-so="medalha" aria-pressed="false">🏅 Com foto da medalha</button>
+        <button type="button" class="chip" data-so="valor" aria-pressed="false">R$ Com valor informado</button>
+        <button type="button" class="chip" data-so="abertas" aria-pressed="false">Inscrições não encerradas</button>
+        <button type="button" class="chip" data-so="favoritas" aria-pressed="false">★ Minhas favoritas</button>
+      </div>
+      <label class="valor-max">Valor até
+        <select id="f-valor">
+          <option value="">Qualquer valor</option>
+          <option value="0">Gratuitas</option>
+          <option value="50">R$ 50</option>
+          <option value="100">R$ 100</option>
+          <option value="150">R$ 150</option>
+          <option value="250">R$ 250</option>
+        </select>
+      </label>
+    </fieldset>
+
     <div class="perto">
       <button id="btn-perto" type="button" class="botao">📍 Perto de mim</button>
       <label id="raio-rotulo" hidden>Raio
@@ -73,7 +101,8 @@
       <button id="btn-limpar" type="button" class="botao secundario">Limpar filtros</button>
       <span id="perto-msg" class="nota" role="status"></span>
     </div>
-    <p class="nota">A localização é usada só no seu aparelho, para calcular a distância. Ela não é enviada a ninguém.</p>
+    <p class="nota">A localização é usada só no seu aparelho, para calcular a distância. Ela não é enviada a ninguém.
+    Os filtros ficam no endereço da página: salve nos favoritos do navegador para voltar direto a eles.</p>
   </section>
 
   <p id="contagem" class="contagem" role="status" aria-live="polite"></p>
@@ -81,8 +110,10 @@
 </main>
 
 <footer class="rodape conteudo">
-  <p>Dados coletados da página pública <a id="fonte" href="https://www.corridasbr.com.br/" rel="noopener noreferrer" target="_blank">CorridasBR</a>
-  respeitando o robots.txt do site. Guardamos só fatos (nome, data, local e distâncias) e o link da página da prova.
+  <p>Calendário coletado da página pública <a id="fonte" href="https://www.corridasbr.com.br/" rel="noopener noreferrer" target="_blank">CorridasBR</a>;
+  valor, itens do kit e foto da medalha vêm da página de inscrição de cada prova, quando o site permite (robots.txt).
+  Guardamos só fatos e links: as fotos de medalha são exibidas direto do site do organizador, não são copiadas.
+  Valores e kits são lidos automaticamente e podem estar incompletos ou desatualizados.
   Coordenadas das cidades: dados públicos do IBGE. Sempre confirme no site do organizador.</p>
 </footer>
 <script src="app.js"></script>

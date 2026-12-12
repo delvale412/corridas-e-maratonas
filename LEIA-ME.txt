@@ -1,38 +1,57 @@
 CORRIDAS E MARATONAS
 ====================
 
-Página que lista corridas de rua e maratonas do Brasil, com filtros por
-estado, cidade, mês e distância (5K, 10K, 21K, 42K) e o botão "Perto de mim".
-Só mostra provas futuras, em ordem de data.
+Site: https://delvale412.github.io/corridas-e-maratonas/
+
+Página que lista corridas de rua e maratonas do Brasil.
+- Filtros: estado, cidade, mês, nome, distância (5K, 10K, 21K, 42K),
+  "este fim de semana", "próximos 30 dias", valor máximo,
+  "com foto da medalha", "inscrições não encerradas" e "minhas favoritas".
+- "Perto de mim": calcula a distância no navegador; a localização nunca sai
+  do aparelho.
+- Em cada prova: valor da inscrição, itens do kit citados (camiseta,
+  medalha, chip...), foto da medalha quando o site do organizador a mostra,
+  local da largada com link para o mapa, link da inscrição, botão para
+  adicionar à agenda do celular e botão de compartilhar.
+- Favoritas (estrela) ficam guardadas só neste navegador.
+- Os filtros ficam no endereço da página: salve nos favoritos do navegador.
+
+Atualização automática
+----------------------
+O GitHub atualiza os dados sozinho toda segunda-feira de madrugada.
+Para atualizar na hora, sem terminal: no GitHub, abra o repositório,
+aba "Actions" > "Atualizar corridas" > botão "Run workflow".
+A primeira coleta completa demora cerca de 2 horas; as seguintes são mais
+rápidas, porque só abrem as páginas de provas novas ou antigas.
 
 O que tem aqui
 --------------
 index.html, estilo.css, app.js   A página (claro e escuro automático).
-dados/corridas.json              As provas coletadas (a página lê este arquivo).
+dados/corridas.json              As provas (a página lê este arquivo).
+dados/detalhes.json              Memória dos detalhes já lidos (largada, site).
+dados/inscricoes.json            Memória do que foi lido nas inscrições.
 coletar.py                       Coletor em Python puro (sem instalar nada).
-
-Como atualizar os dados
------------------------
-Rode:  python coletar.py
-(ou, para testar com poucos estados:  python coletar.py SP RJ)
-Depois envie o dados/corridas.json novo para o GitHub. A página mostra a
-data da coleta no topo.
+.github/workflows/atualizar.yml  A atualização automática semanal.
 
 Como o coletor se comporta
 --------------------------
-- Lê só o calendário público do CorridasBR (corridasbr.com.br).
-- Respeita o robots.txt e espera 3 segundos entre um acesso e outro.
-- Guarda só fatos: nome da prova, data, cidade/UF, distâncias e o link da
-  página da prova. Não copia fotos nem textos longos.
-- As coordenadas das cidades vêm de dados públicos do IBGE (repositório
+- Calendário: página pública do CorridasBR (corridasbr.com.br).
+- Valor, kit e foto da medalha: página de inscrição de cada prova
+  (Even3, Ticket Sports, Sympla etc.), só quando o robots.txt do site
+  permite.
+- Espera 3 segundos entre um acesso e outro ao mesmo site.
+- Guarda só fatos curtos e links. As fotos de medalha NÃO são copiadas:
+  a página mostra a imagem direto do site do organizador.
+- Valor e kit são lidos automaticamente do texto da página de inscrição e
+  podem estar incompletos ou errados (ex.: lote mudou). Muitas plataformas
+  carregam o preço só por JavaScript; nesses casos o valor fica em branco.
+- Coordenadas das cidades: dados públicos do IBGE (repositório
   kelvins/municipios-brasileiros, licença MIT).
 
-Privacidade
------------
-O "Perto de mim" calcula tudo no navegador. A localização nunca sai do
-aparelho.
+Para rodar no computador (opcional):  python coletar.py
+Mais rápido, sem abrir as páginas de cada prova:  python coletar.py --sem-detalhes
 
 Aviso
 -----
-Confirme sempre no site do organizador: datas, distâncias e inscrições
+Confirme sempre no site do organizador: datas, valores, kits e inscrições
 podem mudar.

@@ -1,0 +1,680 @@
+{
+"ac-65655": {
+"kit": [
+"Medalha",
+"Número de peito"
+],
+"preco_max": 55.0,
+"preco_min": 35.0,
+"site": "https://www.acrerunning.com.br/loja/e/corrida-rede-amaz%C3%B4nia-2026",
+"visto": "2026-12-11"
+},
+"al-64033": {
+"encerradas": true,
+"site": "https://www.ticketsports.com.br/e/FOX+SUMMER+RUN+2026-88556",
+"visto": "2026-12-11"
+},
+"al-65881": {
+"kit": [
+"Camiseta"
+],
+"preco_max": 89.25,
+"preco_min": 89.25,
+"site": "https://sportingcrono.com.br/evento/3a-corrida-da-imaculada-feira-grande-al",
+"visto": "2026-12-11"
+},
+"al-66344": {
+"kit": [
+"Medalha",
+"Sacola/mochila"
+],
+"site": "https://sportingcrono.com.br/evento/circuito-sesc-de-corridas-uniao-dos-palmares-al/",
+"visto": "2026-12-11"
+},
+"ap-65118": {
+"site": "https://esportecorrida.com.br/v3/evento.php?evt=2874",
+"visto": "2026-12-11"
+},
+"ba-63217": {
+"site": "https://centraldacorrida.com.br/evento/black-bull-night-run",
+"visto": "2026-12-11"
+},
+"ba-63584": {
+"site": "https://www.centraldasinscricoes.com.br/evento/2026/corrida-de-rua/quem-tem-runners-vai-com-fe-2026",
+"visto": "2026-12-11"
+},
+"ba-66329": {
+"site": "https://www.sympla.com.br/evento/corrida-maluca-jazz/3670754",
+"visto": "2026-12-11"
+},
+"ce-62690": {
+"kit": [
+"Medalha",
+"Número de peito"
+],
+"site": "https://www.sympla.com.br/evento/avia-no-pace-2026/3479485",
+"visto": "2026-12-11"
+},
+"ce-65258": {
+"site": "https://cronusride.com.br/event/corrida-pmce-crateus-2026_1",
+"visto": "2026-12-11"
+},
+"ce-65405": {
+"site": "https://www.sympla.com.br/evento/beach-run-areia-mar/3648262",
+"visto": "2026-12-11"
+},
+"ce-65771": {
+"kit": [
+"Frutas/lanche"
+],
+"site": "https://www.sympla.com.br/evento/downwind-run-12-12-sabado/3655836",
+"visto": "2026-12-11"
+},
+"ce-66104": {
+"encerradas": true,
+"kit": [
+"Camiseta",
+"Medalha",
+"Hidratação"
+],
+"preco_max": 79.9,
+"preco_min": 79.9,
+"site": "https://cronoscentrosul.com.br/eventos/v-corrida-unific",
+"visto": "2026-12-11"
+},
+"df-65765": {
+"site": "https://centraldacorrida.com.br/evento/pontaorun-christmas-edition",
+"visto": "2026-12-11"
+},
+"df-66511": {
+"encerradas": true,
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip"
+],
+"preco_max": 159.9,
+"preco_min": 159.9,
+"site": "https://www.contapassos.com.br/eventos/formularun",
+"visto": "2026-12-11"
+},
+"es-64161": {
+"kit": [
+"Camiseta",
+"Medalha"
+],
+"medalha_foto": "https://i.postimg.cc/QdF3GdQw/medalha-corrida-daiane.jpg",
+"preco_max": 55.0,
+"preco_min": 15.0,
+"site": "https://www.atletis.com.br/evento/corrida-de-aniversario-8112",
+"visto": "2026-12-11"
+},
+"es-64850": {
+"encerradas": true,
+"site": "https://www.ticketsports.com.br/e/CORRIDA+DO+SAMBA+-+ETAPA+BOA+VISTA+EXTRABOM-88619",
+"visto": "2026-12-11"
+},
+"es-65188": {
+"encerradas": true,
+"site": "https://www.ticketsports.com.br/e/Mahalo+Run+2026-88911",
+"visto": "2026-12-11"
+},
+"go-65030": {
+"site": "https://centraldacorrida.com.br/evento/9corridadesafiodolago",
+"visto": "2026-12-11"
+},
+"go-65045": {
+"site": "https://centraldacorrida.com.br/evento/corrida-do-papai-noel-2026",
+"visto": "2026-12-11"
+},
+"go-65409": {
+"bloqueado": true,
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2801",
+"visto": "2026-12-11"
+},
+"go-65426": {
+"bloqueado": true,
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2539",
+"visto": "2026-12-11"
+},
+"go-66363": {
+"bloqueado": true,
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2848",
+"visto": "2026-12-11"
+},
+"ma-65464": {
+"site": "https://www.sympla.com.br/evento/longao-mansur-sports-e-rt-corridas/3651867",
+"visto": "2026-12-11"
+},
+"mg-53238": {
+"site": "https://www.inscricaodecorrida.com.br/evento/sexta-edicao-trilhas-da-virada",
+"visto": "2026-12-11"
+},
+"mg-61257": {
+"encerradas": true,
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Frutas/lanche"
+],
+"preco_max": 95.0,
+"preco_min": 50.0,
+"site": "https://www.inscricaodecorrida.com.br/evento/i-corrida-da-guarda-municipal-de-ouro-branco",
+"visto": "2026-12-11"
+},
+"mg-61959": {
+"encerradas": true,
+"kit": [
+"Medalha"
+],
+"preco_max": 284.32,
+"preco_min": 113.66,
+"site": "https://www.portaldascorridas.com.br/event-details/1-corrida-da-policia-civil-pocos-de-caldas",
+"visto": "2026-12-11"
+},
+"mg-61999": {
+"encerradas": true,
+"site": "https://www.ticketsports.com.br/e/CAF%C3%89+ENERGY+RUN+2026-88046",
+"visto": "2026-12-11"
+},
+"mg-64073": {
+"encerradas": true,
+"kit": [
+"Medalha",
+"Número de peito",
+"Sacola/mochila",
+"Frutas/lanche"
+],
+"preco_max": 60.0,
+"preco_min": 30.0,
+"site": "https://www.corridao.com.br/site/corrida/index/bahamas-muriae-night-run-nova-data-12-12.html?utm_source=corridinhas&utm_medium=site&utm_campaign=race-bahamas-muriae-night-run-nova-data-12-12-2026&utm_content=cupom",
+"visto": "2026-12-11"
+},
+"mg-65066": {
+"kit": [
+"Medalha"
+],
+"site": "https://www.sympla.com.br/evento/corre-bebe/3633777",
+"visto": "2026-12-11"
+},
+"mg-65309": {
+"site": "https://www.tfsports.com.br/eventos/05311a79-1383-4548-9eea-33237aec6af9",
+"visto": "2026-12-11"
+},
+"mg-65372": {
+"kit": [
+"Medalha",
+"Número de peito",
+"Chip"
+],
+"site": "https://www.corridinhas.com.br/race/desafio-h2-team-night-run-7-etapa-abre-campo-2026",
+"visto": "2026-12-11"
+},
+"mg-65778": {
+"site": "https://www.sympla.com.br/evento/run-music-gv-treinao-com-confraternizacao-lagoa-santa/3655411",
+"visto": "2026-12-11"
+},
+"mg-66461": {
+"kit": [
+"Camiseta",
+"Medalha",
+"Hidratação",
+"Frutas/lanche"
+],
+"site": "https://viaesporte.com/evento/ultimo-corre-do-ano-1-edicao-2026",
+"visto": "2026-12-11"
+},
+"mg-66508": {
+"encerradas": true,
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Sacola/mochila"
+],
+"preco_max": 140.0,
+"preco_min": 60.0,
+"site": "https://www.timeticket.com.br/evento/santa-claus-run-kids-2026-2-edicao-mubh8jwj",
+"visto": "2026-12-11"
+},
+"ms-63144": {
+"site": "https://www.kmaisclube.com.br/eventos/5-corrida-do-natal-informacoes-gerais/ppV0WOtKOQ8CODGfplp7",
+"visto": "2026-12-11"
+},
+"ms-63676": {
+"encerradas": true,
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip"
+],
+"preco_max": 500.0,
+"preco_min": 30.0,
+"site": "https://www.kmaisclube.com.br/eventos/4-corrida-de-aniversario-de-caarapo-68-anos-aac-runners/86tTSPgM9bIeZhb0uwZz",
+"visto": "2026-12-11"
+},
+"ms-64487": {
+"encerradas": true,
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Hidratação",
+"Seguro"
+],
+"site": "https://www.kmaisclube.com.br/eventos/3-corrida-da-engenharia-agronomia-e-geociencias-de-ms/D9wbxVdSAjB2naULM21U",
+"visto": "2026-12-11"
+},
+"ms-64899": {
+"encerradas": true,
+"kit": [
+"Camiseta",
+"Medalha",
+"Hidratação"
+],
+"site": "https://www.kmaisclube.com.br/eventos/sesc-em-movimento-ladario/YxcLTgOEtktVfX9mDirg",
+"visto": "2026-12-11"
+},
+"mt-64462": {
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip"
+],
+"preco_max": 88.0,
+"preco_min": 88.0,
+"site": "https://rogeriocustela.com.br/produto/1a-corrida-eu-corro-e-pra-comer/",
+"visto": "2026-12-11"
+},
+"mt-64949": {
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip"
+],
+"preco_max": 60.0,
+"preco_min": 60.0,
+"site": "https://www.morro-mt.com.br/eventos/4a-edicao-corrida-belvedere-803",
+"visto": "2026-12-11"
+},
+"mt-65396": {
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito"
+],
+"preco_max": 400.0,
+"preco_min": 20.0,
+"site": "https://mi.minhasinscricoes.com.br/Evento/MaratonadeRevezamentoCuiabaXChapada2026",
+"visto": "2026-12-11"
+},
+"mt-65929": {
+"site": "https://agitoesportes.com.br/event/corrida-de-aniversario-45-anos-de-juara",
+"visto": "2026-12-11"
+},
+"pa-58949": {
+"encerradas": true,
+"site": "https://www.ticketsports.com.br/e/2%C2%AA+CORRIDA+DA+BIBLIA-86441",
+"visto": "2026-12-11"
+},
+"pa-65270": {
+"encerradas": true,
+"site": "https://esportecorrida.com.br/v3/evento.php?evt=2885",
+"visto": "2026-12-11"
+},
+"pa-65283": {
+"site": "https://pscronos.com.br/#/evento/treinao-do-cardoso-anos-80",
+"visto": "2026-12-11"
+},
+"pb-62077": {
+"site": "https://www.race83.com.br/new/evento/619/2026/corrida-de-rua/natalina-run",
+"visto": "2026-12-11"
+},
+"pb-65227": {
+"preco_max": 60.0,
+"preco_min": 40.0,
+"site": "https://giroingressos.com.br/e/corrida-natal-luz-mariel-youpydys",
+"visto": "2026-12-11"
+},
+"pb-65310": {
+"site": "https://www.tfsports.com.br/eventos/2781125f-da26-459b-8ceb-fc30cf1698de",
+"visto": "2026-12-11"
+},
+"pe-62287": {
+"encerradas": true,
+"site": "https://www.ticketsports.com.br/e/14%C2%AA+FAMILY+RUN-88138",
+"visto": "2026-12-11"
+},
+"pe-65063": {
+"site": "https://doity.com.br/corrida-de-bar-em-bar--2-edio",
+"visto": "2026-12-11"
+},
+"pi-65672": {
+"site": "https://cronusride.com.br/event/4-corrida-de-pedestre-de-assuncao-do-piaui",
+"visto": "2026-12-11"
+},
+"pr-63399": {
+"encerradas": true,
+"site": "https://www.ticketsports.com.br/e/maratona+kids+boulevard+-+etapa+natal-88370",
+"visto": "2026-12-11"
+},
+"pr-64450": {
+"encerradas": true,
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Hidratação",
+"Frutas/lanche"
+],
+"medalha_foto": "https://storage-assessocor.imgix.net/uploads/event_edition_file/0b24b85eea76c855b6ca53bd0abe19b4.jpg",
+"preco_max": 59.9,
+"preco_min": 25.0,
+"site": "https://app.assessocor.online/evento/corrida-e-caminhada-sindaruc/937",
+"visto": "2026-12-11"
+},
+"pr-65519": {
+"site": "https://disposicao.com.br/1-beer-run-de-arapongas",
+"visto": "2026-12-11"
+},
+"rj-63096": {
+"encerradas": true,
+"site": "https://www.ticketsports.com.br/e/REI+E+RAINHA+DO+MAR+COPACABANA+2026-88117",
+"visto": "2026-12-11"
+},
+"rj-63332": {
+"site": "https://www.cronovr.com.br/corrida/275/nerd-run-pokemon",
+"visto": "2026-12-11"
+},
+"rj-63407": {
+"encerradas": true,
+"site": "https://www.ticketsports.com.br/e/3%C2%AA+CORRIDA+E+CAMINHADA+MARIC%C3%81+NIGHT+RUN+2026-88353",
+"visto": "2026-12-11"
+},
+"rj-64511": {
+"site": "https://giroingressos.com.br/e/night-run-do-corre-das-amigas-2/regulamento",
+"visto": "2026-12-11"
+},
+"rj-64893": {
+"site": "https://www.cronovr.com.br/corrida/295/nutri-day-festival",
+"visto": "2026-12-11"
+},
+"rj-64912": {
+"preco_max": 24.99,
+"preco_min": 24.99,
+"site": "https://giroingressos.com.br/e/corre-noel",
+"visto": "2026-12-11"
+},
+"rj-65023": {
+"kit": [
+"Camiseta",
+"Medalha"
+],
+"site": "https://www.sympla.com.br/evento/corrida-do-malandro/3636054",
+"visto": "2026-12-11"
+},
+"rj-65368": {
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Hidratação"
+],
+"site": "https://www.sympla.com.br/evento/3-edicao-corrida-para-familia-especial-de-fim-de-ano/3646407",
+"visto": "2026-12-11"
+},
+"rj-66333": {
+"site": "https://www.sympla.com.br/evento/sprint-run-edicao-natal-2026/3672174",
+"visto": "2026-12-11"
+},
+"rj-66474": {
+"encerradas": true,
+"gratuita": true,
+"site": "https://viaesporte.com/evento/corrida-ucl-1-edicao-laecel",
+"visto": "2026-12-11"
+},
+"rn-64516": {
+"encerradas": true,
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Hidratação",
+"Seguro"
+],
+"preco_max": 154.0,
+"preco_min": 149.0,
+"site": "https://www.movnow.com.br/eventos/401-16k-ginga-com-tapioca",
+"visto": "2026-12-11"
+},
+"rn-64662": {
+"preco_max": 49.35,
+"preco_min": 27.42,
+"site": "https://www.mccrono.com.br/event-details/4-corrida-de-emacipacao-de-rafael-godeiro",
+"visto": "2026-12-11"
+},
+"rn-65508": {
+"encerradas": true,
+"site": "https://www.ticketsports.com.br/e/MARATONA+KIDS+BOULEVARD+-+ETAPA+NATAL-88370",
+"visto": "2026-12-11"
+},
+"ro-65454": {
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Hidratação"
+],
+"preco_max": 70.0,
+"preco_min": 50.0,
+"site": "https://www.sympla.com.br/evento/2-corrida-da-policia-penal/3653814",
+"visto": "2026-12-11"
+},
+"rr-66060": {
+"site": "https://inscricoesroraima.com.br/corridas/fogo-11-edicao",
+"visto": "2026-12-11"
+},
+"rs-60123": {
+"site": "https://app.sprinta.com.br/e/corrida-noturna-unimed-serra-gaucha_1f13",
+"visto": "2026-12-11"
+},
+"rs-62353": {
+"encerradas": true,
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Sacola/mochila",
+"Hidratação"
+],
+"preco_max": 99.9,
+"preco_min": 5.0,
+"site": "https://vqvcorridas.com.br/resultados/viii-portao-night-run-individual",
+"visto": "2026-12-11"
+},
+"rs-63114": {
+"encerradas": true,
+"kit": [
+"Camiseta",
+"Medalha",
+"Boné/viseira",
+"Squeeze/garrafa"
+],
+"site": "https://www.mea.org.br/programacao/corrida-mea-comemoracao-do-aniversario-de-3-anos-do-memorial-da-evolucao-agricola",
+"visto": "2026-12-11"
+},
+"rs-63618": {
+"encerradas": true,
+"site": "https://www.ticketsports.com.br/e/6%C2%AA+CORRIDA+DA+ADVOCACIA-88376",
+"visto": "2026-12-11"
+},
+"rs-63708": {
+"site": "https://app.sprinta.com.br/e/desafio-volta-da-lagoa_2060",
+"visto": "2026-12-11"
+},
+"rs-64109": {
+"site": "https://www.trichip.com.br/evento/2026/corrida-de-rua/2-night-run-tres-coroas",
+"visto": "2026-12-11"
+},
+"rs-64549": {
+"site": "https://app.sprinta.com.br/e/santa-cruz-night-run-7-corrida-de-final-de-ano_221f",
+"visto": "2026-12-11"
+},
+"rs-64657": {
+"site": "https://www.sympla.com.br/evento/caea-run-1-corrida-do-centro-academico-da-escola-de-administracao-da-ufrgs/3614901",
+"visto": "2026-12-11"
+},
+"rs-64702": {
+"site": "https://nexteventosbrasil.com/evento/mamonas-assassinas-run-etapa-porto-alegre",
+"visto": "2026-12-11"
+},
+"rs-65248": {
+"site": "https://app.sprinta.com.br/e/3-mariana-night-run---2026_223a",
+"visto": "2026-12-11"
+},
+"rs-65958": {
+"kit": [
+"Camiseta",
+"Medalha"
+],
+"preco_max": 200.0,
+"preco_min": 70.0,
+"site": "https://cronometraeventos.com.br/evento.php?id=340\\",
+"visto": "2026-12-11"
+},
+"rs-66128": {
+"kit": [
+"Camiseta",
+"Medalha"
+],
+"preco_max": 35.0,
+"preco_min": 35.0,
+"site": "https://www.atletis.com.br/evento/corrida-natalina-de-tucunduva-9591",
+"visto": "2026-12-11"
+},
+"rs-66184": {
+"encerradas": true,
+"kit": [
+"Chip"
+],
+"site": "https://www.chip5.com.br/corridapowerhouse/",
+"visto": "2026-12-11"
+},
+"rs-66185": {
+"site": "https://nexteventosbrasil.com/evento/corrida-dos-jornalistas-2026",
+"visto": "2026-12-11"
+},
+"rs-66186": {
+"erro": "conteúdo application/pdf ignorado",
+"site": "https://www.sesc-rs.com.br/wp-content/uploads/2019/03/Regulamento-3%C2%AA-Corrida-Ver%C3%A3o-Alto-Astral-S%C3%A3o-Jos%C3%A9-do-Norte-2026.pdf",
+"visto": "2026-12-11"
+},
+"rs-66473": {
+"encerradas": true,
+"kit": [
+"Medalha",
+"Hidratação",
+"Frutas/lanche"
+],
+"site": "https://viaesporte.com/evento/1-corrida-solidaria",
+"visto": "2026-12-11"
+},
+"sc-55886": {
+"site": "https://site.blueticket.com.br/evento/39871/ponta-do-papagaio-beach-run-7a-edicao-2026",
+"visto": "2026-12-11"
+},
+"sc-62638": {
+"encerradas": true,
+"kit": [
+"Medalha",
+"Número de peito",
+"Sacola/mochila"
+],
+"site": "https://vemcorrer.com/evento/391-3o-alles-park-night-run",
+"visto": "2026-12-11"
+},
+"sc-63396": {
+"site": "https://www.ticketsports.com.br/e/ECOSSISTEMA+NJR+RUN-86988",
+"visto": "2026-12-11"
+},
+"sc-63606": {
+"encerradas": true,
+"site": "https://www.ticketsports.com.br/e/2%C2%AA+CORRIDA+DE+NATAL+DE+BRUSQUE-88428",
+"visto": "2026-12-11"
+},
+"sc-63967": {
+"encerradas": true,
+"site": "https://www.ticketsports.com.br/e/CORRIDA+MAGIA+DO+NATAL-88554",
+"visto": "2026-12-11"
+},
+"sc-63986": {
+"site": "https://www.pfeventos.com.br/evento/2026/corrida-de-rua/1-corrida-super-auriverde",
+"visto": "2026-12-11"
+},
+"sc-64932": {
+"encerradas": true,
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip"
+],
+"site": "https://www.quedasadventure.com.br/EVENTOS/index.php?id=102",
+"visto": "2026-12-11"
+},
+"sc-65638": {
+"kit": [
+"Medalha",
+"Número de peito",
+"Chip"
+],
+"preco_max": 400.0,
+"preco_min": 200.0,
+"site": "https://www.quedasadventure.com.br/EVENTOS/index.php?id=106",
+"visto": "2026-12-11"
+},
+"se-64460": {
+"site": "https://www.sportschrono.com.br/evento/2026/corrida-de-rua/2-corrida-amigos-do-hu",
+"visto": "2026-12-11"
+},
+"sp-63193": {
+"site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9969",
+"visto": "2026-12-11"
+},
+"sp-64046": {
+"site": "https://giroingressos.com.br/e/xtreme-beat",
+"visto": "2026-12-11"
+},
+"sp-64185": {
+"encerradas": true,
+"site": "https://www.ticketsports.com.br/e/WOMEN%27S+NIGHT+RUN+-+3%C2%AA+EDI%C3%87%C3%83O+%7C+2026-88547",
+"visto": "2026-12-11"
+},
+"sp-64971": {
+"encerradas": true,
+"site": "https://www.ticketsports.com.br/e/CIRCUITO+VAI%C3%8A!+Etapa+polo+shopping+indaiatuba-88769",
+"visto": "2026-12-11"
+},
+"sp-66067": {
+"encerradas": true,
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip"
+],
+"site": "https://myrunning.com.br/Corridas/DetalheEvento?nomeEvento=46%C2%AA-Volta-do-Campus-Unesp-%2F-60-anos-da-FCAV%20-%20Faculdade-de-Ci%C3%AAncias-Agr%C3%A1rias-e-Veterin%C3%A1rias",
+"visto": "2026-12-11"
+}
+}
