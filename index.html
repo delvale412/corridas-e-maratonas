@@ -8,7 +8,7 @@
 <meta name="description" content="Calendário de corridas de rua e maratonas no Brasil: valor, kit, foto da medalha e filtros por estado, cidade, distância e data.">
 <title>Corridas e maratonas</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%85%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="estilo.css?v=6">
+<link rel="stylesheet" href="estilo.css?v=9">
 </head>
 <body>
 <a class="pular" href="#lista">Pular para a lista de provas</a>
@@ -100,6 +100,7 @@
         <button type="button" class="chip" data-so="medalha" aria-pressed="false">🏅 Com foto da medalha</button>
         <button type="button" class="chip" data-so="valor" aria-pressed="false">💲 Com valor informado</button>
         <button type="button" class="chip" data-so="kit" aria-pressed="false">🎽 Com kit informado</button>
+        <button type="button" class="chip" data-so="abertas" aria-pressed="false">✅ Só inscrições abertas</button>
         <button type="button" class="chip" data-so="favoritas" aria-pressed="false">★ Minhas favoritas</button>
       </div>
     </div>
@@ -156,12 +157,12 @@
   <p id="cobertura"></p>
   <p>Calendário coletado da página pública <a id="fonte" href="https://www.corridasbr.com.br/" rel="noopener noreferrer" target="_blank">CorridasBR</a>;
   valor, itens do kit e foto da medalha vêm da página de inscrição de cada prova, quando o site permite (robots.txt).
-  Provas que já aconteceram ou com inscrições encerradas saem da lista na atualização diária (22h).
+  Provas com inscrições encerradas, canceladas/adiadas ou já realizadas (últimos 60 dias) continuam na lista com um aviso; o filtro "Só inscrições abertas" as esconde. A situação é conferida no texto da página de inscrição; provas dos próximos 15 dias são reconferidas todo dia às 22h.
   Fotos de medalha e kit e o cartaz de divulgação são exibidos direto do site do organizador, não são copiados. O Instagram não permite coleta automática (robots.txt), por isso mostramos só o link para o perfil da prova.
   Valores e kits são lidos automaticamente e podem estar incompletos ou desatualizados.
   A previsão do tempo (Open-Meteo) só é pedida quando você toca no botão, e usa a cidade da prova.
   Coordenadas das cidades: dados públicos do IBGE. Sempre confirme no site do organizador.</p>
 </footer>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>

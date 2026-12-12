@@ -34,6 +34,7 @@ ESTADOS_URL = (
 UFS = ["AC", "AL", "AM", "AP", "BA", "CE", "DF", "ES", "GO", "MA", "MG", "MS", "MT",
        "PA", "PB", "PE", "PI", "PR", "RJ", "RN", "RO", "RR", "RS", "SC", "SE", "SP", "TO"]
 SAIDA = Path(__file__).resolve().parent / "dados" / "corridas.json"
+DIAS_REALIZADAS = 60  # provas já realizadas ficam na lista (com aviso) por este tempo
 
 BRASILIA = timezone(timedelta(hours=-3))  # o Brasil não tem mais horário de verão
 
@@ -275,7 +276,7 @@ def completar_detalhes(provas, limite=None):
 # ---------- página de inscrição (site do organizador) ----------
 CACHE_INSCRICOES = SAIDA.parent / "inscricoes.json"
 DIAS_VALIDADE_INSCRICAO = 7  # valores mudam por lote
-VERSAO_INSCRICAO = 2  # aumente quando o leitor mudar, para reler todas as páginas
+VERSAO_INSCRICAO = 3  # aumente quando o leitor mudar, para reler todas as páginas
 ITENS_KIT = [  # (rótulo mostrado, padrão procurado no texto, sem acento)
     ("Camiseta", r"camiset|camisa (?:oficial|da prova|tecnica)|regata"),
     ("Medalha", r"medalha"),
@@ -340,38 +341,113 @@ def _precos_texto(texto):
     return valores
 
 
+RE_IMG_RUIM = re.compile(r"logo|icon|sprite|patrocin|apoio|banner-site|percurso|mapa|trajeto|altimetria|avatar|perfil|whatsapp-icon|selo")
+RE_IMG_VAZIA = re.compile(r"^(?:nd|na|sem[-_ ]?(?:foto|imagem)|indisponivel|placeholder|default|blank|empty|no[-_]?image)\.")
+
+
 def _fotos(t, base):
     """Endereços das imagens que o próprio site apresenta como medalha e como kit
     (não são copiadas: a página mostra direto do site do organizador).
 
-    Vale quando a imagem tem "medalha"/"kit" no nome do arquivo, no alt ou no
-    title, ou quando o texto logo antes dela (legenda/título) fala nisso.
+    Pontos para cada sinal: "medalha"/"kit" no nome do arquivo, alt, title, id ou
+    class da imagem (3); no id/class da seção onde ela está (2); no texto logo
+    antes ou logo depois dela, como título ou legenda (1).
     """
     achadas = {"medalha": [], "kit": []}
     for m in re.finditer(r"<img\b[^>]*>", t, re.I):
         tag = m.group(0)
         attrs = dict((k.lower(), html.unescape(v)) for k, _, v in
                      re.findall(r"([\w-]+)\s*=\s*([\"'])(.*?)\2", tag, re.S))
-        src = attrs.get("data-src") or attrs.get("src") or ""
+        src = attrs.get("data-src") or attrs.get("data-lazy-src") or attrs.get("src") or ""
         if not src or src.startswith("data:"):
             continue
-        rotulo = sem_acento(" ".join([src.rsplit("/", 1)[-1], attrs.get("alt", ""), attrs.get("title", "")]))
-        if re.search(r"logo|icon|sprite|patrocin|apoio|banner-site|percurso|mapa|trajeto|altimetria|avatar|perfil", rotulo):
+        arquivo = sem_acento(src.split("?")[0].rsplit("/", 1)[-1])
+        rotulo = sem_acento(" ".join([arquivo, attrs.get("alt", ""), attrs.get("title", ""),
+                                      attrs.get("id", ""), attrs.get("class", "")]))
+        if RE_IMG_RUIM.search(rotulo) or RE_IMG_VAZIA.search(arquivo):
             continue
         url = urllib.parse.urljoin(base, src)
         if not url.startswith("https://") or re.search(r"\.svg(\?|$)", url, re.I):
             continue
+        html_antes = t[max(0, m.start() - 400):m.start()]
+        secao = sem_acento(" ".join(re.findall(r"(?:id|class)\s*=\s*[\"']([^\"']+)", html_antes)[-4:]))
         antes = sem_acento(_texto_pagina(t[max(0, m.start() - 600):m.start()])).strip()[-90:]
-        ruim_antes = re.search(r"patrocin|apoio|realizac|percurso|mapa", antes)
-        if "medal" in rotulo:
-            achadas["medalha"].append((2, -m.start(), url))
-        elif "medalha" in antes and not ruim_antes:
-            achadas["medalha"].append((1, -m.start(), url))
-        elif re.search(r"\bkit", rotulo):
-            achadas["kit"].append((2, -m.start(), url))
-        elif re.search(r"\bkit (?:do |de |para o )?(?:atleta|corredor|participante|da prova|oficial|completo|premium|basico)|\bkit\s*:", antes) and not ruim_antes:
-            achadas["kit"].append((1, -m.start(), url))
+        depois = sem_acento(_texto_pagina(t[m.end():m.end() + 400])).strip()[:70]
+        perto = antes + " | " + depois
+        ruim_perto = re.search(r"patrocin|apoio|realizac|percurso|mapa|trofeu", perto)
+        for tipo, pad in (("medalha", r"medalh|medal\b|medals?[-_ ]|finisher"),
+                          ("kit", r"\bkit")):
+            if re.search(pad, rotulo):
+                nota = 3
+            elif re.search(pad, secao):
+                nota = 2
+            elif re.search(pad, perto) and not ruim_perto:
+                nota = 1
+            else:
+                continue
+            achadas[tipo].append((nota, -m.start(), url))
+            break
     return tuple(max(achadas[k])[2] if achadas[k] else None for k in ("medalha", "kit"))
+
+
+MESES_PT = {m: i for i, m in enumerate(["janeiro", "fevereiro", "marco", "abril", "maio", "junho", "julho",
+                                        "agosto", "setembro", "outubro", "novembro", "dezembro"], 1)}
+
+
+def _prazo_inscricao(plano, data_prova):
+    """Último dia de inscrição citado no texto (ex.: "inscrições até 10/12",
+    "inscrições de 16/11 a 06/12", "abertas até 10 de dezembro")."""
+    prova = date.fromisoformat(data_prova) if data_prova else None
+    datas = []
+    pad_num = (r"(?:inscric\w*|insc\.|prazo\w*|vendas?)[^.\n|]{0,60}?\b(?:ate|a|encerra\w*(?: em| no dia)?|"
+               r"termin\w*(?: em)?|fim(?: em)?)\s+(?:o dia |dia )?(\d{1,2})[/.](\d{1,2})(?:[/.](\d{2,4}))?")
+    pad_ext = (r"(?:inscric\w*|insc\.|prazo\w*|vendas?)[^.\n|]{0,60}?\b(?:ate|encerra\w*(?: em| no dia)?|"
+               r"termin\w*(?: em)?)\s+(?:o dia |dia )?(\d{1,2}) de (" + "|".join(MESES_PT) + r")(?: de (\d{4}))?")
+    for m in re.finditer(pad_num, plano):
+        datas.append((int(m.group(1)), int(m.group(2)), m.group(3)))
+    for m in re.finditer(pad_ext, plano):
+        datas.append((int(m.group(1)), MESES_PT[m.group(2)], m.group(3)))
+    validas = []
+    for d, mes, a in datas:
+        if a:
+            ano = int(a) + (2000 if len(a) == 2 else 0)
+        elif prova:
+            ano = prova.year - (1 if mes > prova.month + 1 else 0)
+        else:
+            continue
+        try:
+            dt = date(ano, mes, d)
+        except ValueError:
+            continue
+        # prazo de inscrição precisa ser antes da prova (no máx. no mesmo dia) e não muito antes
+        if prova and not (prova - timedelta(days=200) <= dt <= prova):
+            continue
+        validas.append(dt)
+    return max(validas) if validas else None
+
+
+def _encerrada(plano, t, fechado):
+    if fechado:
+        return True
+    if re.search(r'availability\\?"\s*:\s*\\?"https?://schema\.org/(?:SoldOut|Discontinued)', t):
+        return True
+    if re.search(r"(?:inscric\w*|insc\.?|vendas?|ingressos?|vagas)\s+(?:estao |foram |ja )?"
+                 r"(?:encerrad|esgotad|finalizad|fechad)|"
+                 r"evento esgotado|eventos? encerrad|periodo de inscric\w* (?:ja )?(?:foi )?encerrad|"
+                 r"nao ha (?:mais )?(?:ingressos|vagas|inscric\w*) disponive", plano):
+        return True
+    # todos os lotes esgotados: "esgotado" aparece para pelo menos metade dos preços
+    esgotados = len(re.findall(r"\besgotad[oa]s?\b", plano))
+    precos = len(RE_REAIS.findall(plano.replace("r$", "R$")))
+    return esgotados > 0 and precos > 0 and esgotados * 2 >= precos
+
+
+def _cancelada(plano, t):
+    if re.search(r'eventStatus\\?"\s*:\s*\\?"https?://schema\.org/Event(?:Cancelled|Postponed)', t):
+        return True
+    return bool(re.search(r"(?:evento|prova|corrida|maratona)\s+(?:foi\s+)?(?:cancelad|adiad|transferid|suspens)\w*"
+                          r"(?!\s+(?:pela|por|caso|se|em caso))", plano)) and not re.search(
+        r"(?:podera|poderao|pode)\s+ser\s+(?:adiad|cancelad|transferid|suspens)", plano)
 
 
 def _cartaz(t, base):
@@ -439,20 +515,23 @@ def _html_embutido(t):
     return "\n".join(extra), fechado
 
 
-def analisar_inscricao(t, url, nome=""):
+def analisar_inscricao(t, url, nome="", data_prova=""):
     extra, fechado = _html_embutido(t)
     pagina = t + "\n" + extra
     texto = _texto_pagina(pagina)
-    plano = sem_acento(texto)
+    plano = re.sub(r"\s+", " ", sem_acento(texto))
     info = {}
     valores = _precos_jsonld(t) or _precos_texto(texto)
     if valores:
         info["preco_min"] = min(valores)
         info["preco_max"] = max(valores)
-    esgotado_schema = re.search(r'availability\\?"\s*:\s*\\?"https?://schema\.org/(?:SoldOut|Discontinued)', t)
-    if fechado or esgotado_schema or re.search(
-            r"inscric\w* (?:estao |foram )?(?:encerrad|esgotad|finalizad)|evento esgotado|vagas esgotadas", plano):
+    prazo = _prazo_inscricao(plano, data_prova)
+    if prazo:
+        info["inscricoes_ate"] = prazo.isoformat()
+    if _encerrada(plano, t, fechado) or (prazo and prazo < hoje_brasil()):
         info["encerradas"] = True
+    if _cancelada(plano, t):
+        info["cancelada"] = True
     if not valores and re.search(r"inscric\w* (?:e |sao )?gratuit|evento gratuito|corrida gratuita|entrada gratuita|participacao gratuita", plano):
         info["gratuita"] = True
     kit = [rot for rot, pad in ITENS_KIT if re.search(pad, plano)]
@@ -480,10 +559,14 @@ def completar_inscricoes(provas, limite=None):
     hoje = hoje_brasil()
     ids = {p["id"] for p in provas}
     cache = {k: v for k, v in cache.items() if k in ids}
+
+    def validade(p):
+        # provas dos próximos 15 dias são reconferidas todo dia (inscrição pode fechar)
+        return 1 if (date.fromisoformat(p["data"]) - hoje).days <= 15 else DIAS_VALIDADE_INSCRICAO
     faltam = [p for p in provas if p.get("site") and (
         p["id"] not in cache or cache[p["id"]].get("site") != p["site"] or
         cache[p["id"]].get("versao", 1) < VERSAO_INSCRICAO or
-        (hoje - date.fromisoformat(cache[p["id"]].get("visto", "2000-01-01"))).days >= DIAS_VALIDADE_INSCRICAO)]
+        (hoje - date.fromisoformat(cache[p["id"]].get("visto", "2000-01-01"))).days >= validade(p))]
     if limite is not None:
         faltam = faltam[:limite]
     print(f"Inscrições: {len(faltam)} páginas de organizadores para abrir.")
@@ -491,7 +574,7 @@ def completar_inscricoes(provas, limite=None):
     for i, p in enumerate(faltam, 1):
         info = {"site": p["site"], "visto": hoje.isoformat(), "versao": VERSAO_INSCRICAO}
         try:
-            info.update(analisar_inscricao(baixar(p["site"]), p["site"], p["nome"]))
+            info.update(analisar_inscricao(baixar(p["site"]), p["site"], p["nome"], p["data"]))
         except PermissionError:
             bloqueados += 1
             info["bloqueado"] = True
@@ -508,8 +591,8 @@ def completar_inscricoes(provas, limite=None):
         c = cache.get(p["id"], {})
         if c.get("site") != p.get("site"):
             continue
-        for campo in ("preco_min", "preco_max", "gratuita", "encerradas", "kit", "medalha_foto",
-                      "kit_foto", "cartaz", "instagram"):
+        for campo in ("preco_min", "preco_max", "gratuita", "encerradas", "cancelada", "inscricoes_ate",
+                      "kit", "medalha_foto", "kit_foto", "cartaz", "instagram"):
             if campo in c:
                 p[campo] = c[campo]
 
@@ -553,17 +636,40 @@ def main():
         if "--sem-inscricoes" not in args:
             completar_inscricoes(todas, limite_insc)
 
-    # Tira do banco o que não serve mais: prova que já aconteceu e prova com
-    # inscrições encerradas/esgotadas (se reabrir, volta na próxima conferência).
+    # Nada é retirado por inscrição encerrada, prova realizada ou cancelada: tudo fica
+    # na lista com um aviso (pedido do usuário). Provas realizadas que saíram do
+    # calendário do CorridasBR são mantidas do arquivo anterior por DIAS_REALIZADAS dias.
     antes = len(todas)
-    passadas = [p for p in todas if p["data"] < hoje.isoformat()]
-    encerradas = [p for p in todas if p["data"] >= hoje.isoformat() and p.get("encerradas")]
-    todas = [p for p in todas if p["data"] >= hoje.isoformat() and not p.get("encerradas")]
-    print(f"Retiradas: {len(passadas)} já aconteceram, {len(encerradas)} com inscrições encerradas.")
+    try:
+        provas_anteriores = json.loads(SAIDA.read_text(encoding="utf-8")).get("provas", [])
+    except (OSError, ValueError):
+        provas_anteriores = []
+    # a partir do meio-dia, as provas do próprio dia contam como realizadas
+    limite_dia = hoje if datetime.now(BRASILIA).hour >= 12 else hoje - timedelta(days=1)
+    corte = hoje - timedelta(days=DIAS_REALIZADAS)
+    ids_agora = {p["id"] for p in todas}
+    for p in provas_anteriores:
+        if p["id"] not in ids_agora and corte <= date.fromisoformat(p["data"]) <= limite_dia:
+            todas.append(p)
+    todas = [p for p in todas if date.fromisoformat(p["data"]) >= corte]
+    for p in todas:
+        if date.fromisoformat(p["data"]) <= limite_dia:
+            p["realizada"] = True
+        else:
+            p.pop("realizada", None)
+        if p.get("inscricoes_ate") and p["inscricoes_ate"] < hoje.isoformat():
+            p["encerradas"] = True
+    todas.sort(key=lambda p: (p["data"], p["uf"], p["cidade"], p["nome"]))
+    n_real = sum(1 for p in todas if p.get("realizada"))
+    n_canc = sum(1 for p in todas if p.get("cancelada") and not p.get("realizada"))
+    n_enc = sum(1 for p in todas if p.get("encerradas") and not p.get("realizada") and not p.get("cancelada"))
+    print(f"Na lista com aviso: {n_real} já realizadas, {n_canc} canceladas/adiadas, "
+          f"{n_enc} com inscrições encerradas.")
 
     # Trava de segurança: se o site mudou e a coleta veio muito menor, não publica.
     try:
-        anterior = json.loads(SAIDA.read_text(encoding="utf-8")).get("total", 0)
+        # compara só com as provas futuras da vez anterior (as realizadas mantidas não contam)
+        anterior = sum(1 for p in provas_anteriores if not p.get("realizada"))
     except (OSError, ValueError):
         anterior = 0
     if len(ufs) == len(UFS) and anterior and antes < anterior * 0.5:
@@ -573,7 +679,7 @@ def main():
         "coletado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "fonte": {"nome": "CorridasBR", "url": BASE + "/"},
         "total": len(todas),
-        "retiradas": {"ja_aconteceram": len(passadas), "inscricoes_encerradas": len(encerradas)},
+        "com_aviso": {"realizadas": n_real, "canceladas": n_canc, "inscricoes_encerradas": n_enc},
         "cobertura": {
             "com_link_inscricao": sum(1 for p in todas if p.get("site")),
             "com_valor": sum(1 for p in todas if p.get("preco_min") is not None or p.get("gratuita")),

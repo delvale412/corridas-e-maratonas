@@ -1,5 +1,6 @@
 {
 "ac-65655": {
+"encerradas": true,
 "instagram": [
 "https://www.instagram.com/acrerunning/"
 ],
@@ -10,14 +11,14 @@
 "preco_max": 55.0,
 "preco_min": 35.0,
 "site": "https://www.acrerunning.com.br/loja/e/corrida-rede-amaz%C3%B4nia-2026",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "al-64033": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/8RNJE3EDEAHF6PH7AUDMC2ZF31J3MWS9SHEQQVPRN9KLK5H0M3.png",
 "encerradas": true,
 "site": "https://www.ticketsports.com.br/e/FOX+SUMMER+RUN+2026-88556",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "al-65881": {
@@ -32,7 +33,7 @@
 "preco_max": 89.25,
 "preco_min": 89.25,
 "site": "https://sportingcrono.com.br/evento/3a-corrida-da-imaculada-feira-grande-al",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "al-66344": {
@@ -46,7 +47,7 @@
 "Sacola/mochila"
 ],
 "site": "https://sportingcrono.com.br/evento/circuito-sesc-de-corridas-uniao-dos-palmares-al/",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "ap-65118": {
@@ -54,18 +55,18 @@
 "https://www.instagram.com/esportecorrida/"
 ],
 "site": "https://esportecorrida.com.br/v3/evento.php?evt=2874",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "ba-63217": {
 "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1796853509591x890291448513595100/1001743851.jpg",
 "site": "https://centraldacorrida.com.br/evento/black-bull-night-run",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "ba-63584": {
 "site": "https://www.centraldasinscricoes.com.br/evento/2026/corrida-de-rua/quem-tem-runners-vai-com-fe-2026",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "ba-66329": {
@@ -75,7 +76,7 @@
 "https://www.instagram.com/corridaecaminhadadelas/"
 ],
 "site": "https://www.sympla.com.br/evento/corrida-maluca-jazz/3670754",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "ce-62690": {
@@ -85,18 +86,18 @@
 "Número de peito"
 ],
 "site": "https://www.sympla.com.br/evento/avia-no-pace-2026/3479485",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "ce-65258": {
 "site": "https://cronusride.com.br/event/corrida-pmce-crateus-2026_1",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "ce-65405": {
 "cartaz": "https://images.sympla.com.br/6af205ab5942b-lg.png",
 "site": "https://www.sympla.com.br/evento/beach-run-areia-mar/3648262",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "ce-65771": {
@@ -105,7 +106,7 @@
 "Frutas/lanche"
 ],
 "site": "https://www.sympla.com.br/evento/downwind-run-12-12-sabado/3655836",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "ce-66104": {
@@ -119,13 +120,13 @@
 "preco_max": 79.9,
 "preco_min": 79.9,
 "site": "https://cronoscentrosul.com.br/eventos/v-corrida-unific",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "df-65765": {
 "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1794868712101x233415514844812500/Central_da_Corrida_Banner_1920x640_1.png",
 "site": "https://centraldacorrida.com.br/evento/pontaorun-christmas-edition",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "df-66511": {
@@ -140,11 +141,13 @@
 "preco_max": 159.9,
 "preco_min": 159.9,
 "site": "https://www.contapassos.com.br/eventos/formularun",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "es-64161": {
 "cartaz": "https://img.atletis.com.br/800x800,fit/eventos/d4f/a4e/4cb/A10K6IH73TX-4R7F.jpg",
+"encerradas": true,
+"inscricoes_ate": "2026-12-10",
 "instagram": [
 "https://www.instagram.com/dianesilvapersonal/"
 ],
@@ -156,62 +159,62 @@
 "preco_max": 55.0,
 "preco_min": 15.0,
 "site": "https://www.atletis.com.br/evento/corrida-de-aniversario-8112",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "es-64850": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/MLQDS0RKXB1GWSTP0YVR8ILZ67HMV9JINHE5LHHA1GCXWQ44D8.png",
 "encerradas": true,
 "site": "https://www.ticketsports.com.br/e/CORRIDA+DO+SAMBA+-+ETAPA+BOA+VISTA+EXTRABOM-88619",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "es-65188": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/VD02W1XNTOYXMF3LABEU2EJA4BB4P3QKUCBM1X4U1IZ951N11S.png",
 "encerradas": true,
 "site": "https://www.ticketsports.com.br/e/Mahalo+Run+2026-88911",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "go-65030": {
 "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1792200842533x120335901139985600/53527E0B-080B-4C9B-BAE7-719F52C623C0.jpeg",
 "site": "https://centraldacorrida.com.br/evento/9corridadesafiodolago",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "go-65045": {
 "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1793369426107x621357079520057600/site%20banner.png",
 "site": "https://centraldacorrida.com.br/evento/corrida-do-papai-noel-2026",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "go-65409": {
 "bloqueado": true,
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2801",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "go-65426": {
 "bloqueado": true,
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2539",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "go-66363": {
 "bloqueado": true,
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2848",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "ma-65464": {
 "cartaz": "https://images.sympla.com.br/6af5da09acbfc-lg.jpg",
 "site": "https://www.sympla.com.br/evento/longao-mansur-sports-e-rt-corridas/3651867",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "mg-53238": {
 "site": "https://www.inscricaodecorrida.com.br/evento/sexta-edicao-trilhas-da-virada",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "mg-61257": {
@@ -226,7 +229,7 @@
 "preco_max": 95.0,
 "preco_min": 50.0,
 "site": "https://www.inscricaodecorrida.com.br/evento/i-corrida-da-guarda-municipal-de-ouro-branco",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "mg-61959": {
@@ -241,19 +244,20 @@
 "preco_max": 284.32,
 "preco_min": 113.66,
 "site": "https://www.portaldascorridas.com.br/event-details/1-corrida-da-policia-civil-pocos-de-caldas",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "mg-61999": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/9FNJKAFQE02MUK5ZLK9BKOY31RSGFA8BZ6U9ARDVRJDIQ9NK84.png",
 "encerradas": true,
 "site": "https://www.ticketsports.com.br/e/CAF%C3%89+ENERGY+RUN+2026-88046",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "mg-64073": {
 "cartaz": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1682_729720820260922.jpeg",
 "encerradas": true,
+"inscricoes_ate": "2026-12-08",
 "instagram": [
 "https://www.instagram.com/corridaobr/"
 ],
@@ -266,7 +270,7 @@
 "preco_max": 60.0,
 "preco_min": 30.0,
 "site": "https://www.corridao.com.br/site/corrida/index/bahamas-muriae-night-run-nova-data-12-12.html?utm_source=corridinhas&utm_medium=site&utm_campaign=race-bahamas-muriae-night-run-nova-data-12-12-2026&utm_content=cupom",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "mg-65066": {
@@ -275,7 +279,7 @@
 "Medalha"
 ],
 "site": "https://www.sympla.com.br/evento/corre-bebe/3633777",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "mg-65309": {
@@ -284,7 +288,7 @@
 "https://www.instagram.com/tfsportsoficial/"
 ],
 "site": "https://www.tfsports.com.br/eventos/05311a79-1383-4548-9eea-33237aec6af9",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "mg-65372": {
@@ -299,17 +303,19 @@
 "Chip"
 ],
 "site": "https://www.corridinhas.com.br/race/desafio-h2-team-night-run-7-etapa-abre-campo-2026",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "mg-65778": {
 "cartaz": "https://images.sympla.com.br/6af8c9b61232d-lg.png",
 "site": "https://www.sympla.com.br/evento/run-music-gv-treinao-com-confraternizacao-lagoa-santa/3655411",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "mg-66461": {
 "cartaz": "https://viaesporte.com/assets/upload/evento/0eaf2d5dfc7f2fff6dc7801b68833fb8.webp",
+"encerradas": true,
+"inscricoes_ate": "2026-12-06",
 "instagram": [
 "https://www.instagram.com/viaesporteoficial/"
 ],
@@ -320,7 +326,7 @@
 "Frutas/lanche"
 ],
 "site": "https://viaesporte.com/evento/ultimo-corre-do-ano-1-edicao-2026",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "mg-66508": {
@@ -339,7 +345,7 @@
 "preco_max": 140.0,
 "preco_min": 60.0,
 "site": "https://www.timeticket.com.br/evento/santa-claus-run-kids-2026-2-edicao-mubh8jwj",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "ms-63144": {
@@ -347,12 +353,13 @@
 "https://www.instagram.com/kmaisclube/"
 ],
 "site": "https://www.kmaisclube.com.br/eventos/5-corrida-do-natal-informacoes-gerais/ppV0WOtKOQ8CODGfplp7",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "ms-63676": {
 "cartaz": "https://firebasestorage.googleapis.com/v0/b/kmais-app.appspot.com/o/images%2F1789480473143_image%20(8).webp?alt=media&token=16048141-15d3-4af0-b352-38b9012798a4",
 "encerradas": true,
+"inscricoes_ate": "2026-11-16",
 "instagram": [
 "https://www.instagram.com/kmaisclube/"
 ],
@@ -365,7 +372,7 @@
 "preco_max": 500.0,
 "preco_min": 30.0,
 "site": "https://www.kmaisclube.com.br/eventos/4-corrida-de-aniversario-de-caarapo-68-anos-aac-runners/86tTSPgM9bIeZhb0uwZz",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "ms-64487": {
@@ -383,7 +390,7 @@
 "Seguro"
 ],
 "site": "https://www.kmaisclube.com.br/eventos/3-corrida-da-engenharia-agronomia-e-geociencias-de-ms/D9wbxVdSAjB2naULM21U",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "ms-64899": {
@@ -398,7 +405,7 @@
 "Hidratação"
 ],
 "site": "https://www.kmaisclube.com.br/eventos/sesc-em-movimento-ladario/YxcLTgOEtktVfX9mDirg",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "mt-64462": {
@@ -415,7 +422,7 @@
 "preco_max": 88.0,
 "preco_min": 88.0,
 "site": "https://rogeriocustela.com.br/produto/1a-corrida-eu-corro-e-pra-comer/",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "mt-64949": {
@@ -432,11 +439,13 @@
 "preco_max": 60.0,
 "preco_min": 60.0,
 "site": "https://www.morro-mt.com.br/eventos/4a-edicao-corrida-belvedere-803",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "mt-65396": {
 "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/12F7376B-D562-4165-B01A-D1CCC03DED43.jpg",
+"encerradas": true,
+"inscricoes_ate": "2026-12-01",
 "kit": [
 "Camiseta",
 "Medalha",
@@ -445,18 +454,18 @@
 "preco_max": 400.0,
 "preco_min": 20.0,
 "site": "https://mi.minhasinscricoes.com.br/Evento/MaratonadeRevezamentoCuiabaXChapada2026",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "mt-65929": {
 "site": "https://agitoesportes.com.br/event/corrida-de-aniversario-45-anos-de-juara",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "pa-58949": {
 "encerradas": true,
 "site": "https://www.ticketsports.com.br/e/2%C2%AA+CORRIDA+DA+BIBLIA-86441",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "pa-65270": {
@@ -465,12 +474,12 @@
 "https://www.instagram.com/esportecorrida/"
 ],
 "site": "https://esportecorrida.com.br/v3/evento.php?evt=2885",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "pa-65283": {
 "site": "https://pscronos.com.br/#/evento/treinao-do-cardoso-anos-80",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "pb-62077": {
@@ -483,7 +492,7 @@
 "preco_max": 60.0,
 "preco_min": 40.0,
 "site": "https://giroingressos.com.br/e/corrida-natal-luz-mariel-youpydys",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "pb-65310": {
@@ -492,7 +501,7 @@
 "https://www.instagram.com/tfsportsoficial/"
 ],
 "site": "https://www.tfsports.com.br/eventos/2781125f-da26-459b-8ceb-fc30cf1698de",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "pe-62287": {
@@ -514,7 +523,7 @@
 },
 "pi-65672": {
 "site": "https://cronusride.com.br/event/4-corrida-de-pedestre-de-assuncao-do-piaui",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "pr-63399": {
@@ -785,7 +794,7 @@
 "preco_max": 35.0,
 "preco_min": 35.0,
 "site": "https://www.atletis.com.br/evento/corrida-natalina-de-tucunduva-9591",
-"versao": 2,
+"versao": 3,
 "visto": "2026-12-11"
 },
 "rs-66184": {

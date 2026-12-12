@@ -224,6 +224,9 @@ input[type="search"] { background: var(--cartao); box-shadow: var(--sombra); }
 .etiqueta.distancia { background: var(--destaque); border-color: var(--destaque); color: var(--destaque-texto); font-weight: 700; }
 .etiqueta.preco { border-color: var(--preco); color: var(--preco); font-weight: 700; }
 .etiqueta.tipo { background: var(--fundo); }
+.etiqueta.prazo { border-style: dashed; }
+.etiqueta.prazo.urgente { border-color: #e07b00; color: #b35f00; font-weight: 700; border-style: solid; }
+:root[data-tema="escuro"] .etiqueta.prazo.urgente { color: #ffb056; border-color: #ffb056; }
 .etiqueta.encerrada { border-color: var(--encerrada); color: var(--encerrada); }
 .detalhe { font-size: .88rem; color: var(--suave); overflow-wrap: anywhere; margin-top: 2px; }
 .kit { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 2px; }
@@ -321,3 +324,19 @@ input[type="search"] { background: var(--cartao); box-shadow: var(--sombra); }
   .perto .botao { flex: 1 1 100%; }
 }
 a.acao { text-decoration: none; display: inline-flex; align-items: center; }
+
+.cartao.fechada .data-bloco, .ficha.fechada .medalha { filter: grayscale(1); opacity: .75; }
+.cartao.realizada, .ficha.realizada { opacity: .85; }
+.etiqueta.aviso { font-weight: 700; border-style: solid; }
+.etiqueta.aviso.encerrada { color: #b35f00; border-color: #e07b00; background: #fff4e5; }
+.etiqueta.aviso.cancelada { color: #b3261e; border-color: #d93025; background: #fdecea; }
+.etiqueta.aviso.realizada { color: #555; border-color: #999; background: #efefef; }
+:root[data-tema="escuro"] .etiqueta.aviso.encerrada { color: #ffb056; background: #3a2a12; }
+:root[data-tema="escuro"] .etiqueta.aviso.cancelada { color: #ff8a80; background: #3a1614; }
+:root[data-tema="escuro"] .etiqueta.aviso.realizada { color: #ccc; background: #2c2c2c; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="claro"]) .etiqueta.aviso.encerrada { color: #ffb056; background: #3a2a12; }
+  :root:not([data-tema="claro"]) .etiqueta.aviso.cancelada { color: #ff8a80; background: #3a1614; }
+  :root:not([data-tema="claro"]) .etiqueta.aviso.realizada { color: #ccc; background: #2c2c2c; }
+}
+.mes-titulo.passadas { margin-top: 1.6rem; border-top: 2px dashed var(--borda, #ccc); padding-top: .8rem; }

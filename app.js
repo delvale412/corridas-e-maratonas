@@ -105,7 +105,9 @@ function partesData(iso) {
 }
 function textoFalta(iso) {
   const n = diasAte(iso);
-  if (n <= 0) return "hoje";
+  if (n === -1) return "foi ontem";
+  if (n < 0) return `foi há ${-n} dias`;
+  if (n === 0) return "hoje";
   if (n === 1) return "amanhã";
   if (n < 7) return `em ${n} dias`;
   if (n < 14) return "semana que vem";
@@ -137,6 +139,21 @@ function preencher(select, itens, primeiro) {
   for (const [v, t] of itens) select.appendChild(opcao(v, t));
   if ([...select.options].some((o) => o.value === atual)) select.value = atual;
 }
+// situação da prova: "realizada", "cancelada", "encerrada" (inscrições) ou "" (aberta)
+function situacao(p) {
+  const hoje = hojeISO();
+  if (p.data < hoje || p.realizada) return "realizada";
+  if (p.cancelada) return "cancelada";
+  if (p.data === hoje || p.encerradas === true || (p.inscricoes_ate && p.inscricoes_ate < hoje)) return "encerrada";
+  return "";
+}
+function encerrada(p) { return situacao(p) !== ""; }
+function passou(p, hoje = hojeISO()) { return p.data < hoje || p.realizada === true; }
+const AVISO = {
+  realizada: "✔ Já aconteceu",
+  cancelada: "⛔ Cancelada ou adiada",
+  encerrada: "🔒 Inscrições encerradas",
+};
 function gratuita(p) { return p.gratuita === true || /gratuit|gr[aá]tis/i.test(p.nome); }
 function precoBase(p) { return gratuita(p) && p.preco_min == null ? 0 : p.preco_min; }
 function textoPreco(p) {
@@ -203,7 +220,10 @@ let cacheFuturas = { dia: "", lista: [] };
 function futuras() {
   const hoje = hojeISO();
   if (cacheFuturas.dia !== hoje) {
-    cacheFuturas = { dia: hoje, lista: estado.provas.filter((p) => p.data >= hoje && !p.encerradas) };
+    // tudo fica na lista, com aviso: inscrição encerrada, cancelada e já realizada
+    // (as realizadas, só dos últimos 60 dias)
+    const corte = somarDias(hoje, -60);
+    cacheFuturas = { dia: hoje, lista: estado.provas.filter((p) => p.data >= corte) };
   }
   return cacheFuturas.lista;
 }
@@ -258,6 +278,7 @@ function filtrar() {
     if (estado.vista === "galeria" && !fotosDa(p).length) return false;
     if (estado.so.has("valor") && p.preco_min == null && !gratuita(p)) return false;
     if (estado.so.has("kit") && !(p.kit && p.kit.length)) return false;
+    if (estado.so.has("abertas") && encerrada(p)) return false;
     if (estado.so.has("favoritas") && !estado.favoritas.has(p.id)) return false;
     if (valorMax !== null) {
       const v = precoBase(p);
@@ -270,12 +291,19 @@ function filtrar() {
     km: perto && p.lat != null ? distanciaKm(perto.lat, perto.lon, p.lat, p.lon) : null,
   }));
   if (perto) r = r.filter((x) => x.km !== null && x.km <= raio);
-  const porData = (a, b) => (a.p.data < b.p.data ? -1 : a.p.data > b.p.data ? 1 : ordemAlfabetica(a.p.nome, b.p.nome));
+  // próximas primeiro (da mais perto para a mais longe); as já realizadas no fim (mais recente primeiro)
+  const hoje = hojeISO();
+  const porData = (a, b) => {
+    const pa = passou(a.p, hoje), pb = passou(b.p, hoje);
+    if (pa !== pb) return pa ? 1 : -1;
+    const c = a.p.data < b.p.data ? -1 : a.p.data > b.p.data ? 1 : ordemAlfabetica(a.p.nome, b.p.nome);
+    return pa ? -c : c;
+  };
   if (perto && el.ordem.value === "distancia") {
-    r.sort((a, b) => a.km - b.km || porData(a, b));
+    r.sort((a, b) => passou(a.p, hoje) - passou(b.p, hoje) || a.km - b.km || porData(a, b));
   } else if (el.ordem.value === "preco") {
     const v = (x) => { const b = precoBase(x.p); return b == null ? Infinity : b; };
-    r.sort((a, b) => v(a) - v(b) || porData(a, b));
+    r.sort((a, b) => passou(a.p, hoje) - passou(b.p, hoje) || v(a) - v(b) || porData(a, b));
   } else {
     r.sort(porData);
   }
@@ -409,7 +437,7 @@ function blocoData(p) {
   return bloco;
 }
 function buscaFotos(p) {
-  const q = encodeURIComponent(`${p.nome} ${p.cidade} medalha kit`);
+  const q = encodeURIComponent(`"${p.nome}" medalha`);
   return `https://www.google.com/search?tbm=isch&q=${q}`;
 }
 // Quadro ao lado da prova: medalha > kit > cartaz > Instagram > procurar fotos
@@ -465,11 +493,21 @@ function etiquetas(p, completo) {
   et.appendChild(criar("span", "etiqueta", dist || "distância a confirmar"));
   const preco = textoPreco(p);
   if (preco) et.appendChild(criar("span", "etiqueta preco", preco));
+  const sit = situacao(p);
+  if (sit) {
+    et.prepend(criar("span", "etiqueta aviso " + sit, AVISO[sit]));
+  } else if (p.inscricoes_ate) {
+    const [, m, d] = p.inscricoes_ate.split("-").map(Number);
+    const faltam = diasAte(p.inscricoes_ate);
+    et.appendChild(criar("span", "etiqueta prazo" + (faltam <= 3 ? " urgente" : ""),
+      faltam === 0 ? "Inscrições só até hoje" : `Inscrições até ${p2(d)}/${p2(m)}`));
+  }
   if (completo) for (const t of tiposDa(p)) et.appendChild(criar("span", "etiqueta tipo", rotuloTipo[t]));
   return et;
 }
 function cartao({ p, km }) {
-  const li = criar("li", "cartao");
+  const sit = situacao(p);
+  const li = criar("li", "cartao" + (sit ? " fechada " + sit : ""));
 
   const corpo = criar("div", "prova");
   const titulo = criar("div", "titulo-linha");
@@ -507,16 +545,18 @@ function cartao({ p, km }) {
 
   const acoes = criar("div", "acoes");
   const site = linkSeguro(p.site);
-  if (site) acoes.appendChild(linkExterno(site, "botao", "Inscrição ↗"));
-  acoes.appendChild(botaoAcao("📅 Agenda", "Adicionar à agenda", () => baixarAgenda(p)));
+  if (site) acoes.appendChild(linkExterno(site, sit ? "botao secundario" : "botao",
+    sit ? "Página da prova ↗" : "Inscrição ↗"));
+  if (sit !== "realizada") acoes.appendChild(botaoAcao("📅 Agenda", "Adicionar à agenda", () => baixarAgenda(p)));
   const comp = botaoAcao("↗ Compartilhar", null, () => compartilhar(p, comp));
   acoes.appendChild(comp);
-  if (p.lat != null && falta >= 0 && falta <= 15) {
+  if (p.lat != null && sit !== "realizada" && falta >= 0 && falta <= 15) {
     const bt = botaoAcao("🌤️ Previsão do tempo", null, () => previsao(p, tempo, bt));
     acoes.appendChild(bt);
   }
   const ig = (p.instagram || []).map((u) => linkSeguro(u, true)).find(Boolean);
   if (ig) acoes.appendChild(linkExterno(ig, "acao", "📸 Instagram"));
+  if (!p.medalha_foto) acoes.appendChild(linkExterno(buscaFotos(p), "acao", "🔎 Fotos da medalha"));
   const pag = linkSeguro(p.link, true);
   if (pag) acoes.appendChild(linkExterno(pag, "link-sutil", site ? "Detalhes no CorridasBR" : "Ver página da prova ↗"));
 
@@ -524,7 +564,8 @@ function cartao({ p, km }) {
   return li;
 }
 function ficha({ p, km }) {
-  const li = criar("li", "ficha");
+  const sit = situacao(p);
+  const li = criar("li", "ficha" + (sit ? " fechada " + sit : ""));
   li.appendChild(figuraMedalha(p, li));
   const { d, m } = partesData(p.data);
   li.appendChild(criar("h2", "", p.nome));
@@ -532,7 +573,7 @@ function ficha({ p, km }) {
     (km !== null ? ` · ${Math.round(km)} km` : "")));
   li.appendChild(etiquetas(p, false));
   const site = linkSeguro(p.site);
-  if (site) li.appendChild(linkExterno(site, "link-sutil", "Inscrição ↗"));
+  if (site) li.appendChild(linkExterno(site, "link-sutil", sit ? "Página da prova ↗" : "Inscrição ↗"));
   return li;
 }
 function desenhar() {
@@ -545,9 +586,17 @@ function desenhar() {
     (galeria ? " com foto (medalha, kit ou cartaz)" : "");
   el.lista.classList.toggle("galeria", galeria);
   const itens = [];
-  let mesAnterior = "";
+  let mesAnterior = "", passouTitulo = false;
   const titulos = !galeria && !(estado.minhaPos && el.ordem.value === "distancia") && el.ordem.value !== "preco";
+  const hojeD = hojeISO();
   for (const x of mostrar) {
+    if (titulos && !passouTitulo && passou(x.p, hojeD)) {
+      const h = criar("li", "mes-titulo passadas", "Já aconteceram (últimos 60 dias)");
+      h.setAttribute("role", "presentation");
+      itens.push(h);
+      passouTitulo = true;
+      mesAnterior = "";
+    }
     const ym = x.p.data.slice(0, 7);
     if (titulos && ym !== mesAnterior) {
       const [a, m] = ym.split("-").map(Number);

@@ -16,6 +16,12 @@ Página que lista corridas de rua e maratonas do Brasil.
   não houver, o cartaz de divulgação da prova; se não houver nenhuma, um
   botão para o Instagram da prova ou para procurar fotos da medalha.
   Toque na foto para ampliar.
+- Foto da medalha: o coletor procura na página de inscrição imagens com
+  "medalha"/"kit" no nome do arquivo, na descrição (alt), no id/classe da
+  imagem ou da seção, ou no texto logo antes/depois (título ou legenda).
+  Sympla e Ticket Sports só publicam abertamente o cartaz da prova (e a
+  Ticket Sports bloqueia o resto no robots.txt); nesses casos aparece o
+  cartaz, o Instagram e o botão "Fotos da medalha" (busca no Google).
 - Instagram: o Instagram proíbe coleta automática (robots.txt) e exige
   login, então o site não copia fotos de lá; mostra o link do perfil da
   prova quando a página de inscrição o informa.
@@ -37,9 +43,16 @@ página de cada prova só é reaberta quando a prova é nova ou a informação
 tem mais de 7 dias (valor e kit) ou 10 dias (largada e link).
 Para atualizar na hora, sem terminal: no GitHub, abra o repositório,
 aba "Actions" > "Atualizar corridas" > botão "Run workflow".
-Provas que já aconteceram e provas com inscrições encerradas/esgotadas
-saem do banco (dados/corridas.json) na atualização diária. Se a inscrição
-reabrir, a prova volta na conferência seguinte.
+Nada sai da lista por estar encerrado; cada prova ganha um aviso:
+- "Inscrições encerradas": esgotadas (todos os lotes), encerradas ou com o
+  prazo vencido ("inscrições até 10/12", "de 16/11 a 06/12");
+- "Cancelada ou adiada";
+- "Já aconteceu": aparecem no fim da lista, por 60 dias depois da data.
+O filtro "Só inscrições abertas" esconde todas essas.
+Isso é lido no texto da página de inscrição. Provas dos próximos 15 dias
+são reconferidas todo dia; as demais, a cada 7 dias. Se a inscrição
+reabrir, o selo sai. Provas sem página de inscrição não têm como ser
+conferidas e continuam na lista até a data passar.
 Trava de segurança: se o site de origem mudar e a coleta vier com menos da
 metade das provas da última vez, nada é publicado.
 A primeira coleta completa demora cerca de 3 horas; as seguintes são mais
