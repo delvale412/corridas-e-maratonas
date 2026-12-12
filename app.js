@@ -456,8 +456,9 @@ el.limpar.addEventListener("click", () => {
 // ---------- início ----------
 function aplicarEndereco() {
   const f = lerEndereco();
+  atualizarOpcoes(); // primeiro cria as opções de estado e mês
   el.uf.value = f.uf;
-  atualizarOpcoes();
+  atualizarOpcoes(); // depois as cidades do estado escolhido
   el.cidade.value = f.cidade;
   el.mes.value = f.mes;
   el.busca.value = f.busca;
