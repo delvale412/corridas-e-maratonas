@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-12T02:10:29+00:00",
+ "coletado_em": "2026-12-12T02:34:05+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -11,7 +11,7 @@
   "inscricoes_encerradas": 39
  },
  "cobertura": {
-  "com_link_inscricao": 550,
+  "com_link_inscricao": 995,
   "com_valor": 24,
   "com_kit": 36,
   "com_foto_medalha": 2,
@@ -11574,7 +11574,9 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=64168",
    "lat": -18.1656,
-   "lon": -47.944
+   "lon": -47.944,
+   "largada": "Extra Popular",
+   "site": "https://www.oxyscrono.com.br/evento/corrida-extra-popular"
   },
   {
    "id": "go-55423",
@@ -11593,7 +11595,9 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=55423",
    "lat": -16.6864,
-   "lon": -49.2643
+   "lon": -49.2643,
+   "organizador": "Norte Marketing Esportivo",
+   "site": "https://www.circuitodasestacoes.com.br/goiania/verao/"
   },
   {
    "id": "go-65939",
@@ -11610,7 +11614,10 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=65939",
    "lat": -16.9626,
-   "lon": -49.2265
+   "lon": -49.2265,
+   "largada": "Praça da Matriz",
+   "organizador": "Circuito Corrida e Show",
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2723"
   },
   {
    "id": "go-65888",
@@ -11627,7 +11634,8 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=65888",
    "lat": -15.918,
-   "lon": -49.6071
+   "lon": -49.6071,
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2825"
   },
   {
    "id": "go-65783",
@@ -11644,7 +11652,8 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=65783",
    "lat": -17.9719,
-   "lon": -50.3388
+   "lon": -50.3388,
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2818"
   },
   {
    "id": "go-56390",
@@ -11663,7 +11672,9 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=56390",
    "lat": -17.7923,
-   "lon": -50.9192
+   "lon": -50.9192,
+   "largada": "Espelho D’Água",
+   "site": "https://correagora.com.br/event/v2/8DgH50V8Q0TNoCdIIiKA"
   },
   {
    "id": "go-65465",
@@ -11680,7 +11691,9 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=65465",
    "lat": -16.7084,
-   "lon": -49.0914
+   "lon": -49.0914,
+   "largada": "Arena Manakai Sol",
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2784"
   },
   {
    "id": "ma-66548",
@@ -11697,7 +11710,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MA/mostracorrida.asp?escolha=66548",
    "lat": -5.0352,
-   "lon": -44.4409
+   "lon": -44.4409,
+   "largada": "Praça da Prefeitura",
+   "site": "https://www.sacrono.com.br/evento/corre-dom-pedro-2026"
   },
   {
    "id": "ma-65442",
@@ -11714,7 +11729,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MA/mostracorrida.asp?escolha=65442",
    "lat": -5.8307,
-   "lon": -47.0673
+   "lon": -47.0673,
+   "organizador": "Prefeitura Municipal",
+   "site": "https://www.topchip.com.br/montesaltos2026"
   },
   {
    "id": "ma-65460",
@@ -11731,7 +11748,8 @@
    ],
    "link": "https://www.corridasbr.com.br/MA/mostracorrida.asp?escolha=65460",
    "lat": -5.5809,
-   "lon": -44.3822
+   "lon": -44.3822,
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2710"
   },
   {
    "id": "mg-65170",
@@ -11750,7 +11768,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=65170",
    "lat": -20.431,
-   "lon": -41.8738
+   "lon": -41.8738,
+   "largada": "Área de Festas",
+   "site": "https://www.multsportseventos.com/event-details/3-corrida-rustica-de-alto-caparao-mg"
   },
   {
    "id": "mg-66362",
@@ -11770,7 +11790,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66362",
    "lat": -18.6456,
-   "lon": -48.1934
+   "lon": -48.1934,
+   "largada": "Parque de Exposições Rondon Pacheco",
+   "organizador": "JP Eventos Esportivos",
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2841"
   },
   {
    "id": "mg-59480",
@@ -11789,7 +11812,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=59480",
    "lat": -19.9102,
-   "lon": -43.9266
+   "lon": -43.9266,
+   "largada": "Praça Geralda Damata - Pampulha",
+   "organizador": "Resultado Final",
+   "site": "https://www.resultadofinal.com/popeyebh"
   },
   {
    "id": "mg-65961",
@@ -11808,7 +11834,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=65961",
    "lat": -19.9102,
-   "lon": -43.9266
+   "lon": -43.9266,
+   "largada": "Praça da Estação",
+   "organizador": "TBH Esportes",
+   "site": "https://ticketez.com.br/events/corrida-bob-esponja-de-natal"
   },
   {
    "id": "mg-64278",
@@ -11825,7 +11854,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=64278",
    "lat": -19.9102,
-   "lon": -43.9266
+   "lon": -43.9266,
+   "largada": "Centerminas",
+   "organizador": "LM Eventos Esportivos",
+   "site": "https://www.ticketsports.com.br/e/NOEL+RUN+2026-88635"
   },
   {
    "id": "mg-65379",
@@ -11842,7 +11874,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=65379",
    "lat": -21.9479,
-   "lon": -44.1885
+   "lon": -44.1885,
+   "largada": "Praça Presidente Vargas",
+   "organizador": "DSF Sports",
+   "site": "https://keepsporting.com/cr/6af50cf39a1c794cfeb21d90/corrida-comemorativa-do-aniversario-de-bom-jardim-de-minas-88-anos"
   },
   {
    "id": "mg-66098",
@@ -11861,7 +11896,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66098",
    "lat": -19.8826,
-   "lon": -43.6704
+   "lon": -43.6704,
+   "largada": "Av. Dr. João Pinheiro",
+   "organizador": "Dirlei Elias",
+   "site": "https://uticket.com.br/evento/4-e-ultimo-treinao-do-ano/01MEQQ9F7EFIRO"
   },
   {
    "id": "mg-66533",
@@ -11878,7 +11916,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66533",
    "lat": -19.7868,
-   "lon": -42.1292
+   "lon": -42.1292,
+   "largada": "Arena Beach Caratinga",
+   "organizador": "Bruno El Shaday Eventos",
+   "site": "https://silksports.com.br/desafio-superacao-corrida-rustica-5km__27601/"
   },
   {
    "id": "mg-57094",
@@ -11897,7 +11938,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=57094",
    "lat": -20.6634,
-   "lon": -43.7846
+   "lon": -43.7846,
+   "organizador": "Giovanni Galdino",
+   "site": "https://www.inscricaodecorrida.com.br/evento/circuito-de-corrida-minas-uai-2026-conselheiro-lafaiete"
   },
   {
    "id": "mg-66483",
@@ -11914,7 +11957,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66483",
    "lat": -18.2413,
-   "lon": -43.6031
+   "lon": -43.6031,
+   "largada": "Vittaprime",
+   "organizador": "Vittaprime e Movimente Saúde",
+   "site": "https://extremecorridas.net.br/evento/circuito-historico-a-ultima-do-ano-minas-novas-mg/"
   },
   {
    "id": "mg-66325",
@@ -11931,7 +11977,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66325",
    "lat": -20.1446,
-   "lon": -44.8912
+   "lon": -44.8912,
+   "largada": "Rua Pitangui",
+   "site": "https://www.inscricaodecorrida.com.br/evento/circuito-addra-de-corridas-de-rua-2026-17a-corrida-rustica-de-nossa-senhora-da-conc?"
   },
   {
    "id": "mg-62598",
@@ -11948,7 +11996,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=62598",
    "lat": -19.9062,
-   "lon": -49.3781
+   "lon": -49.3781,
+   "largada": "Clinica da Graziella Assunção",
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2190"
   },
   {
    "id": "mg-64639",
@@ -11965,7 +12015,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=64639",
    "lat": -18.9772,
-   "lon": -49.4639
+   "lon": -49.4639,
+   "largada": "Praça da Prefeitura",
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2672"
   },
   {
    "id": "mg-66328",
@@ -11982,7 +12034,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66328",
    "lat": -21.5296,
-   "lon": -42.6421
+   "lon": -42.6421,
+   "largada": "Em frente à Câmara Municipal",
+   "site": "https://www.corridao.com.br/site/corrida/index/corrida-da-camara-leopoldina-em-movimento.html"
   },
   {
    "id": "mg-66332",
@@ -12001,7 +12055,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66332",
    "lat": -20.3399,
-   "lon": -44.0509
+   "lon": -44.0509,
+   "largada": "Av. do Comércio",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://www.sympla.com.br/evento/1-corrida-de-natal-73-anos-moeda-mg/3674681"
   },
   {
    "id": "mg-63126",
@@ -12020,7 +12077,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=63126",
    "lat": -18.5998,
-   "lon": -45.3584
+   "lon": -45.3584,
+   "largada": "Praia Pontal do Guará",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2750"
   },
   {
    "id": "mg-66335",
@@ -12037,7 +12096,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66335",
    "lat": -21.2324,
-   "lon": -45.235
+   "lon": -45.235,
+   "largada": "Centro de Eventos",
+   "organizador": "G&B Soluções Esportivas",
+   "site": "https://keepsporting.com/cr/6b101ad89a1c794cfeb5eeb7/"
   },
   {
    "id": "mg-65276",
@@ -12058,7 +12120,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=65276",
    "lat": -22.3871,
-   "lon": -44.9709
+   "lon": -44.9709,
+   "largada": "Praça dos Leões",
+   "site": "https://estounessa.com.br/#/evento/meia-maratona-de-passa-quatro-2026"
   },
   {
    "id": "mg-66492",
@@ -12075,7 +12139,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66492",
    "lat": -16.7473,
-   "lon": -41.5025
+   "lon": -41.5025,
+   "largada": "Santana do Araçuai",
+   "site": "https://extremecorridas.net.br/evento/15a-maratona-de-ponto-dos-volantes/"
   },
   {
    "id": "mg-59865",
@@ -12096,7 +12162,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=59865",
    "lat": -19.1662,
-   "lon": -43.722
+   "lon": -43.722,
+   "largada": "Praça Central de Santana do Riacho",
+   "organizador": "Cipó Correria Trail",
+   "site": "https://www.inscricaodecorrida.com.br/evento/2o-circuito-de-corrida-santana-do-riacho"
   },
   {
    "id": "mg-66561",
@@ -12113,7 +12182,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66561",
    "lat": -21.3694,
-   "lon": -45.5109
+   "lon": -45.5109,
+   "largada": "Venda do Carlinho",
+   "organizador": "RXC Sports",
+   "site": "https://runff.com.br/evento/464"
   },
   {
    "id": "mg-66277",
@@ -12130,7 +12202,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66277",
    "lat": -20.7559,
-   "lon": -42.8742
+   "lon": -42.8742,
+   "largada": "Academia Espaço JJ",
+   "organizador": "ACAR",
+   "site": "https://www.acarcorredores.com/events/desafio-up-and-down-vicosa"
   },
   {
    "id": "mg-65757",
@@ -12147,7 +12222,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=65757",
    "lat": -17.0802,
-   "lon": -40.9384
+   "lon": -40.9384,
+   "largada": "Parque de Exposições Olinto Medrado",
+   "site": "https://www.inscricaodecorrida.com.br/evento/corrida-af-em-movimento-1a-edicao-aguas-formosas"
   },
   {
    "id": "ms-66529",
@@ -12164,7 +12241,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MS/mostracorrida.asp?escolha=66529",
    "lat": -21.1261,
-   "lon": -56.4836
+   "lon": -56.4836,
+   "largada": "Praça Central",
+   "organizador": "Bonito Runners Club",
+   "site": "https://www.racems.com.br/evento/4-treinao-de-encerramento-2026-bonito-runners-club-2026"
   },
   {
    "id": "ms-56596",
@@ -12181,7 +12261,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MS/mostracorrida.asp?escolha=56596",
    "lat": -20.4486,
-   "lon": -54.6295
+   "lon": -54.6295,
+   "largada": "Chácara Trilha do Agrião",
+   "organizador": "Joelson Alves Bittencourt",
+   "site": "https://www.kmaisclube.com.br/eventos/desafio-de-corrida-trilha-do-agriao/ygAcscrT2tu2X1N4YHIJ"
   },
   {
    "id": "ms-66631",
@@ -12199,7 +12282,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MS/mostracorrida.asp?escolha=66631",
    "lat": -18.5013,
-   "lon": -54.751
+   "lon": -54.751,
+   "largada": "Praça Zacarias Mourão",
+   "site": "https://www.edaventuras.com.br/evento/2314/7-sao-silvestre-coxinense"
   },
   {
    "id": "ms-63675",
@@ -12218,7 +12303,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MS/mostracorrida.asp?escolha=63675",
    "lat": -22.2231,
-   "lon": -54.812
+   "lon": -54.812,
+   "largada": "Centro de Convenções Antônio Tonani",
+   "organizador": "DRC Eventos",
+   "site": "https://www.kmaisclube.com.br/eventos/corrida-do-91-aniversario-de-dourados-ms/214fGvaM3S29zSh03xQz"
   },
   {
    "id": "mt-58316",
@@ -12237,7 +12325,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MT/mostracorrida.asp?escolha=58316",
    "lat": -15.601,
-   "lon": -56.0974
+   "lon": -56.0974,
+   "largada": "Centro de Distribuição Verdão - Parque Industrial",
+   "organizador": "Circuito Mais Quilômetros",
+   "site": "https://www.morro-mt.com.br/eventos/3a-maratona-meia-maratona-de-cuiaba-731"
   },
   {
    "id": "mt-66500",
@@ -12254,7 +12345,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MT/mostracorrida.asp?escolha=66500",
    "lat": -14.6229,
-   "lon": -57.4933
+   "lon": -57.4933,
+   "largada": "Pesqueiro Piracema",
+   "site": "https://www.podioeventos.com.br/event-details/cross-race-xtreme"
   },
   {
    "id": "pa-60924",
@@ -12271,7 +12364,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=60924",
    "lat": -1.7218,
-   "lon": -48.8788
+   "lon": -48.8788,
+   "largada": "Terminal Rodoviário De Abaetetuba",
+   "site": "https://www.chipbreubranco.com.br/evento/corrida-ttico-extreme-run-2026"
   },
   {
    "id": "pa-65997",
@@ -12288,7 +12383,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=65997",
    "lat": -3.2041,
-   "lon": -52.21
+   "lon": -52.21,
+   "largada": "Castelo De Sonhos",
+   "organizador": "Pará Run",
+   "site": "https://www.tapajosrun.com.br/evento/1-corrida-e-caminhada-dia-do-atleta-2026"
   },
   {
    "id": "pa-65863",
@@ -12305,7 +12403,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=65863",
    "lat": -1.3639,
-   "lon": -48.3743
+   "lon": -48.3743,
+   "largada": "Avenida Dom Vicente Zico",
+   "site": "https://centraldacorrida.com.br/evento/the-best-run"
   },
   {
    "id": "pa-65330",
@@ -12320,7 +12420,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=65330",
    "lat": -1.0511,
-   "lon": -46.6147
+   "lon": -46.6147,
+   "largada": "Orla de Augusto Corrêa",
+   "site": "https://evantos.com.br/corridadasblogues"
   },
   {
    "id": "pa-63139",
@@ -12337,7 +12439,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=63139",
    "lat": -1.4554,
-   "lon": -48.4898
+   "lon": -48.4898,
+   "largada": "Rua da Paz",
+   "organizador": "Corrente Running",
+   "site": "https://www.atletis.com.br/evento/corrida-de-entretenimento-papai-noel-4859"
   },
   {
    "id": "pa-66440",
@@ -12358,7 +12463,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=66440",
    "lat": -2.2429,
-   "lon": -49.4979
+   "lon": -49.4979,
+   "largada": "Em frente a Prefeitura Municipal",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://www.superachipcrono.com.br/evento/5577/corrida-perola-do-tocantis"
   },
   {
    "id": "pa-66463",
@@ -12375,7 +12483,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=66463",
    "lat": -1.9924,
-   "lon": -47.9422
+   "lon": -47.9422,
+   "largada": "Em frente à Igreja Matriz de São Pedro e São Paulo",
+   "organizador": "Matheus Pereira Auersvald",
+   "site": "https://viaesporte.com/evento/1-corrida-diaconoluizcazzulani"
   },
   {
    "id": "pa-63772",
@@ -12392,7 +12503,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=63772",
    "lat": -6.0996,
-   "lon": -49.6068
+   "lon": -49.6068,
+   "largada": "Praça da Juventude",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://www.chipcarajas.com.br/evento/corridasaudesemlimite"
   },
   {
    "id": "pa-63055",
@@ -12409,7 +12523,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=63055",
    "lat": -4.2667,
-   "lon": -55.9926
+   "lon": -55.9926,
+   "largada": "APAE",
+   "site": "https://giroingressos.com.br/e/1-corrida-da-apae"
   },
   {
    "id": "pa-60921",
@@ -12426,7 +12542,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=60921",
    "lat": -5.3807,
-   "lon": -49.1327
+   "lon": -49.1327,
+   "largada": "Ginásio de Esporte de Morada Nova",
+   "site": "https://www.chipbreubranco.com.br/evento/2026/corrida-de-rua/2-corrida-missionaria"
   },
   {
    "id": "pa-64810",
@@ -12443,7 +12561,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=64810",
    "lat": -0.7789,
-   "lon": -47.452
+   "lon": -47.452,
+   "organizador": "JR Crono",
+   "site": "https://jrticket.store/eventos/corrida-campeao-run-2-edicao-rgg1"
   },
   {
    "id": "pa-64869",
@@ -12460,7 +12580,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=64869",
    "lat": -3.7657,
-   "lon": -49.6773
+   "lon": -49.6773,
+   "largada": "Centro De Treinamento Yamandú",
+   "site": "https://www.chipbreubranco.com.br/evento/6174/yamandu-corre-5km"
   },
   {
    "id": "pb-64606",
@@ -12477,7 +12599,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=64606",
    "lat": -6.1852,
-   "lon": -37.5348
+   "lon": -37.5348,
+   "organizador": "Prefeitura Municipal",
+   "site": "https://www.mccrono.com.br/event-details/4-corrida-de-emancipacao-de-belem-do-brejo-do-cruz-pb"
   },
   {
    "id": "pb-66447",
@@ -12494,7 +12618,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=66447",
    "lat": -6.8972,
-   "lon": -37.5221
+   "lon": -37.5221,
+   "largada": "Praça Francisco Marques de Sousa",
+   "site": "https://www.smcrono.com.br/evento/4-edicao-circuito-ladera-acima-2026"
   },
   {
    "id": "pb-65849",
@@ -12511,7 +12637,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=65849",
    "lat": -6.6712,
-   "lon": -36.422
+   "lon": -36.422,
+   "largada": "Praça Central",
+   "organizador": "SM Crono",
+   "site": "https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+EMANCIPA%C3%87%C3%83O+POL%C3%8DTICA+NOVA+PALMEIRAS+-89072"
   },
   {
    "id": "pb-66138",
@@ -12528,7 +12657,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=66138",
    "lat": -6.7515,
-   "lon": -38.2311
+   "lon": -38.2311,
+   "largada": "Em frente ao 14ª Batalhão da Polícia Militar",
+   "organizador": "14ª Batalhão da Polícia Militar",
+   "site": "https://tiquet.com.br/evento/2026-13-iii-corrida-do-14o-bpm/"
   },
   {
    "id": "pb-66445",
@@ -12545,7 +12677,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=66445",
    "lat": -6.9386,
-   "lon": -36.6273
+   "lon": -36.6273,
+   "largada": "Academia Vibbe Fitness",
+   "site": "https://www.smcrono.com.br/evento/2026/corrida-de-rua/1-corrida-vibbe-fitness"
   },
   {
    "id": "pe-60473",
@@ -12566,7 +12700,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=60473",
    "lat": -8.4716,
-   "lon": -35.7292
+   "lon": -35.7292,
+   "largada": "Praça de Eventos",
+   "organizador": "RD Fitness",
+   "site": "https://pacetimecrono.com.br/evento/8842/1-meia-maratona-motivacional-rd-fitness"
   },
   {
    "id": "pe-64214",
@@ -12585,7 +12722,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64214",
    "lat": -8.0235,
-   "lon": -34.9782
+   "lon": -34.9782,
+   "largada": "Av. Manoel Honorato",
+   "organizador": "Centro Plantando o Futuro",
+   "site": "https://www.ticketsports.com.br/e/25%C2%AA+Corrida+e+Caminhada+Para+Luz+2025-88522"
   },
   {
    "id": "pe-64401",
@@ -12604,7 +12744,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64401",
    "lat": -8.2845,
-   "lon": -35.9699
+   "lon": -35.9699,
+   "largada": "Rua Visconde de Inhaúma",
+   "site": "https://www.ticketsports.com.br/e/MINHA+CORRIDA-88655"
   },
   {
    "id": "pe-64412",
@@ -12623,7 +12765,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64412",
    "lat": -8.113,
-   "lon": -35.015
+   "lon": -35.015,
+   "largada": "Praça Ecológica do Curado III",
+   "site": "https://www.ticketsports.com.br/e/DESAFIO+DA+COVA+DA+ON%C3%87A+2026-88736"
   },
   {
    "id": "pe-63679",
@@ -12640,7 +12784,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=63679",
    "lat": -8.709,
-   "lon": -36.4126
+   "lon": -36.4126,
+   "largada": "Academia das Cidades",
+   "site": "https://eventosesportes.com.br/257/Treinao-Superacao-Jupi"
   },
   {
    "id": "pe-64338",
@@ -12657,7 +12803,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64338",
    "lat": -7.8726,
-   "lon": -35.4402
+   "lon": -35.4402,
+   "largada": "Horto Florestal",
+   "site": "https://eventosesportes.com.br/267/Corre-M1"
   },
   {
    "id": "pe-60567",
@@ -12676,7 +12824,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=60567",
    "lat": -8.0467,
-   "lon": -34.8771
+   "lon": -34.8771,
+   "largada": "Rua João Francisco Lisboa",
+   "site": "https://www.timecrono.com.br/evento/2026/corrida-de-rua/varzea-run-5-edicao"
   },
   {
    "id": "pe-64337",
@@ -12693,7 +12843,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64337",
    "lat": -8.8758,
-   "lon": -36.3653
+   "lon": -36.3653,
+   "largada": "Praça de Eventos",
+   "organizador": "Reginaldo Alves da Silva Júnior — Manoel Ferragens",
+   "site": "https://eventosesportes.com.br/269/Construcao-Run"
   },
   {
    "id": "pe-62274",
@@ -12712,7 +12865,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=62274",
    "lat": -8.0096,
-   "lon": -36.0637
+   "lon": -36.0637,
+   "largada": "Parque e Biblioteca Maria dos Anjos",
+   "site": "https://www.ticketsports.com.br/e/MOTIVA+TORITAMA+2026-88104"
   },
   {
    "id": "pi-66493",
@@ -12727,7 +12882,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PI/mostracorrida.asp?escolha=66493",
    "lat": -3.6205,
-   "lon": -41.4402
+   "lon": -41.4402,
+   "organizador": "Prefeitura Municipal",
+   "site": "https://phbcrono.com.br/cda-runners-31-anos/"
   },
   {
    "id": "pi-66095",
@@ -12744,7 +12901,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PI/mostracorrida.asp?escolha=66095",
    "lat": -2.9059,
-   "lon": -41.7754
+   "lon": -41.7754,
+   "largada": "Lagoa do Portinho",
+   "site": "https://uticket.com.br/evento/primeira-corrida-na-lagoa-do-portinho/01MGO8I48CMPVW"
   },
   {
    "id": "pi-64429",
@@ -12763,7 +12922,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PI/mostracorrida.asp?escolha=64429",
    "lat": -6.9868,
-   "lon": -41.2252
+   "lon": -41.2252,
+   "largada": "Fabrica Bem Leves",
+   "organizador": "Naativa",
+   "site": "https://www.ticketsports.com.br/e/BEM+LEVES+RUN+2026-88710"
   },
   {
    "id": "pr-64902",
@@ -12780,7 +12942,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=64902",
    "lat": -23.0423,
-   "lon": -50.0753
+   "lon": -50.0753,
+   "largada": "Em frente ao Clube Norte",
+   "organizador": "Patrick e Barzil Eventos"
   },
   {
    "id": "pr-60968",
@@ -12801,7 +12965,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=60968",
    "lat": -24.9573,
-   "lon": -53.459
+   "lon": -53.459,
+   "largada": "Trilhas da Ferroeste",
+   "organizador": "AMS Adventure Sports",
+   "site": "https://app.sprinta.com.br/e/primeira-trail-run-cascavel_212b"
   },
   {
    "id": "pr-63011",
@@ -12818,7 +12985,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=63011",
    "lat": -24.7891,
-   "lon": -50.0108
+   "lon": -50.0108,
+   "largada": "Parque de Exposições",
+   "organizador": "AJM Eventos Esportivos",
+   "site": "https://agendaoffroad.com.br/_circuitodasestacoes_verao2026"
   },
   {
    "id": "pr-64423",
@@ -12837,7 +13007,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=64423",
    "lat": -25.0916,
-   "lon": -50.1668
+   "lon": -50.1668,
+   "largada": "Parque de Natureza Buraco do Padre",
+   "organizador": "Cavali Pró Eventos",
+   "site": "https://www.ticketsports.com.br/e/TRAIL+RUN+-+BURACO+DO+PADRE+-88704"
   },
   {
    "id": "pr-63624",
@@ -12856,7 +13029,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=63624",
    "lat": -26.095,
-   "lon": -49.7982
+   "lon": -49.7982,
+   "largada": "Estádio Municipal Ervino Metzger",
+   "organizador": "Rotary Club de Rio Negro",
+   "site": "https://www.ticketsports.com.br/e/7%C2%AA+ROTARY+RUN-88472"
   },
   {
    "id": "rj-65626",
@@ -12873,7 +13049,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=65626",
    "lat": -21.6252,
-   "lon": -42.1017
+   "lon": -42.1017,
+   "largada": "Praça Francisco Blanc",
+   "organizador": "Start Cronometragem",
+   "site": "https://www.startcronometragem.com.br/evento/10a-corrida-ba-saude-e-movimento/"
   },
   {
    "id": "rj-63079",
@@ -12890,7 +13069,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=63079",
    "lat": -22.8894,
-   "lon": -42.0286
+   "lon": -42.0286,
+   "largada": "Praça do Novo Portinho",
+   "organizador": "Associação de Atletismo de Búzios",
+   "site": "https://www.ticketsports.com.br/e/FLUIR+RUN-88274"
   },
   {
    "id": "rj-65072",
@@ -12907,7 +13089,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=65072",
    "lat": -22.6632,
-   "lon": -43.0315
+   "lon": -43.0315,
+   "largada": "Praça de São Pedro",
+   "site": "https://www.sympla.com.br/evento/correu-bebeu-3-edicao/3639296"
   },
   {
    "id": "rj-63934",
@@ -12924,7 +13108,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=63934",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "largada": "Rua Osvaldo de Souza Adra",
+   "organizador": "Movimenta Sports",
+   "site": "https://www.startcronometragem.com.br/evento/1a-corrida-do-tomate-2026/"
   },
   {
    "id": "rj-63883",
@@ -12941,7 +13128,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=63883",
    "lat": -22.4705,
-   "lon": -44.4509
+   "lon": -44.4509,
+   "largada": "Eco Parque",
+   "site": "https://minhasinscricoes.com.br/Evento/CORRIDADENATAL-RESENDE-RJ"
   },
   {
    "id": "rj-65591",
@@ -12958,7 +13147,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=65591",
    "lat": -22.5174,
-   "lon": -41.9475
+   "lon": -41.9475,
+   "largada": "Praia do Abricó",
+   "organizador": "Alpha One Esportes",
+   "site": "https://www.ticketsports.com.br/e/Legacy+Run+-+o+ano+termina.+o+legado+continua-89016"
   },
   {
    "id": "rj-61676",
@@ -12978,7 +13170,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=61676",
    "lat": -22.9129,
-   "lon": -43.2003
+   "lon": -43.2003,
+   "largada": "Aterro do Flamengo - Monumento aos Pracinhas",
+   "organizador": "CPR Eventos e Produções",
+   "site": "https://www.ticketsports.com.br/e/CIRCUITO+RJ+2026+-+3%C2%AA+ETAPA-87928"
   },
   {
    "id": "rj-61728",
@@ -12995,7 +13190,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=61728",
    "lat": -22.9129,
-   "lon": -43.2003
+   "lon": -43.2003,
+   "largada": "Em frente a Roda Gigante - Porto Maravilha",
+   "organizador": "AR2 Eventos",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2683"
   },
   {
    "id": "rj-63248",
@@ -13012,7 +13210,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=63248",
    "lat": -22.8268,
-   "lon": -43.0634
+   "lon": -43.0634,
+   "largada": "Rua Safira",
+   "site": "https://www.sympla.com.br/evento/16-corrida-rustica-no-jardim-catarina/3550301"
   },
   {
    "id": "rj-64677",
@@ -13029,7 +13229,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=64677",
    "lat": -22.8429,
-   "lon": -42.1026
+   "lon": -42.1026,
+   "largada": "Lagoa do Balneário",
+   "site": "https://www.022runners.com.br/evento/forca-total-trail-run"
   },
   {
    "id": "rn-65907",
@@ -13046,7 +13248,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RN/mostracorrida.asp?escolha=65907",
    "lat": -5.1837,
-   "lon": -37.3474
+   "lon": -37.3474,
+   "largada": "Praça do Teatro Dix-Huit-Rosado",
+   "organizador": "Natal Corridas",
+   "site": "https://natalcorridas.com.br/circuito-do-servidor-mossoro"
   },
   {
    "id": "rn-55443",
@@ -13065,7 +13270,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RN/mostracorrida.asp?escolha=55443",
    "lat": -5.7936,
-   "lon": -35.1986
+   "lon": -35.1986,
+   "organizador": "Norte Marketing Esportivo",
+   "site": "https://www.circuitodasestacoes.com.br/natal/verao"
   },
   {
    "id": "rn-65317",
@@ -13082,7 +13289,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RN/mostracorrida.asp?escolha=65317",
    "lat": -5.7936,
-   "lon": -35.1986
+   "lon": -35.1986,
+   "largada": "Arena Midas",
+   "organizador": "Cid Barbosa",
+   "site": "https://www.tfsports.com.br/eventos/d1b0bea7-51be-45bf-b14c-b9ceafafe56c"
   },
   {
    "id": "rn-65222",
@@ -13099,7 +13309,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RN/mostracorrida.asp?escolha=65222",
    "lat": -6.4302,
-   "lon": -35.6442
+   "lon": -35.6442,
+   "largada": "Em frente à Farmácia Lopes",
+   "organizador": "Ultra Sport",
+   "site": "https://tiquet.com.br/evento/2026-13-lopes-run-edicao-passa-e-fica/"
   },
   {
    "id": "rn-64903",
@@ -13116,7 +13329,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RN/mostracorrida.asp?escolha=64903",
    "lat": -6.105,
-   "lon": -38.2077
+   "lon": -38.2077,
+   "largada": "Em frente a Igreja Batista da Lagoinha",
+   "organizador": "Igreja Batista da Lagoinha",
+   "site": "https://tiquet.com.br/evento/2026-13-3a-corrida-lagoinha-2026/"
   },
   {
    "id": "rn-63452",
@@ -13133,7 +13349,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RN/mostracorrida.asp?escolha=63452",
    "lat": -6.2818,
-   "lon": -35.5
+   "lon": -35.5,
+   "largada": "Praça da Fé",
+   "site": "https://cronoar.com.br/eventos/6-corrida-amigos-runners"
   },
   {
    "id": "rn-64950",
@@ -13148,7 +13366,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RN/mostracorrida.asp?escolha=64950",
    "lat": -4.8373,
-   "lon": -37.2554
+   "lon": -37.2554,
+   "largada": "Praia de Gado Bravo",
+   "site": "https://oticketplay.com.br/event/maranata-beach-run"
   },
   {
    "id": "rn-63385",
@@ -13163,7 +13383,8 @@
    ],
    "link": "https://www.corridasbr.com.br/RN/mostracorrida.asp?escolha=63385",
    "lat": -6.1918,
-   "lon": -35.0866
+   "lon": -35.0866,
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2670"
   },
   {
    "id": "ro-65892",
@@ -13182,7 +13403,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RO/mostracorrida.asp?escolha=65892",
    "lat": -11.672,
-   "lon": -61.198
+   "lon": -61.198,
+   "largada": "Sicoob Credip",
+   "organizador": "OAF Sports",
+   "site": "https://www.sympla.com.br/evento/1-corrida-e-caminhada-30-anos-sicoob-credip/3651531"
   },
   {
    "id": "rs-65957",
@@ -13199,7 +13423,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=65957",
    "lat": -30.9756,
-   "lon": -54.6694
+   "lon": -54.6694,
+   "largada": "Em frente a Prefeitura Municipal",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://cronometraeventos.com.br/evento.php?id=341\\"
   },
   {
    "id": "rs-65412",
@@ -13220,7 +13447,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=65412",
    "lat": -29.9413,
-   "lon": -50.9869
+   "lon": -50.9869,
+   "largada": "Vila Caibe",
+   "organizador": "Corre Gravataí",
+   "site": "https://www.youmovin.com.br/new/eventos/detalhes/8228"
   },
   {
    "id": "rs-66545",
@@ -13237,7 +13467,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66545",
    "lat": -29.6824,
-   "lon": -51.4679
+   "lon": -51.4679,
+   "largada": "Em frente a Câmara de Vereadores de Montenegro",
+   "organizador": "Line Sports Brasil",
+   "site": "https://nexteventosbrasil.com/evento/mamonas-assassinas-run-etapa-montenegro"
   },
   {
    "id": "rs-64125",
@@ -13255,7 +13488,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=64125",
    "lat": -29.3741,
-   "lon": -51.1136
+   "lon": -51.1136,
+   "largada": "Rua Coberta",
+   "organizador": "Nova Runners",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+E+CAMINHADA+DA+MAGIA+DO+NATAL+2026+-88533"
   },
   {
    "id": "rs-66191",
@@ -13272,7 +13508,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66191",
    "lat": -31.5794,
-   "lon": -53.3798
+   "lon": -53.3798,
+   "organizador": "Chip5 Cronometragem Esportiva",
+   "site": "https://www.chip5.com.br/desafio5km/"
   },
   {
    "id": "rs-63133",
@@ -13290,7 +13528,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=63133",
    "lat": -28.3001,
-   "lon": -54.2668
+   "lon": -54.2668,
+   "organizador": "M1 Running",
+   "site": "https://www.atletis.com.br/evento/rustica-natalina-m1running-256"
   },
   {
    "id": "rs-63705",
@@ -13307,7 +13547,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=63705",
    "lat": -28.5312,
-   "lon": -51.886
+   "lon": -51.886,
+   "largada": "Avenida Luis Benvegnú",
+   "organizador": "Soares Esportes",
+   "site": "https://www.trichip.com.br/evento/21-rustica-moacir-favero-2026"
   },
   {
    "id": "sc-62490",
@@ -13326,7 +13569,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=62490",
    "lat": -27.0375,
-   "lon": -49.3885
+   "lon": -49.3885,
+   "largada": "Avenida Quintino Bocaiúva",
+   "organizador": "Esquadrão Adventure Eventos Esportivos",
+   "site": "https://www.ticketsports.com.br/e/4%C2%AA+CORRIDA+DE+NATAL+DE+API%C3%9ANA-88216"
   },
   {
    "id": "sc-52910",
@@ -13345,7 +13591,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=52910",
    "lat": -27.5945,
-   "lon": -48.5477
+   "lon": -48.5477,
+   "largada": "Beira Mar Continental",
+   "organizador": "Norte MKT Esportivo",
+   "site": "https://www.circuitodasestacoes.com.br/florianopolis/verao"
   },
   {
    "id": "sc-66418",
@@ -13363,7 +13612,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=66418",
    "lat": -28.2284,
-   "lon": -48.6659
+   "lon": -48.6659,
+   "largada": "Praia do Porto",
+   "organizador": "MK Eventos Esportivos",
+   "site": "https://www.maissport.com.br/evento/corrida-laranja-cresol-imbituba-2026"
   },
   {
    "id": "sc-55871",
@@ -13380,7 +13632,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=55871",
    "lat": -27.0287,
-   "lon": -51.9012
+   "lon": -51.9012,
+   "largada": "Entrada Para Cerâmica Contestado",
+   "organizador": "Família Zampieri",
+   "site": "https://www.pfeventos.com.br/evento/2026/corrida-rustica/15-corrida-rustica-prefeito-valdecir-angelo-zampieri"
   },
   {
    "id": "sc-65614",
@@ -13397,7 +13652,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=65614",
    "lat": -28.7132,
-   "lon": -49.3087
+   "lon": -49.3087,
+   "largada": "Santuário do Sagrado Coração de Jesus",
+   "organizador": "RSF Pro Eventos",
+   "site": "https://www.atletis.com.br/evento/4-corrida-solidaria-de-natal-7909"
   },
   {
    "id": "sc-62232",
@@ -13415,7 +13673,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=62232",
    "lat": -27.815,
-   "lon": -50.3259
+   "lon": -50.3259,
+   "largada": "R. Antenor Moreira",
+   "site": "https://www.korremais.com/evento/5048/1-corrida-ab-run"
   },
   {
    "id": "se-65363",
@@ -13432,7 +13692,8 @@
    ],
    "link": "https://www.corridasbr.com.br/SE/mostracorrida.asp?escolha=65363",
    "lat": -10.9091,
-   "lon": -37.0677
+   "lon": -37.0677,
+   "site": "https://www.meubilhete.com.br/corre-fofo-aracaju"
   },
   {
    "id": "sp-66248",
@@ -13449,7 +13710,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66248",
    "lat": -23.4366,
-   "lon": -47.0608
+   "lon": -47.0608,
+   "largada": "Parque da Mina",
+   "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9998"
   },
   {
    "id": "sp-55259",
@@ -13466,7 +13729,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=55259",
    "lat": -22.66,
-   "lon": -50.4183
+   "lon": -50.4183,
+   "organizador": "Bora Corrida",
+   "site": "https://streetracebrasil.com.br/desafio-2026-bora-corrida-4-etapa-conquista"
   },
   {
    "id": "sp-63505",
@@ -13483,7 +13748,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=63505",
    "lat": -23.5057,
-   "lon": -46.879
+   "lon": -46.879,
+   "largada": "Parque da Juventude",
+   "organizador": "Eventos SS",
+   "site": "https://www.ticketsports.com.br/e/2-CIRCUITO-ALPHA-BARUERI-88069"
   },
   {
    "id": "sp-61375",
@@ -13500,7 +13768,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=61375",
    "lat": -21.921,
-   "lon": -50.7357
+   "lon": -50.7357,
+   "largada": "Praça Jovem",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://tvcomrunning.com.br/bastos-best-run-etapa-natal-solidario"
   },
   {
    "id": "sp-66033",
@@ -13518,7 +13789,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66033",
    "lat": -21.8031,
-   "lon": -49.6092
+   "lon": -49.6092,
+   "largada": "Ginásio de Esportes",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://dmeventosesportivos.com.br/produto/38-corrida-do-templo-6-e-16k-regulamento-oficial/"
   },
   {
    "id": "sp-56839",
@@ -13537,7 +13811,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=56839",
    "lat": -22.9053,
-   "lon": -47.0659
+   "lon": -47.0659,
+   "largada": "Av. Dr. José de Souza Campos",
+   "site": "https://minhasinscricoes.com.br/Evento/NashvilleRockNRun2026"
   },
   {
    "id": "sp-65257",
@@ -13556,7 +13832,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65257",
    "lat": -20.5352,
-   "lon": -47.4039
+   "lon": -47.4039,
+   "largada": "Loja ZEIQ – Rua Cel. José Pedro de Faria",
+   "site": "https://oticketplay.com.br/event/corrida-natal-solidario"
   },
   {
    "id": "sp-65051",
@@ -13573,7 +13851,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65051",
    "lat": -21.2544,
-   "lon": -50.6453
+   "lon": -50.6453,
+   "organizador": "TVCom Running",
+   "site": "https://tvcomrunning.com.br/5-corrida-historica-de-guararapes-rumo-ao-centenario"
   },
   {
    "id": "sp-64123",
@@ -13590,7 +13870,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64123",
    "lat": -23.9888,
-   "lon": -46.258
+   "lon": -46.258,
+   "largada": "Mirante das Galhetas",
+   "organizador": "Educa Guarujá",
+   "site": "https://oticketplay.com.br/event/corrida-dos-mirantes-5k-guaruja-2026"
   },
   {
    "id": "sp-66324",
@@ -13607,7 +13890,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66324",
    "lat": -23.4538,
-   "lon": -46.5333
+   "lon": -46.5333,
+   "largada": "Praia Bar",
+   "organizador": "HYP - Hybrid Performance",
+   "site": "https://www.sympla.com.br/evento/o-ultimo-corre-da-hyp-bar-praia/3667665"
   },
   {
    "id": "sp-66378",
@@ -13624,7 +13910,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66378",
    "lat": -22.8185,
-   "lon": -50.0739
+   "lon": -50.0739,
+   "organizador": "Prefeitura Municipal",
+   "site": "https://tvcomrunning.com.br/3-corrida-pedestre-de-ibirarema-sp"
   },
   {
    "id": "sp-66066",
@@ -13643,7 +13931,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66066",
    "lat": -21.3123,
-   "lon": -49.0629
+   "lon": -49.0629,
+   "organizador": "Prefeitura Municipal",
+   "site": "https://myrunning.com.br/Corridas/DetalheEvento?nomeEvento=2%C2%AA-Corrida-e-Caminhada-Solid%C3%A1ria-Instituto-Paola-2026"
   },
   {
    "id": "sp-63937",
@@ -13660,7 +13950,8 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=63937",
    "lat": -24.6963,
-   "lon": -48.0064
+   "lon": -48.0064,
+   "site": "https://agendaoffroad.com.br/4etapa_fazendocampeoes2026"
   },
   {
    "id": "sp-66517",
@@ -13677,7 +13968,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66517",
    "lat": -23.0846,
-   "lon": -45.1944
+   "lon": -45.1944,
+   "largada": "Estrada do Mandutinho, km 6,1",
+   "organizador": "RSA Eventos Esportivos",
+   "site": "https://topinscricoes.com.br/produto/circuito-lagoinhense-de-eco-corridas-2026-3-etapa-aldeia-outro-mundo/"
   },
   {
    "id": "sp-64047",
@@ -13694,7 +13988,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64047",
    "lat": -22.2171,
-   "lon": -49.9501
+   "lon": -49.9501,
+   "largada": "Avenida das Esmeraldas",
+   "organizador": "Magna Run",
+   "site": "https://www.movnow.com.br/eventos/428-corrida-de-natal"
   },
   {
    "id": "sp-66040",
@@ -13711,7 +14008,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66040",
    "lat": -22.945,
-   "lon": -47.3122
+   "lon": -47.3122,
+   "largada": "Ginásio de Esportes Bahia Assis",
+   "organizador": "RM Eventos",
+   "site": "https://www.speedcrono.com.br/eventos/12a-corrida-solidaria-de-natal/"
   },
   {
    "id": "sp-64292",
@@ -13728,7 +14028,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64292",
    "lat": -23.2093,
-   "lon": -47.5251
+   "lon": -47.5251,
+   "largada": "Ao lado do Corpo de Bombeiros",
+   "organizador": "Pratini Sports",
+   "site": "https://www.ticketsports.com.br/e/CORRE+PORTO+FELIZ+2026-88595"
   },
   {
    "id": "sp-65298",
@@ -13745,7 +14048,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65298",
    "lat": -21.5356,
-   "lon": -49.8599
+   "lon": -49.8599,
+   "largada": "Quadra do Grêmio",
+   "site": "https://tvcomrunning.com.br/1-corrida-da-esperanca-igreja-adventista-promissao-sp"
   },
   {
    "id": "sp-66000",
@@ -13762,7 +14067,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66000",
    "lat": -24.6517,
-   "lon": -49.0044
+   "lon": -49.0044,
+   "largada": "Praça Major Agostinho",
+   "organizador": "Tempo Certo",
+   "site": "https://app.tccrono.com.br/events/23"
   },
   {
    "id": "sp-63132",
@@ -13779,7 +14087,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=63132",
    "lat": -22.8417,
-   "lon": -47.6047
+   "lon": -47.6047,
+   "largada": "Estádio Municipal Massud Coury",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2738"
   },
   {
    "id": "sp-64746",
@@ -13796,7 +14107,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64746",
    "lat": -21.685,
-   "lon": -48.0885
+   "lon": -48.0885,
+   "largada": "Praça Padre Patella",
+   "organizador": "Clutch Sports",
+   "site": "https://www.ticketsports.com.br/e/CORRE+SANTA+L%C3%9ACIA-88565"
   },
   {
    "id": "sp-65109",
@@ -13813,7 +14127,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65109",
    "lat": -21.1316,
-   "lon": -47.9875
+   "lon": -47.9875,
+   "largada": "Loteamento Bella Verona",
+   "site": "https://minhasinscricoes.com.br/Evento/CorridaeCaminhadadaFamilia2026"
   },
   {
    "id": "sp-64887",
@@ -13834,7 +14150,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64887",
    "lat": -23.5448,
-   "lon": -46.3112
+   "lon": -46.3112,
+   "largada": "Rodovia Índio Tibiriçá, 201-207",
+   "organizador": "Sertões Training",
+   "site": "https://www.atletis.com.br/evento/etapa-pedra-do-estudante-2026-204"
   },
   {
    "id": "sp-63626",
@@ -13851,7 +14170,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=63626",
    "lat": -23.6914,
-   "lon": -46.5646
+   "lon": -46.5646,
+   "largada": "Ginásio Poliesportivo Adib Moyses Dib",
+   "organizador": "Instituto da Mulher Brasileira",
+   "site": "https://www.ticketsports.com.br/e/VAMO+CORRER+JUNTO+-+2%C2%B0+EDI%C3%87%C3%83O-88461"
   },
   {
    "id": "sp-52954",
@@ -13870,7 +14192,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=52954",
    "lat": -23.1896,
-   "lon": -45.8841
+   "lon": -45.8841,
+   "organizador": "Norte Marketing Esportivo",
+   "site": "https://www.circuitodasestacoes.com.br/sao-jose-dos-campos/verao"
   },
   {
    "id": "sp-63591",
@@ -13889,7 +14213,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=63591",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Bruno Covas",
+   "organizador": "Arte Final Brasil",
+   "site": "https://www.ticketsports.com.br/e/5%C2%BA+JESUS+LIVE+RUN+-+CORRIDA+DE+RUA+E+CAMINHADA-88474"
   },
   {
    "id": "sp-52898",
@@ -13908,7 +14235,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=52898",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Praça Charles Miller",
+   "organizador": "Norte Marketing Esportivo",
+   "site": "https://www.circuitodasestacoes.com.br/sao-paulo/verao/"
   },
   {
    "id": "sp-63390",
@@ -13925,7 +14255,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=63390",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Jacuí",
+   "organizador": "Janes Assunção",
+   "site": "https://www.sympla.com.br/evento/corre-das-manas-3-km-1-edicao/3570915"
   },
   {
    "id": "sp-64993",
@@ -13944,7 +14277,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64993",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Ibirapuera",
+   "organizador": "100% Sports",
+   "site": "https://cemporcentosports.com/2026-12-20-corrida-100-voce-sao-paulo"
   },
   {
    "id": "sp-63424",
@@ -13963,7 +14299,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=63424",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque CERET",
+   "organizador": "FPB Esportes",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+DE+NATAL+2026-88368"
   },
   {
    "id": "sp-63103",
@@ -13980,7 +14319,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=63103",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Villa-Lobos",
+   "organizador": "Org Eventos",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+DO+NARUTO+-+S%C3%83O+PAULO-88258"
   },
   {
    "id": "sp-61809",
@@ -13997,7 +14339,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=61809",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Ecológico do Tietê",
+   "organizador": "Neuri Bonfim Dantas",
+   "site": "https://runff.com.br/evento/430"
   },
   {
    "id": "sp-66348",
@@ -14014,7 +14359,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66348",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Arena ZN",
+   "organizador": "Wagner Robson Aquino Almeida",
+   "site": "https://www.sympla.com.br/evento/maruoka-suplementos-corrida-experiencia-fitness/3671335"
   },
   {
    "id": "sp-64749",
@@ -14031,7 +14379,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64749",
    "lat": -23.9574,
-   "lon": -46.3883
+   "lon": -46.3883,
+   "largada": "Praça Biquinha de Anchieta",
+   "organizador": "ATP Mkt Esportivo",
+   "site": "https://www.ticketsports.com.br/e/DESAFIO+DE+NATAL+2026-88574"
   },
   {
    "id": "sp-65794",
@@ -14048,7 +14399,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65794",
    "lat": -23.6019,
-   "lon": -46.7526
+   "lon": -46.7526,
+   "largada": "Parque Laguna",
+   "site": "https://www.sympla.com.br/evento/taboao-saude-em-foco-run-6km/3659307"
   },
   {
    "id": "sp-62536",
@@ -14065,7 +14418,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=62536",
    "lat": -21.4713,
-   "lon": -46.7448
+   "lon": -46.7448,
+   "organizador": "SuperAção Eventos",
+   "site": "https://www.corridaderuasuperacao.com.br/evento/circuito-jornada-do-heroi-o-renascimento/845"
   },
   {
    "id": "sp-64945",
@@ -14082,7 +14437,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64945",
    "lat": -23.9211,
-   "lon": -48.6948
+   "lon": -48.6948,
+   "largada": "Praça Vidal Nunes Fonseca",
+   "site": "https://www.onsport.com.br/events/275-2-corrida-de-natal-de-taquarivai-sp"
   },
   {
    "id": "sp-63186",
@@ -14099,7 +14456,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=63186",
    "lat": -23.3487,
-   "lon": -47.8461
+   "lon": -47.8461,
+   "largada": "Bairro das Mirandas",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9973"
   },
   {
    "id": "pb-65931",
@@ -14134,7 +14494,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PI/mostracorrida.asp?escolha=66165",
    "lat": -7.0772,
-   "lon": -41.467
+   "lon": -41.467,
+   "largada": "Em frente a Igreja Matriz",
+   "organizador": "Naativa",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+DO+CHICO+2026-89169"
   },
   {
    "id": "al-66304",
@@ -14153,7 +14516,10 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=66304",
    "lat": -9.9304,
-   "lon": -36.559
+   "lon": -36.559,
+   "largada": "Aparecida – localidade do Gancho",
+   "organizador": "SM Crono",
+   "site": "https://www.ticketsports.com.br/e/1%C2%BA+CORRE+S%C3%83O+SEBASTI%C3%83O-89199"
   },
   {
    "id": "rs-66539",
@@ -14171,7 +14537,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66539",
    "lat": -28.7913,
-   "lon": -55.2447
+   "lon": -55.2447,
+   "largada": "Praça Central",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://www.ucrsm.com.br/2rusticadeitacurubi/"
   },
   {
    "id": "mg-65210",
@@ -14191,7 +14560,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=65210",
    "lat": -19.9758,
-   "lon": -43.8509
+   "lon": -43.8509,
+   "largada": "Rua Princesa Diana",
+   "organizador": "Evolve Eventos e Marketing Esportivo",
+   "site": "https://www.atletis.com.br/evento/desafio-solidario-alphaville-2026-9817"
   },
   {
    "id": "sp-65788",
@@ -14208,7 +14580,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65788",
    "lat": -24.0084,
-   "lon": -46.4121
+   "lon": -46.4121,
+   "largada": "Avenida Presidente Castelo Branco",
+   "organizador": "Slow Run",
+   "site": "https://www.sympla.com.br/evento/o-ultimo-treinao-desafio-natal-5k/3656694"
   },
   {
    "id": "sp-66313",
@@ -14225,7 +14600,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66313",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Bruno Covas",
+   "organizador": "Saúde Sports",
+   "site": "https://www.ticketsports.com.br/e/1%C2%AA+NATAL+RUN-89245"
   },
   {
    "id": "sp-64951",
@@ -14242,7 +14620,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64951",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Ecológico do Tietê",
+   "organizador": "Atletas do Bem",
+   "site": "https://oticketplay.com.br/event/corrida-de-natal-run-5km"
   },
   {
    "id": "df-66022",
@@ -14259,7 +14640,9 @@
    ],
    "link": "https://www.corridasbr.com.br/DF/mostracorrida.asp?escolha=66022",
    "lat": -15.7795,
-   "lon": -47.9297
+   "lon": -47.9297,
+   "largada": "Esplanada dos Ministérios - Plano Piloto",
+   "site": "https://www.sportickets.com.br/pt/event/just-a-run-5a-edicao"
   },
   {
    "id": "ce-63460",
@@ -14276,7 +14659,10 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=63460",
    "lat": -3.7166,
-   "lon": -38.5423
+   "lon": -38.5423,
+   "largada": "Centro Administrativo do Cambeba",
+   "organizador": "CQP Sports",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2774"
   },
   {
    "id": "pa-65167",
@@ -14293,7 +14679,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=65167",
    "lat": -3.7719,
-   "lon": -49.5735
+   "lon": -49.5735,
+   "largada": "Orla De Breu Branco",
+   "site": "https://www.chipbreubranco.com.br/evento/8261/circuito-dos-chips-night-run-edicao-corra-com-a-monica"
   },
   {
    "id": "pe-62756",
@@ -14308,7 +14696,8 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=62756",
    "lat": -8.4152,
-   "lon": -37.0577
+   "lon": -37.0577,
+   "site": "https://eventosesportes.com.br/241/2-Edicao-Corrida-da-Virada"
   },
   {
    "id": "pi-66494",
@@ -14327,7 +14716,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PI/mostracorrida.asp?escolha=66494",
    "lat": -3.419,
-   "lon": -41.8955
+   "lon": -41.8955,
+   "largada": "Praça Central",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://circuitoatleta.com.br/eventos/corre-caxingo-2026"
   },
   {
    "id": "pr-65679",
@@ -14344,7 +14736,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=65679",
    "lat": -23.116,
-   "lon": -50.1842
+   "lon": -50.1842,
+   "organizador": "Prefeitura Municipal",
+   "site": "https://tvcomrunning.com.br/23-corrida-edson-romeu-dutra-barra-do-jacare-pr"
   },
   {
    "id": "rj-66334",
@@ -14359,7 +14753,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66334",
    "lat": -22.8832,
-   "lon": -43.1034
+   "lon": -43.1034,
+   "largada": "Aura Beach Club",
+   "organizador": "Vitor Serrano",
+   "site": "https://www.sympla.com.br/evento/the-last-run/3665654"
   },
   {
    "id": "rj-64977",
@@ -14376,7 +14773,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=64977",
    "lat": -22.9129,
-   "lon": -43.2003
+   "lon": -43.2003,
+   "largada": "Parque Quinta da Boa Vista",
+   "organizador": "FTERJ",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+E+CAMINHADA+DOS+ENGENHEIROS+E+ARQUITETOS+-+2026-88872"
   },
   {
    "id": "rr-66056",
@@ -14393,7 +14793,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RR/mostracorrida.asp?escolha=66056",
    "lat": 2.8238,
-   "lon": -60.6753
+   "lon": -60.6753,
+   "largada": "Bar da Brahma",
+   "organizador": "Norte Run Eventos",
+   "site": "https://inscricoesroraima.com.br/corridas/bar-da-brahma-2026"
   },
   {
    "id": "sp-66515",
@@ -14410,7 +14813,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66515",
    "lat": -22.8343,
-   "lon": -45.2552
+   "lon": -45.2552,
+   "largada": "Praça Francisco de Assis Galvão",
+   "site": "https://topinscricoes.com.br/produto/1a-corrida-x-treme-run-natal-fantasy-2026-potim-sp/"
   },
   {
    "id": "sp-59019",
@@ -14427,7 +14832,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=59019",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Bruno Covas Pomar",
+   "organizador": "Saúde Sports",
+   "site": "https://www.ticketsports.com.br/e/32a-night-run-show-86202"
   },
   {
    "id": "al-65871",
@@ -14444,7 +14852,10 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=65871",
    "lat": -9.5119,
-   "lon": -36.0086
+   "lon": -36.0086,
+   "largada": "Academia RK Fit",
+   "organizador": "Junior Balino",
+   "site": "https://sportingcrono.com.br/evento/corrida-solidaria-da-virada-3-0"
   },
   {
    "id": "al-65437",
@@ -14461,7 +14872,9 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=65437",
    "lat": -9.666,
-   "lon": -35.735
+   "lon": -35.735,
+   "largada": "Av. Dr. Antônio Gouveia",
+   "site": "https://www.meubilhete.com.br/corre-fofo-maceio"
   },
   {
    "id": "al-64538",
@@ -14480,7 +14893,8 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=64538",
    "lat": -9.783,
-   "lon": -36.0971
+   "lon": -36.0971,
+   "site": "https://sportingcrono.com.br/evento/corre-sao-miguel/"
   },
   {
    "id": "al-60839",
@@ -14501,7 +14915,8 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=60839",
    "lat": -9.1592,
-   "lon": -36.0223
+   "lon": -36.0223,
+   "site": "https://www.realtiming.com.br/evento/3ed_corridadeaniver-do-felipao"
   },
   {
    "id": "am-65189",
@@ -14518,7 +14933,10 @@
    ],
    "link": "https://www.corridasbr.com.br/AM/mostracorrida.asp?escolha=65189",
    "lat": -3.1187,
-   "lon": -60.0212
+   "lon": -60.0212,
+   "largada": "Teatro Amazonas",
+   "organizador": "To Goal Sports Ventures",
+   "site": "https://www.ticketsports.com.br/e/5%C2%AA+CORRIDA+DO+TEATRO+AMAZONAS-88706"
   },
   {
    "id": "ba-66232",
@@ -14535,7 +14953,10 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=66232",
    "lat": -12.5307,
-   "lon": -38.3009
+   "lon": -38.3009,
+   "largada": "Largo da Igreja de Praia do Forte",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://www.sympla.com.br/evento/21-corrida-rustica-de-praia-do-forte/3668956"
   },
   {
    "id": "ba-62969",
@@ -14552,7 +14973,10 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=62969",
    "lat": -15.0225,
-   "lon": -42.3727
+   "lon": -42.3727,
+   "largada": "Praça Balbino Coelho",
+   "organizador": "Birigui Running Evento Esportivo",
+   "site": "https://www.races.com.br/ultragazrunning5km"
   },
   {
    "id": "ba-65101",
@@ -14569,7 +14993,8 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=65101",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "site": "https://www.mccrono.com.br/event-details/1-corrida-princesinha-do-pajeu"
   },
   {
    "id": "ba-53579",
@@ -14586,7 +15011,9 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=53579",
    "lat": -14.8615,
-   "lon": -40.8442
+   "lon": -40.8442,
+   "largada": "Caminho 13 Casa 17A",
+   "site": "https://www.races.com.br/corrida-do-cuscuz-2026"
   },
   {
    "id": "ce-60610",
@@ -14609,7 +15036,10 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=60610",
    "lat": -4.326,
-   "lon": -38.8812
+   "lon": -38.8812,
+   "largada": "Praça Santa Luzia",
+   "organizador": "Academia Vital Fítness",
+   "site": "https://tempuscrono.com.br/eventos/9a-maratona-internacional-da-virada/"
   },
   {
    "id": "ce-65562",
@@ -14626,7 +15056,9 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=65562",
    "lat": -6.0275,
-   "lon": -38.3461
+   "lon": -38.3461,
+   "organizador": "Equipe Ereré Runners",
+   "site": "https://correparaiba.com.br/1-corrida-erere-runners"
   },
   {
    "id": "ce-66427",
@@ -14645,7 +15077,9 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=66427",
    "lat": -3.7166,
-   "lon": -38.5423
+   "lon": -38.5423,
+   "largada": "Atlântico Praia",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2913"
   },
   {
    "id": "go-58927",
@@ -14664,7 +15098,10 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=58927",
    "lat": -16.6864,
-   "lon": -49.2643
+   "lon": -49.2643,
+   "largada": "Praça de Lourdes",
+   "organizador": "AGEM",
+   "site": "https://www.ticketsports.com.br/e/rosa-chock-etapa-violencia-contra-a-mulher-87024"
   },
   {
    "id": "ma-66549",
@@ -14681,7 +15118,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MA/mostracorrida.asp?escolha=66549",
    "lat": -4.15,
-   "lon": -42.9477
+   "lon": -42.9477,
+   "largada": "Igreja Matriz de São José",
+   "site": "https://www.sacrono.com.br/evento/iii-corrida-da-amizade-2026"
   },
   {
    "id": "ma-65787",
@@ -14698,7 +15137,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MA/mostracorrida.asp?escolha=65787",
    "lat": -2.9187,
-   "lon": -44.0715
+   "lon": -44.0715,
+   "organizador": "Silvert Atletismo",
+   "site": "https://centraldacorrida.com.br/evento/corrida-juscelinense-2026"
   },
   {
    "id": "mg-66489",
@@ -14715,7 +15156,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66489",
    "lat": -17.4014,
-   "lon": -41.6697
+   "lon": -41.6697,
+   "largada": "Praça Prefeito Pimpa",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://extremecorridas.net.br/evento/7a-corrida-do-aniversario-de-itaipe-mg-64-anos/"
   },
   {
    "id": "mg-66485",
@@ -14732,7 +15176,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66485",
    "lat": -16.6522,
-   "lon": -41.0229
+   "lon": -41.0229,
+   "largada": "Terminal Rodoviário",
+   "site": "https://extremecorridas.net.br/evento/corrida-rustica-de-joaima-mg-2026/"
   },
   {
    "id": "mg-66586",
@@ -14749,7 +15195,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66586",
    "lat": -20.1376,
-   "lon": -48.7
+   "lon": -48.7,
+   "largada": "Rua Dois",
+   "organizador": "SBRSPORTS",
+   "site": "https://www.ticketsports.com.br/e/7%C2%AA+CORRIDA+EMANCIPA%C3%87%C3%83O+PLANURA+2026-89256"
   },
   {
    "id": "mg-66280",
@@ -14766,7 +15215,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66280",
    "lat": -20.6642,
-   "lon": -43.0834
+   "lon": -43.0834,
+   "largada": "Vinte Alqueires",
+   "site": "https://www.acarcorredores.com/events/3-corre-vinte-alqueires"
   },
   {
    "id": "mg-66253",
@@ -14781,7 +15232,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66253",
    "lat": -21.78,
-   "lon": -46.5692
+   "lon": -46.5692,
+   "largada": "Praça Getúlio Vargas",
+   "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9980"
   },
   {
    "id": "ms-64343",
@@ -14799,7 +15252,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MS/mostracorrida.asp?escolha=64343",
    "lat": -20.4486,
-   "lon": -54.6295
+   "lon": -54.6295,
+   "organizador": "Pantanal Race",
+   "site": "https://www.kmaisclube.com.br/eventos/sao-silvestre-2026-campo-grande-ms/vbcaBDXXjkA3m8H1HixG"
   },
   {
    "id": "mt-66497",
@@ -14818,7 +15273,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MT/mostracorrida.asp?escolha=66497",
    "lat": -15.8299,
-   "lon": -54.4208
+   "lon": -54.4208,
+   "organizador": "Cabo Magalhães",
+   "site": "https://racemt.com.br/evento/rota-130-desafio-de-poxoreu"
   },
   {
    "id": "pa-61222",
@@ -14835,7 +15292,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=61222",
    "lat": -1.3618,
-   "lon": -48.2434
+   "lon": -48.2434,
+   "organizador": "JR Crono",
+   "site": "https://app.sprinta.com.br/event/3108136a58cc7f872e2"
   },
   {
    "id": "pa-56981",
@@ -14852,7 +15311,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=56981",
    "lat": -1.298,
-   "lon": -47.9167
+   "lon": -47.9167,
+   "largada": "Bairro Bom Jesus",
+   "organizador": "JR Crono",
+   "site": "https://app.sprinta.com.br/e/corrida-de-aniversario-de-30-anos-do-bairro-bom-jesus_1f8f"
   },
   {
    "id": "pa-66464",
@@ -14869,7 +15331,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=66464",
    "lat": -1.9924,
-   "lon": -47.9422
+   "lon": -47.9422,
+   "largada": "Em frente ao Sicredi",
+   "organizador": "Lucas Holanda da Silva",
+   "site": "https://viaesporte.com/evento/1-corrida-supra-max"
   },
   {
    "id": "pa-56998",
@@ -14886,7 +15351,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=56998",
    "lat": -1.2969,
-   "lon": -48.1606
+   "lon": -48.1606,
+   "largada": "Orla de Caraparu",
+   "organizador": "JR Crono",
+   "site": "https://app.sprinta.com.br/e/treino-renilda-6-0-visao-alem-do-alcance---santa-izabel-2026_2086"
   },
   {
    "id": "pa-66439",
@@ -14903,7 +15371,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=66439",
    "lat": -3.7657,
-   "lon": -49.6773
+   "lon": -49.6773,
+   "largada": "Praça do Tucunaré",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://www.superachipcrono.com.br/evento/4125/1-corrida-aniversario-da-cidade-de-tucurui"
   },
   {
    "id": "pe-64896",
@@ -14920,7 +15391,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64896",
    "lat": -8.8843,
-   "lon": -36.2902
+   "lon": -36.2902,
+   "largada": "Espaço de Estética Izabel Barreto",
+   "site": "https://eventosesportes.com.br/282/Ultimo-Corre-do-Ano"
   },
   {
    "id": "pe-63524",
@@ -14939,7 +15412,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=63524",
    "lat": -8.0102,
-   "lon": -34.8545
+   "lon": -34.8545,
+   "largada": "Clínica Laços Vivos",
+   "organizador": "Rota Atletas",
+   "site": "https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+CL%C3%8DNICA+LA%C3%87OS+VIVOS-88404"
   },
   {
    "id": "pe-66538",
@@ -14956,7 +15432,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=66538",
    "lat": -8.0102,
-   "lon": -34.8545
+   "lon": -34.8545,
+   "largada": "2R Clube",
+   "organizador": "Menthor Corridas",
+   "site": "https://www.menthorcorridas.com.br/event-details/treinao-dos-solteiros-parte-3"
   },
   {
    "id": "pe-65618",
@@ -14971,7 +15450,8 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=65618",
    "lat": -8.6612,
-   "lon": -36.0125
+   "lon": -36.0125,
+   "site": "https://eventosesportes.com.br/287/2-Corrida-do-Bom-JESUS-Dos-Remeridos-2026"
   },
   {
    "id": "pe-62065",
@@ -14990,7 +15470,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=62065",
    "lat": -8.0467,
-   "lon": -34.8771
+   "lon": -34.8771,
+   "largada": "Terminal Marítimo do Recife",
+   "organizador": "FEPE",
+   "site": "https://www.movnow.com.br/eventos/331-1-a-virada-run-recife"
   },
   {
    "id": "pe-65336",
@@ -15007,7 +15490,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=65336",
    "lat": -8.5264,
-   "lon": -36.4465
+   "lon": -36.4465,
+   "largada": "Igreja Matriz do Bom Jesus dos Pobres Aflitos",
+   "site": "https://www.pacetimecrono.com.br/evento/4221/8-circuito-do-bom-jesus"
   },
   {
    "id": "pe-66592",
@@ -15024,7 +15509,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=66592",
    "lat": -8.7567,
-   "lon": -35.1033
+   "lon": -35.1033,
+   "largada": "Praia dos Carneiros",
+   "organizador": "Reveillon Carneiros",
+   "site": "https://www.ticketsports.com.br/e/CARNEIROS+RUN+2027-89283"
   },
   {
    "id": "rj-66496",
@@ -15043,7 +15531,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66496",
    "lat": -22.2283,
-   "lon": -43.1118
+   "lon": -43.1118,
+   "largada": "Fazenda Velha",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://papaleguas.org/produto/corrida-de-sao-silvestre-areal-27-12-2026/"
   },
   {
    "id": "rj-66646",
@@ -15058,7 +15549,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66646",
    "lat": -22.764,
-   "lon": -43.3992
+   "lon": -43.3992,
+   "largada": "Praça do Wona",
+   "site": "https://giroingressos.com.br/e/ultimo-treino-das-indomaveis-2026-4"
   },
   {
    "id": "rj-65024",
@@ -15075,7 +15568,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=65024",
    "lat": -21.7622,
-   "lon": -41.3181
+   "lon": -41.3181,
+   "largada": "Cais da Lapa",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2872"
   },
   {
    "id": "rj-63061",
@@ -15090,7 +15585,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=63061",
    "lat": -22.8832,
-   "lon": -43.1034
+   "lon": -43.1034,
+   "largada": "Praia de Icaraí",
+   "site": "https://giroingressos.com.br/e/corrida-turbo-kids"
   },
   {
    "id": "rj-65645",
@@ -15107,7 +15604,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=65645",
    "lat": -22.9129,
-   "lon": -43.2003
+   "lon": -43.2003,
+   "largada": "Maracanã",
+   "organizador": "Fernando Guimarães",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2905"
   },
   {
    "id": "rj-65356",
@@ -15124,7 +15624,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=65356",
    "lat": -22.9129,
-   "lon": -43.2003
+   "lon": -43.2003,
+   "largada": "Arena Carioca – Parque Rita Lee",
+   "organizador": "Crawl Produções",
+   "site": "https://www.ticketsports.com.br/e/LD+RUN-88994"
   },
   {
    "id": "rj-62504",
@@ -15143,7 +15646,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=62504",
    "lat": -22.9129,
-   "lon": -43.2003
+   "lon": -43.2003,
+   "largada": "Rua Infante Dom Henrique - Aterro do Flamengo",
+   "organizador": "AR2 Eventos",
+   "site": "https://www.ticketsports.com.br/e/RIO+MARAVILHA+SEASONS+-+2026+-+RJ-88198"
   },
   {
    "id": "rj-66214",
@@ -15160,7 +15666,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66214",
    "lat": -22.9129,
-   "lon": -43.2003
+   "lon": -43.2003,
+   "largada": "Engenhão",
+   "organizador": "Rabelo´s Run",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2933"
   },
   {
    "id": "rj-61014",
@@ -15177,7 +15686,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=61014",
    "lat": -22.4165,
-   "lon": -42.9752
+   "lon": -42.9752,
+   "largada": "Avenida Ricardo Haddad",
+   "organizador": "2 LD Eventos",
+   "site": "https://www.ticketsports.com.br/e/2-reverun-teresopolis-2026-87500"
   },
   {
    "id": "rn-65623",
@@ -15194,7 +15706,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RN/mostracorrida.asp?escolha=65623",
    "lat": -5.1079,
-   "lon": -36.6318
+   "lon": -36.6318,
+   "largada": "Igreja Matriz de Nossa Senhora da Conceição",
+   "site": "https://tiquet.com.br/evento/2026-13-1a-corrida-e-caminhada-da-conceicao/"
   },
   {
    "id": "rr-66055",
@@ -15211,7 +15725,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RR/mostracorrida.asp?escolha=66055",
    "lat": 2.8238,
-   "lon": -60.6753
+   "lon": -60.6753,
+   "largada": "Parque Anauá",
+   "organizador": "Fênix Gold",
+   "site": "https://inscricoesroraima.com.br/corridas/naruto-2026"
   },
   {
    "id": "rs-66195",
@@ -15228,7 +15745,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66195",
    "lat": -29.6168,
-   "lon": -50.9291
+   "lon": -50.9291,
+   "largada": "Largo das Azaléias",
+   "organizador": "Chip5 Cronometragem Esportiva",
+   "site": "https://www.chip5.com.br/movimentoqueinspira/"
   },
   {
    "id": "rs-65427",
@@ -15245,7 +15765,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=65427",
    "lat": -31.3297,
-   "lon": -54.0999
+   "lon": -54.0999,
+   "largada": "Largo do Centro Administrativo",
+   "organizador": "Acorba",
+   "site": "https://cronometraeventos.com.br/evento.php?id=338"
   },
   {
    "id": "rs-66193",
@@ -15262,7 +15785,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66193",
    "lat": -27.3586,
-   "lon": -53.3958
+   "lon": -53.3958,
+   "organizador": "Épica",
+   "site": "https://event.windfit.app/5-etapa-do-circuito-epica"
   },
   {
    "id": "rs-64735",
@@ -15279,7 +15804,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=64735",
    "lat": -29.8881,
-   "lon": -50.2667
+   "lon": -50.2667,
+   "largada": "Beira Mar de Atlântida Sul",
+   "site": "https://www.sulsportshow.com.br/evento/2026/corrida/virada-atlantida-sul"
   },
   {
    "id": "rs-66192",
@@ -15298,7 +15825,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66192",
    "lat": -30.2515,
-   "lon": -54.9221
+   "lon": -54.9221,
+   "largada": "Praça Borges de Medeiros",
+   "organizador": "ASCOR",
+   "site": "https://docs.google.com/forms/d/e/1FAIpQLSd-3woobQOds359QW0_UGH4zvh_8G-ry8m4293xZeMkEeO6SA/viewform"
   },
   {
    "id": "sc-63094",
@@ -15317,7 +15847,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=63094",
    "lat": -27.6455,
-   "lon": -48.6697
+   "lon": -48.6697,
+   "largada": "Praia do Sonho",
+   "organizador": "ACORSJ",
+   "site": "https://www.ticketsports.com.br/e/TRAIL+RUN+TRILHAS+DO+BAIXIO-88287"
   },
   {
    "id": "sp-62846",
@@ -15334,7 +15867,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=62846",
    "lat": -23.5057,
-   "lon": -46.879
+   "lon": -46.879,
+   "largada": "Parque Ecológico de Barueri",
+   "organizador": "Eventos SS",
+   "site": "https://www.ticketsports.com.br/e/ALPHAVILLE+RUN+-88260"
   },
   {
    "id": "sp-64862",
@@ -15353,7 +15889,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64862",
    "lat": -20.9845,
-   "lon": -47.6572
+   "lon": -47.6572,
+   "largada": "Praça Martin Moreira",
+   "organizador": "Garavini Produções",
+   "site": "https://www.ticketsports.com.br/e/76%C2%AA+CORRIDA+INTERNACIONAL+DE+BRODOWSKI+SP-88846"
   },
   {
    "id": "sp-62169",
@@ -15370,7 +15909,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=62169",
    "lat": -23.5208,
-   "lon": -46.1854
+   "lon": -46.1854,
+   "largada": "Av. Valentina Mello Freire Borenstein",
+   "organizador": "Izaque Cardoso de Jesus",
+   "site": "https://minhasinscricoes.com.br/Evento/TREINAOPACEDAVIRADA"
   },
   {
    "id": "sp-66454",
@@ -15388,7 +15930,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66454",
    "lat": -22.1207,
-   "lon": -51.3925
+   "lon": -51.3925,
+   "largada": "Centro de Eventos IBC",
+   "site": "https://www.quantoskm.com.br/e/festrun2-unimed"
   },
   {
    "id": "sp-64426",
@@ -15406,7 +15950,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64426",
    "lat": -21.1699,
-   "lon": -47.8099
+   "lon": -47.8099,
+   "largada": "Avenida Maurílio Biagi",
+   "organizador": "RP Sports",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+DA+VIRADA+2026-88715"
   },
   {
    "id": "sp-66049",
@@ -15423,7 +15970,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66049",
    "lat": -21.5953,
-   "lon": -46.8873
+   "lon": -46.8873,
+   "largada": "Associação Atletica Riopardense",
+   "organizador": "SuperAção Eventos",
+   "site": "https://www.corridaderuasuperacao.com.br/evento/13a-corrida-aar-runners/907"
   },
   {
    "id": "sp-55691",
@@ -15440,7 +15990,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=55691",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Bruno Covas Pomar",
+   "organizador": "Saúde Sports",
+   "site": "https://www.ticketsports.com.br/e/11%C2%AA%20CORRE%20SILVESTRE%20DA%20VIRADA-86201"
   },
   {
    "id": "sp-63262",
@@ -15457,7 +16010,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=63262",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Estadual do Belém Manoel Pitta",
+   "organizador": "Associação Atletas do Bem",
+   "site": "https://runff.com.br/evento/433"
   },
   {
    "id": "sp-61826",
@@ -15476,7 +16032,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=61826",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Autódromo de Interlagos",
+   "organizador": "TBF Sports",
+   "site": "https://www.tbfsports.com.br/evento/2026/corrida-de-rua/2-corrida-rveillon-run-2026"
   },
   {
    "id": "sp-64859",
@@ -15493,7 +16052,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64859",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Bruno Covas Pomar",
+   "organizador": "Saúde Sports",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+CELEBRA+R%C3%89VEILLON-88826"
   },
   {
    "id": "sp-61247",
@@ -15512,7 +16074,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=61247",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Autódromo José Carlos Pace",
+   "organizador": "Everton Bonfim Dantas",
+   "site": "https://minhasinscricoes.com.br/Evento/2CorridaReveillonRun2026"
   },
   {
    "id": "sp-64435",
@@ -15529,7 +16094,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64435",
    "lat": -23.9574,
-   "lon": -46.3883
+   "lon": -46.3883,
+   "largada": "Ponte Pênsil",
+   "organizador": "Educa Guarujá",
+   "site": "https://www.quantoskm.com.br/e/sv-run-2026"
   },
   {
    "id": "sp-65476",
@@ -15546,7 +16114,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65476",
    "lat": -21.1223,
-   "lon": -48.4528
+   "lon": -48.4528,
+   "largada": "Praça Nove de Julho",
+   "organizador": "BFO Imóveis",
+   "site": "https://www.sympla.com.br/evento/1-bfo-run-2026-corrida-5-km-e-caminhada-3-km-taiuva-sp/3648782"
   },
   {
    "id": "to-66468",
@@ -15565,7 +16136,10 @@
    ],
    "link": "https://www.corridasbr.com.br/TO/mostracorrida.asp?escolha=66468",
    "lat": -10.24,
-   "lon": -48.3558
+   "lon": -48.3558,
+   "largada": "Chácara Aventuras & Cia.",
+   "organizador": "Corre Team Sports",
+   "site": "https://viaesporte.com/evento/ultima-trilha-do-ano"
   },
   {
    "id": "ce-65674",
@@ -15582,7 +16156,10 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=65674",
    "lat": -3.6891,
-   "lon": -40.3482
+   "lon": -40.3482,
+   "largada": "Praça Residencial Flor de Liz",
+   "organizador": "Lucio Fernando",
+   "site": "https://runlife.com.br/evento/corrida-da-virada"
   },
   {
    "id": "df-65661",
@@ -15599,7 +16176,10 @@
    ],
    "link": "https://www.corridasbr.com.br/DF/mostracorrida.asp?escolha=65661",
    "lat": -15.7795,
-   "lon": -47.9297
+   "lon": -47.9297,
+   "largada": "Plano Piloto",
+   "organizador": "Imperium Eventos",
+   "site": "https://centraldacorrida.com.br/evento/corre-que-da-bom-pelo-mundo-etapa-japao"
   },
   {
    "id": "pb-65579",
@@ -15618,7 +16198,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=65579",
    "lat": -7.1151,
-   "lon": -34.8641
+   "lon": -34.8641,
+   "largada": "Av. Cabo Branco",
+   "organizador": "Criative Eventos",
+   "site": "https://www.ticketsports.com.br/e/SOLARE+RUN+2026-89041"
   },
   {
    "id": "sp-65163",
@@ -15635,7 +16218,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65163",
    "lat": -23.7951,
-   "lon": -45.4143
+   "lon": -45.4143,
+   "largada": "Em frente a Quadra Poliesportiva de Juquehy",
+   "organizador": "YPS Promoções e Eventos",
+   "site": "https://www.quantoskm.com.br/e/saomiguel-2026"
   },
   {
    "id": "al-56009",
@@ -15653,7 +16239,10 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=56009",
    "lat": -9.666,
-   "lon": -35.735
+   "lon": -35.735,
+   "largada": "Estacionamento do Memorial à República",
+   "organizador": "FMX Sports",
+   "site": "https://doity.com.br/15kdavirada2026"
   },
   {
    "id": "al-63798",
@@ -15670,7 +16259,10 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=63798",
    "lat": -9.666,
-   "lon": -35.735
+   "lon": -35.735,
+   "largada": "Estacionamento da Igreja Batista do Pinheiro",
+   "organizador": "Igreja Batista do Pinheiro",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+DA+B%C3%8DBLIA+IGREJA+BATISTA+DO+PINHEIRO++-+2026-88306"
   },
   {
    "id": "am-66298",
@@ -15688,7 +16280,10 @@
    ],
    "link": "https://www.corridasbr.com.br/AM/mostracorrida.asp?escolha=66298",
    "lat": -3.1187,
-   "lon": -60.0212
+   "lon": -60.0212,
+   "largada": "UFAM",
+   "organizador": "Centro de Treinamento Movimentos",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+AMAZ%C3%94NICA-89206"
   },
   {
    "id": "ap-65646",
@@ -15705,7 +16300,9 @@
    ],
    "link": "https://www.corridasbr.com.br/AP/mostracorrida.asp?escolha=65646",
    "lat": 0.0349,
-   "lon": -51.0694
+   "lon": -51.0694,
+   "largada": "Praça da Samaúma",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2903"
   },
   {
    "id": "ce-66070",
@@ -15722,7 +16319,9 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=66070",
    "lat": -5.5089,
-   "lon": -38.2743
+   "lon": -38.2743,
+   "largada": "Em frente à Decore Magazine",
+   "site": "https://www.braziltiming.com.br/evento/1-corrida-da-virada-decore-magazine-2026"
   },
   {
    "id": "ce-65234",
@@ -15737,7 +16336,10 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=65234",
    "lat": -3.7166,
-   "lon": -38.5423
+   "lon": -38.5423,
+   "largada": "Avenida Beira-Mar",
+   "organizador": "Acoplados Eventos",
+   "site": "https://www.movnow.com.br/eventos/412-corridao-da-virada-fortaleza"
   },
   {
    "id": "ce-66072",
@@ -15755,7 +16357,9 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=66072",
    "lat": -5.1439,
-   "lon": -38.0847
+   "lon": -38.0847,
+   "largada": "Em Frente Ao Letreiro Eu Amo Limoeiro",
+   "site": "https://www.braziltiming.com.br/evento/2-corrida-da-virada-2026"
   },
   {
    "id": "go-65407",
@@ -15773,7 +16377,10 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=65407",
    "lat": -16.6864,
-   "lon": -49.2643
+   "lon": -49.2643,
+   "largada": "Rodovia dos Romeiros",
+   "organizador": "GR Eventos & Esportes",
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2640"
   },
   {
    "id": "mg-66267",
@@ -15788,7 +16395,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66267",
    "lat": -20.3765,
-   "lon": -43.414
+   "lon": -43.414,
+   "largada": "Lagoa Timbopeba",
+   "organizador": "AMC",
+   "site": "https://ticketclub.com.br/evento/sao-silvestre-de-mariana-edicao-comemorativa-de-10-anos"
   },
   {
    "id": "pa-65285",
@@ -15806,7 +16416,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=65285",
    "lat": -3.0021,
-   "lon": -47.3527
+   "lon": -47.3527,
+   "largada": "Av do Parque Ambiental",
+   "site": "https://pscronos.com.br/#/evento/4-treinao-sao-silvestre-de-paragominas---solidario"
   },
   {
    "id": "pa-66479",
@@ -15823,7 +16435,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=66479",
    "lat": -9.3281,
-   "lon": -50.35
+   "lon": -50.35,
+   "largada": "Av. Doutor Raul Claudio Prates",
+   "organizador": "Nilcimar Sousa Lima",
+   "site": "https://viaesporte.com/evento/1-corrida-da-virada-do-projeto-santana-bora-correr"
   },
   {
    "id": "pb-65582",
@@ -15843,7 +16458,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=65582",
    "lat": -7.1151,
-   "lon": -34.8641
+   "lon": -34.8641,
+   "largada": "Av Cabo Branco",
+   "organizador": "Caixa Beneficente da Policia Militar da Paraíba",
+   "site": "https://www.ticketsports.com.br/e/X+CORRIDA+DA+VIRADA-89061"
   },
   {
    "id": "pe-64541",
@@ -15860,7 +16478,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64541",
    "lat": -8.7567,
-   "lon": -35.1033
+   "lon": -35.1033,
+   "largada": "Alameda Maria Grande",
+   "organizador": "Rota Atletas",
+   "site": "https://www.ticketsports.com.br/e/1%C2%BA+EDI%C3%87%C3%83O+FERA+SPORTS+BEACH-70470"
   },
   {
    "id": "pr-65634",
@@ -15877,7 +16498,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=65634",
    "lat": -24.9573,
-   "lon": -53.459
+   "lon": -53.459,
+   "largada": "Av. Brasil",
+   "site": "https://www.paguecorridas.com.br/evento/1775/run-da-virada-2026-2027"
   },
   {
    "id": "pr-64410",
@@ -15894,7 +16517,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=64410",
    "lat": -25.8817,
-   "lon": -48.5752
+   "lon": -48.5752,
+   "largada": "Praia Central",
+   "organizador": "LM Pro Evento",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+DA+VIRADA+2026+-+GUARATUBA-88661"
   },
   {
    "id": "pr-64192",
@@ -15913,7 +16539,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=64192",
    "lat": -25.8237,
-   "lon": -48.549
+   "lon": -48.549,
+   "largada": "Av Atlântica",
+   "organizador": "Triativa Eventos",
+   "site": "https://www.ticketsports.com.br/e/3%C2%AA+CORRIDA+DA+VIRADA+MATINHOS+PR+-88597"
   },
   {
    "id": "rj-53140",
@@ -15930,7 +16559,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=53140",
    "lat": -22.8894,
-   "lon": -42.0286
+   "lon": -42.0286,
+   "largada": "Praia do Forte",
+   "organizador": "Seven Eco Events",
+   "site": "https://www.ticketsports.com.br/e/corrida-da-virada-cabo-frio-2027-85280"
   },
   {
    "id": "rj-59876",
@@ -15948,7 +16580,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=59876",
    "lat": -22.9129,
-   "lon": -43.2003
+   "lon": -43.2003,
+   "organizador": "TTK Marketing",
+   "site": "https://www.corridadeveracruz.com.br/"
   },
   {
    "id": "rj-63125",
@@ -15966,7 +16600,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=63125",
    "lat": -22.9292,
-   "lon": -42.5099
+   "lon": -42.5099,
+   "largada": "Praça do Bem Estar",
+   "organizador": "Saquatrilhas",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2748"
   },
   {
    "id": "rj-63589",
@@ -15983,7 +16620,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=63589",
    "lat": -22.9292,
-   "lon": -42.5099
+   "lon": -42.5099,
+   "largada": "Paróquia Nossa Senhora de Nazareth",
+   "organizador": "AMAC",
+   "site": "https://www.sympla.com.br/evento/corrida-outubro-rosa/3575598"
   },
   {
    "id": "rn-65382",
@@ -16000,7 +16640,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RN/mostracorrida.asp?escolha=65382",
    "lat": -6.4544,
-   "lon": -37.1067
+   "lon": -37.1067,
+   "largada": "DISBECOL",
+   "site": "https://www.mccrono.com.br/event-details/2-sem-silvestre-de-caico"
   },
   {
    "id": "ro-65091",
@@ -16020,7 +16662,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RO/mostracorrida.asp?escolha=65091",
    "lat": -8.7608,
-   "lon": -63.8999
+   "lon": -63.8999,
+   "organizador": "Podium Sports Eventos",
+   "site": "https://www.sympla.com.br/evento/6-corrida-da-virada-podium-sport/3633582"
   },
   {
    "id": "rs-64315",
@@ -16037,7 +16681,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=64315",
    "lat": -29.2969,
-   "lon": -51.5028
+   "lon": -51.5028,
+   "largada": "Rua Coberta",
+   "organizador": "SESC",
+   "site": "https://www.sesc-rs.com.br/wp-content/uploads/2019/03/Regulamento-Geral-51%C2%AA-R%C3%BAstica-de-Carlos-Barbosa.pdf"
   },
   {
    "id": "rs-61694",
@@ -16056,7 +16703,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=61694",
    "lat": -30.1604,
-   "lon": -50.2337
+   "lon": -50.2337,
+   "largada": "Av. Beira Mar",
+   "organizador": "Biolchi Eventos",
+   "site": "https://centraldacorrida.com.br/evento/desafio-das-plataformas-21k-cidreira-tramanda%C3%AD"
   },
   {
    "id": "rs-57589",
@@ -16076,7 +16726,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=57589",
    "lat": -30.0318,
-   "lon": -51.2065
+   "lon": -51.2065,
+   "largada": "Pontal Shopping",
+   "site": "https://www.trichip.com.br/evento/corrida-internacional-milhas-da-virada-2026"
   },
   {
    "id": "sc-61241",
@@ -16093,7 +16745,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=61241",
    "lat": -26.9155,
-   "lon": -49.0709
+   "lon": -49.0709,
+   "largada": "Em frente a Prefeitura Municipal",
+   "site": "https://www.kweventosesportivos.com.br/evento/vi-corrida-da-virada-acorde-2026"
   },
   {
    "id": "sc-59887",
@@ -16110,7 +16764,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=59887",
    "lat": -27.5945,
-   "lon": -48.5477
+   "lon": -48.5477,
+   "largada": "Beira Mar Continental",
+   "organizador": "MK Eventos e Corridas",
+   "site": "https://www.maissport.com.br/evento/corrida-da-virada-2026"
   },
   {
    "id": "sc-65988",
@@ -16128,7 +16785,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=65988",
    "lat": -27.6136,
-   "lon": -48.6366
+   "lon": -48.6366,
+   "largada": "Centro Multiuso de São José",
+   "organizador": "ACORSJ",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+DA+VIRADA+DE+S%C3%83O+JOS%C3%89-89163"
   },
   {
    "id": "sp-66386",
@@ -16145,7 +16805,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66386",
    "lat": -21.7845,
-   "lon": -48.178
+   "lon": -48.178,
+   "largada": "Praça Scalamandré Sobrinho",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+DE+SANTO+ONOFRE+-89252"
   },
   {
    "id": "sp-66064",
@@ -16162,7 +16825,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66064",
    "lat": -23.1067,
-   "lon": -48.9251
+   "lon": -48.9251,
+   "largada": "Concha Acústica",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://myrunning.com.br/Corridas/DetalheEvento?nomeEvento=80%C2%AA-Corrida-e-Caminhada-Elias-de-Almeida-Ward"
   },
   {
    "id": "sp-62568",
@@ -16180,7 +16846,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=62568",
    "lat": -23.8486,
-   "lon": -46.1396
+   "lon": -46.1396,
+   "largada": "Quiosque Pé na Areia",
+   "organizador": "Denis K Lima",
+   "site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9970"
   },
   {
    "id": "sp-65920",
@@ -16198,7 +16867,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65920",
    "lat": -23.2855,
-   "lon": -47.6786
+   "lon": -47.6786,
+   "largada": "Rua Aurora Pacheco",
+   "organizador": "Grupo Cornetas Running",
+   "site": "https://www.ravelisports.com.br/evento/2026/corrida-de-rua/corrida-cornetas-running-2026"
   },
   {
    "id": "sp-65918",
@@ -16215,7 +16887,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65918",
    "lat": -22.2795,
-   "lon": -48.1251
+   "lon": -48.1251,
+   "largada": "Ciam",
+   "organizador": "Raveli Sports",
+   "site": "https://www.ravelisports.com.br/evento/corrida-da-virada-2026"
   },
   {
    "id": "sp-62712",
@@ -16233,7 +16908,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=62712",
    "lat": -23.6125,
-   "lon": -45.4125
+   "lon": -45.4125,
+   "largada": "Mirante da Pedra da Freira",
+   "organizador": "RB Performance",
+   "site": "https://www.ticketsports.com.br/e/4%C2%BA+Virada+Caraguatatubense++-88142"
   },
   {
    "id": "sp-66045",
@@ -16252,7 +16930,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66045",
    "lat": -22.3375,
-   "lon": -47.1729
+   "lon": -47.1729,
+   "largada": "Praça 9 de Abril",
+   "organizador": "SuperAção Eventos",
+   "site": "https://www.corridaderuasuperacao.com.br/evento/73a-ss-prova-antonio-paulo-filho/908"
   },
   {
    "id": "sp-65453",
@@ -16269,7 +16950,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65453",
    "lat": -23.0525,
-   "lon": -46.3594
+   "lon": -46.3594,
+   "largada": "Academia Nu-Fit",
+   "organizador": "Leão & Leite Assessoria Esportiva",
+   "site": "https://www.sympla.com.br/evento/o-ultimo-do-ano-15km/3647763"
   },
   {
    "id": "sp-59951",
@@ -16304,7 +16988,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=62510",
    "lat": -23.1896,
-   "lon": -45.8841
+   "lon": -45.8841,
+   "largada": "Em frente ao Paço Municipal",
+   "organizador": "HL Eventos",
+   "site": "https://www.ticketsports.com.br/e/15%C2%AA+CORRIDA+DA+VIRADA+JOSEENSE+2026-88121"
   },
   {
    "id": "sp-59020",
@@ -16321,7 +17008,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=59020",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Avenida Paulista 900 - Em frente ao Edifício Cáspe",
+   "organizador": "Vega Sports",
+   "site": "https://www.saosilvestre.com.br/"
   },
   {
    "id": "sp-65802",
@@ -16338,7 +17028,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65802",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Jacuí",
+   "site": "https://www.sympla.com.br/evento/11-corrida-corre-silvestre/3657567"
   },
   {
    "id": "sp-55497",
@@ -16355,7 +17047,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=55497",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Bruno Covas, Pomar",
+   "organizador": "Saúde Sports",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA%20DA%20VIRADA%202025-86184"
   },
   {
    "id": "sp-65318",
@@ -16374,7 +17069,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65318",
    "lat": -23.4332,
-   "lon": -45.0834
+   "lon": -45.0834,
+   "largada": "Praia Itamambuca",
+   "site": "https://www.tfsports.com.br/eventos/4610c404-fa1e-4094-8b41-2843d555eb7a/"
   },
   {
    "id": "pe-66094",
@@ -16391,7 +17088,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=66094",
    "lat": -7.934,
-   "lon": -34.8684
+   "lon": -34.8684,
+   "largada": "Veneza Water Park",
+   "organizador": "SM Produções",
+   "site": "https://uticket.com.br/evento/corre-sunset/01MI0U9QJJKL1O"
   },
   {
    "id": "pr-66528",
@@ -16410,7 +17110,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=66528",
    "lat": -22.7747,
-   "lon": -53.2677
+   "lon": -53.2677,
+   "largada": "Aruna Bioma",
+   "organizador": "Grupo Amigos que Correm",
+   "site": "https://www.feraesportes.com.br/evento/corrida-catolica-de-porto-rico"
   },
   {
    "id": "sp-65206",
@@ -16427,7 +17130,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65206",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Bruno Covas Pomar",
+   "organizador": "Saúde Sports",
+   "site": "https://www.ticketsports.com.br/e/20%C2%AA+NIGHT+RUN++NOVO+RIO+PINHEIROS-88958"
   },
   {
    "id": "ba-65641",
@@ -16445,7 +17151,10 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=65641",
    "lat": -9.5222,
-   "lon": -43.0126
+   "lon": -43.0126,
+   "largada": "Em frente ao Instituto Érica Boson",
+   "organizador": "Alesson Oliveira Souza",
+   "site": "https://app.sprinta.com.br/e/1-corrida-beneficente-do-instituto-erica-boson_2245"
   },
   {
    "id": "ba-66475",
@@ -16462,7 +17171,10 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=66475",
    "lat": -10.9736,
-   "lon": -39.6293
+   "lon": -39.6293,
+   "largada": "Igreja Nossa Senhora das Dores",
+   "organizador": "Lanilson Soares Santos",
+   "site": "https://viaesporte.com/evento/lagoinha-run"
   },
   {
    "id": "ce-62392",
@@ -16479,7 +17191,10 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=62392",
    "lat": -3.1279,
-   "lon": -40.8372
+   "lon": -40.8372,
+   "largada": "Adrianópolis",
+   "organizador": "Jacilene Sousa de Carvalho",
+   "site": "https://www.sympla.com.br/evento/corrida-jr-balcao-4-anos/3651025"
   },
   {
    "id": "ce-66073",
@@ -16496,7 +17211,10 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=66073",
    "lat": -5.1439,
-   "lon": -38.0847
+   "lon": -38.0847,
+   "largada": "AABB",
+   "organizador": "Pereira Eventos",
+   "site": "https://www.braziltiming.com.br/evento/corrida-da-vitoria-2027"
   },
   {
    "id": "df-54247",
@@ -16513,7 +17231,10 @@
    ],
    "link": "https://www.corridasbr.com.br/DF/mostracorrida.asp?escolha=54247",
    "lat": -15.7795,
-   "lon": -47.9297
+   "lon": -47.9297,
+   "largada": "Orla da Ponte JK",
+   "organizador": "Conta Passos Produções e Eventos",
+   "site": "https://centraldacorrida.com.br/evento/corridanumberun2027"
   },
   {
    "id": "go-66366",
@@ -16530,7 +17251,8 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=66366",
    "lat": -17.7215,
-   "lon": -48.1581
+   "lon": -48.1581,
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2847"
   },
   {
    "id": "go-65098",
@@ -16549,7 +17271,9 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=65098",
    "lat": -16.197,
-   "lon": -50.3124
+   "lon": -50.3124,
+   "organizador": "Treinão entre Amigos",
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2776"
   },
   {
    "id": "pb-66446",
@@ -16566,7 +17290,8 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=66446",
    "lat": -6.4876,
-   "lon": -35.6367
+   "lon": -35.6367,
+   "site": "https://www.smcrono.com.br/evento/1-corrida-de-santos-rei-2026"
   },
   {
    "id": "pe-64352",
@@ -16583,7 +17308,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64352",
    "lat": -7.7969,
-   "lon": -35.5784
+   "lon": -35.5784,
+   "largada": "Rua Da Igreja",
+   "site": "https://www.timecrono.com.br/evento/2027/corrida-de-rua/2-corrida-caminhada-de-reis-em-umari"
   },
   {
    "id": "pe-66122",
@@ -16600,7 +17327,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=66122",
    "lat": -8.8824,
-   "lon": -36.4966
+   "lon": -36.4966,
+   "largada": "Relógio das Flores",
+   "organizador": "Corredores GUS",
+   "site": "https://eventosesportes.com.br/290/Longao-Raiz"
   },
   {
    "id": "rj-65644",
@@ -16617,7 +17347,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=65644",
    "lat": -22.9129,
-   "lon": -43.2003
+   "lon": -43.2003,
+   "largada": "Lagoa Rodrigo de Freitas",
+   "organizador": "Projeto Diga não a Fome",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2917"
   },
   {
    "id": "rs-65208",
@@ -16635,7 +17368,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=65208",
    "lat": -28.3001,
-   "lon": -54.2668
+   "lon": -54.2668,
+   "largada": "Corpo de Bombeiros",
+   "organizador": "M1 Running",
+   "site": "https://www.atletis.com.br/evento/2-corrida-do-fogo-2966"
   },
   {
    "id": "sp-65204",
@@ -16652,7 +17388,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65204",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Bruno Covas Pomar",
+   "organizador": "Saúde Sports",
+   "site": "https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+DO+VERDE+-88959"
   },
   {
    "id": "al-65224",
@@ -16671,7 +17410,10 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=65224",
    "lat": -9.7549,
-   "lon": -36.6615
+   "lon": -36.6615,
+   "largada": "Lago da Perucaba",
+   "organizador": "Agreste Eventos",
+   "site": "https://tiquet.com.br/evento/2027-13-corrida-hnsf-hospital-nossa-senhora-de-fatima-2027/"
   },
   {
    "id": "al-66584",
@@ -16690,7 +17432,10 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=66584",
    "lat": -9.4631,
-   "lon": -35.552
+   "lon": -35.552,
+   "largada": "Rua Prof. Jair Mendonça",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+DE+SANTO+AMARO+2027-89287"
   },
   {
    "id": "ba-66086",
@@ -16707,7 +17452,9 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=66086",
    "lat": -11.8219,
-   "lon": -42.6179
+   "lon": -42.6179,
+   "largada": "Praça Emiliano Santos Cunha",
+   "organizador": "Prefeitura Municipal"
   },
   {
    "id": "ba-63378",
@@ -16725,7 +17472,10 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=63378",
    "lat": -12.9718,
-   "lon": -38.5011
+   "lon": -38.5011,
+   "largada": "Quadra Do Bairro Rio Vermelho",
+   "organizador": "Rafael Cunha",
+   "site": "https://www.centraldasinscricoes.com.br/evento/9854/rafael-cunha-run-2027"
   },
   {
    "id": "ba-66621",
@@ -16742,7 +17492,10 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=66621",
    "lat": -13.2793,
-   "lon": -39.814
+   "lon": -39.814,
+   "largada": "Praça dos Dinossauros",
+   "organizador": "Paróquia de Santa Ines",
+   "site": "https://www.atletis.com.br/evento/caminha-e-corrida-da-padroeira-santa-ines-1291"
   },
   {
    "id": "ce-63813",
@@ -16759,7 +17512,10 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=63813",
    "lat": -4.2249,
-   "lon": -38.922
+   "lon": -38.922,
+   "largada": "Polo de Lazer de Pacoti",
+   "organizador": "Thiago Bezerra",
+   "site": "https://runlife.com.br/inscricao/caminhada-runners-brutais"
   },
   {
    "id": "pa-65331",
@@ -16776,7 +17532,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=65331",
    "lat": -1.0613,
-   "lon": -46.7826
+   "lon": -46.7826,
+   "largada": "Complexo Rosa Blanco",
+   "site": "https://evantos.com.br/urubucheiroso"
   },
   {
    "id": "pa-64813",
@@ -16793,7 +17551,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=64813",
    "lat": -1.298,
-   "lon": -47.9167
+   "lon": -47.9167,
+   "largada": "Salles Jardins",
+   "organizador": "JR Crono",
+   "site": "https://jrticket.store/eventos/corrida-10-anos-jr-consultoria-esportiva-12ul"
   },
   {
    "id": "pe-64605",
@@ -16811,7 +17572,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64605",
    "lat": -7.7969,
-   "lon": -35.5784
+   "lon": -35.5784,
+   "largada": "Avenida José Pedro Vasconcelos",
+   "organizador": "Yure Memória",
+   "site": "https://www.sympla.com.br/evento/bj-running-2027/3614478"
   },
   {
    "id": "pe-64002",
@@ -16828,7 +17592,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64002",
    "lat": -8.1493,
-   "lon": -36.3741
+   "lon": -36.3741,
+   "largada": "São Domingos",
+   "site": "https://www.realtiming.com.br/evento/jf-running"
   },
   {
    "id": "pr-65064",
@@ -16845,7 +17611,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=65064",
    "lat": -24.1809,
-   "lon": -51.6902
+   "lon": -51.6902,
+   "organizador": "TVCom Running",
+   "site": "https://tvcomrunning.com.br/1-br-summer-run-jardim-alegre-pr"
   },
   {
    "id": "rj-64126",
@@ -16865,7 +17633,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=64126",
    "lat": -22.8832,
-   "lon": -43.1034
+   "lon": -43.1034,
+   "largada": "Caminho Niemeyer",
+   "organizador": "Folha Entretenimento",
+   "site": "https://www.ticketsports.com.br/e/SUN+RACE+NITER%C3%93I+-+EDI%C3%87%C3%83O+10+ANOS-87669"
   },
   {
    "id": "rj-66216",
@@ -16882,7 +17653,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66216",
    "lat": -22.9129,
-   "lon": -43.2003
+   "lon": -43.2003,
+   "largada": "Quiosque do Vôo Livre",
+   "organizador": "Projeto Diga não a Fome",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2931"
   },
   {
    "id": "rn-64641",
@@ -16899,7 +17673,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RN/mostracorrida.asp?escolha=64641",
    "lat": -6.5805,
-   "lon": -36.7736
+   "lon": -36.7736,
+   "largada": "Praça da Saudade",
+   "site": "https://www.mccrono.com.br/event-details/17-corrida-do-comercio-2027"
   },
   {
    "id": "rs-66198",
@@ -16916,7 +17692,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66198",
    "lat": -30.9092,
-   "lon": -51.5046
+   "lon": -51.5046,
+   "largada": "Centro Cultural Inubia",
+   "organizador": "Allende Bueno Assessoria Esportiva",
+   "site": "https://www.nexteventosbrasil.com/evento/ccdc-etapaarambare"
   },
   {
    "id": "rs-66194",
@@ -16933,7 +17712,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66194",
    "lat": -32.0349,
-   "lon": -52.1071
+   "lon": -52.1071,
+   "largada": "Av Rio Grande",
+   "site": "https://gominhasinscricoes.com.br/evento/transpyre-cerveja-corrida-e-caminhada-5-edicao"
   },
   {
    "id": "rs-64253",
@@ -16950,7 +17731,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=64253",
    "lat": -29.9841,
-   "lon": -50.1322
+   "lon": -50.1322,
+   "largada": "Centro de Eventos de Tramandaí",
+   "organizador": "Biolchi Eventos",
+   "site": "https://centraldacorrida.com.br/evento/corrida-6-anos-by-joy"
   },
   {
    "id": "sc-63335",
@@ -16969,7 +17753,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=63335",
    "lat": -28.8314,
-   "lon": -49.2352
+   "lon": -49.2352,
+   "largada": "Orla Central",
+   "organizador": "RSF Pro Eventos",
+   "site": "https://www.atletis.com.br/evento/circuito-de-corrida-sunset-2027-7252"
   },
   {
    "id": "sc-66134",
@@ -16988,7 +17775,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=66134",
    "lat": -28.7132,
-   "lon": -49.3087
+   "lon": -49.3087,
+   "largada": "Parque da Festa da Melancia",
+   "organizador": "Circuito1 Eventos",
+   "site": "https://www.atletis.com.br/evento/1-corrida-da-melancia-1486"
   },
   {
    "id": "sp-65862",
@@ -17005,7 +17795,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65862",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Bruno Covas",
+   "organizador": "Saúde Sports",
+   "site": "https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+CELEBRA+2027-89096"
   },
   {
    "id": "sp-65205",
@@ -17022,7 +17815,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65205",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Bruno Covas Pomar",
+   "organizador": "Saúde Sports",
+   "site": "https://www.ticketsports.com.br/e/2%C2%AA+NIGHT+RUN+ROTA+NOTURNA-88962"
   },
   {
    "id": "al-65897",
@@ -17039,7 +17835,9 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=65897",
    "lat": -9.783,
-   "lon": -36.0971
+   "lon": -36.0971,
+   "largada": "AABB",
+   "site": "https://sportingcrono.com.br/evento/2a-corrida-aabb/"
   },
   {
    "id": "al-65901",
@@ -17058,7 +17856,10 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=65901",
    "lat": -9.3676,
-   "lon": -36.2431
+   "lon": -36.2431,
+   "largada": "Praça Apolinário Rebelo",
+   "organizador": "Marii Cavalcante",
+   "site": "https://sportingcrono.com.br/evento/2a-corrida-do-bom-jesus-vicosa-al"
   },
   {
    "id": "am-65979",
@@ -17079,7 +17880,9 @@
    ],
    "link": "https://www.corridasbr.com.br/AM/mostracorrida.asp?escolha=65979",
    "lat": -3.1187,
-   "lon": -60.0212
+   "lon": -60.0212,
+   "largada": "Sitio da Miriam",
+   "site": "https://www.ticketsports.com.br/e/11%C2%AA+EDI%C3%87%C3%83O++TRAIL+RUN++EXTREME++2027-89050"
   },
   {
    "id": "ba-65807",
@@ -17096,7 +17899,10 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=65807",
    "lat": -17.5195,
-   "lon": -39.2036
+   "lon": -39.2036,
+   "largada": "Travessa Bijonga",
+   "organizador": "Adventure Publicidade",
+   "site": "https://www.ticketsports.com.br/e/II+CORRIDA+R%C3%9ASTICA+DE+VER%C3%83O+ALCOBA%C3%87A+2026-89068"
   },
   {
    "id": "ba-65779",
@@ -17113,7 +17919,9 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=65779",
    "lat": -12.8978,
-   "lon": -38.321
+   "lon": -38.321,
+   "largada": "Restaurante Maria Judith",
+   "site": "https://www.centraldasinscricoes.com.br/evento/maju-run-2027"
   },
   {
    "id": "ba-62648",
@@ -17130,7 +17938,10 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=62648",
    "lat": -12.9718,
-   "lon": -38.5011
+   "lon": -38.5011,
+   "largada": "Salvador Norte Shopping",
+   "organizador": "JF Sports",
+   "site": "https://www.ticketsports.com.br/e/SMURFS+RUN+SALVADOR+NORTE+SHOPPING-86219"
   },
   {
    "id": "ce-66050",
@@ -17148,7 +17959,10 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=66050",
    "lat": -4.4557,
-   "lon": -38.9048
+   "lon": -38.9048,
+   "largada": "Praça da Prefeitura",
+   "organizador": "Tales Capistrano",
+   "site": "https://tempuscrono.com.br/eventos/2o-aniversario-corre-capistrano/"
   },
   {
    "id": "ce-65187",
@@ -17166,7 +17980,10 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=65187",
    "lat": -3.728,
-   "lon": -38.6619
+   "lon": -38.6619,
+   "largada": "Rua Coronel Correia",
+   "organizador": "TR Performance",
+   "site": "https://www.ticketsports.com.br/e/1%C2%BA+SUPER+TREINO+AGE+CONSTRU%C3%87%C3%83O-88925"
   },
   {
    "id": "ce-66068",
@@ -17183,7 +18000,9 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=66068",
    "lat": -4.9267,
-   "lon": -37.9721
+   "lon": -37.9721,
+   "largada": "Avenida Irmã Maria Da Graça",
+   "site": "https://www.braziltiming.com.br/evento/1-corrida-de-rua-do-1-bpm-russas-2027"
   },
   {
    "id": "ce-64784",
@@ -17203,7 +18022,9 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=64784",
    "lat": -3.6891,
-   "lon": -40.3482
+   "lon": -40.3482,
+   "largada": "Av. Dr. Guarani, 100",
+   "site": "https://www.runlife.com.br/evento/corrida-auge-motos-sobral"
   },
   {
    "id": "df-63207",
@@ -17222,7 +18043,10 @@
    ],
    "link": "https://www.corridasbr.com.br/DF/mostracorrida.asp?escolha=63207",
    "lat": -15.7795,
-   "lon": -47.9297
+   "lon": -47.9297,
+   "largada": "Paróquia São Sebastião",
+   "organizador": "Júnior Resende",
+   "site": "https://www.sympla.com.br/evento/4-corrida-de-sao-sebastiao/3562665"
   },
   {
    "id": "df-58887",
@@ -17241,7 +18065,9 @@
    ],
    "link": "https://www.corridasbr.com.br/DF/mostracorrida.asp?escolha=58887",
    "lat": -15.7795,
-   "lon": -47.9297
+   "lon": -47.9297,
+   "organizador": "HT Sports Marketing",
+   "site": "https://circuitocaixa.com/2026-brasilia/"
   },
   {
    "id": "es-65884",
@@ -17258,7 +18084,10 @@
    ],
    "link": "https://www.corridasbr.com.br/ES/mostracorrida.asp?escolha=65884",
    "lat": -20.6772,
-   "lon": -40.5093
+   "lon": -40.5093,
+   "largada": "Praia de Meaípe",
+   "organizador": "Claudio Ferreira",
+   "site": "https://www.sympla.com.br/evento/corre-meaipe/3663836"
   },
   {
    "id": "es-65577",
@@ -17275,7 +18104,9 @@
    ],
    "link": "https://www.corridasbr.com.br/ES/mostracorrida.asp?escolha=65577",
    "lat": -20.6772,
-   "lon": -40.5093
+   "lon": -40.5093,
+   "organizador": "Arete Soluções",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+ROCK+RUNNING+-+OBSTACLE+RACE+2027+-89032"
   },
   {
    "id": "es-66336",
@@ -17292,7 +18123,10 @@
    ],
    "link": "https://www.corridasbr.com.br/ES/mostracorrida.asp?escolha=66336",
    "lat": -20.8334,
-   "lon": -40.7268
+   "lon": -40.7268,
+   "largada": "Avenida Beira-Mar",
+   "organizador": "Premium Comunicação Integrada",
+   "site": "https://mi.minhasinscricoes.com.br/Evento/9CorridaPaletitaseCorridaKidsPaletitas"
   },
   {
    "id": "es-64183",
@@ -17311,7 +18145,9 @@
    ],
    "link": "https://www.corridasbr.com.br/ES/mostracorrida.asp?escolha=64183",
    "lat": -18.7214,
-   "lon": -39.8579
+   "lon": -39.8579,
+   "largada": "Centro Tamar Guriri",
+   "site": "https://suainscricao.com/evento/allp-fit-run-2027"
   },
   {
    "id": "go-65868",
@@ -17326,7 +18162,9 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=65868",
    "lat": -16.8198,
-   "lon": -49.2469
+   "lon": -49.2469,
+   "largada": "Avenida Alfredo Nascer",
+   "site": "https://doity.com.br/treino-neon-run"
   },
   {
    "id": "go-66117",
@@ -17343,7 +18181,9 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=66117",
    "lat": -17.7923,
-   "lon": -50.9192
+   "lon": -50.9192,
+   "largada": "Espelho d’Água",
+   "site": "https://correagora.com.br/event/v2/WM00Ag56p05isyBVboAj"
   },
   {
    "id": "go-66608",
@@ -17365,7 +18205,9 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=66608",
    "lat": -17.8115,
-   "lon": -50.5977
+   "lon": -50.5977,
+   "largada": "Loteamento Paraíso",
+   "site": "https://correagora.com.br/event/v2/YfOERY81y5vxh0GiNc62"
   },
   {
    "id": "ma-66550",
@@ -17382,7 +18224,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MA/mostracorrida.asp?escolha=66550",
    "lat": -5.1082,
-   "lon": -43.8163
+   "lon": -43.8163,
+   "largada": "Em Frente O Casarão",
+   "organizador": "João Guilherme Façanha Ramos",
+   "site": "https://www.sacrono.com.br/evento/corrida-de-reis-sotense-2027"
   },
   {
    "id": "mg-66488",
@@ -17399,7 +18244,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66488",
    "lat": -17.1862,
-   "lon": -41.7004
+   "lon": -41.7004,
+   "largada": "Praça Central",
+   "site": "https://extremecorridas.net.br/evento/1a-corrida-ita-matos-carai-mg/"
   },
   {
    "id": "mg-61313",
@@ -17416,7 +18263,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=61313",
    "lat": -20.6634,
-   "lon": -43.7846
+   "lon": -43.7846,
+   "organizador": "Galdino Eventos",
+   "site": "https://www.inscricaodecorrida.com.br/evento/1a-corrida-eu-vou-pro-podio-2027"
   },
   {
    "id": "mg-66644",
@@ -17433,7 +18282,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66644",
    "lat": -18.9772,
-   "lon": -49.4639
+   "lon": -49.4639,
+   "largada": "Clube de Campo Beira Rio",
+   "organizador": "Ritos Esportes",
+   "site": "https://sportbro.com.br/v3/corrida-beer-rio-ituiutaba#sbd-documents"
   },
   {
    "id": "mg-66268",
@@ -17450,7 +18302,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66268",
    "lat": -20.3765,
-   "lon": -43.414
+   "lon": -43.414,
+   "organizador": "AMC",
+   "site": "https://ticketclub.com.br/evento/treinao-janeiro-branco"
   },
   {
    "id": "mg-66482",
@@ -17467,7 +18321,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66482",
    "lat": -18.5441,
-   "lon": -42.5583
+   "lon": -42.5583,
+   "largada": "Salão de festa Conquista Hall",
+   "site": "https://extremecorridas.net.br/evento/trail-run-146-pecanha-mg/"
   },
   {
    "id": "mg-65785",
@@ -17484,7 +18340,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=65785",
    "lat": -21.2825,
-   "lon": -43.0172
+   "lon": -43.0172,
+   "largada": "Praça do bairro Piraubinha",
+   "organizador": "DSF Sports",
+   "site": "https://keepsporting.com/cr/6afd93573619925b08716f74/"
   },
   {
    "id": "mg-62980",
@@ -17502,7 +18361,8 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=62980",
    "lat": -21.4634,
-   "lon": -43.5499
+   "lon": -43.5499,
+   "site": "https://www.corridao.com.br/site/corrida/index/1-corrida-chico-cruz-9-3.html"
   },
   {
    "id": "mg-65103",
@@ -17519,7 +18379,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=65103",
    "lat": -19.9822,
-   "lon": -44.8593
+   "lon": -44.8593,
+   "largada": "Praça da Matriz",
+   "site": "https://www.inscricaodecorrida.com.br/evento/1a-corrida-ph-uniforme-sgp-2027"
   },
   {
    "id": "pa-65013",
@@ -17538,7 +18400,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=65013",
    "lat": -1.4554,
-   "lon": -48.4898
+   "lon": -48.4898,
+   "largada": "Portal da Amazônia",
+   "organizador": "Chip Belém",
+   "site": "https://centraldacorrida.com.br/evento/corrida-de-bel%C3%A9m-2027"
   },
   {
    "id": "pb-62886",
@@ -17557,7 +18422,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=62886",
    "lat": -7.1151,
-   "lon": -34.8641
+   "lon": -34.8641,
+   "largada": "Av. Escritor Ramalho Leite",
+   "site": "https://www.sympla.com.br/evento/corrida-treino-de-aniversario-lyrun-assessoria/3551912"
   },
   {
    "id": "pb-66613",
@@ -17574,7 +18441,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=66613",
    "lat": -6.6721,
-   "lon": -35.3706
+   "lon": -35.3706,
+   "largada": "Lagoa de Dentro",
+   "site": "https://cronoar.com.br/eventos/2a-corrida-e-caminhada-de-sao-sebastiao-lagoa-de-dentro"
   },
   {
    "id": "pb-65431",
@@ -17592,7 +18461,8 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=65431",
    "lat": null,
-   "lon": null
+   "lon": null,
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2809"
   },
   {
    "id": "pb-65553",
@@ -17609,7 +18479,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=65553",
    "lat": -6.5402,
-   "lon": -37.7279
+   "lon": -37.7279,
+   "largada": "Em frente a Prefeitura Municipal",
+   "site": "https://correparaiba.com.br/i-corrida-hora-fit"
   },
   {
    "id": "pe-66124",
@@ -17626,7 +18498,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=66124",
    "lat": -8.4152,
-   "lon": -37.0577
+   "lon": -37.0577,
+   "largada": "Rua Neto Cavalcanti",
+   "site": "https://eventosesportes.com.br/291/Corrida-Olimpiadas-Jovens"
   },
   {
    "id": "pe-66123",
@@ -17643,7 +18517,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=66123",
    "lat": -8.2328,
-   "lon": -35.796
+   "lon": -35.796,
+   "largada": "Praça São Sebastião",
+   "site": "https://eventosesportes.com.br/292/IV-Corrida-e-Caminhada-de-Sao-Sebastiao-Bezerros-PE"
   },
   {
    "id": "pe-65027",
@@ -17660,7 +18536,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=65027",
    "lat": -7.7934,
-   "lon": -37.7946
+   "lon": -37.7946,
+   "largada": "Ibitiranga",
+   "organizador": "Pastoral de Ibitiranga",
+   "site": "https://www.sympla.com.br/evento/sao-sebastiao-run-2027/3639297"
   },
   {
    "id": "pe-65173",
@@ -17678,7 +18557,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=65173",
    "lat": -7.8457,
-   "lon": -35.2514
+   "lon": -35.2514,
+   "organizador": "Equipe Camboa",
+   "site": "https://www.realtiming.com.br/evento/treinao-carpina-2027"
   },
   {
    "id": "pe-64339",
@@ -17697,7 +18578,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64339",
    "lat": -8.8824,
-   "lon": -36.4966
+   "lon": -36.4966,
+   "largada": "Japa Eventos",
+   "site": "https://eventosesportes.com.br/271/Corrida-Vale-Das-Colinas"
   },
   {
    "id": "pe-66633",
@@ -17714,7 +18597,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=66633",
    "lat": -8.6579,
-   "lon": -36.3293
+   "lon": -36.3293,
+   "largada": "Paróquia Santa Mãe de Deus",
+   "site": "https://eventosesportes.com.br/297/1-CORRIDA-E-CAMINHADA-DA-SANTA-MAE-DE-DEUS"
   },
   {
    "id": "pe-64210",
@@ -17733,7 +18618,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64210",
    "lat": -8.0102,
-   "lon": -34.8545
+   "lon": -34.8545,
+   "largada": "Mosteiro de São Bento",
+   "organizador": "FEPE",
+   "site": "https://www.movnow.com.br/eventos/385-corrida-pitombeira"
   },
   {
    "id": "pe-64256",
@@ -17751,7 +18639,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64256",
    "lat": -7.934,
-   "lon": -34.8684
+   "lon": -34.8684,
+   "largada": "Igreja Adventista de Jardim Paulista",
+   "site": "https://giroingressos.com.br/e/corrida-lacos-de-esperanca"
   },
   {
    "id": "pe-64301",
@@ -17770,7 +18660,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64301",
    "lat": -8.5878,
-   "lon": -35.1126
+   "lon": -35.1126,
+   "largada": "Pier de Mariassú",
+   "organizador": "Prado Produções",
+   "site": "https://www.ticketsports.com.br/e/2%C2%AA+CORRIDA+F%C3%8ANIX+2027-88652"
   },
   {
    "id": "pe-65625",
@@ -17787,7 +18680,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=65625",
    "lat": -7.8475,
-   "lon": -35.7481
+   "lon": -35.7481,
+   "largada": "Pátio Da Usina",
+   "site": "https://www.timecrono.com.br/evento/9538/2-corrida-de-sao-sebastiao"
   },
   {
    "id": "pe-64163",
@@ -17804,7 +18699,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64163",
    "lat": -8.1282,
-   "lon": -35.2976
+   "lon": -35.2976,
+   "largada": "Praça Leão Coroado",
+   "site": "https://www.timecrono.com.br/evento/2027/corrida-de-rua/corrida-sade-mental-em-movimento"
   },
   {
    "id": "pr-66527",
@@ -17821,7 +18718,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=66527",
    "lat": -23.0101,
-   "lon": -52.9162
+   "lon": -52.9162,
+   "largada": "Gauchinha",
+   "site": "https://www.feraesportes.com.br/evento/20-corrida-da-paz-de-gauchinha-planaltina-do-parana"
   },
   {
    "id": "rj-66342",
@@ -17838,7 +18737,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66342",
    "lat": -22.8894,
-   "lon": -42.0286
+   "lon": -42.0286,
+   "largada": "Praça do Guta",
+   "site": "https://mi.minhasinscricoes.com.br/Evento/CircuitoEnergiaemMovimento-Portal"
   },
   {
    "id": "rj-65226",
@@ -17855,7 +18756,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=65226",
    "lat": -22.0267,
-   "lon": -42.3648
+   "lon": -42.3648,
+   "largada": "Parque de Exposições Raul Veiga",
+   "organizador": "Start Cronometragem",
+   "site": "https://www.startcronometragem.com.br/evento/4a-corrida-rustica-cordeiro-running/"
   },
   {
    "id": "rj-66218",
@@ -17872,7 +18776,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66218",
    "lat": -22.7858,
-   "lon": -43.3049
+   "lon": -43.3049,
+   "largada": "Em frente à Padaria Aliança",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2934"
   },
   {
    "id": "rj-61013",
@@ -17891,7 +18797,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=61013",
    "lat": -22.8832,
-   "lon": -43.1034
+   "lon": -43.1034,
+   "largada": "Caminho Niemeyer",
+   "organizador": "Vega Assessoria",
+   "site": "https://www.ticketsports.com.br/e/corrida-viradouro-2027-87528"
   },
   {
    "id": "rj-66495",
@@ -17908,7 +18817,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66495",
    "lat": -22.52,
-   "lon": -43.1926
+   "lon": -43.1926,
+   "largada": "Igreja de São Sebastião",
+   "site": "https://papaleguas.org/produto/corrida-de-sao-sebastiao-2027/"
   },
   {
    "id": "rj-66241",
@@ -17925,7 +18836,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66241",
    "lat": -22.5174,
-   "lon": -41.9475
+   "lon": -41.9475,
+   "largada": "Em frente a Panobianco Mariléia",
+   "site": "https://www.sympla.com.br/evento/treinao-panobianco-marileia-5km/3670124"
   },
   {
    "id": "rj-66213",
@@ -17942,7 +18855,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66213",
    "lat": -22.9129,
-   "lon": -43.2003
+   "lon": -43.2003,
+   "largada": "Engenhão",
+   "organizador": "Projeto Diga Não a Fome",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2928"
   },
   {
    "id": "rj-66340",
@@ -17959,7 +18875,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66340",
    "lat": -22.9129,
-   "lon": -43.2003
+   "lon": -43.2003,
+   "largada": "Quinta da Boa Vista",
+   "organizador": "R2 Gestão & Consultoria Estrategica",
+   "site": "https://www.sympla.com.br/evento/2-edicao-errejota-run-quinta-da-boa-vista/3674959"
   },
   {
    "id": "rj-66121",
@@ -17976,7 +18895,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66121",
    "lat": -22.5202,
-   "lon": -44.0996
+   "lon": -44.0996,
+   "largada": "Academia ProQuality",
+   "site": "https://www.cronovr.com.br/corrida/312/pro-run"
   },
   {
    "id": "rn-64904",
@@ -17995,7 +18916,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RN/mostracorrida.asp?escolha=64904",
    "lat": -5.1079,
-   "lon": -36.6318
+   "lon": -36.6318,
+   "largada": "Raniere Santos",
+   "organizador": "Governo do Estado do Rio Grande do Norte",
+   "site": "https://tiquet.com.br/evento/2027-13-1a-corrida-sal-sol/"
   },
   {
    "id": "rn-65537",
@@ -18013,7 +18937,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RN/mostracorrida.asp?escolha=65537",
    "lat": -5.7907,
-   "lon": -35.3257
+   "lon": -35.3257,
+   "largada": "Em frente ao Supermercado Bom Motivo",
+   "organizador": "Pedro Italo",
+   "site": "https://tempuscrono.com.br/eventos/5o-circuito-pet-do-bom/"
   },
   {
    "id": "ro-66434",
@@ -18030,7 +18957,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RO/mostracorrida.asp?escolha=66434",
    "lat": -10.8777,
-   "lon": -61.9322
+   "lon": -61.9322,
+   "organizador": "RAV Sports",
+   "site": "https://www.largaai.com.br/evento/corrida-e-caminhada-de-verao-5km-solo-e-revezamento-2027"
   },
   {
    "id": "rs-66197",
@@ -18048,7 +18977,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66197",
    "lat": -28.3659,
-   "lon": -53.772
+   "lon": -53.772,
+   "largada": "Granja e Cantina Vieira",
+   "organizador": "UCRSM",
+   "site": "https://www.ucrsm.com.br/crosscountrydagranjaecantinavieira/"
   },
   {
    "id": "rs-66196",
@@ -18067,7 +18999,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66196",
    "lat": -29.8188,
-   "lon": -53.3807
+   "lon": -53.3807,
+   "largada": "Balneário das Tunas",
+   "site": "https://www.ucrsm.com.br/desafiodastunas/"
   },
   {
    "id": "rs-66199",
@@ -18086,7 +19020,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66199",
    "lat": -31.3564,
-   "lon": -51.9715
+   "lon": -51.9715,
+   "largada": "Praia da Barrinha",
+   "organizador": "ULC",
+   "site": "https://ulcmtb.com.br/proximo-evento/64/rustica-da-lagoa-2027"
   },
   {
    "id": "sc-65612",
@@ -18104,7 +19041,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=65612",
    "lat": -28.6146,
-   "lon": -49.0296
+   "lon": -49.0296,
+   "largada": "Rua Antônio Lima / Balneário Esplanada",
+   "organizador": "Diego Jeremias",
+   "site": "https://www.atletis.com.br/evento/corrida-do-cooperativismo-1447"
   },
   {
    "id": "sc-63539",
@@ -18122,7 +19062,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=63539",
    "lat": -26.2579,
-   "lon": -48.6344
+   "lon": -48.6344,
+   "largada": "Av. Atlântica, nº 1344",
+   "organizador": "KM Eventos Esportivos",
+   "site": "https://www.ticketsports.com.br/e/VER%C3%83O+CLINICA+BEM+ESTAR+-88418"
   },
   {
    "id": "sp-65573",
@@ -18141,7 +19084,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65573",
    "lat": -23.0816,
-   "lon": -47.2101
+   "lon": -47.2101,
+   "largada": "Fazenda Espírito Santo Rota dos Cavaleiros",
+   "organizador": "Raveli Sports",
+   "site": "https://www.ravelisports.com.br/evento/2027/corrida-rustica/10-corrida-rstica-indaiatuba"
   },
   {
    "id": "sp-64941",
@@ -18158,7 +19104,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64941",
    "lat": -24.1085,
-   "lon": -49.3352
+   "lon": -49.3352,
+   "largada": "Ginásio Tanaka - Rua Mário Lobo Ribeiro",
+   "organizador": "Kea Sports",
+   "site": "https://www.onsport.com.br/events/272-ignicao-360-run-2027"
   },
   {
    "id": "sp-65203",
@@ -18175,7 +19124,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65203",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Bruno Covas",
+   "organizador": "Saúde Sports",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+NOVO+RIO+PINHEIROS-88965"
   },
   {
    "id": "sp-64833",
@@ -18192,7 +19144,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=64833",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Villa-Lobos",
+   "organizador": "Atletas do Bem",
+   "site": "https://oticketplay.com.br/event/sampa-run-5km"
   },
   {
    "id": "sp-65681",
@@ -18212,7 +19167,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65681",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Monumento às Bandeiras",
+   "organizador": "TF Sports",
+   "site": "https://www.tfsports.com.br/eventos/d0ac0556-97ed-4f7b-b54e-ab6a08807d49/"
   },
   {
    "id": "sp-65492",
@@ -18229,7 +19187,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65492",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque da Independência",
+   "organizador": "TBF Sports",
+   "site": "https://www.tbfsports.com.br/evento/summer-run-2027"
   },
   {
    "id": "sp-65949",
@@ -18246,7 +19207,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65949",
    "lat": -22.7453,
-   "lon": -49.7428
+   "lon": -49.7428,
+   "largada": "Prainha Municipal – Rua Jorge Elias",
+   "organizador": "Ekkos Eventos Esportivos",
+   "site": "https://streetracebrasil.com.br/2-sao-pedro-fest-run"
   },
   {
    "id": "sp-65299",
@@ -18263,7 +19227,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65299",
    "lat": -21.9335,
-   "lon": -50.5191
+   "lon": -50.5191,
+   "largada": "Pousada Kluss Laiks Varpa",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://tvcomrunning.com.br/2-corrida-off-road-de-varpa"
   },
   {
    "id": "to-66472",
@@ -18280,7 +19247,10 @@
    ],
    "link": "https://www.corridasbr.com.br/TO/mostracorrida.asp?escolha=66472",
    "lat": -10.7027,
-   "lon": -48.408
+   "lon": -48.408,
+   "largada": "Em frente à Paróquia Santos Reis",
+   "organizador": "Gilson Rodrigues Gama",
+   "site": "https://viaesporte.com/evento/5-corrida-e-caminhada-de-reis-2027"
   },
   {
    "id": "ba-66164",
@@ -18297,7 +19267,10 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=66164",
    "lat": -12.9718,
-   "lon": -38.5011
+   "lon": -38.5011,
+   "largada": "Igreja da Conceição da Praia",
+   "organizador": "Esporte Clube Bahia",
+   "site": "https://www.ticketsports.com.br/e/DESAFIO+SAGRADO+E+PROFANO-89189"
   },
   {
    "id": "rj-66429",
@@ -18312,7 +19285,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66429",
    "lat": -21.7622,
-   "lon": -41.3181
+   "lon": -41.3181,
+   "organizador": "AB Assessoria Esportiva",
+   "site": "https://www.ticketsports.com.br/e/1%C2%B0+CJ+RUN-88585"
   },
   {
    "id": "pa-66465",
@@ -18329,7 +19304,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=66465",
    "lat": -1.9924,
-   "lon": -47.9422
+   "lon": -47.9422,
+   "largada": "Lago do Onça",
+   "organizador": "Jessica de Oliveira Figueiredo",
+   "site": "https://viaesporte.com/evento/1-corrida-passos-solidariedade"
   },
   {
    "id": "ce-66162",
@@ -18349,7 +19327,9 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=66162",
    "lat": -3.8993,
-   "lon": -38.3896
+   "lon": -38.3896,
+   "largada": "Rua Beira Mar, Prainha",
+   "site": "https://runlife.com.br/evento/prainha-beach-run-beneficente"
   },
   {
    "id": "df-65875",
@@ -18368,7 +19348,9 @@
    ],
    "link": "https://www.corridasbr.com.br/DF/mostracorrida.asp?escolha=65875",
    "lat": -15.7795,
-   "lon": -47.9297
+   "lon": -47.9297,
+   "largada": "Estacionamento 7 do Parque da Cidade",
+   "site": "https://centraldacorrida.com.br/evento/28%C2%AA-festa-do-corredor"
   },
   {
    "id": "go-64608",
@@ -18385,7 +19367,9 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=64608",
    "lat": -16.6173,
-   "lon": -48.9616
+   "lon": -48.9616,
+   "largada": "Estação Ferroviária",
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2727"
   },
   {
    "id": "go-65450",
@@ -18402,7 +19386,9 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=65450",
    "lat": -16.8044,
-   "lon": -49.924
+   "lon": -49.924,
+   "largada": "Igreja Matriz da Paróquia São Sebastião",
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2791"
   },
   {
    "id": "mg-63941",
@@ -18419,7 +19405,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=63941",
    "lat": -22.2266,
-   "lon": -45.9389
+   "lon": -45.9389,
+   "largada": "Estádio Manduzão",
+   "organizador": "Joia Eventos",
+   "site": "https://www.portaldascorridas.com.br/event-details/pousao-nigth-run"
   },
   {
    "id": "mg-66532",
@@ -18436,7 +19425,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66532",
    "lat": -20.1061,
-   "lon": -42.4502
+   "lon": -42.4502,
+   "largada": "Santuario São Sebastião",
+   "site": "https://silksports.com.br/corrida-e-mtb-sao-sebastiao-2027__27563/"
   },
   {
    "id": "mg-65242",
@@ -18453,7 +19444,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=65242",
    "lat": -21.5556,
-   "lon": -45.4364
+   "lon": -45.4364,
+   "largada": "Grão Paiva",
+   "organizador": "Desirée Macedo",
+   "site": "https://www.portaldascorridas.com.br/event-details/1-corrida-volta-as-aulas-copysul"
   },
   {
    "id": "pb-65551",
@@ -18470,7 +19464,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=65551",
    "lat": -6.3707,
-   "lon": -37.8253
+   "lon": -37.8253,
+   "organizador": "Supermercado Ebenézer",
+   "site": "https://correparaiba.com.br/1-corrida-ebenezer-run"
   },
   {
    "id": "pb-60284",
@@ -18489,7 +19485,8 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=60284",
    "lat": -6.9873,
-   "lon": -34.8284
+   "lon": -34.8284,
+   "site": "https://www.race83.com.br/new/evento/613/2027/trail-run/ecorun-2027"
   },
   {
    "id": "pb-64879",
@@ -18504,7 +19501,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=64879",
    "lat": -7.3317,
-   "lon": -35.3317
+   "lon": -35.3317,
+   "largada": "Praça Eu amo Itabaiana",
+   "organizador": "Supermercado Nunes Peixoto",
+   "site": "https://www.sportschrono.com.br/evento/corrida-da-amizade-kids-2026"
   },
   {
    "id": "pb-65590",
@@ -18521,7 +19521,8 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=65590",
    "lat": -7.4664,
-   "lon": -34.8151
+   "lon": -34.8151,
+   "site": "https://www.ticketsports.com.br/e/SUNSET+BEACH+RUN-89042"
   },
   {
    "id": "pe-63272",
@@ -18540,7 +19541,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=63272",
    "lat": -8.113,
-   "lon": -35.015
+   "lon": -35.015,
+   "organizador": "Trilheiros do Monte",
+   "site": "https://www.ticketsports.com.br/e/TRILHEIROS+TRAIL+RUN-88331"
   },
   {
    "id": "rj-65319",
@@ -18557,7 +19560,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=65319",
    "lat": -23.0011,
-   "lon": -44.3196
+   "lon": -44.3196,
+   "largada": "Shopping Piratas",
+   "site": "https://www.tfsports.com.br/eventos/a2032099-85e4-4dd2-bc4b-bae4aefc0a4a"
   },
   {
    "id": "rj-65877",
@@ -18572,7 +19577,9 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=65877",
    "lat": -22.7858,
-   "lon": -43.3049
+   "lon": -43.3049,
+   "largada": "Praça do Km 51",
+   "site": "https://www.sympla.com.br/evento/lets-bora-run/3663889?utm_campaign=race-lets-bora-run-2027"
   },
   {
    "id": "rj-65265",
@@ -18589,7 +19596,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=65265",
    "lat": -22.9129,
-   "lon": -43.2003
+   "lon": -43.2003,
+   "largada": "Ilha de Paquetá",
+   "organizador": "Paquetá Vip",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2892"
   },
   {
    "id": "rj-66215",
@@ -18606,7 +19616,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66215",
    "lat": -22.9129,
-   "lon": -43.2003
+   "lon": -43.2003,
+   "largada": "Jardim Sulacap",
+   "organizador": "Projeto Diga não a Fome",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2939"
   },
   {
    "id": "rs-66623",
@@ -18624,7 +19637,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66623",
    "lat": -28.645,
-   "lon": -53.6048
+   "lon": -53.6048,
+   "largada": "Clube Missioneiro",
+   "organizador": "Cristian Areu",
+   "site": "https://www.atletis.com.br/evento/rustica-da-imperatriz-4596"
   },
   {
    "id": "rs-64246",
@@ -18641,7 +19657,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=64246",
    "lat": -29.9753,
-   "lon": -50.1281
+   "lon": -50.1281,
+   "largada": "Av Beira Mar",
+   "organizador": "Biolchi Eventos",
+   "site": "https://centraldacorrida.com.br/evento/5%C2%B0-imb%C3%A9-night-run"
   },
   {
    "id": "rs-66129",
@@ -18659,7 +19678,10 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66129",
    "lat": -27.8702,
-   "lon": -54.4796
+   "lon": -54.4796,
+   "largada": "Em frente a Go Training",
+   "organizador": "M1 Running",
+   "site": "https://www.atletis.com.br/evento/night-run-go-training-1900"
   },
   {
    "id": "sc-65617",
@@ -18674,7 +19696,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=65617",
    "lat": -28.8314,
-   "lon": -49.2352
+   "lon": -49.2352,
+   "largada": "Avenida Waldemar Carlos Petrini",
+   "organizador": "RSF Pro Eventos",
+   "site": "https://www.atletis.com.br/evento/mini-corre-6560"
   },
   {
    "id": "sc-66395",
@@ -18693,7 +19718,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=66395",
    "lat": -26.8943,
-   "lon": -48.6546
+   "lon": -48.6546,
+   "largada": "Em frente ao Sinergia Sistema de Ensino",
+   "organizador": "FTA Sports",
+   "site": "https://vemcorrer.com/evento/403-3o-corrida-dos-bombeiros-voluntArios-de-navegantes-sc"
   },
   {
    "id": "sc-62818",
@@ -18712,7 +19740,9 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=62818",
    "lat": -26.9985,
-   "lon": -51.5528
+   "lon": -51.5528,
+   "largada": "Vinícola Grando",
+   "site": "https://www.quedasadventure.com.br/EVENTOS/index.php?id=91"
   },
   {
    "id": "sp-65134",
@@ -18729,7 +19759,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65134",
    "lat": -20.8113,
-   "lon": -49.3758
+   "lon": -49.3758,
+   "largada": "Ponte Estaiada, Represa Lago 3",
+   "organizador": "CH Runners",
+   "site": "https://www.ticketsports.com.br/e/SAMBAX%C3%89+RUN-88778"
   },
   {
    "id": "sp-65861",
@@ -18746,7 +19779,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=65861",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Bruno Covas",
+   "organizador": "Saúde Sports",
+   "site": "https://www.ticketsports.com.br/e/2%C2%AA+NIGHT+RUN+TIET%C3%8A+-89098"
   },
   {
    "id": "al-64780",
@@ -18765,7 +19801,9 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=64780",
    "lat": -9.7097,
-   "lon": -35.8967
+   "lon": -35.8967,
+   "organizador": "FB Corridas Experience",
+   "site": "https://www.realtiming.com.br/evento/vida-corrida-trail-run-2027"
   },
   {
    "id": "al-63031",
@@ -18784,7 +19822,9 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=63031",
    "lat": -9.37,
-   "lon": -37.248
+   "lon": -37.248,
+   "largada": "Estacionamento Nobre Hipermercado",
+   "site": "https://tiquet.com.br/evento/2027-13-2o-nobre-run/"
   },
   {
    "id": "ba-64914",
@@ -18803,7 +19843,9 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=64914",
    "lat": -11.1376,
-   "lon": -42.1116
+   "lon": -42.1116,
+   "largada": "Avenida ACM",
+   "site": "https://giroingressos.com.br/e/2-corrida-arqueologica"
   },
   {
    "id": "ba-65630",
@@ -18823,7 +19865,9 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=65630",
    "lat": -11.7107,
-   "lon": -40.1437
+   "lon": -40.1437,
+   "organizador": "Prefeitura Municipal",
+   "site": "https://cronoschip.com.br/prova&id=360"
   },
   {
    "id": "ba-65894",
@@ -18838,7 +19882,10 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=65894",
    "lat": -12.9718,
-   "lon": -38.5011
+   "lon": -38.5011,
+   "largada": "Em frente ao Escola Pan Americana Bahia",
+   "organizador": "Tatiana Moreira Azevedo",
+   "site": "https://www.sympla.com.br/evento/2-corrida-conexao/3662307"
   },
   {
    "id": "ba-64587",
@@ -18857,7 +19904,10 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=64587",
    "lat": -12.9718,
-   "lon": -38.5011
+   "lon": -38.5011,
+   "largada": "Jardim de Alah",
+   "organizador": "Jardel Moura Assessoria Esportiva",
+   "site": "https://www.corridasjardelmoura.com.br/evento/corrida-atakarejo"
   },
   {
    "id": "ba-66076",
@@ -18875,7 +19925,10 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=66076",
    "lat": -12.7026,
-   "lon": -44.0075
+   "lon": -44.0075,
+   "largada": "Distrito de Mariquita",
+   "organizador": "Geane pereira dos Santos",
+   "site": "https://corre77.com.br/event/corre-mariquita"
   },
   {
    "id": "ce-64442",
@@ -18895,7 +19948,10 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=64442",
    "lat": -3.7166,
-   "lon": -38.5423
+   "lon": -38.5423,
+   "largada": "Avenida Beira-Mar, nº 1660",
+   "organizador": "Leandro Rocha de Souza",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2823"
   },
   {
    "id": "ce-61982",
@@ -18915,7 +19971,9 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=61982",
    "lat": -7.1962,
-   "lon": -39.3076
+   "lon": -39.3076,
+   "largada": "Luzeiro da Fé",
+   "site": "https://sportix.com.vc/e/maratonakariri"
   },
   {
    "id": "df-65662",
@@ -18937,7 +19995,10 @@
    ],
    "link": "https://www.corridasbr.com.br/DF/mostracorrida.asp?escolha=65662",
    "lat": -15.7795,
-   "lon": -47.9297
+   "lon": -47.9297,
+   "largada": "Fazenda Taboquinha",
+   "organizador": "Corridas de Montanha",
+   "site": "https://corridasdemontanha.com.br/eventos/11"
   },
   {
    "id": "df-66173",
@@ -18954,7 +20015,10 @@
    ],
    "link": "https://www.corridasbr.com.br/DF/mostracorrida.asp?escolha=66173",
    "lat": -15.7795,
-   "lon": -47.9297
+   "lon": -47.9297,
+   "largada": "Praça do Cruzeiro",
+   "organizador": "Bruno Atleta Eventos",
+   "site": "https://brasilcorrida.com.br/#/evento/fast-run-5k-bsb---2027"
   },
   {
    "id": "es-64964",
@@ -18973,7 +20037,10 @@
    ],
    "link": "https://www.corridasbr.com.br/ES/mostracorrida.asp?escolha=64964",
    "lat": -20.0778,
-   "lon": -41.1261
+   "lon": -41.1261,
+   "largada": "Praça Adherbal Galvão",
+   "organizador": "Paróquia São Sebastião",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+S%C3%83O+SEBASTI%C3%83O-88864"
   },
   {
    "id": "es-66147",
@@ -18990,7 +20057,9 @@
    ],
    "link": "https://www.corridasbr.com.br/ES/mostracorrida.asp?escolha=66147",
    "lat": -20.3417,
-   "lon": -40.2875
+   "lon": -40.2875,
+   "largada": "Rua Afonso Cláudio",
+   "site": "https://www.movnow.com.br/eventos/422-regiao-5-vila-velha-corrida-das-estacoes-etapa-verao"
   },
   {
    "id": "es-66306",
@@ -19007,7 +20076,10 @@
    ],
    "link": "https://www.corridasbr.com.br/ES/mostracorrida.asp?escolha=66306",
    "lat": -20.3417,
-   "lon": -40.2875
+   "lon": -40.2875,
+   "largada": "Arena OCR - Praia da Costa",
+   "organizador": "Oficina do Esporte",
+   "site": "https://www.ticketsports.com.br/e/HEROES+RACE+EXTRABOM+-+PRAIA+DA+COSTA-ES-89196"
   },
   {
    "id": "es-66264",
@@ -19024,7 +20096,9 @@
    ],
    "link": "https://www.corridasbr.com.br/ES/mostracorrida.asp?escolha=66264",
    "lat": -20.3155,
-   "lon": -40.3128
+   "lon": -40.3128,
+   "largada": "Rua Desembargador Homero Mafra",
+   "site": "https://www.fleventosvix.com.br/evento.php?id=52"
   },
   {
    "id": "go-65003",
@@ -19041,7 +20115,9 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=65003",
    "lat": -17.7292,
-   "lon": -49.4769
+   "lon": -49.4769,
+   "largada": "Em frente a Câmara Municipal",
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2752"
   },
   {
    "id": "go-66230",
@@ -19060,7 +20136,9 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=66230",
    "lat": -16.7676,
-   "lon": -47.6131
+   "lon": -47.6131,
+   "largada": "Condomínio Residencial Nature Ville",
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2830"
   },
   {
    "id": "go-65408",
@@ -19077,7 +20155,8 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=65408",
    "lat": -16.6864,
-   "lon": -49.2643
+   "lon": -49.2643,
+   "site": "https://www.meubilhete.com.br/corre-fofo-goiania"
   },
   {
    "id": "go-66367",
@@ -19094,7 +20173,9 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=66367",
    "lat": -17.7215,
-   "lon": -48.1581
+   "lon": -48.1581,
+   "organizador": "FP Esportes e Eventos",
+   "site": "https://sporttimer.com.br/site/eventosel.php?ev=2831"
   },
   {
    "id": "ma-64503",
@@ -19109,7 +20190,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MA/mostracorrida.asp?escolha=64503",
    "lat": -2.5387,
-   "lon": -44.2825
+   "lon": -44.2825,
+   "largada": "Praça do Pescador",
+   "organizador": "SBH Eventos",
+   "site": "https://giroingressos.com.br/e/3-corridao-bombeiro-extremo"
   },
   {
    "id": "mg-64227",
@@ -19128,7 +20212,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=64227",
    "lat": -21.0927,
-   "lon": -45.5612
+   "lon": -45.5612,
+   "organizador": "G&B Soluções Esportivas",
+   "site": "https://keepsporting.com/cr/6abef1bf3619925b0865f818/-"
   },
   {
    "id": "mg-64172",
@@ -19145,7 +20231,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=64172",
    "lat": -21.9753,
-   "lon": -44.9319
+   "lon": -44.9319,
+   "largada": "Em frente ao Hotel Glória",
+   "site": "https://www.portaldascorridas.com.br/event-details/circuito-fs-run-2027"
   },
   {
    "id": "mg-65393",
@@ -19162,7 +20250,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=65393",
    "lat": -19.5179,
-   "lon": -42.6276
+   "lon": -42.6276,
+   "largada": "Praça Louis Ench",
+   "organizador": "Elias Junio",
+   "site": "https://www.sympla.com.br/evento/corrida-viva-fabri-78-anos/3648201"
   },
   {
    "id": "mg-66516",
@@ -19180,7 +20271,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66516",
    "lat": -22.5539,
-   "lon": -45.7803
+   "lon": -45.7803,
+   "largada": "Praça da Concha Acústica",
+   "organizador": "ACORPA",
+   "site": "https://topinscricoes.com.br/produto/16a-corrida-de-aniversario-de-paraisopolis-mg-2027/"
   },
   {
    "id": "mg-62198",
@@ -19197,7 +20291,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=62198",
    "lat": -16.0086,
-   "lon": -41.2909
+   "lon": -41.2909,
+   "largada": "Em frente ao Poliesportivo",
+   "organizador": "Alfa & Omega Esportes",
+   "site": "https://momentomajestoso.com.br/evento/corrida-alfa-e-omega/"
   },
   {
    "id": "mg-62483",
@@ -19216,7 +20313,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=62483",
    "lat": -21.5839,
-   "lon": -45.0699
+   "lon": -45.0699,
+   "largada": "Praça dos Sete Orelhas",
+   "organizador": "GR Fitness",
+   "site": "https://www.portaldascorridas.com.br/event-details/3-corrida-gr-fitiness"
   },
   {
    "id": "mg-66275",
@@ -19233,7 +20333,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66275",
    "lat": -20.9252,
-   "lon": -42.8364
+   "lon": -42.8364,
+   "largada": "Praça de Esportes",
+   "organizador": "JJRunning",
+   "site": "https://www.acarcorredores.com/events/desafio-monte-nial-2027"
   },
   {
    "id": "mg-63587",
@@ -19252,7 +20355,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=63587",
    "lat": -20.2758,
-   "lon": -45.0063
+   "lon": -45.0063,
+   "largada": "Praça do Rosário",
+   "organizador": "Paróquia de São Sebastião",
+   "site": "https://www.sympla.com.br/7-corrida-rstica-de-so-sebastio__3575039"
   },
   {
    "id": "mg-64927",
@@ -19271,7 +20377,8 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=64927",
    "lat": -21.5556,
-   "lon": -45.4364
+   "lon": -45.4364,
+   "site": "https://www.portaldascorridas.com.br/event-details/coffee-run"
   },
   {
    "id": "mt-60930",
@@ -19292,7 +20399,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MT/mostracorrida.asp?escolha=60930",
    "lat": -15.601,
-   "lon": -56.0974
+   "lon": -56.0974,
+   "largada": "Distrito Do Coxipó Do Ouro",
+   "organizador": "Bristo Viana Sales",
+   "site": "https://www.acronoesportes.com.br/evento/6040/13-desafio-bristoh-coxip-do-ouro-2026"
   },
   {
    "id": "pa-64329",
@@ -19309,7 +20419,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=64329",
    "lat": -1.7218,
-   "lon": -48.8788
+   "lon": -48.8788,
+   "largada": "Porto do Açai Paraense",
+   "site": "https://www.chipbreubranco.com.br/evento/2950/lav-bday-run"
   },
   {
    "id": "pa-64454",
@@ -19326,7 +20438,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=64454",
    "lat": -1.3639,
-   "lon": -48.3743
+   "lon": -48.3743,
+   "largada": "Em Frente a academia Prime",
+   "site": "https://www.chipbreubranco.com.br/evento/9683/corrida-prime-run"
   },
   {
    "id": "pa-65602",
@@ -19345,7 +20459,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=65602",
    "lat": -2.2429,
-   "lon": -49.4979
+   "lon": -49.4979,
+   "largada": "Praia Aldeia",
+   "site": "https://www.chipbreubranco.com.br/evento/2049/1-corrida-korpus-gym"
   },
   {
    "id": "pa-61877",
@@ -19362,7 +20478,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=61877",
    "lat": -1.298,
-   "lon": -47.9167
+   "lon": -47.9167,
+   "largada": "Praça do Cristo",
+   "site": "https://app.sprinta.com.br/e/2-corrida-de-todos_20d0"
   },
   {
    "id": "pa-65333",
@@ -19379,7 +20497,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=65333",
    "lat": -1.1938,
-   "lon": -47.324
+   "lon": -47.324,
+   "largada": "Orla de Peixe",
+   "site": "https://evantos.com.br/corridadanyvieira"
   },
   {
    "id": "pb-63931",
@@ -19400,7 +20520,9 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=63931",
    "lat": -7.222,
-   "lon": -35.8731
+   "lon": -35.8731,
+   "largada": "Quiosque Passou Fikou",
+   "site": "https://tiquet.com.br/evento/2027-13-passoufikou-run-2027/"
   },
   {
    "id": "pb-65610",
@@ -19417,7 +20539,8 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=65610",
    "lat": -6.9162,
-   "lon": -35.1673
+   "lon": -35.1673,
+   "site": "https://cronoar.com.br/eventos/1a-corrida-da-paroquia-sao-sebastiao"
   },
   {
    "id": "pb-63440",
@@ -19437,7 +20560,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=63440",
    "lat": -7.3317,
-   "lon": -35.3317
+   "lon": -35.3317,
+   "largada": "Praça Eu amo Itabaiana",
+   "organizador": "Supermercado Nunes Peixoto",
+   "site": "https://www.sportschrono.com.br/evento/2027/corrida-de-rua/corrida-da-amizade-11-edio"
   },
   {
    "id": "pb-60581",
@@ -19457,7 +20583,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=60581",
    "lat": -7.1151,
-   "lon": -34.8641
+   "lon": -34.8641,
+   "largada": "Academia Maromba House",
+   "organizador": "Ricardo Silva",
+   "site": "https://www.084sports.com.br/evento/marombahouserun2"
   },
   {
    "id": "pb-66641",
@@ -19474,7 +20603,10 @@
    ],
    "link": "https://www.corridasbr.com.br/PB/mostracorrida.asp?escolha=66641",
    "lat": -6.5084,
-   "lon": -36.3497
+   "lon": -36.3497,
+   "largada": "Em frente à Igreja Matriz de São Sebastião",
+   "organizador": "Paróquia de São Sebastião",
+   "site": "https://tiquet.com.br/evento/2027-13-1a-corrida-de-sao-sebastiao/"
   },
   {
    "id": "pb-62075",
