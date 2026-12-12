@@ -13,7 +13,9 @@ import io
 import json
 import re
 import sys
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import unicodedata
 import urllib.error
 import urllib.parse
@@ -46,20 +48,32 @@ def hoje_brasil():
 
 _ultimo_acesso = {}
 _robots = {}
+_trava = threading.Lock()
+_travas_robots = {}
 
 
 def esperar(host):
-    agora = time.monotonic()
-    falta = INTERVALO - (agora - _ultimo_acesso.get(host, -1e9))
-    if falta > 0:
-        time.sleep(falta)
-    _ultimo_acesso[host] = time.monotonic()
+    """Garante INTERVALO segundos entre o início de dois acessos ao mesmo site,
+    mesmo com vários sites sendo lidos ao mesmo tempo."""
+    with _trava:
+        agora = time.monotonic()
+        inicio = max(agora, _ultimo_acesso.get(host, -1e9) + INTERVALO)
+        _ultimo_acesso[host] = inicio
+    if inicio > agora:
+        time.sleep(inicio - agora)
 
 
 def permitido(url):
     """Consulta o robots.txt do site (uma vez por site)."""
     partes = urllib.parse.urlsplit(url)
     raiz = f"{partes.scheme}://{partes.netloc}"
+    with _trava:
+        trava = _travas_robots.setdefault(raiz, threading.Lock())
+    with trava:
+        return _robots_de(raiz, partes).can_fetch(USER_AGENT, url)
+
+
+def _robots_de(raiz, partes):
     if raiz not in _robots:
         rp = urllib.robotparser.RobotFileParser()
         try:
@@ -77,7 +91,7 @@ def permitido(url):
             print(f"  aviso: não consegui ler {raiz}/robots.txt ({e}); não vou coletar", file=sys.stderr)
             rp.parse(["User-agent: *", "Disallow: /"])
         _robots[raiz] = rp
-    return _robots[raiz].can_fetch(USER_AGENT, url)
+    return _robots[raiz]
 
 
 def baixar(url, codificacao=None, max_bytes=3_000_000):
@@ -253,18 +267,24 @@ def completar_detalhes(provas, limite=None):
             faltam.append(p)
     if limite is not None:
         faltam = faltam[:limite]
-    print(f"Detalhes: {len(faltam)} páginas para abrir (~{len(faltam) * INTERVALO / 60:.0f} min).")
-    for i, p in enumerate(faltam, 1):
-        try:
-            det = analisar_detalhe(baixar(p["link"], "cp1252"))
-        except Exception as e:
-            print(f"  {p['id']}: falhou ({e})")
-            continue
-        det["visto"] = hoje.isoformat()
-        cache[p["id"]] = det
-        if i % 50 == 0:
-            gravar_cache(cache)
-            print(f"  {i}/{len(faltam)}")
+    print(f"Detalhes: {len(faltam)} páginas para abrir (~{len(faltam) * INTERVALO / 60:.0f} min).", flush=True)
+
+    def um(p):
+        return p, analisar_detalhe(baixar(p["link"], "cp1252"))
+    # duas conexões ao mesmo site, mas sempre com INTERVALO segundos entre um pedido e outro
+    with ThreadPoolExecutor(max_workers=2) as ex:
+        futuros = [ex.submit(um, p) for p in faltam]
+        for i, f in enumerate(as_completed(futuros), 1):
+            try:
+                p, det = f.result()
+            except Exception as e:
+                print(f"  detalhe falhou ({e})")
+                continue
+            det["visto"] = hoje.isoformat()
+            cache[p["id"]] = det
+            if i % 50 == 0:
+                gravar_cache(cache)
+                print(f"  detalhes {i}/{len(faltam)}", flush=True)
     gravar_cache(cache)
     for p in provas:
         for campo in ("largada", "horario", "organizador", "site"):
@@ -609,9 +629,9 @@ def completar_inscricoes(provas, limite=None):
         (hoje - date.fromisoformat(cache[p["id"]].get("visto", "2000-01-01"))).days >= validade(p))]
     if limite is not None:
         faltam = faltam[:limite]
-    print(f"Inscrições: {len(faltam)} páginas de organizadores para abrir.")
-    bloqueados = 0
-    for i, p in enumerate(faltam, 1):
+    print(f"Inscrições: {len(faltam)} páginas de organizadores para abrir.", flush=True)
+
+    def uma(p):
         info = {"site": p["site"], "visto": hoje.isoformat(), "versao": VERSAO_INSCRICAO}
         try:
             pagina = baixar(p["site"])
@@ -629,14 +649,30 @@ def completar_inscricoes(provas, limite=None):
                         info["medalha_foto"] = med
                         break
         except PermissionError:
-            bloqueados += 1
             info["bloqueado"] = True
         except Exception as e:
             info["erro"] = str(e)[:80]
-        cache[p["id"]] = info
-        if i % 50 == 0:
-            CACHE_INSCRICOES.write_text(json.dumps(cache, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
-            print(f"  {i}/{len(faltam)}")
+        return p, info
+
+    # Sites diferentes são lidos ao mesmo tempo; o mesmo site, um pedido a cada INTERVALO s.
+    # Cada tarefa cuida de um site, para nenhuma ficar parada esperando a vez de outro.
+    por_site = {}
+    for p in faltam:
+        por_site.setdefault(urllib.parse.urlsplit(p["site"]).netloc, []).append(p)
+
+    def do_site(lista):
+        return [uma(p) for p in lista]
+    bloqueados = feitos = 0
+    with ThreadPoolExecutor(max_workers=12) as ex:
+        futuros = [ex.submit(do_site, l) for l in sorted(por_site.values(), key=len, reverse=True)]
+        for f in as_completed(futuros):
+            for p, info in f.result():
+                cache[p["id"]] = info
+                bloqueados += bool(info.get("bloqueado"))
+                feitos += 1
+                if feitos % 50 == 0:
+                    CACHE_INSCRICOES.write_text(json.dumps(cache, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+                    print(f"  inscrições {feitos}/{len(faltam)}", flush=True)
     CACHE_INSCRICOES.write_text(json.dumps(cache, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
     if bloqueados:
         print(f"  {bloqueados} páginas não abertas porque o robots.txt do site não permite.")
