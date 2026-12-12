@@ -94,3 +94,8 @@ Aviso
 -----
 Confirme sempre no site do organizador: datas, valores, kits e inscrições
 podem mudar.
+
+Painel da prova (botão "Medalha, kit, valores e local"): mostra dentro da
+página as fotos (medalha, kit, cartaz), os itens do kit, o valor, o endereço
+da largada e o mapa. Só a inscrição e "Detalhes no CorridasBR" levam para
+outro site.

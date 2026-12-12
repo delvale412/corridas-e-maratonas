@@ -296,7 +296,7 @@ def completar_detalhes(provas, limite=None):
 # ---------- página de inscrição (site do organizador) ----------
 CACHE_INSCRICOES = SAIDA.parent / "inscricoes.json"
 DIAS_VALIDADE_INSCRICAO = 7  # valores mudam por lote
-VERSAO_INSCRICAO = 4  # aumente quando o leitor mudar, para reler todas as páginas
+VERSAO_INSCRICAO = 5  # aumente quando o leitor mudar, para reler todas as páginas
 ITENS_KIT = [  # (rótulo mostrado, padrão procurado no texto, sem acento)
     ("Camiseta", r"camiset|camisa (?:oficial|da prova|tecnica)|regata"),
     ("Medalha", r"medalha"),
@@ -345,8 +345,9 @@ def _precos_jsonld(t):
     return valores
 
 
-def _precos_texto(texto):
-    valores = []
+def _lotes_texto(texto):
+    """[(rótulo, valor)] dos preços citados no texto; o rótulo é o que vem antes na mesma linha."""
+    lotes = []
     plano = sem_acento(texto)
     for m in RE_REAIS.finditer(texto):
         antes = plano[max(0, m.start() - 90):m.start()]
@@ -356,9 +357,62 @@ def _precos_texto(texto):
         if not RE_CONTEXTO_PRECO.search(antes + depois):
             continue
         v = float(m.group(1).replace(".", "").replace(",", "."))
-        if 5 <= v <= 3000:
-            valores.append(v)
-    return valores
+        if not 5 <= v <= 3000:
+            continue
+        linha = texto[max(0, m.start() - 80):m.start()].split("\n")[-1]
+        rotulo = re.sub(r"\s+", " ", re.split(r"[|•·]", linha)[-1]).strip(" :-–—=(")
+        lotes.append((rotulo[-60:] if 2 <= len(rotulo) else "", v))
+    return lotes
+
+
+def _precos_texto(texto):
+    return [v for _, v in _lotes_texto(texto)]
+
+
+def _local(t):
+    """Endereço e coordenadas do local da prova (Sympla e dados estruturados schema.org)."""
+    m = re.search(r'"eventsAddress"\s*:\s*(\{.*?"geolocation"\s*:\s*\{[^}]*\}[^}]*\})', t)
+    if m:
+        try:
+            a = json.loads(m.group(1))
+            partes = [a.get("name"), " ".join(x for x in (a.get("address"), a.get("addressNum")) if x),
+                      a.get("neighborhood"), " - ".join(x for x in (a.get("city"), a.get("state")) if x)]
+            info = {"endereco": ", ".join(x.strip() for x in partes if x and x.strip())}
+            g = a.get("geolocation") or {}
+            if g.get("latitude") and g.get("longitude"):
+                info["local_lat"], info["local_lon"] = round(float(g["latitude"]), 5), round(float(g["longitude"]), 5)
+            return info
+        except (ValueError, TypeError):
+            pass
+    for bloco in re.findall(r"<script[^>]+application/ld\+json[^>]*>(.*?)</script>", t, re.S | re.I):
+        try:
+            d = json.loads(bloco.strip())
+        except ValueError:
+            continue
+        for item in d if isinstance(d, list) else [d]:
+            loc = item.get("location") if isinstance(item, dict) else None
+            if isinstance(loc, list):
+                loc = loc[0] if loc else None
+            if not isinstance(loc, dict):
+                continue
+            end = loc.get("address")
+            if isinstance(end, dict):
+                end = end.get("name") or ", ".join(str(end.get(k)) for k in (
+                    "streetAddress", "addressLocality", "addressRegion") if end.get(k))
+            nome_l, end_s = (loc.get("name") or "").strip(), (end if isinstance(end, str) else "").strip()
+            if nome_l and end_s and (nome_l in end_s or end_s in nome_l):
+                texto_end = max(nome_l, end_s, key=len)
+            else:
+                texto_end = ", ".join(x for x in (nome_l, end_s) if x)
+            if texto_end and len(texto_end) > 8:
+                info = {"endereco": html.unescape(texto_end)[:160]}
+                geo = loc.get("geo") or {}
+                try:
+                    info["local_lat"], info["local_lon"] = float(geo["latitude"]), float(geo["longitude"])
+                except (KeyError, TypeError, ValueError):
+                    pass
+                return info
+    return {}
 
 
 RE_URL_IMAGEM = re.compile(r"(?:https?:)?//[^\s\"'<>()\\]+?\.(?:jpe?g|png|webp)(?:\?[^\s\"'<>()\\]*)?", re.I)
@@ -581,10 +635,13 @@ def analisar_inscricao(t, url, nome="", data_prova=""):
     texto = _texto_pagina(pagina)
     plano = re.sub(r"\s+", " ", sem_acento(texto))
     info = {}
-    valores = _precos_jsonld(t) or _precos_texto(texto)
+    valores = _precos_jsonld(t)
+    lotes = [] if valores else _lotes_texto(texto)
+    valores = valores or [v for _, v in lotes]
     if valores:
         info["preco_min"] = min(valores)
         info["preco_max"] = max(valores)
+    info.update(_local(t))
     prazo = _prazo_inscricao(plano, data_prova)
     if prazo:
         info["inscricoes_ate"] = prazo.isoformat()
@@ -681,7 +738,8 @@ def completar_inscricoes(provas, limite=None):
         if c.get("site") != p.get("site"):
             continue
         for campo in ("preco_min", "preco_max", "gratuita", "encerradas", "cancelada", "inscricoes_ate",
-                      "kit", "medalha_foto", "kit_foto", "cartaz", "instagram"):
+                      "kit", "medalha_foto", "kit_foto", "cartaz", "instagram", "endereco",
+                      "local_lat", "local_lon"):
             if campo in c:
                 p[campo] = c[campo]
 

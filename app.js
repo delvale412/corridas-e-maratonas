@@ -394,6 +394,17 @@ function fotosDa(p) {
 }
 function abrirFoto(p, tipo, foto) {
   const { d, m } = partesData(p.data);
+  // miniaturas para trocar entre medalha, kit e cartaz sem sair da página
+  const minis = $("foto-miniaturas");
+  const todas = fotosDa(p);
+  minis.replaceChildren(...(todas.length > 1 ? todas.map(([t, u]) => {
+    const b = botaoAcao("", `Ver ${TIPO_FOTO[t]}`, () => abrirFoto(p, t, u), "mini" + (u === foto ? " ativa" : ""));
+    const im = document.createElement("img");
+    im.src = u; im.alt = ""; im.referrerPolicy = "no-referrer"; im.loading = "lazy";
+    b.append(im, criar("span", "", TIPO_FOTO[t]));
+    return b;
+  }) : []));
+  $("foto-img").referrerPolicy = "no-referrer";
   $("foto-img").src = foto;
   $("foto-img").alt = `${TIPO_FOTO[tipo]} – ${p.nome}`;
   $("foto-titulo").textContent = `${TIPO_FOTO[tipo]} · ${p.nome}`;
@@ -403,8 +414,10 @@ function abrirFoto(p, tipo, foto) {
   const site = linkSeguro(p.site) || linkSeguro(p.link, true);
   link.hidden = !site;
   if (site) link.href = site;
-  if (typeof el.foto.showModal === "function") el.foto.showModal();
-  else window.open(foto, "_blank", "noopener");
+  if (!el.foto.open) {
+    if (typeof el.foto.showModal === "function") el.foto.showModal();
+    else el.foto.setAttribute("open", "");
+  }
 }
 el.foto.addEventListener("click", (ev) => { if (ev.target === el.foto) el.foto.close(); });
 
@@ -437,23 +450,15 @@ function blocoData(p) {
     criar("div", "data-sem", SEMANA[sem]));
   return bloco;
 }
-function buscaFotos(p) {
-  const q = encodeURIComponent(`"${p.nome}" medalha`);
-  return `https://www.google.com/search?tbm=isch&q=${q}`;
-}
-// Quadro ao lado da prova: medalha > kit > cartaz > Instagram > procurar fotos
+// Quadro ao lado da prova: medalha > kit > cartaz; sem foto, um aviso (nada de sair do site)
 function figuraMedalha(p, li, pular = 0) {
   const fotos = fotosDa(p).slice(pular);
   const fig = criar("figure", "medalha");
   if (!fotos.length) {
     fig.classList.add("vazia");
-    const ig = (p.instagram || []).map((u) => linkSeguro(u, true)).find(Boolean);
-    const destino = ig || buscaFotos(p);
-    const a = linkExterno(destino, "disco", "");
-    a.append(criar("span", "disco-icone", ig ? "📸" : "🔎"),
-      criar("span", "disco-texto", ig ? "Ver medalha e kit no Instagram" : "Procurar fotos da medalha"));
-    a.setAttribute("aria-label", ig ? `Abrir o Instagram da prova ${p.nome}` : `Procurar fotos da medalha de ${p.nome}`);
-    fig.appendChild(a);
+    const b = botaoAcao("", `Ver kit, valores e local de ${p.nome}`, () => li.querySelector(".abrir-painel")?.click(), "disco");
+    b.append(criar("span", "disco-icone", "🏅"), criar("span", "disco-texto", "Medalha ainda não divulgada"));
+    fig.appendChild(b);
     return fig;
   }
   const [tipo, foto] = fotos[0];
@@ -469,6 +474,72 @@ function figuraMedalha(p, li, pular = 0) {
   fig.classList.add("foto-" + tipo);
   fig.append(b, criar("figcaption", "", TIPO_FOTO[tipo]));
   return fig;
+}
+// Painel dentro da página: fotos (medalha, kit, cartaz), itens do kit, valores e mapa do local
+function montarPainel(p, painel) {
+  const secao = (titulo, ...filhos) => {
+    const s = criar("section", "painel-secao");
+    s.append(criar("h3", "", titulo), ...filhos);
+    return s;
+  };
+  // fotos
+  const fotos = criar("div", "painel-fotos");
+  const lista = fotosDa(p);
+  const tipos = ["medalha", "kit", "cartaz"];
+  for (const t of tipos) {
+    const par = lista.find(([x]) => x === t);
+    if (!par) {
+      if (t === "cartaz") continue;
+      fotos.appendChild(criar("div", "painel-foto vazia",
+        t === "medalha" ? "🏅 Foto da medalha ainda não divulgada pelo organizador" : "🎽 Foto do kit ainda não divulgada"));
+      continue;
+    }
+    const b = botaoAcao("", `Ampliar: ${TIPO_FOTO[t]}`, () => abrirFoto(p, t, par[1]), "painel-foto");
+    const im = document.createElement("img");
+    im.src = par[1]; im.alt = `${TIPO_FOTO[t]} – ${p.nome}`; im.loading = "lazy"; im.referrerPolicy = "no-referrer";
+    im.addEventListener("error", () => b.remove());
+    b.append(im, criar("span", "painel-foto-rotulo", TIPO_FOTO[t]));
+    fotos.appendChild(b);
+  }
+  painel.appendChild(secao("Fotos", fotos));
+
+  // kit
+  const kit = criar("ul", "painel-kit");
+  for (const item of p.kit || []) kit.appendChild(criar("li", "", `${KIT_ICONES[item] || "•"} ${item}`));
+  painel.appendChild(secao("O que vem no kit", (p.kit && p.kit.length) ? kit
+    : criar("p", "nota", "Os itens do kit ainda não foram informados na página de inscrição.")));
+
+  // valores e inscrição
+  const val = criar("div", "painel-valores");
+  const preco = textoPreco(p);
+  val.appendChild(criar("p", "valor-grande" + (preco ? "" : " vazio"), preco || "Valor não informado"));
+  if (!preco) val.appendChild(criar("p", "nota", "O organizador não publicou o valor de forma que dê para ler; confira na inscrição."));
+  const sit = situacao(p);
+  if (sit) val.appendChild(criar("p", "nota", AVISO[sit]));
+  else if (p.inscricoes_ate) {
+    const [, m, d] = p.inscricoes_ate.split("-").map(Number);
+    val.appendChild(criar("p", "nota", `Inscrições até ${p2(d)}/${p2(m)}`));
+  }
+  if (preco && p.preco_max && p.preco_max !== p.preco_min) {
+    val.appendChild(criar("p", "nota", "O valor muda conforme a distância, o kit ou o lote."));
+  }
+  painel.appendChild(secao("Valores", val));
+
+  // local e mapa
+  const local = criar("div", "painel-local");
+  const onde = p.endereco || (p.largada ? `${p.largada}, ${p.cidade} - ${p.uf}` : `${p.cidade} - ${p.uf}`);
+  local.appendChild(criar("p", "", "📍 " + onde));
+  if (p.horario) local.appendChild(criar("p", "", "🕗 Largada às " + p.horario));
+  if (p.organizador) local.appendChild(criar("p", "", "🏢 " + p.organizador));
+  const q = p.local_lat != null ? `${p.local_lat},${p.local_lon}` : onde;
+  const mapa = document.createElement("iframe");
+  mapa.className = "painel-mapa";
+  mapa.title = `Mapa: ${onde}`;
+  mapa.loading = "lazy";
+  mapa.referrerPolicy = "no-referrer";
+  mapa.src = `https://maps.google.com/maps?q=${encodeURIComponent(q)}&z=${p.endereco || p.largada ? 15 : 12}&output=embed`;
+  local.appendChild(mapa);
+  painel.appendChild(secao("Local da largada", local));
 }
 function estrelaDe(p) {
   const fav = estado.favoritas.has(p.id);
@@ -525,10 +596,6 @@ function cartao({ p, km }) {
     const linha = criar("div", "detalhe");
     linha.appendChild(document.createTextNode(
       "📍 " + [p.largada ? `Largada: ${p.largada}` : "", p.horario ? `às ${p.horario}` : ""].filter(Boolean).join(" ") + " "));
-    if (p.largada) {
-      const q = encodeURIComponent(`${p.largada}, ${p.cidade} - ${p.uf}`);
-      linha.appendChild(linkExterno(`https://www.google.com/maps/search/?api=1&query=${q}`, "link-sutil", "ver no mapa ↗"));
-    }
     corpo.appendChild(linha);
   }
   if (p.organizador) corpo.appendChild(criar("div", "detalhe", `🏢 Organização: ${p.organizador}`));
@@ -555,13 +622,23 @@ function cartao({ p, km }) {
     const bt = botaoAcao("🌤️ Previsão do tempo", null, () => previsao(p, tempo, bt));
     acoes.appendChild(bt);
   }
-  const ig = (p.instagram || []).map((u) => linkSeguro(u, true)).find(Boolean);
-  if (ig) acoes.appendChild(linkExterno(ig, "acao", "📸 Instagram"));
-  if (!p.medalha_foto) acoes.appendChild(linkExterno(buscaFotos(p), "acao", "🔎 Fotos da medalha"));
+  const painel = criar("div", "painel-prova");
+  painel.hidden = true;
+  painel.id = "painel-" + p.id;
+  const abrir = botaoAcao("🏅 Medalha, kit, valores e local", null, () => {
+    const vai = painel.hidden;
+    if (vai && !painel.childElementCount) montarPainel(p, painel);
+    painel.hidden = !vai;
+    abrir.setAttribute("aria-expanded", String(vai));
+    abrir.classList.toggle("ativo", vai);
+  }, "acao abrir-painel");
+  abrir.setAttribute("aria-expanded", "false");
+  abrir.setAttribute("aria-controls", painel.id);
+  acoes.prepend(abrir);
   const pag = linkSeguro(p.link, true);
   if (pag) acoes.appendChild(linkExterno(pag, "link-sutil", site ? "Detalhes no CorridasBR" : "Ver página da prova ↗"));
 
-  li.append(blocoData(p), corpo, figuraMedalha(p, li), acoes);
+  li.append(blocoData(p), corpo, figuraMedalha(p, li), acoes, painel);
   return li;
 }
 function ficha({ p, km }) {

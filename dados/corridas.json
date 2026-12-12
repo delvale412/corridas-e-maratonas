@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-12T02:34:05+00:00",
+ "coletado_em": "2026-12-12T02:49:23+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -14,8 +14,8 @@
   "com_link_inscricao": 995,
   "com_valor": 24,
   "com_kit": 36,
-  "com_foto_medalha": 2,
-  "com_foto_kit": 1,
+  "com_foto_medalha": 3,
+  "com_foto_kit": 2,
   "com_cartaz": 67,
   "com_instagram": 30
  },
@@ -41,6 +41,9 @@
    "preco_min": 40.0,
    "preco_max": 60.0,
    "cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/og/corrida-natal-luz---mariel-youpydys-1794431294676.webp",
+   "endereco": "Praça das 3 ruas, João Pessoa, PB",
+   "local_lat": -7.1469128,
+   "local_lon": -34.8493561,
    "realizada": true
   },
   {
@@ -94,6 +97,9 @@
    "instagram": [
     "https://www.instagram.com/corridasm1running/"
    ],
+   "endereco": "Rua Doutor Osvaldo Teixeira, Tucunduva, Rio Grande do Sul",
+   "local_lat": -27.652085821598213,
+   "local_lon": -54.431333529027356,
    "realizada": true
   },
   {
@@ -179,7 +185,8 @@
    "organizador": "FOX + Done Sports",
    "site": "https://www.ticketsports.com.br/e/FOX+SUMMER+RUN+2026-88556",
    "encerradas": true,
-   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/8RNJE3EDEAHF6PH7AUDMC2ZF31J3MWS9SHEQQVPRN9KLK5H0M3.png"
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/8RNJE3EDEAHF6PH7AUDMC2ZF31J3MWS9SHEQQVPRN9KLK5H0M3.png",
+   "endereco": "Memorial da República - Pé na Areia: Avenida Doutor Antônio Gouveia, S/N, Maceió, AL, Brasil"
   },
   {
    "id": "al-66344",
@@ -278,7 +285,10 @@
    "instagram": [
     "https://www.instagram.com/cacaujazz/",
     "https://www.instagram.com/corridaecaminhadadelas/"
-   ]
+   ],
+   "endereco": "Mirante do Xaréu, Ladeira da Concha s/n, Itacaré - BA",
+   "local_lat": -14.27689,
+   "local_lon": -38.99148
   },
   {
    "id": "ba-63584",
@@ -327,7 +337,10 @@
    "kit": [
     "Frutas/lanche"
    ],
-   "cartaz": "https://images.sympla.com.br/69d5477c79eaf-lg.jpg"
+   "cartaz": "https://images.sympla.com.br/69d5477c79eaf-lg.jpg",
+   "endereco": "DURO BEACH, Rua Beatriz Corréa 64, Cumbuco, Caucaia - CE",
+   "local_lat": -3.62632,
+   "local_lon": -38.7265
   },
   {
    "id": "ce-65258",
@@ -370,7 +383,10 @@
     "Medalha",
     "Número de peito"
    ],
-   "cartaz": "https://images.sympla.com.br/6a3d991d84b07-lg.png"
+   "cartaz": "https://images.sympla.com.br/6a3d991d84b07-lg.png",
+   "endereco": "Vila do Mar, Avenida Radialista Jose Lima Verde 397, Fortaleza - CE",
+   "local_lat": -3.69566,
+   "local_lon": -38.58623
   },
   {
    "id": "ce-65405",
@@ -391,7 +407,10 @@
    "lon": -38.5423,
    "largada": "Praia do Futuro",
    "site": "https://www.sympla.com.br/evento/beach-run-areia-mar/3648262",
-   "cartaz": "https://images.sympla.com.br/6af205ab5942b-lg.png"
+   "cartaz": "https://images.sympla.com.br/6af205ab5942b-lg.png",
+   "endereco": "AREIA & MAR, Av. Clóvis Arrais Maia 5461, Fortaleza - CE",
+   "local_lat": -3.75235,
+   "local_lon": -38.4462
   },
   {
    "id": "ce-66104",
@@ -421,7 +440,8 @@
     "Medalha",
     "Hidratação"
    ],
-   "cartaz": "https://cronoscentrosul.com.br/uploads/events/cms4y3odf00df12fjki1xbuck/banner-981295cb-a91c-4f62-9018-31c61645c18c-original.webp"
+   "cartaz": "https://cronoscentrosul.com.br/uploads/events/cms4y3odf00df12fjki1xbuck/banner-981295cb-a91c-4f62-9018-31c61645c18c-original.webp",
+   "endereco": "Iguatu - CE, Rua Julio Cavalcante, 34 - Areias I, Iguatu, CE"
   },
   {
    "id": "df-66511",
@@ -453,6 +473,7 @@
     "Número de peito",
     "Chip"
    ],
+   "kit_foto": "https://pub-f82f16f6ede440929600be014d00acc2.r2.dev/eventos/cmulil36j08jdlpg5en7j0167/kit/1790705657013-kit-600x400px.webp",
    "cartaz": "https://pub-f82f16f6ede440929600be014d00acc2.r2.dev/eventos/cmulil36j08jdlpg5en7j0167/card/1790706700419-thumbnail-800x800px.webp"
   },
   {
@@ -495,7 +516,8 @@
    "organizador": "Cluster",
    "site": "https://www.ticketsports.com.br/e/CORRIDA+DO+SAMBA+-+ETAPA+BOA+VISTA+EXTRABOM-88619",
    "encerradas": true,
-   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/MLQDS0RKXB1GWSTP0YVR8ILZ67HMV9JINHE5LHHA1GCXWQ44D8.png"
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/MLQDS0RKXB1GWSTP0YVR8ILZ67HMV9JINHE5LHHA1GCXWQ44D8.png",
+   "endereco": "Rua Muniz Freire, 55 - bairro Itaquari, Cariacica- ES, Cariacica, ES, Brasil"
   },
   {
    "id": "es-64161",
@@ -525,7 +547,10 @@
    "cartaz": "https://img.atletis.com.br/800x800,fit/eventos/d4f/a4e/4cb/A10K6IH73TX-4R7F.jpg",
    "instagram": [
     "https://www.instagram.com/dianesilvapersonal/"
-   ]
+   ],
+   "endereco": "Avenida Jalmas Gomes de Freitas, Irupi, Espírito Santo",
+   "local_lat": -20.3363661,
+   "local_lon": -41.6232866
   },
   {
    "id": "es-65188",
@@ -547,7 +572,8 @@
    "organizador": "Backstage Eventos",
    "site": "https://www.ticketsports.com.br/e/Mahalo+Run+2026-88911",
    "encerradas": true,
-   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/VD02W1XNTOYXMF3LABEU2EJA4BB4P3QKUCBM1X4U1IZ951N11S.png"
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/VD02W1XNTOYXMF3LABEU2EJA4BB4P3QKUCBM1X4U1IZ951N11S.png",
+   "endereco": "Av. Atlântica : Xodó, S/N, Marataizes, ES, Brasil"
   },
   {
    "id": "go-66363",
@@ -668,7 +694,10 @@
    "largada": "Avenida dos Holandeses",
    "organizador": "Mansur Sports",
    "site": "https://www.sympla.com.br/evento/longao-mansur-sports-e-rt-corridas/3651867",
-   "cartaz": "https://images.sympla.com.br/6af5da09acbfc-lg.jpg"
+   "cartaz": "https://images.sympla.com.br/6af5da09acbfc-lg.jpg",
+   "endereco": "Mansur Sports, Avenida dos Holandeses 08, Calhau, São Luís - MA",
+   "local_lat": -2.4942,
+   "local_lon": -44.27164
   },
   {
    "id": "mg-65372",
@@ -698,7 +727,8 @@
    "instagram": [
     "https://www.instagram.com/brunoluvizotto/",
     "https://www.instagram.com/priscilla.luvizotto.dermato/"
-   ]
+   ],
+   "endereco": "Abre Campo - MG, Abre Campo, MG"
   },
   {
    "id": "mg-66461",
@@ -750,7 +780,10 @@
    "largada": "Churrasquinho SP Lagoa",
    "organizador": "Pedro Maciel",
    "site": "https://www.sympla.com.br/evento/run-music-gv-treinao-com-confraternizacao-lagoa-santa/3655411",
-   "cartaz": "https://images.sympla.com.br/6af8c9b61232d-lg.png"
+   "cartaz": "https://images.sympla.com.br/6af8c9b61232d-lg.png",
+   "endereco": "Churrasquinho SP Lagoa, Praça Ari Ferreira Mattos 1218, Lagoa Santa, Governador Valadares - MG",
+   "local_lat": -18.84357,
+   "local_lon": -41.96549
   },
   {
    "id": "mg-61999",
@@ -773,7 +806,8 @@
    "organizador": "BackStage Hub",
    "site": "https://www.ticketsports.com.br/e/CAF%C3%89+ENERGY+RUN+2026-88046",
    "encerradas": true,
-   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/9FNJKAFQE02MUK5ZLK9BKOY31RSGFA8BZ6U9ARDVRJDIQ9NK84.png"
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/9FNJKAFQE02MUK5ZLK9BKOY31RSGFA8BZ6U9ARDVRJDIQ9NK84.png",
+   "endereco": "Parque da Mogiana: Av. Felipe Elías Zeitune, 300 - Jardim Agenor de Lima  - Guaxupé - MG, 300, Guaxupé, MG, Brasil"
   },
   {
    "id": "mg-65066",
@@ -796,7 +830,10 @@
    "kit": [
     "Medalha"
    ],
-   "cartaz": "https://images.sympla.com.br/6ae0cde70af5a-lg.jpg"
+   "cartaz": "https://images.sympla.com.br/6ae0cde70af5a-lg.jpg",
+   "endereco": "35930-438, Avenida Aeroporto 147, Vila Tanque, João Monlevade - MG",
+   "local_lat": -19.83225,
+   "local_lon": -43.14529
   },
   {
    "id": "mg-53238",
@@ -913,7 +950,8 @@
    "cartaz": "https://static.wixstatic.com/media/72b0e3_7643f8e8bd8340ed8a56a426f67243e2~mv2.jpeg/v1/fill/w_1080,h_1350,al_c,q_85/72b0e3_7643f8e8bd8340ed8a56a426f67243e2~mv2.jpeg",
    "instagram": [
     "https://www.instagram.com/portaldascorridas/"
-   ]
+   ],
+   "endereco": "Poços de Caldas"
   },
   {
    "id": "mg-66508",
@@ -948,7 +986,8 @@
    "cartaz": "https://wdierpkzvpowtqbcyvtf.supabase.co/storage/v1/object/public/event-images/5eeb0d32-b42d-4480-a68d-f83eeb68e7cd/events/event-27c9ef7f-6984-4013-b533-bbb5a1fedf64-1796656742742.jpg",
    "instagram": [
     "https://www.instagram.com/timeticket.br/"
-   ]
+   ],
+   "endereco": "PARQUE SUL, Rua João Severiano Rodrigues da Cunha 1761, Jardim Karaíba, Uberlândia - Minas Gerais, 38411, Brasil, Uberlândia, MG"
   },
   {
    "id": "mg-65309",
@@ -1008,7 +1047,8 @@
    "cartaz": "https://firebasestorage.googleapis.com/v0/b/kmais-app.appspot.com/o/images%2F1789480473143_image%20(8).webp?alt=media&token=16048141-15d3-4af0-b352-38b9012798a4",
    "instagram": [
     "https://www.instagram.com/kmaisclube/"
-   ]
+   ],
+   "endereco": "Praça Central de Caarapó, Caarapó, MS"
   },
   {
    "id": "ms-63144",
@@ -1065,7 +1105,8 @@
    "cartaz": "https://firebasestorage.googleapis.com/v0/b/kmais-app.appspot.com/o/images%2F1796752622501_image%20(4).webp?alt=media&token=72bdf9c2-763d-455e-810e-e5d31cd93fa0",
    "instagram": [
     "https://www.instagram.com/kmaisclube/"
-   ]
+   ],
+   "endereco": "Rua Sebastião Taveira, 268, Campo Grande, MS"
   },
   {
    "id": "ms-64899",
@@ -1095,7 +1136,8 @@
    "cartaz": "https://firebasestorage.googleapis.com/v0/b/kmais-app.appspot.com/o/images%2F1792732339594_Banner%20Esportivo%20Sesc%20em%20Movimento.webp?alt=media&token=00fd981e-3f3f-40da-a313-927ac09964f0",
    "instagram": [
     "https://www.instagram.com/kmaisclube/"
-   ]
+   ],
+   "endereco": "RUA 14 DE MARÇO, CENTRO - LADÁRIO/MS, Ladário, MS"
   },
   {
    "id": "mt-64949",
@@ -1126,7 +1168,8 @@
    "cartaz": "https://morro-br.com/storage/cache/1200x443/events/803/6adfa31dc93f4.jpg",
    "instagram": [
     "https://www.instagram.com/morro_mt/"
-   ]
+   ],
+   "endereco": "Cuiabá - MT, Cuiabá, MT"
   },
   {
    "id": "mt-65396",
@@ -1251,7 +1294,8 @@
    "lon": -48.4898,
    "organizador": "Clube de Oficiais do Corpo de Bombeiros",
    "site": "https://www.ticketsports.com.br/e/2%C2%AA+CORRIDA+DA+BIBLIA-86441",
-   "encerradas": true
+   "encerradas": true,
+   "endereco": "Aldeia Cabana: Belém - PA, Belém, PA, Brasil"
   },
   {
    "id": "pa-65283",
@@ -1337,7 +1381,8 @@
    "instagram": [
     "https://www.instagram.com/corridadebarembarofc/",
     "https://www.instagram.com/doitybrasil/"
-   ]
+   ],
+   "endereco": "Distribuidora o avistão, Avenida Recife, Jatobá, PE"
   },
   {
    "id": "pe-62287",
@@ -1360,7 +1405,8 @@
    "organizador": "Acope - Associação dos Corredores de Pernambuco",
    "site": "https://www.ticketsports.com.br/e/14%C2%AA+FAMILY+RUN-88138",
    "encerradas": true,
-   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/PVA3RU6S9TEJHAL35L063CV4BLK1MC0B6RMRJ98WVEDQV8PO93.png"
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/PVA3RU6S9TEJHAL35L063CV4BLK1MC0B6RMRJ98WVEDQV8PO93.png",
+   "endereco": "RUA DA AURORA: RUA DA AURORA, SN, Recife, PE, Brasil"
   },
   {
    "id": "pr-65519",
@@ -1404,6 +1450,7 @@
    "preco_min": 25.0,
    "preco_max": 59.9,
    "encerradas": true,
+   "inscricoes_ate": "2026-12-06",
    "kit": [
     "Camiseta",
     "Medalha",
@@ -1436,7 +1483,8 @@
    "organizador": "Amigos da Corrida",
    "site": "https://www.ticketsports.com.br/e/maratona+kids+boulevard+-+etapa+natal-88370",
    "encerradas": true,
-   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/MXALS9JR5RH9K394RJRM65QMNN4NJCY1TKCBMAI2AUSREL1E5E.png"
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/MXALS9JR5RH9K394RJRM65QMNN4NJCY1TKCBMAI2AUSREL1E5E.png",
+   "endereco": "Shopping Boulevard Curitiba: BR-116, 16303, Curitiba, PR, Brasil"
   },
   {
    "id": "rj-64893",
@@ -1473,7 +1521,10 @@
    "lon": -43.3992,
    "largada": "Praça do Wona",
    "site": "https://giroingressos.com.br/e/night-run-do-corre-das-amigas-2/regulamento",
-   "cartaz": "https://giroingressos.com.br/api/og-rules/6fd82cf5-76eb-4c0d-9a50-c4d8b5c9ecf9?v=1kerhmt-2.0.1"
+   "cartaz": "https://giroingressos.com.br/api/og-rules/6fd82cf5-76eb-4c0d-9a50-c4d8b5c9ecf9?v=1kerhmt-2.0.1",
+   "endereco": "PRAÇA DO WONA, Belford Roxo, RJ",
+   "local_lat": -22.7245045280956,
+   "local_lon": -43.3379101753235
   },
   {
    "id": "rj-65023",
@@ -1497,7 +1548,11 @@
     "Camiseta",
     "Medalha"
    ],
-   "cartaz": "https://images.sympla.com.br/6b1754d6d9617-lg.png"
+   "medalha_foto": "https://images.sympla.com.br/6b1754d6d9617.png",
+   "cartaz": "https://images.sympla.com.br/6b1754d6d9617-lg.png",
+   "endereco": "Rua do Salesiano, em frente ao Malandro Botequim, Rua Padre Romeu Pedruzzi 23, Parque Tamandaré, Campos dos Goytacazes - RJ",
+   "local_lat": -21.76037,
+   "local_lon": -41.33847
   },
   {
    "id": "rj-63407",
@@ -1519,7 +1574,8 @@
    "organizador": "Maricá Runners",
    "site": "https://www.ticketsports.com.br/e/3%C2%AA+CORRIDA+E+CAMINHADA+MARIC%C3%81+NIGHT+RUN+2026-88353",
    "encerradas": true,
-   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/3TKOA4WBEG2I1TOE2KE03YJTPT3ZTDELEGUFL5ZOBNMS58ILF1.png"
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/3TKOA4WBEG2I1TOE2KE03YJTPT3ZTDELEGUFL5ZOBNMS58ILF1.png",
+   "endereco": "itaipuaçu: Avenida Beira-Mar, s nº, Maricá, RJ, Brasil"
   },
   {
    "id": "rj-66333",
