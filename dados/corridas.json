@@ -1,23 +1,23 @@
 {
- "coletado_em": "2026-12-13T14:08:46+00:00",
+ "coletado_em": "2026-12-13T14:11:27+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
  },
- "total": 1555,
+ "total": 1561,
  "com_aviso": {
   "realizadas": 114,
   "canceladas": 3,
-  "inscricoes_encerradas": 338
+  "inscricoes_encerradas": 339
  },
  "cobertura": {
   "com_link_inscricao": 1550,
-  "com_valor": 931,
-  "com_kit": 1021,
-  "com_foto_medalha": 212,
+  "com_valor": 933,
+  "com_kit": 1022,
+  "com_foto_medalha": 215,
   "com_foto_kit": 145,
   "com_cartaz": 880,
-  "com_instagram": 694
+  "com_instagram": 699
  },
  "estados_com_erro": [],
  "provas": [
@@ -12870,6 +12870,13 @@
    "instagram": [
     "https://www.instagram.com/sescalagoas/",
     "https://www.instagram.com/sporting.crono/"
+   ],
+   "medalha_foto": "https://sportingcrono.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-21.23.27.jpeg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.429,
+    0.429,
+    0.704
    ]
   },
   {
@@ -12911,6 +12918,25 @@
    "instagram": [
     "https://www.instagram.com/esportecorrida/"
    ]
+  },
+  {
+   "id": "ba-66695",
+   "nome": "Corrida da Integração AALFA / AVAB – Etapa Night Run",
+   "data": "2026-12-19",
+   "cidade": "Lauro de Freitas",
+   "uf": "BA",
+   "distancias": "10/5km",
+   "km": [
+    10.0,
+    5.0
+   ],
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=66695",
+   "lat": -12.8978,
+   "lon": -38.321
   },
   {
    "id": "ba-64864",
@@ -13386,6 +13412,24 @@
    "largada": "Praça da Matriz",
    "organizador": "Prefeitura Municipal",
    "site": "https://www.g5sports.com.br/evento/68"
+  },
+  {
+   "id": "mg-66694",
+   "nome": "2ª Corrida da Drogaria Souza",
+   "data": "2026-12-19",
+   "cidade": "Juiz de Fora",
+   "uf": "MG",
+   "distancias": "6/3km",
+   "km": [
+    6.0,
+    3.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66694",
+   "lat": -21.7595,
+   "lon": -43.3398
   },
   {
    "id": "mg-66020",
@@ -16334,7 +16378,12 @@
    "lon": -48.8819,
    "largada": "Ginásio de Esportes",
    "organizador": "Prefeitura Municipal",
-   "site": "https://www.oxyscrono.com.br/evento/corrida-30-anos-de-vila-propicio"
+   "site": "https://www.oxyscrono.com.br/evento/corrida-30-anos-de-vila-propicio",
+   "encerradas": true,
+   "inscricoes_ate": "2026-12-10",
+   "instagram": [
+    "https://www.instagram.com/oxyscrono/"
+   ]
   },
   {
    "id": "ma-66548",
@@ -21462,7 +21511,14 @@
    "lat": -19.9062,
    "lon": -49.3781,
    "largada": "Ginásio Poliesportivo João Eterno de Oliveira",
-   "site": "https://www.oxyscrono.com.br/evento/3749/correndo-por-uma-vida-saudavel"
+   "site": "https://www.oxyscrono.com.br/evento/3749/correndo-por-uma-vida-saudavel",
+   "inscricoes_ate": "2026-12-26",
+   "instagram": [
+    "https://www.instagram.com/oxyscrono/"
+   ],
+   "kit": [
+    "Camiseta"
+   ]
   },
   {
    "id": "mg-66485",
@@ -22999,6 +23055,13 @@
    "cartaz": "https://sportingcrono.com.br/wp-content/uploads/2026/11/IMG-20261202-WA0000.jpg",
    "instagram": [
     "https://www.instagram.com/sporting.crono/"
+   ],
+   "medalha_foto": "https://sportingcrono.com.br/wp-content/uploads/2026/11/IMG-20261202-WA0000.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.429,
+    0.429,
+    0.497
    ]
   },
   {
@@ -28935,6 +28998,21 @@
    "endereco": "Praça Louis Ench, Rua Doutor Querubino 86, Centro, Coronel Fabriciano - MG",
    "local_lat": -19.52701,
    "local_lon": -42.62441
+  },
+  {
+   "id": "mg-66696",
+   "nome": "2ª Corrida do EJC PNSG",
+   "data": "2027-01-17",
+   "cidade": "Lagoa da Prata",
+   "uf": "MG",
+   "distancias": "",
+   "km": [],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66696",
+   "lat": -20.0237,
+   "lon": -45.5401
   },
   {
    "id": "mg-66516",
@@ -34962,6 +35040,13 @@
    "cartaz": "https://beta.runningland.com.br/website_event/static/src/img/event_cover_4.jpg",
    "instagram": [
     "https://www.instagram.com/runningland_o2/"
+   ],
+   "medalha_foto": "https://beta.runningland.com.br/web/image/event.type/19/x_studio_foto_do_kit_1/1024x0?unique=d34ea43",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.986,
+    0.986,
+    0.217
    ]
   },
   {
@@ -35291,6 +35376,23 @@
    "endereco": "Frederico Westphalen, Rio Grande do Sul",
    "local_lat": -27.358463,
    "local_lon": -53.3974
+  },
+  {
+   "id": "rs-66699",
+   "nome": "Corrida GR Runners 2027",
+   "data": "2027-01-30",
+   "cidade": "Nova Prata",
+   "uf": "RS",
+   "distancias": "3km",
+   "km": [
+    3.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66699",
+   "lat": -28.7799,
+   "lon": -51.6113
   },
   {
    "id": "rs-61450",
@@ -40430,7 +40532,10 @@
    "lon": -42.8572,
    "largada": "Praça Central - Santana do Campestre",
    "organizador": "DSF Sports",
-   "site": "https://keepsporting.com/cr/6b173d5a3619925b08740c99/"
+   "site": "https://keepsporting.com/cr/6b173d5a3619925b08740c99/",
+   "instagram": [
+    "https://www.instagram.com/keepsporting/"
+   ]
   },
   {
    "id": "mg-64824",
@@ -40649,6 +40754,23 @@
    "instagram": [
     "https://www.instagram.com/esportecorrida/"
    ]
+  },
+  {
+   "id": "mg-66698",
+   "nome": "1ª Corrida Patrimônio Run",
+   "data": "2027-02-21",
+   "cidade": "Miraí",
+   "uf": "MG",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66698",
+   "lat": -21.2021,
+   "lon": -42.6122
   },
   {
    "id": "mg-66260",
@@ -41888,6 +42010,23 @@
    "preco_min": 94.99
   },
   {
+   "id": "mg-66697",
+   "nome": "Fourlab Night Run",
+   "data": "2027-02-27",
+   "cidade": "Lavras",
+   "uf": "MG",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66697",
+   "lat": -21.248,
+   "lon": -45.0009
+  },
+  {
    "id": "mg-66262",
    "nome": "3º Circuito Mirante",
    "data": "2027-02-27",
@@ -42355,7 +42494,13 @@
    "lat": -15.3061,
    "lon": -49.6,
    "largada": "Conveniência Dos Gaúchos",
-   "site": "https://www.oxyscrono.com.br/evento/2-corrida-da-mercearia-e-conveniencia-dos-gauchos"
+   "site": "https://www.oxyscrono.com.br/evento/2-corrida-da-mercearia-e-conveniencia-dos-gauchos",
+   "inscricoes_ate": "2027-02-25",
+   "instagram": [
+    "https://www.instagram.com/oxyscrono/"
+   ],
+   "preco_max": 75.0,
+   "preco_min": 37.5
   },
   {
    "id": "go-64628",
@@ -43514,7 +43659,13 @@
    "lat": -14.5412,
    "lon": -49.974,
    "organizador": "Fernando Henrique Lima",
-   "site": "https://www.oxyscrono.com.br/evento/corre-crixas"
+   "site": "https://www.oxyscrono.com.br/evento/corre-crixas",
+   "inscricoes_ate": "2027-03-01",
+   "instagram": [
+    "https://www.instagram.com/oxyscrono/"
+   ],
+   "preco_max": 99.9,
+   "preco_min": 49.95
   },
   {
    "id": "go-65886",
