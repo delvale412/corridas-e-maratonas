@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-13T14:00:13+00:00",
+ "coletado_em": "2026-12-13T14:08:46+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -8,15 +8,15 @@
  "com_aviso": {
   "realizadas": 114,
   "canceladas": 3,
-  "inscricoes_encerradas": 316
+  "inscricoes_encerradas": 338
  },
  "cobertura": {
-  "com_link_inscricao": 1524,
-  "com_valor": 916,
-  "com_kit": 1005,
+  "com_link_inscricao": 1550,
+  "com_valor": 931,
+  "com_kit": 1021,
   "com_foto_medalha": 212,
-  "com_foto_kit": 147,
-  "com_cartaz": 865,
+  "com_foto_kit": 145,
+  "com_cartaz": 880,
   "com_instagram": 694
  },
  "estados_com_erro": [],
@@ -3531,6 +3531,8 @@
    "lon": null,
    "largada": "Praça de Vitorinos",
    "site": "https://www.corridao.com.br/site/corrida/index/-1-corrida-e-caminhada-da-km-infinito.html",
+   "preco_min": 60.0,
+   "preco_max": 60.0,
    "encerradas": true,
    "inscricoes_ate": "2026-12-09",
    "kit": [
@@ -4162,8 +4164,7 @@
    "largada": "Avenida Soares Lopes",
    "organizador": "IA Consultoria Empresarial",
    "site": "https://www.races.com.br/corrida-da-ponte-ilheus-ba-2026",
-   "preco_min": 72.0,
-   "preco_max": 72.0,
+   "encerradas": true,
    "kit": [
     "Camiseta",
     "Medalha",
@@ -4220,6 +4221,7 @@
    "site": "https://www.races.com.br/1-corrida-e-caminhada-solidaria",
    "preco_min": 60.0,
    "preco_max": 60.0,
+   "encerradas": true,
    "kit": [
     "Número de peito",
     "Hidratação"
@@ -4550,9 +4552,7 @@
    "lat": -12.9718,
    "lon": -38.5011,
    "largada": "Cajazeiras",
-   "site": "https://www.meubilhete.com.br/corre-cajazeiras",
-   "cartaz": "https://static-meubilhete.s3.dualstack.us-east-1.amazonaws.com/event/3a8b79d1-e336-4917-8123-de732df6490c-imageWeb.jpg?1792677807510",
-   "endereco": "Cajazeiras/Salvador, Salvador, Bahia"
+   "site": "https://www.meubilhete.com.br/corre-cajazeiras"
   },
   {
    "id": "ba-56022",
@@ -4748,6 +4748,7 @@
    "site": "https://runlife.com.br/public/inscricao/corrida-da-imaculada",
    "preco_min": 40.0,
    "preco_max": 40.0,
+   "encerradas": true,
    "kit": [
     "Camiseta",
     "Medalha",
@@ -4843,9 +4844,6 @@
    "lon": -38.5423,
    "largada": "Praça Cristo Redentor",
    "site": "https://mi.minhasinscricoes.com.br/Evento/CircuitoCaixaSeguridade-EtapaFortaleza",
-   "preco_min": 49.9,
-   "preco_max": 49.9,
-   "encerradas": true,
    "kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/3610/119588/105581/-UEXEn1.png",
    "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/8398A3B4-2D6D-4246-873B-6A81BFD26F7F.jpg",
    "instagram": [
@@ -4924,8 +4922,8 @@
    "organizador": "Social Sports",
    "site": "https://sportic.com.br/e/4604/corrida-jungle-run",
    "cartaz": "https://efolia.com.br/upload/imagens/capa_4604.jpg?20261212",
-   "endereco": "Av. Beira Mar Fortaleza, Fortaleza, CE",
    "encerradas": true,
+   "endereco": "Av. Beira Mar Fortaleza, Fortaleza, CE",
    "inscricoes_ate": "2026-11-12"
   },
   {
@@ -5048,6 +5046,7 @@
    "site": "https://www.sympla.com.br/evento/3-corrida-de-nazare/3620574",
    "preco_min": 89.9,
    "preco_max": 89.9,
+   "encerradas": true,
    "kit": [
     "Camiseta",
     "Medalha",
@@ -5143,12 +5142,7 @@
    "lon": -47.9297,
    "largada": "Esplanada dos Ministérios",
    "organizador": "Instituto Eu Vivo Live",
-   "site": "https://www.liverun.com.br/etapa/live-run-braslia-2026",
-   "kit_foto": "https://imagens.liveoficial.com.br/app-experience/events/kits/dpqGXGE515j9q78W1DoPuYTeW1gcTvD58q8q43XQ.png",
-   "instagram": [
-    "https://www.instagram.com/liveexperience/",
-    "https://www.instagram.com/liveoficial/"
-   ]
+   "site": "https://www.liverun.com.br/etapa/live-run-braslia-2026"
   },
   {
    "id": "es-66265",
@@ -5874,15 +5868,7 @@
    "lat": -20.2863,
    "lon": -45.5373,
    "largada": "Avenida João Vaz Sobrinho",
-   "site": "https://www.sympla.com.br/evento/1-corre-do-bem/3627200",
-   "kit": [
-    "Medalha",
-    "Frutas/lanche"
-   ],
-   "cartaz": "https://images.sympla.com.br/6adab992f2999-lg.jpg",
-   "endereco": "Elektra Mais Máquinas, Avenida João Vaz Sobrinho Trecho II 1149, Arcos - MG",
-   "local_lat": -20.28356,
-   "local_lon": -45.53486
+   "site": "https://www.sympla.com.br/evento/1-corre-do-bem/3627200"
   },
   {
    "id": "mg-65007",
@@ -5902,6 +5888,8 @@
    "lon": -43.7703,
    "largada": "Praça dos Andradas",
    "site": "https://www.corridao.com.br/site/corrida/index/corrida-do-coracao-2026.html?utm_source=corridinhas&utm_medium=site&utm_campaign=race-corrida-do-coracao-2026&utm_content=cupom",
+   "preco_min": 70.0,
+   "preco_max": 70.0,
    "encerradas": true,
    "inscricoes_ate": "2026-12-09",
    "kit": [
@@ -6003,10 +5991,10 @@
    "largada": "Praça Nova – Pampulha",
    "organizador": "TBH Esportes",
    "site": "https://www.ticketsports.com.br/e/CORRIDA+DO+APOIO+2026-88781",
+   "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/ANZNVGWC7IGT3V642I3CEBWAGZUMKNOO8K0G6NDG4R26MUWT6F.png",
    "endereco": "Praça Nova - Pampulha: Praça Nova - Pampulha, Belo Horizonte, MG, Brasil",
-   "inscricoes_ate": "2026-12-12",
-   "encerradas": true
+   "inscricoes_ate": "2026-12-12"
   },
   {
    "id": "mg-65268",
@@ -6050,6 +6038,7 @@
    "lon": -44.8912,
    "largada": "Residencial Jardins",
    "site": "https://www.sympla.com.br/evento/2-corrida-solidaria-ser-amigos-2026/3651180",
+   "encerradas": true,
    "cartaz": "https://images.sympla.com.br/6b01ba553279d-lg.png",
    "endereco": "Bairro Jardins, Rua Francisco Machado Filho 700, Nossa Senhora das Graças, Divinópolis - MG",
    "local_lat": -20.16159,
@@ -6164,6 +6153,7 @@
    "largada": "Açucareira – Rua Israel Pinheiro",
    "organizador": "LM Esportes",
    "site": "https://www.ticketsports.com.br/e/TREIN%C3%83O+CORRE+2+LM+2026-88871",
+   "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/Z2EAHK41L9Z3WAUNWT983BO4KCTYGGHP8JLZNWKDRO1JODBP57.png",
    "endereco": "Açucareira: Rua Israel Pinheiro, s/n, Bairro São Pedro - Gov. Valadares - MG, Governador Valadares, MG, Brasil",
    "inscricoes_ate": "2026-12-12",
@@ -6179,8 +6169,7 @@
     3.194,
     1.406,
     0.433
-   ],
-   "encerradas": true
+   ]
   },
   {
    "id": "mg-56543",
@@ -6314,7 +6303,7 @@
    "largada": "Praça Arthur Bernardes",
    "organizador": "Prefeitura Municipal",
    "site": "https://www.sympla.com.br/evento/1-corrida-de-rua-de-januaria-mg/3657029",
-   "cartaz": "https://images.sympla.com.br/6afb4fc46ef63-lg.png",
+   "cartaz": "https://images.sympla.com.br/6b1db20c6f407-lg.png",
    "endereco": "Praça Arthur Bernardes, Praça Artur Bernardes S/N, Januária - MG",
    "local_lat": -15.48849,
    "local_lon": -44.36215
@@ -6492,6 +6481,7 @@
    "largada": "Centro de Eventos",
    "organizador": "Ação Entre Amigos",
    "site": "https://www.sympla.com.br/evento/corrida-e-caminhada-acao-entre-amigo-de-natal/3635907",
+   "encerradas": true,
    "kit": [
     "Medalha"
    ],
@@ -6587,6 +6577,8 @@
    "lon": -44.2526,
    "largada": "Praça de Matosinhos",
    "site": "https://www.corridao.com.br/site/corrida/index/2-corrida-alcoolica.html?utm_source=corridinhas&utm_medium=site&utm_campaign=race-2-corrida-alcoolica-2027&utm_content=cupom",
+   "preco_min": 40.0,
+   "preco_max": 50.0,
    "kit": [
     "Medalha"
    ],
@@ -6709,8 +6701,6 @@
    "largada": "Parque Fernando Costa",
    "organizador": "Gaspar Sports",
    "site": "https://sportbro.com.br/v3/gere-run-fest-2026",
-   "preco_min": 12.72,
-   "preco_max": 289.0,
    "kit": [
     "Camiseta",
     "Medalha",
@@ -6989,6 +6979,7 @@
    "largada": "Ginásio de Esportes",
    "organizador": "Prefeitura Municipal",
    "site": "https://www.sympla.com.br/evento/corrida-de-rua-seel/3665280",
+   "encerradas": true,
    "cartaz": "https://images.sympla.com.br/6b05d326490b0-lg.png",
    "endereco": "Ginásio de Esportes, Rua das Adálias 221, Centro, Colniza - MT",
    "local_lat": -22.91017,
@@ -7457,9 +7448,6 @@
    "encerradas": true,
    "inscricoes_ate": "2026-10-31",
    "cartaz": "https://img.atletis.com.br/800x800,fit/eventos/371/718/66a/0UHCQ3XSDWA-WO1Q.jpg",
-   "instagram": [
-    "https://www.instagram.com/correnterunning/"
-   ],
    "endereco": "Rua Desembargador Urbano Salles, Marituba, Pará",
    "local_lat": -1.3276390120354187,
    "local_lon": -48.32671165466309
@@ -7673,7 +7661,7 @@
    "largada": "Açude Velho",
    "organizador": "Zenite Esportes",
    "site": "https://zeniteesportes.com/campinabigrun",
-   "preco_min": 5.0,
+   "preco_min": 89.9,
    "preco_max": 139.9,
    "kit": [
     "Camiseta",
@@ -7984,11 +7972,9 @@
    "site": "https://www.atletis.com.br/evento/1-corrida-corre-matuto-6335",
    "preco_min": 40.0,
    "preco_max": 40.0,
+   "encerradas": true,
    "kit_foto": "https://i.postimg.cc/3wZFjSBZ/Retirada-de-Kits-(Corre-Matuto).jpg",
    "cartaz": "https://img.atletis.com.br/800x800,fit/eventos/ef8/48d/4dc/2RYSZK615MG-23K4.jpg",
-   "instagram": [
-    "https://www.instagram.com/corrematuto/"
-   ],
    "endereco": "BR-408, Paudalho, Pernambuco",
    "local_lat": -7.941394254979565,
    "local_lon": -35.123344659805305,
@@ -8049,6 +8035,7 @@
    "largada": "Clube 17",
    "organizador": "Viva Clube 17",
    "site": "https://www.sympla.com.br/evento/14-corrida-e-caminhada-clube-17/3636779",
+   "encerradas": true,
    "kit": [
     "Camiseta",
     "Medalha",
@@ -8241,10 +8228,8 @@
    "site": "https://www.atletis.com.br/evento/movimenta-massape-2-edicao-1944",
    "preco_min": 10.0,
    "preco_max": 15.0,
+   "encerradas": true,
    "cartaz": "https://img.atletis.com.br/800x800,fit/eventos/984/3eb/efe/L0UR8DZJ46P-P8I6.jpg",
-   "instagram": [
-    "https://www.instagram.com/prefeiturademassapedopiaui/"
-   ],
    "endereco": "Avenida Pedro Martins, Massapê do Piauí, Piauí",
    "local_lat": -7.4627935,
    "local_lon": -41.1258211
@@ -8358,8 +8343,7 @@
    "inscricoes_ate": "2026-12-02",
    "kit": [
     "Camiseta",
-    "Medalha",
-    "Número de peito"
+    "Boné/viseira"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/629/1772703122026085235.jpeg",
    "instagram": [
@@ -8455,6 +8439,7 @@
    "lon": -50.0986,
    "largada": "Carmo Choperia e Petiscaria",
    "site": "https://www.ticketsports.com.br/e/CARMO+RUN+BEER-+2026-88775",
+   "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/QP5XX8OI7UPDSDCJU9Q8QNEYHBSY9TQ9NNZT8AI4GDTX9CZAL3.png",
    "endereco": "Carmo Choperia e Petiscaria: Av. do Ouro, 605 - Sl 06 - Centro, Carambeí - PR, , 605, Carambeí, PR, Brasil",
    "inscricoes_ate": "2026-12-12",
@@ -8473,8 +8458,7 @@
     1.0,
     0.0,
     0.0
-   ],
-   "encerradas": true
+   ]
   },
   {
    "id": "pr-63671",
@@ -8606,6 +8590,7 @@
    "organizador": "Academia Gp trainer",
    "site": "https://www.sympla.com.br/evento/corrida-e-caminhada-correndo-para-o-alvo-e-gp-trainer/3658040",
    "gratuita": true,
+   "encerradas": true,
    "cartaz": "https://images.sympla.com.br/6afc628579413-lg.png",
    "endereco": "Parque Náutico, Avenida Marechal Floriano Peixoto s/n, Curitiba - PR",
    "local_lat": -25.50724,
@@ -8630,6 +8615,7 @@
    "largada": "Parque Barigui",
    "organizador": "Quadros Gym",
    "site": "https://www.sympla.com.br/evento/quadros-on-the-run/3653592",
+   "encerradas": true,
    "kit": [
     "Camiseta",
     "Sacola/mochila"
@@ -8689,17 +8675,7 @@
    "lat": -25.5427,
    "lon": -54.5827,
    "organizador": "Instituto Eu Vivo Live",
-   "site": "https://www.liverun.com.br/etapa/live21k-foz-do-iguau-2026",
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito"
-   ],
-   "kit_foto": "https://imagens.liveoficial.com.br/app-experience/events/kits/FO8MhDvE1toFvItooKxrD2R6GNZj4cmXYOHfIDKV.png",
-   "instagram": [
-    "https://www.instagram.com/liveexperience/",
-    "https://www.instagram.com/liveoficial/"
-   ]
+   "site": "https://www.liverun.com.br/etapa/live21k-foz-do-iguau-2026"
   },
   {
    "id": "pr-64514",
@@ -9077,9 +9053,6 @@
    "largada": "Corpo Culto Suplementos",
    "site": "https://foureventos.com/resultados/pet-run",
    "encerradas": true,
-   "kit": [
-    "Medalha"
-   ],
    "cartaz": "https://foureventos.com/uploads/c2cf799b-55b0-439a-a9fc-2913bb9cb547.png",
    "instagram": [
     "https://www.instagram.com/foureventosesportivos/"
@@ -9167,6 +9140,7 @@
    "largada": "Colégio Sena Aded",
    "organizador": "Nathalia Azevedo",
    "site": "https://www.sympla.com.br/evento/2-corre-movfit/3570487",
+   "encerradas": true,
    "kit": [
     "Medalha",
     "Número de peito",
@@ -9311,6 +9285,7 @@
    "largada": "Espaço Esquadrão Saúde",
    "organizador": "Espaço Esquadrão Saúde",
    "site": "https://www.sympla.com.br/evento/corrida-infantil-solidaria-faixa-etaria-de-idade-5-a-12-anos/3664339",
+   "encerradas": true,
    "kit": [
     "Medalha",
     "Frutas/lanche"
@@ -9403,6 +9378,8 @@
    "largada": "Av. Amaral Peixoto",
    "organizador": "Associação de Atletas Corredores de Natividade",
    "site": "https://www.multsportseventos.com/event-details/12-corrida-rustica-em-homenagem-a-nossa-senhora-maria-mae-de-jesus",
+   "preco_min": 60.0,
+   "preco_max": 60.0,
    "encerradas": true,
    "inscricoes_ate": "2026-12-04",
    "kit": [
@@ -9505,6 +9482,8 @@
    "lon": -43.304,
    "largada": "Terminal Rodoviário do Parque Morone",
    "site": "https://www.corridao.com.br/site/corrida/index/2-corrida-dos-gavioes-edicao-natal-solidario.html",
+   "preco_min": 60.0,
+   "preco_max": 60.0,
    "encerradas": true,
    "inscricoes_ate": "2026-12-10",
    "kit": [
@@ -9980,6 +9959,7 @@
    "site": "https://www.sympla.com.br/evento/corrida-natalina-2026/3623596",
    "preco_min": 60.0,
    "preco_max": 90.0,
+   "encerradas": true,
    "kit": [
     "Camiseta",
     "Número de peito",
@@ -10314,13 +10294,11 @@
    "site": "https://www.atletis.com.br/evento/etapa-primavera-buddha-sushi-8746",
    "preco_min": 49.0,
    "preco_max": 49.0,
+   "encerradas": true,
    "kit": [
     "Medalha"
    ],
    "cartaz": "https://img.atletis.com.br/800x800,fit/eventos/e3d/fba/07a/PR6A7SXQIWO-S8WG.jpg",
-   "instagram": [
-    "https://www.instagram.com/corridasm1running/"
-   ],
    "endereco": "Rua Marechal Deodoro, Santo Ângelo, Rio Grande do Sul",
    "local_lat": -28.309179564245444,
    "local_lon": -54.25840631969268
@@ -10426,6 +10404,7 @@
    "site": "https://www.movnow.com.br/eventos/409-chama-run-5-km",
    "preco_min": 90.0,
    "preco_max": 90.0,
+   "encerradas": true,
    "inscricoes_ate": "2026-12-12",
    "kit": [
     "Camiseta",
@@ -10435,8 +10414,7 @@
     "Sacola/mochila",
     "Hidratação",
     "Frutas/lanche"
-   ],
-   "encerradas": true
+   ]
   },
   {
    "id": "sc-57428",
@@ -10625,16 +10603,16 @@
    "site": "https://tvcomrunning.com.br/43-corrida-pedestre-padre-beline-assis-sp",
    "preco_min": 39.9,
    "preco_max": 39.9,
+   "encerradas": true,
    "inscricoes_ate": "2026-12-12",
    "kit": [
     "Camiseta",
-    "Número de peito"
+    "Medalha"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/613/9571722102026141428.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
-   ],
-   "encerradas": true
+   ]
   },
   {
    "id": "sp-62710",
@@ -10762,6 +10740,7 @@
    "largada": "SeoRosa Gramado",
    "organizador": "SeoRosa",
    "site": "https://www.ticketsports.com.br/e/corrida-6k-do-rosa-2026-86153",
+   "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/WYFF2XDRQ01MD0G8Z0B05YWRKTTMJI7FU1HJ9CHAJXDBUD3L5P.png",
    "endereco": "SeoRosa Gramado - Alameda dos Vidoeiros, 455 - Bairro Gramado, Campinas, SP, Brasil",
    "inscricoes_ate": "2026-12-12",
@@ -10774,8 +10753,7 @@
     "Frutas/lanche"
    ],
    "preco_max": 310.0,
-   "preco_min": 210.0,
-   "encerradas": true
+   "preco_min": 210.0
   },
   {
    "id": "sp-58529",
@@ -10854,6 +10832,7 @@
    "largada": "Lago Municipal",
    "organizador": "Winners Eventos",
    "site": "https://www.ticketsports.com.br/e/CORRIDA+DA+LARANJA-88612",
+   "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/O4NPTQAHGHOOIJ33ZN11AGX0QMOK1FY7PCZ8PI7EFNCSDNRIA8.png",
    "endereco": "Av. Pedro Forner, 254, Engenheiro Coelho, SP, Brasil",
    "inscricoes_ate": "2026-12-12",
@@ -10865,8 +10844,7 @@
    ],
    "kit_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/88612/7cf827191ace4cada0e06526731987f8639324876001761463.jpeg",
    "preco_max": 140.0,
-   "preco_min": 60.0,
-   "encerradas": true
+   "preco_min": 60.0
   },
   {
    "id": "sp-63214",
@@ -10887,6 +10865,7 @@
    "site": "https://www.sympla.com.br/evento/corrida-e-caminhada-ns1-run-guarei-sp/3563862",
    "preco_min": 24.9,
    "preco_max": 49.9,
+   "encerradas": true,
    "kit": [
     "Camiseta",
     "Medalha",
@@ -10942,6 +10921,7 @@
    "largada": "Internacional Shopping Guarulhos",
    "organizador": "Gustavo Boaretto Gonzaga",
    "site": "https://www.sympla.com.br/evento/holi-run-connect/3644532",
+   "encerradas": true,
    "cartaz": "https://images.sympla.com.br/6afba4cd16393-lg.jpg",
    "endereco": "Internacional Shopping Guarulhos, Rodovia Presidente Dutra 225, Vila Itapegica, Guarulhos - SP",
    "local_lat": -23.48837,
@@ -11304,6 +11284,7 @@
    "site": "https://www.sympla.com.br/evento/corrida-demolay-2026-piedade-sp/3551135",
    "preco_min": 50.0,
    "preco_max": 79.9,
+   "encerradas": true,
    "kit": [
     "Camiseta",
     "Medalha",
@@ -11393,6 +11374,7 @@
    "largada": "Quiosque Ocian",
    "organizador": "Annie Gonzalez",
    "site": "https://www.sympla.com.br/evento/corre-girlss/3667201",
+   "encerradas": true,
    "cartaz": "https://images.sympla.com.br/6b0f0d12075c5-lg.png",
    "endereco": "Quiosque Ocian, Avenida Presidente Castelo Branco 7375, Ocian, Praia Grande - SP",
    "local_lat": -24.03959,
@@ -11529,7 +11511,13 @@
    "lon": -47.5546,
    "largada": "Centro Esportivo Ajapiense",
    "organizador": "ForLife",
-   "site": "https://www.forlifebr.com.br/event-details/corresemgluten26"
+   "site": "https://www.forlifebr.com.br/event-details/corresemgluten26",
+   "kit": [
+    "Camiseta",
+    "Medalha"
+   ],
+   "cartaz": "https://static.wixstatic.com/media/6d12a5_b4ece80bef4d4907a288be8656038a95~mv2.jpg/v1/fill/w_3466,h_2450,al_c,q_90/6d12a5_b4ece80bef4d4907a288be8656038a95~mv2.jpg",
+   "endereco": "Centro Esportivo Ajapiense, Av. 1 Ajapi, 1002-1176 - Distrito Industrial, Rio Claro - SP, 13508-636, Brasil"
   },
   {
    "id": "sp-65837",
@@ -11652,7 +11640,7 @@
    "lon": -47.2728,
    "largada": "Praça Manoel Vasconcelos",
    "site": "https://oticketplay.com.br/event/world-run-treinao-world-suplementos",
-   "cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/1793836371353NEXLIFEAPRESENTAWORLDRUNTREINOWORLDSUPLEMENTOSappimage.jpeg",
+   "cartaz": "https://cdn.oticketplay.com.br/assets/oticketplay.png",
    "instagram": [
     "https://www.instagram.com/oticketplay/"
    ],
@@ -11688,7 +11676,7 @@
    "lon": -47.886,
    "organizador": "i9 Esportes",
    "site": "https://oticketplay.com.br/event/corrida-natal-sem-fome-116-km-4-edicao",
-   "cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/1780421412885CORRIDANATALSEMFOME116KM4EDIOappimage.jpeg",
+   "cartaz": "https://cdn.oticketplay.com.br/assets/oticketplay.png",
    "instagram": [
     "https://www.instagram.com/oticketplay/"
    ],
@@ -12170,6 +12158,7 @@
    "largada": "Em frente a sede da UNAS",
    "organizador": "UNAS Heliópolis e Região",
    "site": "https://www.sympla.com.br/evento/corrida-e-caminhada-de-heliopolis-2026/3656225",
+   "encerradas": true,
    "cartaz": "https://images.sympla.com.br/6afafbf084f8d-lg.jpg",
    "endereco": "Largada em frente a sede da UNAS - União de Núcleos, Associações dos Moradores de Heliópolis e Regiã, Rua da Mina Central 38, Heliópolis, São Paulo - SP",
    "local_lat": -23.61901,
@@ -12347,8 +12336,7 @@
    "largada": "Em frente a Academia Atlanta",
    "organizador": "Academia Atlanta",
    "site": "https://viaesporte.com/evento/corrida-academia-atlanta-2026",
-   "preco_min": 70.0,
-   "preco_max": 70.0,
+   "encerradas": true,
    "inscricoes_ate": "2026-12-12",
    "kit": [
     "Camiseta",
@@ -12366,8 +12354,7 @@
     2.99,
     0.709,
     0.993
-   ],
-   "encerradas": true
+   ]
   },
   {
    "id": "ce-66160",
@@ -12498,7 +12485,12 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=66672",
    "lat": -2.149,
-   "lon": -47.5677
+   "lon": -47.5677,
+   "largada": "Em frente à Secretaria Municipal de Saúde",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://doity.com.br/auroradopara35anos",
+   "cartaz": "https://grcmlesydpcd.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/OQwcvnO-c63O08Gc2Kv4OTbJttj5ik60dguiDIyyQ0wuo5SWn-jHOLW9wNbylNqI/n/grcmlesydpcd/b/dtysppobjmntbkp01/o/media/doity/eventos/evento-308183-banner.jpeg",
+   "endereco": "Rua Benedito Almeida (Rua Almeida), nº 196 / 198, Aurora do Pará, PA"
   },
   {
    "id": "pe-66602",
@@ -12679,7 +12671,16 @@
    ],
    "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=66687",
    "lat": -25.4195,
-   "lon": -49.2646
+   "lon": -49.2646,
+   "largada": "Copa Open Mall",
+   "organizador": "Luiz Felipe Rabello",
+   "site": "https://www.sympla.com.br/evento/copa-run-2-0-by-circle-running-edicao-especial-de-natal-2026/3679281",
+   "preco_min": 21.9,
+   "preco_max": 21.9,
+   "cartaz": "https://images.sympla.com.br/6b18678c48cbd-lg.png",
+   "endereco": "Copa Open Mall, Rua Ipiranga 960, Pinheirinho, Curitiba - PR",
+   "local_lat": -25.50714,
+   "local_lon": -49.2865
   },
   {
    "id": "pr-63567",
@@ -12855,7 +12856,21 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=66662",
    "lat": -9.7549,
-   "lon": -36.6615
+   "lon": -36.6615,
+   "largada": "Avenida Senador Benedito Lira",
+   "organizador": "SESC",
+   "site": "https://sportingcrono.com.br/evento/circuito-sesc-de-corridas-arapiraca-al/",
+   "preco_min": 40.0,
+   "preco_max": 100.0,
+   "kit": [
+    "Medalha",
+    "Sacola/mochila"
+   ],
+   "cartaz": "https://sportingcrono.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-21.23.27.jpeg",
+   "instagram": [
+    "https://www.instagram.com/sescalagoas/",
+    "https://www.instagram.com/sporting.crono/"
+   ]
   },
   {
    "id": "al-65898",
@@ -13312,7 +13327,13 @@
    "lat": -20.2869,
    "lon": -43.0402,
    "largada": "Praça Manoel Lino Mol",
-   "site": "https://www.inscricaodecorrida.com.br/evento/1a-night-run-barra-longa-mg"
+   "site": "https://www.inscricaodecorrida.com.br/evento/1a-night-run-barra-longa-mg",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ]
   },
   {
    "id": "mg-64359",
@@ -14676,7 +14697,7 @@
    "kit": [
     "Camiseta",
     "Medalha",
-    "Boné/viseira"
+    "Número de peito"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/628/5345627112026171723.jpeg",
    "instagram": [
@@ -14782,7 +14803,17 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66689",
    "lat": -23.4538,
-   "lon": -46.5333
+   "lon": -46.5333,
+   "largada": "Parque Bosque Maia",
+   "organizador": "Kaique Nunes",
+   "site": "https://www.sympla.com.br/evento/ultimo-do-ano-true-runners-5-km-e-3-km/3680826",
+   "kit": [
+    "Hidratação"
+   ],
+   "cartaz": "https://images.sympla.com.br/6b1adb6c28528-lg.jpg",
+   "endereco": "Parque Bosque Maia, Avenida Paulo Faccini s/n, Parque Renato Maia, Guarulhos - SP",
+   "local_lat": -23.4557,
+   "local_lon": -46.53234
   },
   {
    "id": "sp-66013",
@@ -14889,10 +14920,7 @@
    "preco_max": 79.9,
    "inscricoes_ate": "2026-12-15",
    "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Boné/viseira"
+    "Camiseta"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/592/7631624082026144747.jpeg",
    "instagram": [
@@ -15127,6 +15155,7 @@
    "largada": "Parque Villa Lobos",
    "organizador": "Org Eventos",
    "site": "https://www.ticketsports.com.br/e/CORRIDA+DO+BOB+ESPONJA+%7C+ESPECIAL+DE+NATAL+SP-88613",
+   "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/4LQIZEV6423H3G7F863XOCNJGY7HVRNKB5Y28JT2MEOUMTK72E.png",
    "endereco": "Parque Villa-Lobos: Avenida Manuel Bandeira, 2001, São Paulo, SP, Brasil",
    "inscricoes_ate": "2026-12-18",
@@ -15658,12 +15687,7 @@
    "lat": -12.9718,
    "lon": -38.5011,
    "organizador": "Instituto Eu Vivo Live",
-   "site": "https://www.liverun.com.br/etapa/live21k-salvador-2026",
-   "kit_foto": "https://imagens.liveoficial.com.br/app-experience/events/kits/qRJFgsPdsNSHpKmBIpDSDoYbWm62GGVkWrLiYuii.png",
-   "instagram": [
-    "https://www.instagram.com/liveexperience/",
-    "https://www.instagram.com/liveoficial/"
-   ]
+   "site": "https://www.liverun.com.br/etapa/live21k-salvador-2026"
   },
   {
    "id": "ba-64588",
@@ -16307,7 +16331,10 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=66664",
    "lat": -15.4542,
-   "lon": -48.8819
+   "lon": -48.8819,
+   "largada": "Ginásio de Esportes",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://www.oxyscrono.com.br/evento/corrida-30-anos-de-vila-propicio"
   },
   {
    "id": "ma-66548",
@@ -16603,7 +16630,18 @@
    "lat": -20.6634,
    "lon": -43.7846,
    "organizador": "Giovanni Galdino",
-   "site": "https://www.inscricaodecorrida.com.br/evento/circuito-de-corrida-minas-uai-2026-conselheiro-lafaiete"
+   "site": "https://www.inscricaodecorrida.com.br/evento/circuito-de-corrida-minas-uai-2026-conselheiro-lafaiete",
+   "preco_min": 20.0,
+   "preco_max": 280.0,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Frutas/lanche",
+    "Seguro"
+   ]
   },
   {
    "id": "mg-66483",
@@ -16653,7 +16691,13 @@
    "lat": -20.1446,
    "lon": -44.8912,
    "largada": "Rua Pitangui",
-   "site": "https://www.inscricaodecorrida.com.br/evento/circuito-addra-de-corridas-de-rua-2026-17a-corrida-rustica-de-nossa-senhora-da-conc?"
+   "site": "https://www.inscricaodecorrida.com.br/evento/circuito-addra-de-corridas-de-rua-2026-17a-corrida-rustica-de-nossa-senhora-da-conc?",
+   "preco_min": 60.0,
+   "preco_max": 60.0,
+   "kit": [
+    "Medalha",
+    "Número de peito"
+   ]
   },
   {
    "id": "mg-62598",
@@ -16958,7 +17002,20 @@
    "lat": -17.0802,
    "lon": -40.9384,
    "largada": "Parque de Exposições Olinto Medrado",
-   "site": "https://www.inscricaodecorrida.com.br/evento/corrida-af-em-movimento-1a-edicao-aguas-formosas"
+   "site": "https://www.inscricaodecorrida.com.br/evento/corrida-af-em-movimento-1a-edicao-aguas-formosas",
+   "preco_min": 50.0,
+   "preco_max": 70.0,
+   "inscricoes_ate": "2026-12-17",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação",
+    "Frutas/lanche",
+    "Seguro"
+   ]
   },
   {
    "id": "ms-66529",
@@ -17243,6 +17300,7 @@
    "site": "https://evantos.com.br/corridadasblogues",
    "preco_min": 55.0,
    "preco_max": 55.0,
+   "encerradas": true,
    "kit": [
     "Camiseta",
     "Medalha",
@@ -17941,7 +17999,10 @@
    "lat": -3.6205,
    "lon": -41.4402,
    "organizador": "Prefeitura Municipal",
-   "site": "https://phbcrono.com.br/cda-runners-31-anos/"
+   "site": "https://phbcrono.com.br/cda-runners-31-anos/",
+   "instagram": [
+    "https://www.instagram.com/phbcrono/"
+   ]
   },
   {
    "id": "pi-66095",
@@ -18177,6 +18238,8 @@
    "largada": "Praça Francisco Blanc",
    "organizador": "Start Cronometragem",
    "site": "https://www.startcronometragem.com.br/evento/10a-corrida-ba-saude-e-movimento/",
+   "preco_min": 80.0,
+   "preco_max": 80.0,
    "kit": [
     "Medalha",
     "Chip"
@@ -19149,9 +19212,7 @@
    "link": "https://www.corridasbr.com.br/SE/mostracorrida.asp?escolha=65363",
    "lat": -10.9091,
    "lon": -37.0677,
-   "site": "https://www.meubilhete.com.br/corre-fofo-aracaju",
-   "cartaz": "https://static-meubilhete.s3.dualstack.us-east-1.amazonaws.com/event/1c0a49b6-2400-4771-a7dd-54a44a7a57a3-imageWeb.jpg?1786030495125",
-   "endereco": "Shopping RioMar, Aracaju, Sergipe"
+   "site": "https://www.meubilhete.com.br/corre-fofo-aracaju"
   },
   {
    "id": "sp-66248",
@@ -19387,9 +19448,7 @@
    "preco_max": 54.9,
    "inscricoes_ate": "2026-12-14",
    "kit": [
-    "Camiseta",
-    "Número de peito",
-    "Boné/viseira"
+    "Camiseta"
    ],
    "kit_foto": "https://tvcomrunning.com.br/uploads/eventos/614/1677711122026175845.jpeg",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/614/2365722102026164639.jpeg",
@@ -19490,6 +19549,7 @@
    "inscricoes_ate": "2026-12-18",
    "kit": [
     "Camiseta",
+    "Medalha",
     "Boné/viseira"
    ],
    "kit_foto": "https://tvcomrunning.com.br/uploads/eventos/627/4242902122026091148.jpeg",
@@ -19706,6 +19766,7 @@
    "inscricoes_ate": "2026-12-16",
    "kit": [
     "Camiseta",
+    "Medalha",
     "Boné/viseira"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/620/3060904112026170551.jpeg",
@@ -20723,8 +20784,7 @@
    "inscricoes_ate": "2026-12-05",
    "kit": [
     "Camiseta",
-    "Medalha",
-    "Boné/viseira"
+    "Medalha"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/626/4476317112026174844.jpeg",
    "instagram": [
@@ -20920,9 +20980,7 @@
    "lat": -9.666,
    "lon": -35.735,
    "largada": "Av. Dr. Antônio Gouveia",
-   "site": "https://www.meubilhete.com.br/corre-fofo-maceio",
-   "cartaz": "https://static-meubilhete.s3.dualstack.us-east-1.amazonaws.com/event/374ff82c-4cfd-480d-aa23-8376e7018235-imageWeb.jpg?1789132151424",
-   "endereco": "Av. Dr. Antônio Gouveia, 1, Maceió, Alagoas"
+   "site": "https://www.meubilhete.com.br/corre-fofo-maceio"
   },
   {
    "id": "al-64538",
@@ -20989,7 +21047,19 @@
    ],
    "link": "https://www.corridasbr.com.br/AM/mostracorrida.asp?escolha=66691",
    "lat": -3.2748,
-   "lon": -60.19
+   "lon": -60.19,
+   "largada": "Chácaras do Rio Negro",
+   "organizador": "Amanda Lago",
+   "site": "https://www.sympla.com.br/evento/promessa-run-1-edicao-2026/3679856",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Squeeze/garrafa"
+   ],
+   "cartaz": "https://images.sympla.com.br/6b196b3709afd-lg.jpg",
+   "endereco": "Chácaras do Rio Negro Iranduba - AM, na região do Km 7 da Rodovia Manoel Urbano (AM-070), Iranduba, AM, 69415 Estrada da Cidade Universitária km 2, Cidade universitaria, Iranduba - AM",
+   "local_lat": -3.28268,
+   "local_lon": -60.18332
   },
   {
    "id": "am-65189",
@@ -21188,7 +21258,9 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=66682",
    "lat": -3.728,
-   "lon": -38.6619
+   "lon": -38.6619,
+   "largada": "Mira Beach Club — Lagoa do Cauípe",
+   "site": "https://www.meubilhete.com.br/sdd-run-reveillon-saudade-2026"
   },
   {
    "id": "ce-65562",
@@ -21335,7 +21407,14 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66675",
    "lat": -19.9102,
-   "lon": -43.9266
+   "lon": -43.9266,
+   "largada": "Praça São Geraldo",
+   "organizador": "ONG Kjmar",
+   "site": "https://www.sympla.com.br/evento/regiao-leste-em-acao-corrida-em-movimento/3676888",
+   "cartaz": "https://images.sympla.com.br/6b15c0961008f-lg.jpg",
+   "endereco": "Praça São Geraldo, Praça Santuário São Geraldo, São Geraldo, Belo Horizonte - MG",
+   "local_lat": -19.90684,
+   "local_lon": -43.89272
   },
   {
    "id": "mg-66489",
@@ -21381,7 +21460,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66663",
    "lat": -19.9062,
-   "lon": -49.3781
+   "lon": -49.3781,
+   "largada": "Ginásio Poliesportivo João Eterno de Oliveira",
+   "site": "https://www.oxyscrono.com.br/evento/3749/correndo-por-uma-vida-saudavel"
   },
   {
    "id": "mg-66485",
@@ -22470,7 +22551,21 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66686",
    "lat": -23.3229,
-   "lon": -46.729
+   "lon": -46.729,
+   "largada": "Praça José Athademos",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://www.sympla.com.br/evento/60-corrida-do-pouso-alegre-franco-da-rocha/3677903",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ],
+   "cartaz": "https://images.sympla.com.br/6b1708995232b-lg.png",
+   "endereco": "Praça José Athademos, Rua Santa Cruz SN, Pouso Alegre, Franco da Rocha - SP",
+   "local_lat": -23.3302,
+   "local_lon": -46.71401
   },
   {
    "id": "sp-62169",
@@ -22892,7 +22987,19 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=66661",
    "lat": -9.7403,
-   "lon": -37.4403
+   "lon": -37.4403,
+   "largada": "Calçadão da Orla",
+   "organizador": "Prefeitura Municipal",
+   "site": "https://sportingcrono.com.br/evento/corrida-bom-jesus-dos-navegantes-2027-pao-de-acucar-al/",
+   "preco_min": 40.0,
+   "preco_max": 40.0,
+   "kit": [
+    "Medalha"
+   ],
+   "cartaz": "https://sportingcrono.com.br/wp-content/uploads/2026/11/IMG-20261202-WA0000.jpg",
+   "instagram": [
+    "https://www.instagram.com/sporting.crono/"
+   ]
   },
   {
    "id": "df-65661",
@@ -24845,7 +24952,14 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66688",
    "lat": -19.4703,
-   "lon": -42.5476
+   "lon": -42.5476,
+   "largada": "Parque Ipanema",
+   "organizador": "Allp Fit Cidade Nobre",
+   "site": "https://www.sympla.com.br/evento/allp-fit-music-run-2/3681562",
+   "cartaz": "https://images.sympla.com.br/6b1c27542252a-lg.png",
+   "endereco": "Parque Ipanema, Av. Roberto Burle Marx s/n, Veneza, Ipatinga - MG",
+   "local_lat": -19.47005,
+   "local_lon": -42.5418
   },
   {
    "id": "pa-65331",
@@ -25317,7 +25431,16 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=66670",
    "lat": -9.8384,
-   "lon": -35.9057
+   "lon": -35.9057,
+   "largada": "Condomínio Cayman",
+   "organizador": "FMX Sports",
+   "site": "https://doity.com.br/corridacayman",
+   "cartaz": "https://grcmlesydpcd.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/OQwcvnO-c63O08Gc2Kv4OTbJttj5ik60dguiDIyyQ0wuo5SWn-jHOLW9wNbylNqI/n/grcmlesydpcd/b/dtysppobjmntbkp01/o/media/doity/eventos/evento-308375-banner.jpeg",
+   "instagram": [
+    "https://www.instagram.com/fmxsportsoficial/",
+    "https://www.instagram.com/doitybrasil/"
+   ],
+   "endereco": "CONDOMÍNIO CAYMAN - BARRA DE SÃO MIGUEL ALAGOAS, ALTO DE SÃO MARCOS, Barra de São Miguel, AL"
   },
   {
    "id": "al-65897",
@@ -25941,7 +26064,18 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66677",
    "lat": -19.9102,
-   "lon": -43.9266
+   "lon": -43.9266,
+   "largada": "Lagoa da Pampulha",
+   "organizador": "Respeita as Minas",
+   "site": "https://www.sympla.com.br/evento/corre-e-treino-das-minas-belo-horizonte/3678209",
+   "kit": [
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "cartaz": "https://images.sympla.com.br/6b1723f7a4676-lg.jpg",
+   "endereco": "Lagoa da Pampulha, Lagoa da Pampulha, Belo Horizonte, Belo Horizonte - MG",
+   "local_lat": -19.85136,
+   "local_lon": -43.97792
   },
   {
    "id": "mg-66488",
@@ -30622,7 +30756,22 @@
    ],
    "link": "https://www.corridasbr.com.br/ES/mostracorrida.asp?escolha=66678",
    "lat": -20.2632,
-   "lon": -40.4165
+   "lon": -40.4165,
+   "largada": "Campo Grande",
+   "organizador": "IESV",
+   "site": "https://www.sympla.com.br/evento/corrida-noturna-campo-grande-5-km/3679063",
+   "preco_min": 59.9,
+   "preco_max": 99.9,
+   "inscricoes_ate": "2026-12-20",
+   "kit": [
+    "Medalha",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "cartaz": "https://images.sympla.com.br/6b186e4700f85-lg.jpg",
+   "endereco": "Concentração na pracinha de Campo Grande, Av Campo Grande - Expedito Garcia, Campo Grande, Cariacica - ES",
+   "local_lat": -20.34323,
+   "local_lon": -40.38694
   },
   {
    "id": "es-66392",
@@ -31421,7 +31570,20 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=66659",
    "lat": -18.0754,
-   "lon": -39.5565
+   "lon": -39.5565,
+   "largada": "Praia de Costa Dourada",
+   "organizador": "Texas Sports",
+   "site": "https://suainscricao.com/evento/1654",
+   "preco_min": 54.0,
+   "preco_max": 110.0,
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila"
+   ],
+   "cartaz": "https://suainscricao.com/organizador/uploads/eventos/5d1ab9d7cdd6ee713c93e4398ea430d4a20d09f2.png?v=1796861579",
+   "endereco": "MUCURI - BA, MUCURI, BA"
   },
   {
    "id": "ba-66163",
@@ -34787,7 +34949,20 @@
    ],
    "link": "https://www.corridasbr.com.br/MT/mostracorrida.asp?escolha=66683",
    "lat": -15.601,
-   "lon": -56.0974
+   "lon": -56.0974,
+   "site": "https://beta.runningland.com.br/event/ilumina-running-energisa-cuiaba-180/register",
+   "preco_min": 49.9,
+   "preco_max": 49.9,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito"
+   ],
+   "kit_foto": "https://beta.runningland.com.br/web/image/event.type/19/x_studio_foto_do_kit_1/1024x0?unique=d34ea43",
+   "cartaz": "https://beta.runningland.com.br/website_event/static/src/img/event_cover_4.jpg",
+   "instagram": [
+    "https://www.instagram.com/runningland_o2/"
+   ]
   },
   {
    "id": "mt-63303",
@@ -37916,7 +38091,14 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66685",
    "lat": -20.6634,
-   "lon": -43.7846
+   "lon": -43.7846,
+   "organizador": "Galdino Eventos",
+   "site": "https://www.inscricaodecorrida.com.br/evento/2o-treinao-de-carnaval-em-conselheiro-lafaiete",
+   "preco_min": 10.0,
+   "preco_max": 10.0,
+   "kit": [
+    "Medalha"
+   ]
   },
   {
    "id": "mt-66502",
@@ -38143,7 +38325,17 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66676",
    "lat": -19.9102,
-   "lon": -43.9266
+   "lon": -43.9266,
+   "largada": "Em frente ao Mineirão",
+   "organizador": "Corridas Beagá / Família Corredora",
+   "site": "https://www.sympla.com.br/evento/bloco-do-corre-2027-carnaval-corrida/3676215",
+   "kit": [
+    "Medalha"
+   ],
+   "cartaz": "https://images.sympla.com.br/6b13728072a75-lg.jpg",
+   "endereco": "Em frente ao Mineirão, Avenida Antônio Abrahão Caram 999, São José, Belo Horizonte - MG",
+   "local_lat": -19.86335,
+   "local_lon": -43.97127
   },
   {
    "id": "ms-65513",
@@ -40235,7 +40427,10 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66671",
    "lat": -21.3184,
-   "lon": -42.8572
+   "lon": -42.8572,
+   "largada": "Praça Central - Santana do Campestre",
+   "organizador": "DSF Sports",
+   "site": "https://keepsporting.com/cr/6b173d5a3619925b08740c99/"
   },
   {
    "id": "mg-64824",
@@ -40653,7 +40848,11 @@
    ],
    "link": "https://www.corridasbr.com.br/PA/mostracorrida.asp?escolha=66674",
    "lat": -1.4554,
-   "lon": -48.4898
+   "lon": -48.4898,
+   "largada": "Portal da Amazônia",
+   "organizador": "Luciano Alma",
+   "site": "https://centraldacorrida.com.br/evento/9%C2%B0corrida-lobos-da-amaz%C3%B4nia",
+   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1793712576603x191706057792182750/WhatsApp%20Image%202026-11-03%20at%2010.10.02.jpeg"
   },
   {
    "id": "pa-64809",
@@ -42154,7 +42353,9 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=66665",
    "lat": -15.3061,
-   "lon": -49.6
+   "lon": -49.6,
+   "largada": "Conveniência Dos Gaúchos",
+   "site": "https://www.oxyscrono.com.br/evento/2-corrida-da-mercearia-e-conveniencia-dos-gauchos"
   },
   {
    "id": "go-64628",
@@ -42339,7 +42540,22 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66684",
    "lat": -21.0277,
-   "lon": -44.2206
+   "lon": -44.2206,
+   "largada": "Praça Dr. Cipriano Chaves",
+   "site": "https://www.corridao.com.br/site/corrida/index/rtr-1-etapa-cel-xavier-chaves.html",
+   "preco_min": 90.0,
+   "preco_max": 90.0,
+   "inscricoes_ate": "2027-02-24",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "cartaz": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1730_813197820261204.jpg",
+   "instagram": [
+    "https://www.instagram.com/corridaobr/"
+   ]
   },
   {
    "id": "mg-66149",
@@ -43189,7 +43405,19 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=66660",
    "lat": -9.4057,
-   "lon": -36.6328
+   "lon": -36.6328,
+   "site": "https://sportingcrono.com.br/evento/1a-jc-run-palmeira-dos-indios-al/",
+   "preco_min": 63.5,
+   "preco_max": 73.5,
+   "kit": [
+    "Medalha",
+    "Boné/viseira"
+   ],
+   "cartaz": "https://sportingcrono.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-10-at-04.41.03.jpeg",
+   "instagram": [
+    "https://www.instagram.com/churrosjc_palmeira/",
+    "https://www.instagram.com/sporting.crono/"
+   ]
   },
   {
    "id": "am-63700",
@@ -43284,7 +43512,9 @@
    ],
    "link": "https://www.corridasbr.com.br/GO/mostracorrida.asp?escolha=66666",
    "lat": -14.5412,
-   "lon": -49.974
+   "lon": -49.974,
+   "organizador": "Fernando Henrique Lima",
+   "site": "https://www.oxyscrono.com.br/evento/corre-crixas"
   },
   {
    "id": "go-65886",
@@ -44245,7 +44475,19 @@
    ],
    "link": "https://www.corridasbr.com.br/TO/mostracorrida.asp?escolha=66690",
    "lat": -8.8354,
-   "lon": -48.5114
+   "lon": -48.5114,
+   "largada": "Em frente ao Supermercado Campelo",
+   "organizador": "Instituto Agape",
+   "site": "https://www.topchip.com.br/guara-run-2027",
+   "preco_min": 110.0,
+   "preco_max": 120.0,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ]
   },
   {
    "id": "am-60854",
