@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-14T15:08:03+00:00",
+ "coletado_em": "2026-12-14T15:10:31+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -12,12 +12,12 @@
  },
  "cobertura": {
   "com_link_inscricao": 1572,
-  "com_valor": 938,
-  "com_kit": 1031,
-  "com_foto_medalha": 215,
+  "com_valor": 942,
+  "com_kit": 1035,
+  "com_foto_medalha": 217,
   "com_foto_kit": 146,
   "com_cartaz": 899,
-  "com_instagram": 704
+  "com_instagram": 705
  },
  "estados_com_erro": [],
  "provas": [
@@ -13239,7 +13239,15 @@
    "lon": -38.321,
    "largada": "Vilas do Atlântico",
    "organizador": "Federação Baiana de Atletismo",
-   "site": "https://www.centraldasinscricoes.com.br/evento/corrida-da-integracao-aalfa-avab-etapa-night-run-2026"
+   "site": "https://www.centraldasinscricoes.com.br/evento/corrida-da-integracao-aalfa-avab-etapa-night-run-2026",
+   "inscricoes_ate": "2026-12-17",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Sacola/mochila"
+   ],
+   "preco_max": 30.01,
+   "preco_min": 30.0
   },
   {
    "id": "ba-64864",
@@ -14989,7 +14997,15 @@
    "organizador": "Sportland",
    "site": "https://www.ticketsports.com.br/e/night-run-natal-luz-koerich-87837",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/KZVNSOPP9Y5F4LGYRNN6FQ52BOW86SY6H1Y5BC8QKLXJE7XWAD.png",
-   "endereco": "Beira Mar Continental: Avenida Cláudio Alvim Barbosa, 1425, Florianópolis, SC, Brasil"
+   "endereco": "Beira Mar Continental: Avenida Cláudio Alvim Barbosa, 1425, Florianópolis, SC, Brasil",
+   "inscricoes_ate": "2026-12-15",
+   "kit": [
+    "Camiseta",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação"
+   ]
   },
   {
    "id": "sc-65400",
@@ -28419,6 +28435,13 @@
    "cartaz": "https://beta.runningland.com.br/website_event/static/src/img/event_cover_4.jpg",
    "instagram": [
     "https://www.instagram.com/runningland_o2/"
+   ],
+   "medalha_foto": "https://beta.runningland.com.br/web/image/event.type/18/x_studio_foto_do_kit_1/1024x0?unique=149a90e",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.986,
+    0.986,
+    0.217
    ]
   },
   {
@@ -29299,7 +29322,16 @@
    "organizador": "Premium Comunicação Integrada de Marketing",
    "site": "https://www.ticketsports.com.br/e/3%C2%AA+CORRIDA+ITAPEMIRIM+6K-89310",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/8LOKQ7X9K97ODCBAH56S1JBYC1RP56C7LNH9PAUSOLT2DEUAXE.png",
-   "endereco": "Em frente ao Posto de Atendimento ao Turista: Praia de Itaoca, Itapemirim-ES, Itapemirim, ES, Brasil"
+   "endereco": "Em frente ao Posto de Atendimento ao Turista: Praia de Itaoca, Itapemirim-ES, Itapemirim, ES, Brasil",
+   "inscricoes_ate": "2027-01-11",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 130.0,
+   "preco_min": 65.0
   },
   {
    "id": "es-66147",
@@ -31114,7 +31146,24 @@
    "lon": -46.6395,
    "largada": "Autódromo de Interlagos",
    "organizador": "TBF Sports",
-   "site": "https://www.tbfsports.com.br/evento/3-summer-run-2027-circuito-tbf-etapa-autodromo-de-interlagos-2026"
+   "site": "https://www.tbfsports.com.br/evento/3-summer-run-2027-circuito-tbf-etapa-autodromo-de-interlagos-2026",
+   "inscricoes_ate": "2027-01-12",
+   "instagram": [
+    "https://www.instagram.com/tbfsports/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Número de peito"
+   ],
+   "preco_max": 119.99,
+   "preco_min": 79.99,
+   "medalha_foto": "https://www.tbfsports.com.br/painel/upload/img/inscricao/thumb/img-086-804d71215b0294a9060690ffdf421781.png",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.984,
+    0.492,
+    0.535
+   ]
   },
   {
    "id": "sp-65491",
@@ -37802,7 +37851,10 @@
    "organizador": "Agência Chriativa",
    "site": "https://www.ticketsports.com.br/e/AMBIENTAL+RUN+2027-89217",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/3FNXC4T0NGYNXPW19YZOA4GRNXNFBSEOO63Y68BZZYMIEXYYYQ.png",
-   "endereco": "Praça de Eventos de Matinhos: Avenida Curitiba, 110, Matinhos, PR, Brasil"
+   "endereco": "Praça de Eventos de Matinhos: Avenida Curitiba, 110, Matinhos, PR, Brasil",
+   "inscricoes_ate": "2027-01-22",
+   "preco_max": 119.9,
+   "preco_min": 39.9
   },
   {
    "id": "rj-65971",
