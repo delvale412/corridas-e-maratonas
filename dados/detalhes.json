@@ -195,6 +195,11 @@
 "site": "https://doity.com.br/corridacayman",
 "visto": "2026-12-13"
 },
+"al-66709": {
+"largada": "Praça dos Guerreiros",
+"site": "https://www.sympla.com.br/evento/1-corrida-do-treinao-da-liberdade/3679065",
+"visto": "2026-12-14"
+},
 "am-60854": {
 "largada": "Parque Mosaico",
 "site": "https://www.ticketsports.com.br/e/corrida-das-cores-da-amazonia-87544",
@@ -568,6 +573,17 @@
 "organizador": "Texas Sports",
 "site": "https://suainscricao.com/evento/1654",
 "visto": "2026-12-13"
+},
+"ba-66695": {
+"largada": "Vilas do Atlântico",
+"organizador": "Federação Baiana de Atletismo",
+"site": "https://www.centraldasinscricoes.com.br/evento/corrida-da-integracao-aalfa-avab-etapa-night-run-2026",
+"visto": "2026-12-14"
+},
+"ba-66710": {
+"largada": "Comunidade Peixe",
+"site": "https://centraldacorrida.com.br/evento/circuito-zcm-trail-run",
+"visto": "2026-12-14"
 },
 "ce-60610": {
 "largada": "Praça Santa Luzia",
@@ -1094,6 +1110,12 @@
 "organizador": "IESV",
 "site": "https://www.sympla.com.br/evento/corrida-noturna-campo-grande-5-km/3679063",
 "visto": "2026-12-13"
+},
+"es-66720": {
+"largada": "Praia de Itaoca",
+"organizador": "Premium Comunicação Integrada de Marketing",
+"site": "https://www.ticketsports.com.br/e/3%C2%AA+CORRIDA+ITAPEMIRIM+6K-89310",
+"visto": "2026-12-14"
 },
 "go-55423": {
 "organizador": "Norte Marketing Esportivo",
@@ -2195,6 +2217,33 @@
 "site": "https://www.sympla.com.br/evento/allp-fit-music-run-2/3681562",
 "visto": "2026-12-13"
 },
+"mg-66694": {
+"largada": "Em frente ao Apogeu Global School",
+"site": "https://www.corridao.com.br/site/corrida/index/2-corrida-da-drogaria-souza.htm",
+"visto": "2026-12-14"
+},
+"mg-66696": {
+"largada": "Lagoa Beach Sports",
+"organizador": "Maria Arlete Melo do Couto Rodrigues",
+"site": "https://www.sympla.com.br/evento/2-edicao-corrida-ejc-pnsg/3678463",
+"visto": "2026-12-14"
+},
+"mg-66697": {
+"largada": "UFLA - CIUNI",
+"organizador": "Internacional MTB Series",
+"site": "https://www.sympla.com.br/evento/fourlab-night-run-lavras-mg/3680892",
+"visto": "2026-12-14"
+},
+"mg-66698": {
+"largada": "Santo Antônio do Rio Preto",
+"site": "https://www.corridao.com.br/site/corrida/index/1-corrida-patrimonio-run.html",
+"visto": "2026-12-14"
+},
+"mg-66703": {
+"largada": "Rua Comendador Galileu Fonseca",
+"site": "https://www.corridao.com.br/site/corrida/index/2-corre-dumont.html",
+"visto": "2026-12-14"
+},
 "ms-56596": {
 "largada": "Chácara Trilha do Agrião",
 "organizador": "Joelson Alves Bittencourt",
@@ -2461,6 +2510,10 @@
 "mt-66683": {
 "site": "https://beta.runningland.com.br/event/ilumina-running-energisa-cuiaba-180/register",
 "visto": "2026-12-13"
+},
+"mt-66701": {
+"site": "https://beta.runningland.com.br/event/ilumina-running-energisa-rondonopolis-177/register",
+"visto": "2026-12-14"
 },
 "pa-54820": {
 "largada": "Moderna Home Center",
@@ -3744,6 +3797,12 @@
 "site": "https://www.sympla.com.br/evento/copa-run-2-0-by-circle-running-edicao-especial-de-natal-2026/3679281",
 "visto": "2026-12-13"
 },
+"pr-66722": {
+"largada": "Praça de Eventos de Matinhos",
+"organizador": "Agência Chriativa",
+"site": "https://www.ticketsports.com.br/e/AMBIENTAL+RUN+2027-89217",
+"visto": "2026-12-14"
+},
 "rj-53140": {
 "largada": "Praia do Forte",
 "organizador": "Seven Eco Events",
@@ -4314,6 +4373,11 @@
 "organizador": "FF Eventos Esportivos",
 "site": "https://www.movnow.com.br/eventos/441-circuito-cervejeiro-de-corrida-etapa-fantasy",
 "visto": "2026-12-12"
+},
+"rj-66702": {
+"largada": "Lagoa do Iriry",
+"site": "https://www.sympla.com.br/evento/corre-respirex-lagoa-do-iriri/3677616",
+"visto": "2026-12-14"
 },
 "rn-54872": {
 "largada": "Praia de Pirangi do Norte",
@@ -4937,6 +5001,24 @@
 "site": "https://www.atletis.com.br/evento/rustica-da-imperatriz-4596",
 "visto": "2026-12-11"
 },
+"rs-66699": {
+"largada": "Veloprata",
+"organizador": "Gabriel Rodrigues",
+"site": "https://centraldacorrida.com.br/evento/gr-runners-2027",
+"visto": "2026-12-14"
+},
+"rs-66700": {
+"largada": "Rua Coberta",
+"organizador": "NoPace Club",
+"site": "https://www.sympla.com.br/evento/1-verti-run/3680722",
+"visto": "2026-12-14"
+},
+"rs-66708": {
+"largada": "Av. Beira Mar",
+"organizador": "Biolchi Eventos",
+"site": "https://centraldacorrida.com.br/evento/11%C2%B0-corrida-abertura-de-temporada-tramanda%C3%AD",
+"visto": "2026-12-14"
+},
 "sc-52910": {
 "largada": "Beira Mar Continental",
 "organizador": "Norte MKT Esportivo",
@@ -5213,6 +5295,12 @@
 "organizador": "CILL Construtora e Incorporadora",
 "site": "https://www.movnow.com.br/eventos/443-cill-run-a-cidade-corre-no-ritmo-do-mar",
 "visto": "2026-12-12"
+},
+"sc-66717": {
+"largada": "Beira-Mar Continental",
+"organizador": "Sportland",
+"site": "https://www.ticketsports.com.br/e/night-run-natal-luz-koerich-87837",
+"visto": "2026-12-14"
 },
 "se-61377": {
 "largada": "Parque dos Cajueiros",
@@ -6239,6 +6327,39 @@
 "organizador": "Kaique Nunes",
 "site": "https://www.sympla.com.br/evento/ultimo-do-ano-true-runners-5-km-e-3-km/3680826",
 "visto": "2026-12-13"
+},
+"sp-66706": {
+"largada": "Carneada - Restaurante - Rua da Penha",
+"organizador": "UDG Running Crew",
+"site": "https://www.sympla.com.br/evento/udg-social-run-like-old-times/3680697",
+"visto": "2026-12-14"
+},
+"sp-66712": {
+"largada": "Parque Cidade de Toronto",
+"organizador": "WR Sports",
+"site": "https://www.sympla.com.br/evento/11-corrida-aniversario-de-sao-paulo-473/3678650",
+"visto": "2026-12-14"
+},
+"sp-66713": {
+"largada": "Autódromo de Interlagos",
+"organizador": "TBF Sports",
+"site": "https://www.tbfsports.com.br/evento/3-summer-run-2027-circuito-tbf-etapa-autodromo-de-interlagos-2026",
+"visto": "2026-12-14"
+},
+"sp-66714": {
+"largada": "MASP - Museu de Arte de São Paulo",
+"site": "https://doity.com.br/silvestrecheck-corre-2-2026dez",
+"visto": "2026-12-14"
+},
+"sp-66715": {
+"largada": "Shopping Light",
+"organizador": "Shopping Light",
+"site": "https://www.sympla.com.br/evento/corre-no-light-edicao-especial-final-de-ano/3679202",
+"visto": "2026-12-14"
+},
+"sp-66716": {
+"site": "https://www.sympla.com.br/evento/aura-run-night-especial-de-natal/3679052",
+"visto": "2026-12-14"
 },
 "to-66370": {
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2846",

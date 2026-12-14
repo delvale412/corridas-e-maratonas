@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-14T15:02:18+00:00",
+ "coletado_em": "2026-12-14T15:08:03+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -8,16 +8,16 @@
  "com_aviso": {
   "realizadas": 418,
   "canceladas": 3,
-  "inscricoes_encerradas": 146
+  "inscricoes_encerradas": 152
  },
  "cobertura": {
-  "com_link_inscricao": 1550,
-  "com_valor": 933,
-  "com_kit": 1022,
+  "com_link_inscricao": 1572,
+  "com_valor": 938,
+  "com_kit": 1031,
   "com_foto_medalha": 215,
-  "com_foto_kit": 145,
-  "com_cartaz": 880,
-  "com_instagram": 699
+  "com_foto_kit": 146,
+  "com_cartaz": 899,
+  "com_instagram": 704
  },
  "estados_com_erro": [],
  "provas": [
@@ -12785,6 +12785,7 @@
    "preco_min": 10.0,
    "preco_max": 10.0,
    "kit": [
+    "Chip",
     "Hidratação",
     "Seguro"
    ],
@@ -12813,6 +12814,7 @@
    "site": "https://runlife.com.br/evento/treinao-natal-solidario",
    "preco_min": 30.0,
    "preco_max": 30.0,
+   "encerradas": true,
    "kit": [
     "Medalha",
     "Hidratação",
@@ -13067,7 +13069,15 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66716",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "site": "https://www.sympla.com.br/evento/aura-run-night-especial-de-natal/3679052",
+   "kit": [
+    "Camiseta"
+   ],
+   "cartaz": "https://images.sympla.com.br/6b183d5b85d2c-lg.png",
+   "endereco": "Praça dos Boy, Avenida Doutor José Artur Nova 2070, Parque Paulistano, São Paulo - SP",
+   "local_lat": -23.47964,
+   "local_lon": -46.42857
   },
   {
    "id": "ac-65656",
@@ -13226,7 +13236,10 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=66695",
    "lat": -12.8978,
-   "lon": -38.321
+   "lon": -38.321,
+   "largada": "Vilas do Atlântico",
+   "organizador": "Federação Baiana de Atletismo",
+   "site": "https://www.centraldasinscricoes.com.br/evento/corrida-da-integracao-aalfa-avab-etapa-night-run-2026"
   },
   {
    "id": "ba-64864",
@@ -13719,7 +13732,9 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66694",
    "lat": -21.7595,
-   "lon": -43.3398
+   "lon": -43.3398,
+   "largada": "Em frente ao Apogeu Global School",
+   "site": "https://www.corridao.com.br/site/corrida/index/2-corrida-da-drogaria-souza.htm"
   },
   {
    "id": "mg-66020",
@@ -13819,8 +13834,8 @@
    "largada": "Praça Pôr do Sol",
    "organizador": "Verônica Russignoli",
    "site": "https://sportbro.com.br/v3/1-treino-da-nutri-corra-com-proposito",
-   "preco_min": 45.0,
-   "preco_max": 45.0,
+   "preco_min": 55.0,
+   "preco_max": 55.0,
    "kit": [
     "Camiseta",
     "Número de peito",
@@ -14405,6 +14420,7 @@
    "largada": "Museu de Armas Osíris Stenghel Guimarães",
    "organizador": "Assessocor Assessoria Esportiva",
    "site": "https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+NOTURNA+ROTAM+LAPA-88407",
+   "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/Q1NF90QOZWHMASPLKIQEFTD72XUGFDPNXYF0ZM6284G7N7LSBB.png",
    "endereco": "Museu de Armas Osíris Stenghel Guimarães: Alameda David Carneiro, 380 , Lapa, PR, Brasil",
    "inscricoes_ate": "2026-12-13",
@@ -14418,8 +14434,7 @@
     "Hidratação"
    ],
    "preco_max": 110.9,
-   "preco_min": 19.9,
-   "encerradas": true
+   "preco_min": 19.9
   },
   {
    "id": "pr-66537",
@@ -14969,7 +14984,12 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=66717",
    "lat": -27.5945,
-   "lon": -48.5477
+   "lon": -48.5477,
+   "largada": "Beira-Mar Continental",
+   "organizador": "Sportland",
+   "site": "https://www.ticketsports.com.br/e/night-run-natal-luz-koerich-87837",
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/KZVNSOPP9Y5F4LGYRNN6FQ52BOW86SY6H1Y5BC8QKLXJE7XWAD.png",
+   "endereco": "Beira Mar Continental: Avenida Cláudio Alvim Barbosa, 1425, Florianópolis, SC, Brasil"
   },
   {
    "id": "sc-65400",
@@ -15051,7 +15071,7 @@
    "kit": [
     "Camiseta",
     "Medalha",
-    "Número de peito"
+    "Boné/viseira"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/628/5345627112026171723.jpeg",
    "instagram": [
@@ -15076,10 +15096,10 @@
    "lon": -45.5833,
    "organizador": "Beta Sports",
    "site": "https://www.ticketsports.com.br/e/CORRIDA+ILUMINADA+DE+NATAL+2026-88402",
+   "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/M7G9LQEIBOE3QOVCOGDTFGIZIVCIB4IPTD2M4SFKEDFU8D9YW3.png",
    "endereco": "Campos do Jordão, SP, Brasil",
-   "inscricoes_ate": "2026-12-13",
-   "encerradas": true
+   "inscricoes_ate": "2026-12-13"
   },
   {
    "id": "sp-64283",
@@ -15272,10 +15292,11 @@
    "organizador": "Prefeitura Municipal",
    "site": "https://tvcomrunning.com.br/63-corrida-pedestre-de-parapua-sp",
    "preco_min": 59.9,
-   "preco_max": 79.9,
-   "inscricoes_ate": "2026-12-15",
+   "preco_max": 59.9,
+   "inscricoes_ate": "2026-12-16",
    "kit": [
-    "Camiseta"
+    "Camiseta",
+    "Boné/viseira"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/592/7631624082026144747.jpeg",
    "instagram": [
@@ -15504,7 +15525,14 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66715",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Shopping Light",
+   "organizador": "Shopping Light",
+   "site": "https://www.sympla.com.br/evento/corre-no-light-edicao-especial-final-de-ano/3679202",
+   "cartaz": "https://images.sympla.com.br/6b18640a2b179-lg.jpg",
+   "endereco": "Shopping Light, Rua Coronel Xavier de Toledo 23, República, São Paulo - SP",
+   "local_lat": -23.54719,
+   "local_lon": -46.63994
   },
   {
    "id": "sp-64378",
@@ -15525,7 +15553,6 @@
    "largada": "Parque Villa Lobos",
    "organizador": "Org Eventos",
    "site": "https://www.ticketsports.com.br/e/CORRIDA+DO+BOB+ESPONJA+%7C+ESPECIAL+DE+NATAL+SP-88613",
-   "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/4LQIZEV6423H3G7F863XOCNJGY7HVRNKB5Y28JT2MEOUMTK72E.png",
    "endereco": "Parque Villa-Lobos: Avenida Manuel Bandeira, 2001, São Paulo, SP, Brasil",
    "inscricoes_ate": "2026-12-18",
@@ -16204,6 +16231,7 @@
    "largada": "Praça Adolfo Lima",
    "organizador": "Gerson Aratuba",
    "site": "https://tempuscrono.com.br/eventos/3a-corrida-sao-francisco-de-paula/",
+   "encerradas": true,
    "kit": [
     "Frutas/lanche"
    ],
@@ -16381,11 +16409,10 @@
    "site": "https://arenna.run/event/longao-fim-de-ano",
    "preco_min": 20.0,
    "preco_max": 20.0,
-   "inscricoes_ate": "2026-12-18",
+   "encerradas": true,
    "kit": [
     "Medalha",
-    "Hidratação",
-    "Frutas/lanche"
+    "Hidratação"
    ],
    "cartaz": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/AvDaTrJ5XZek1RepPDADBM6IOdojaj5AI5fmT1wk.jpg",
    "instagram": [
@@ -18036,6 +18063,7 @@
    "site": "https://tiquet.com.br/evento/2026-13-iii-corrida-do-14o-bpm/",
    "preco_min": 29.95,
    "preco_max": 59.9,
+   "encerradas": true,
    "inscricoes_ate": "2026-12-17",
    "instagram": [
     "https://www.instagram.com/14bpm.pmpb/"
@@ -19276,6 +19304,7 @@
    "largada": "Rua Coberta",
    "organizador": "Nova Runners",
    "site": "https://www.ticketsports.com.br/e/CORRIDA+E+CAMINHADA+DA+MAGIA+DO+NATAL+2026+-88533",
+   "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/FP239QEHU0EIBNKSPYVDY48NTI6GWNWL80VPQLCLNUPMMUE8LU.png",
    "endereco": "Nova Petrópolis: Rua  Coberta,  Av. 15 de Novembro,  Centro, Nova Petrópolis., Nova Petrópolis, RS, Brasil",
    "inscricoes_ate": "2026-12-13",
@@ -19287,8 +19316,7 @@
     "Hidratação"
    ],
    "preco_max": 99.0,
-   "preco_min": 55.0,
-   "encerradas": true
+   "preco_min": 55.0
   },
   {
    "id": "rs-66191",
@@ -19822,9 +19850,11 @@
    "site": "https://tvcomrunning.com.br/5-corrida-historica-de-guararapes-rumo-ao-centenario",
    "preco_min": 54.9,
    "preco_max": 54.9,
+   "encerradas": true,
    "inscricoes_ate": "2026-12-14",
    "kit": [
-    "Camiseta"
+    "Camiseta",
+    "Boné/viseira"
    ],
    "kit_foto": "https://tvcomrunning.com.br/uploads/eventos/614/1677711122026175845.jpeg",
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/614/2365722102026164639.jpeg",
@@ -20142,7 +20172,6 @@
    "inscricoes_ate": "2026-12-16",
    "kit": [
     "Camiseta",
-    "Medalha",
     "Boné/viseira"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/620/3060904112026170551.jpeg",
@@ -20470,7 +20499,14 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66714",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "MASP - Museu de Arte de São Paulo",
+   "site": "https://doity.com.br/silvestrecheck-corre-2-2026dez",
+   "cartaz": "https://grcmlesydpcd.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/OQwcvnO-c63O08Gc2Kv4OTbJttj5ik60dguiDIyyQ0wuo5SWn-jHOLW9wNbylNqI/n/grcmlesydpcd/b/dtysppobjmntbkp01/o/media/doity/eventos/evento-308396-banner.jpeg",
+   "instagram": [
+    "https://www.instagram.com/doitybrasil/"
+   ],
+   "endereco": "MASP - Museu de Arte de São Paulo, Avenida Paulista 1578, São Paulo, SP"
   },
   {
    "id": "sp-64993",
@@ -20533,6 +20569,7 @@
    "largada": "Parque CERET",
    "organizador": "FPB Esportes",
    "site": "https://www.ticketsports.com.br/e/CORRIDA+DE+NATAL+2026-88368",
+   "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/GFZ2C9HG07BNSDCJWSWF8EY9IDSCQ1ZYD17B5WOBZ1GP6ZBZRG.png",
    "endereco": "R. Canuto Abreu, s/n - Jardim Anália Franco, São Paulo, São Paulo, SP, Brasil",
    "inscricoes_ate": "2026-12-13",
@@ -20547,8 +20584,7 @@
    "preco_max": 109.9,
    "preco_min": 59.9,
    "medalha_foto": "https://www.ticketsports.com.br/_next/image?url=https%3A%2F%2Fcdn.ticketsports.com.br%2Fticketagora%2Fimages%2FGFZ2C9HG07BNSDCJWSWF8EY9IDSCQ1ZYD17B5WOBZ1GP6ZBZRG.png&w=1920&q=75",
-   "medalha_origem": "reconhecida",
-   "encerradas": true
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "sp-63103",
@@ -20721,6 +20757,7 @@
    "site": "https://www.corridaderuasuperacao.com.br/evento/circuito-jornada-do-heroi-o-renascimento/845",
    "preco_min": 39.9,
    "preco_max": 69.9,
+   "encerradas": true,
    "kit": [
     "Camiseta",
     "Medalha",
@@ -21178,7 +21215,8 @@
    "inscricoes_ate": "2026-12-05",
    "kit": [
     "Camiseta",
-    "Medalha"
+    "Medalha",
+    "Número de peito"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/626/4476317112026174844.jpeg",
    "instagram": [
@@ -21424,7 +21462,13 @@
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=60839",
    "lat": -9.1592,
    "lon": -36.0223,
-   "site": "https://www.realtiming.com.br/evento/3ed_corridadeaniver-do-felipao"
+   "site": "https://www.realtiming.com.br/evento/3ed_corridadeaniver-do-felipao",
+   "kit": [
+    "Chip"
+   ],
+   "instagram": [
+    "https://www.instagram.com/realtiming_cronometragem/"
+   ]
   },
   {
    "id": "am-66691",
@@ -22106,8 +22150,9 @@
    "largada": "Em frente ao Sicredi",
    "organizador": "Lucas Holanda da Silva",
    "site": "https://viaesporte.com/evento/1-corrida-supra-max",
-   "preco_min": 49.9,
+   "preco_min": 50.0,
    "preco_max": 69.9,
+   "encerradas": true,
    "inscricoes_ate": "2026-12-14",
    "kit": [
     "Medalha",
@@ -22745,8 +22790,6 @@
    "largada": "Largo do Centro Administrativo",
    "organizador": "Acorba",
    "site": "https://cronometraeventos.com.br/evento.php?id=338",
-   "preco_min": 20.0,
-   "preco_max": 70.0,
    "kit": [
     "Medalha"
    ]
@@ -22830,7 +22873,23 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66700",
    "lat": -28.2833,
-   "lon": -53.5023
+   "lon": -53.5023,
+   "largada": "Rua Coberta",
+   "organizador": "NoPace Club",
+   "site": "https://www.sympla.com.br/evento/1-verti-run/3680722",
+   "preco_min": 20.0,
+   "preco_max": 20.0,
+   "inscricoes_ate": "2026-12-20",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "cartaz": "https://images.sympla.com.br/6b1ade4b7b52e-lg.jpg",
+   "endereco": "Rua Coberta, Rua da Holanda, Centro, Panambi - RS",
+   "local_lat": -28.29068,
+   "local_lon": -53.49908
   },
   {
    "id": "rs-66192",
@@ -23504,7 +23563,14 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66706",
    "lat": -23.4969,
-   "lon": -47.4451
+   "lon": -47.4451,
+   "largada": "Carneada - Restaurante - Rua da Penha",
+   "organizador": "UDG Running Crew",
+   "site": "https://www.sympla.com.br/evento/udg-social-run-like-old-times/3680697",
+   "cartaz": "https://images.sympla.com.br/6b1abc670ccd3-lg.jpg",
+   "endereco": "Carneada - Restaurante, bar Y parrila, Rua da Penha 1147, Sorocaba - SP",
+   "local_lat": -23.5026,
+   "local_lon": -47.46432
   },
   {
    "id": "sp-65163",
@@ -25198,7 +25264,11 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66708",
    "lat": -29.9841,
-   "lon": -50.1322
+   "lon": -50.1322,
+   "largada": "Av. Beira Mar",
+   "organizador": "Biolchi Eventos",
+   "site": "https://centraldacorrida.com.br/evento/11%C2%B0-corrida-abertura-de-temporada-tramanda%C3%AD",
+   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1795791595179x435647501222189630/site.jpg"
   },
   {
    "id": "sp-65204",
@@ -25619,7 +25689,18 @@
    ],
    "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66702",
    "lat": -22.5174,
-   "lon": -41.9475
+   "lon": -41.9475,
+   "largada": "Lagoa do Iriry",
+   "site": "https://www.sympla.com.br/evento/corre-respirex-lagoa-do-iriri/3677616",
+   "gratuita": true,
+   "kit": [
+    "Medalha",
+    "Squeeze/garrafa"
+   ],
+   "cartaz": "https://images.sympla.com.br/6b1fef6f0f242-lg.png",
+   "endereco": "Lagoa de Iriry, Lagoa de Iriry, Rio das Ostras  SEM NUMERO, LAGOA DO IRIRI, Rio das Ostras - RJ",
+   "local_lat": -22.5066,
+   "local_lon": -41.91251
   },
   {
    "id": "rj-66216",
@@ -25969,7 +26050,20 @@
    ],
    "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=66709",
    "lat": -9.1592,
-   "lon": -36.0223
+   "lon": -36.0223,
+   "largada": "Praça dos Guerreiros",
+   "site": "https://www.sympla.com.br/evento/1-corrida-do-treinao-da-liberdade/3679065",
+   "preco_min": 25.0,
+   "preco_max": 25.0,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Frutas/lanche"
+   ],
+   "cartaz": "https://images.sympla.com.br/6b18437458d9b-lg.png",
+   "endereco": "União dos Palmares, Praça dos guerreiros, União dos Palmares - AL",
+   "local_lat": -9.16031,
+   "local_lon": -36.02932
   },
   {
    "id": "al-65901",
@@ -28312,7 +28406,20 @@
    ],
    "link": "https://www.corridasbr.com.br/MT/mostracorrida.asp?escolha=66701",
    "lat": -16.4673,
-   "lon": -54.6372
+   "lon": -54.6372,
+   "site": "https://beta.runningland.com.br/event/ilumina-running-energisa-rondonopolis-177/register",
+   "preco_min": 49.9,
+   "preco_max": 49.9,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito"
+   ],
+   "kit_foto": "https://beta.runningland.com.br/web/image/event.type/18/x_studio_foto_do_kit_1/1024x0?unique=149a90e",
+   "cartaz": "https://beta.runningland.com.br/website_event/static/src/img/event_cover_4.jpg",
+   "instagram": [
+    "https://www.instagram.com/runningland_o2/"
+   ]
   },
   {
    "id": "pb-65551",
@@ -29187,7 +29294,12 @@
    ],
    "link": "https://www.corridasbr.com.br/ES/mostracorrida.asp?escolha=66720",
    "lat": -21.0095,
-   "lon": -40.8307
+   "lon": -40.8307,
+   "largada": "Praia de Itaoca",
+   "organizador": "Premium Comunicação Integrada de Marketing",
+   "site": "https://www.ticketsports.com.br/e/3%C2%AA+CORRIDA+ITAPEMIRIM+6K-89310",
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/8LOKQ7X9K97ODCBAH56S1JBYC1RP56C7LNH9PAUSOLT2DEUAXE.png",
+   "endereco": "Em frente ao Posto de Atendimento ao Turista: Praia de Itaoca, Itapemirim-ES, Itapemirim, ES, Brasil"
   },
   {
    "id": "es-66147",
@@ -29482,7 +29594,14 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66696",
    "lat": -20.0237,
-   "lon": -45.5401
+   "lon": -45.5401,
+   "largada": "Lagoa Beach Sports",
+   "organizador": "Maria Arlete Melo do Couto Rodrigues",
+   "site": "https://www.sympla.com.br/evento/2-edicao-corrida-ejc-pnsg/3678463",
+   "cartaz": "https://images.sympla.com.br/6b174c143583c-lg.jpg",
+   "endereco": "Lagoa Beach Sports, Rua Doutor Rômulo Amorim 611, Lagoa da Prata - MG",
+   "local_lat": -20.03251,
+   "local_lon": -45.53934
   },
   {
    "id": "mg-66516",
@@ -30992,7 +31111,10 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66713",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Autódromo de Interlagos",
+   "organizador": "TBF Sports",
+   "site": "https://www.tbfsports.com.br/evento/3-summer-run-2027-circuito-tbf-etapa-autodromo-de-interlagos-2026"
   },
   {
    "id": "sp-65491",
@@ -32218,7 +32340,10 @@
    ],
    "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=66710",
    "lat": -11.4062,
-   "lon": -39.457
+   "lon": -39.457,
+   "largada": "Comunidade Peixe",
+   "site": "https://centraldacorrida.com.br/evento/circuito-zcm-trail-run",
+   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1794743752102x694771772611916300/ZCM.jpg"
   },
   {
    "id": "ba-55281",
@@ -35137,7 +35262,22 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66712",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Cidade de Toronto",
+   "organizador": "WR Sports",
+   "site": "https://www.sympla.com.br/evento/11-corrida-aniversario-de-sao-paulo-473/3678650",
+   "preco_min": 59.99,
+   "preco_max": 139.99,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Hidratação"
+   ],
+   "cartaz": "https://images.sympla.com.br/6b17f37d14fd7-lg.jpg",
+   "endereco": "Parque Cidade de Toronto, Avenida Cardeal Motta 84, City América, São Paulo - SP",
+   "local_lat": -23.50354,
+   "local_lon": -46.727
   },
   {
    "id": "sp-66599",
@@ -35950,7 +36090,11 @@
    ],
    "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66699",
    "lat": -28.7799,
-   "lon": -51.6113
+   "lon": -51.6113,
+   "largada": "Veloprata",
+   "organizador": "Gabriel Rodrigues",
+   "site": "https://centraldacorrida.com.br/evento/gr-runners-2027",
+   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1796345690309x710740550049088600/WhatsApp%20Image%202026-12-01%20at%2015.22.18.jpeg"
   },
   {
    "id": "rs-61450",
@@ -37653,7 +37797,12 @@
    ],
    "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=66722",
    "lat": -25.8237,
-   "lon": -48.549
+   "lon": -48.549,
+   "largada": "Praça de Eventos de Matinhos",
+   "organizador": "Agência Chriativa",
+   "site": "https://www.ticketsports.com.br/e/AMBIENTAL+RUN+2027-89217",
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/3FNXC4T0NGYNXPW19YZOA4GRNXNFBSEOO63Y68BZZYMIEXYYYQ.png",
+   "endereco": "Praça de Eventos de Matinhos: Avenida Curitiba, 110, Matinhos, PR, Brasil"
   },
   {
    "id": "rj-65971",
@@ -39794,7 +39943,23 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66703",
    "lat": -21.4634,
-   "lon": -43.5499
+   "lon": -43.5499,
+   "largada": "Rua Comendador Galileu Fonseca",
+   "site": "https://www.corridao.com.br/site/corrida/index/2-corre-dumont.html",
+   "preco_min": 20.0,
+   "preco_max": 65.0,
+   "inscricoes_ate": "2027-02-07",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Frutas/lanche",
+    "Seguro"
+   ],
+   "cartaz": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1732_879993820261209.jpeg",
+   "instagram": [
+    "https://www.instagram.com/corridaobr/"
+   ]
   },
   {
    "id": "ms-63820",
@@ -41362,7 +41527,20 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66698",
    "lat": -21.2021,
-   "lon": -42.6122
+   "lon": -42.6122,
+   "largada": "Santo Antônio do Rio Preto",
+   "site": "https://www.corridao.com.br/site/corrida/index/1-corrida-patrimonio-run.html",
+   "inscricoes_ate": "2027-02-20",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "cartaz": "https://www.corridao.com.br/assets/aguarde.png",
+   "instagram": [
+    "https://www.instagram.com/corridaobr/"
+   ]
   },
   {
    "id": "mg-66260",
@@ -42616,7 +42794,14 @@
    ],
    "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66697",
    "lat": -21.248,
-   "lon": -45.0009
+   "lon": -45.0009,
+   "largada": "UFLA - CIUNI",
+   "organizador": "Internacional MTB Series",
+   "site": "https://www.sympla.com.br/evento/fourlab-night-run-lavras-mg/3680892",
+   "cartaz": "https://images.sympla.com.br/6b1c3ea3d18c3-lg.jpg",
+   "endereco": "Lavras, UFLA - CIUNI, Lavras - MG",
+   "local_lat": -21.23176,
+   "local_lon": -44.99478
   },
   {
    "id": "mg-66262",
