@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-15T01:30:19+00:00",
+ "coletado_em": "2026-12-15T01:33:45+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -15,7 +15,7 @@
   "com_link_inscricao": 1955,
   "com_valor": 1212,
   "com_kit": 1300,
-  "com_foto_medalha": 273,
+  "com_foto_medalha": 269,
   "com_foto_kit": 179,
   "com_cartaz": 1108,
   "com_instagram": 917
@@ -23312,14 +23312,7 @@
    ],
    "kit_foto": "https://sktbkzwxgthjklkyntno.supabase.co/storage/v1/object/sign/events/7b73e82b-5639-4580-a6a2-6ab6730eb8b1/1796308380841-ov2rw9.png?token=eyJraWQiOiI2N2JiOTZkYi01MGM0LTRkMDYtOTUxMi01ODUxZjZhMWI1MDEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJldmVudHMvN2I3M2U4MmItNTYzOS00NTgwLWE2YTItNmFiNjczMGViOGIxLzE3OTYzMDgzODA4NDEtb3Yycnc5LnBuZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTYzMDgzODQsImV4cCI6MjExMTY2ODM4NH0.LQZTICbMGI8Utz4SEg_JC5MwxRdSVebOOhQ0-ImyGEc",
    "preco_max": 80.0,
-   "preco_min": 40.0,
-   "medalha_foto": "https://sktbkzwxgthjklkyntno.supabase.co/storage/v1/object/sign/events/7b73e82b-5639-4580-a6a2-6ab6730eb8b1/1796308389355-chm2nj.jpeg?token=eyJraWQiOiI2N2JiOTZkYi01MGM0LTRkMDYtOTUxMi01ODUxZjZhMWI1MDEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJldmVudHMvN2I3M2U4MmItNTYzOS00NTgwLWE2YTItNmFiNjczMGViOGIxLzE3OTYzMDgzODkzNTUtY2htMm5qLmpwZWciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk2MzA4MzkxLCJleHAiOjIxMTE2NjgzOTF9.h_HnzYMsQ2_H3mWQletL1QDozviCdiBE5RxmEubYeWM",
-   "medalha_origem": "reconhecida",
-   "medalha_recorte": [
-    2.143,
-    0.143,
-    0.0
-   ]
+   "preco_min": 40.0
   },
   {
    "id": "pa-56981",
@@ -49268,13 +49261,6 @@
    "instagram": [
     "https://www.instagram.com/30kpraiagrande/",
     "https://www.instagram.com/oticketplay/"
-   ],
-   "medalha_foto": "https://img.oticketplay.com.br/unsafe/fit-in/3840x3840/filters:format(webp):quality(90)/event/179691287427230KPRAIAGRANDEappimage.jpeg",
-   "medalha_origem": "reconhecida",
-   "medalha_recorte": [
-    2.546,
-    0.773,
-    0.377
    ]
   },
   {
@@ -51111,13 +51097,6 @@
    "cartaz": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1724_835482820261126.jpeg",
    "instagram": [
     "https://www.instagram.com/corridaobr/"
-   ],
-   "medalha_foto": "https://www.corridao.com.br/arquivos/uploads/6a79c0d213127b404155a40eccd6f63f.jpeg",
-   "medalha_origem": "reconhecida",
-   "medalha_recorte": [
-    4.852,
-    1.764,
-    1.001
    ]
   },
   {
@@ -55328,9 +55307,7 @@
    ],
    "endereco": "Braga, Rio Grande do Sul",
    "local_lat": -27.58300110034221,
-   "local_lon": -53.74819328712404,
-   "medalha_foto": "https://windfit.simpleimg.io/@c8a2e204241d/864e8af78f9e40d364460463d9692a0a.1.jpg?v=1",
-   "medalha_origem": "reconhecida"
+   "local_lon": -53.74819328712404
   },
   {
    "id": "ce-xa56ec674",
