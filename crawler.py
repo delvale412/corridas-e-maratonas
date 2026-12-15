@@ -237,7 +237,8 @@ class Navegador:
         except Exception:
             pass
 
-    def abrir(self, url):
+    def abrir(self, url, mais=0):
+        """HTML da página montada. mais=N: clica até N vezes em "carregar mais" (listas de eventos)."""
         if not c.permitido(url):
             raise PermissionError(url)
         c.esperar(urllib.parse.urlsplit(url).netloc)
@@ -252,6 +253,19 @@ class Navegador:
             pag.evaluate("async () => { for (let y = 0; y < 9000; y += 900) { scrollTo(0, y);"
                          " await new Promise(r => setTimeout(r, 120)); } }")
             pag.wait_for_timeout(700)
+            antes = -1
+            for _ in range(mais):
+                botao = pag.get_by_text(re.compile(r"^\s*(carregar|ver|mostrar) mais( eventos)?\s*$", re.I))
+                agora = pag.locator("a[href]").count()
+                if not botao.count() or agora == antes:
+                    break
+                antes = agora
+                c.esperar(urllib.parse.urlsplit(url).netloc)
+                try:
+                    botao.first.click(timeout=8000)
+                    pag.wait_for_timeout(2500)
+                except Exception:
+                    break
             return pag.content()[:6_000_000], pag.url
         finally:
             pag.close()

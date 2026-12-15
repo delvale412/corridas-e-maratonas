@@ -61,7 +61,7 @@ jobs:
       - name: Procurar provas novas nos sites de inscrição
         if: steps.guarda.outputs.pular != 'sim'
         continue-on-error: true
-        run: python -u descobrir.py --minutos=45
+        run: python -u descobrir.py --minutos=60
       - name: Coletar detalhes, valores, kits e fotos
         if: steps.guarda.outputs.pular != 'sim'
         run: python -u coletar.py

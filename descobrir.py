@@ -27,8 +27,8 @@ from datetime import date, timedelta
 import coletar as c
 
 CACHE = c.SAIDA.parent / "descobertas.json"
-VERSAO = 1            # aumente quando o leitor mudar, para reler tudo
-MAX_POR_SITE = 80     # páginas novas por site em cada rodada
+VERSAO = 2            # aumente quando o leitor mudar, para reler tudo
+MAX_POR_SITE = 150    # páginas novas por site em cada rodada
 TESTES = 5            # provas conhecidas lidas para testar cada site
 ACERTO_MINIMO = 0.8
 FUTURO_MAXIMO = 420   # dias
@@ -46,9 +46,10 @@ RE_DATA = re.compile(
     r"\b(\d{1,2})o?\s*(?:de\s+|[/.\-]\s*)?(jan|fev|mar|abr|mai|jun|jul|ago|set|out|nov|dez)[a-z]*\.?,?\s*(?:de\s+|[/.\-]\s*)?(20\d{2})\b")
 RE_OUTRA_DATA = re.compile(r"inscri\w*|retirad\w*|entrega\w*|lote\w*|\bate\b|encerr\w*|publicad\w*|atualizad\w*|"
                            r"nascid\w*|nasciment\w*|vendas?|vencim\w*|a partir|valid\w*|pagament\w*|prazo|kits?")
-RE_CORRIDA = re.compile(r"corrid|corre\b|correr|\brun\b|run\d|runn|\bruns\b|maraton|trail|caminhad|rustic|\d+ ?km?\b|milhas|pedestre|longao|treinao|"
+RE_LISTA_KM = re.compile(r"(?<![\d.,/:])\d{1,3}(?:[.,]\d)?\s?k?m?(?:\s*(?:/|,|\be\b|-)\s*\d{1,3}(?:[.,]\d)?\s?k?m?)+\s?k(?:m|ms)?\b(?!/h)")
+RE_CORRIDA = re.compile(r"corrid|corre\b|correr|correndo|wings for life|run\b|run\d|runn|\bruns\b|maraton|trail|caminhad|rustic|\d+ ?km?\b|milhas|pedestre|longao|treinao|"
                         r"sao silvestre|volta d|\brace\b|ultra")
-RE_OUTRO_ESPORTE = re.compile(r"\bxc[mo]\b|mountain bike|gravel|duatl|murph\b|dance|\btreino\b|aulao|\baulas?\b|atelie|avaliac|biomecan|seminar|\bbike|bicicl|cicl(?:ismo|istic|otur)|pedal|\bmtb\b|triat|triathl|duathl|aquath|biathl|natac|travessia|"
+RE_OUTRO_ESPORTE = re.compile(r"\bxc[mo]\b|ironman|lancamento|livro|sensorial|weekend|\btour\b|trilha guiada|caminhada ecologica|\b70\.3\b|mountain bike|gravel|duatl|murph\b|dance|\btreino\b|aulao|\baulas?\b|atelie|avaliac|biomecan|seminar|\bbike|bicicl|cicl(?:ismo|istic|otur)|pedal|\bmtb\b|triat|triathl|duathl|aquath|biathl|natac|travessia|"
                               r"aquatic|swim|\bsup\b|canoa|remo\b|futebol|futevol|volei|beach tennis|\btenis\b|crossfit|hyrox|jiu|judo|karate|"
                               r"muay|\bmma\b|boxe|motocross|enduro|rally|\bmoto|off.?road 4|jeep|cavalgad|xadrez|skate|patins|surf|"
                               r"congresso|curso\b|workshop|palestra|\bshow\b|festival de (?!corrida)|camping|excurs|passeio|"
@@ -91,6 +92,7 @@ def _eventos_jsonld(t):
 
 def _limpar_nome(n):
     n = html.unescape(re.sub(r"<[^>]+>", " ", n or ""))
+    n = re.sub(r"[\U0001F000-\U0001FAFF\u2600-\u27BF\u200d\ufe0f]", " ", n)  # emojis
     n = re.sub(r"\s+", " ", n).strip(" -–—|•·:")
     n = re.split(r"\s+[|•·]\s+|\s+[-–—]\s+(?=(?:inscri|ticket|central|sympla|minhas|portal|chip|corre ?agora|evento|site))",
                  n, flags=re.I)[0]
@@ -111,7 +113,7 @@ def marca(url):
 
 def do_endereco(url):
     """Nome tirado do fim do endereço ("corre-belmonte-2027" -> "Corre Belmonte 2027")."""
-    t = trecho_final(url)
+    t = re.sub(r"[_-][0-9a-f]{3,6}$", "", trecho_final(url)) if re.search(r"[_-](?=[0-9a-f]*\d)[0-9a-f]{3,6}$", trecho_final(url)) else trecho_final(url)
     t = re.sub(r"^\d{2,6}-|-[a-z0-9]{4,24}$" if re.search(r"-[a-z]*\d[a-z\d]*$", t) and not re.search(r"-20\d\d$", t) else r"^\d{2,6}-", "", t)
     pal = [w for w in re.split(r"[-_+]+", urllib.parse.unquote(t)) if w]
     return " ".join(w if re.search(r"\d", w) else w.capitalize() for w in pal) if len(pal) >= 2 else ""
@@ -139,17 +141,30 @@ def _nome(t, url, evento):
     tit = re.search(r"<title[^>]*>(.*?)</title>", t, re.S | re.I)
     og = re.search(r"<meta[^>]+property=[\"']og:title[\"'][^>]*content=\"([^\"]+)\"", t, re.I) or re.search(
         r"<meta[^>]+content=\"([^\"]+)\"[^>]*property=[\"']og:title[\"']", t, re.I)
-    cab = [x for x in re.findall(r"<h1\b[^>]*>(.*?)</h1>", t, re.S | re.I)]
+    cab = re.findall(r"<h1\b[^>]*>(.*?)</h1>", t, re.S | re.I)
+    # quando o título da página é só o nome do site: subtítulos e campos chamados "nome"/"título"
+    extra = re.findall(r"<h[2-4]\b[^>]*>(.{5,300}?)</h[2-4]>", t, re.S | re.I)[:12] + re.findall(
+        r"<(?:span|div|p|strong|b)\b[^>]*(?:id|class)=[\"'][^\"']*(?:nome|name|titulo|title|evento|event)[^\"']*[\"'][^>]*>([^<]{5,160})<",
+        t, re.I)[:12]
     opcoes = [_limpar_nome(x) for x in
               ([evento["name"]] if evento and isinstance(evento.get("name"), str) else []) + cab +
-              ([og.group(1)] if og else []) + ([tit.group(1)] if tit else [])]
-    opcoes = [o for o in opcoes if 5 <= len(o) and not re.fullmatch(
-        r"(?i)(?:eventos?|inscri\w+|detalhes.*|home|in[ií]cio|p[aá]gina.*|sobre.*|regulamento|corridas?|calend[aá]rio.*|informa\w+.*|menu|login.*)", o)]
+              ([og.group(1)] if og else []) + ([tit.group(1)] if tit else []) + extra]
+    m = marca(url)
+    so = lambda x: re.sub(r"[^a-z0-9]", "", c.sem_acento(x))
+    opcoes = [o for o in opcoes if 5 <= len(o) and not (m and so(o) in (m, m + "combr", m + "com")) and not re.fullmatch(
+        r"(?i)(?:eventos?|inscri\w+|detalhes.*|home|in[ií]cio|p[aá]gina.*|sobre.*|regulamento|corridas?|calend[aá]rio.*|informa\w+.*|"
+        r"menu|login.*|entrar|cadastr\w+.*|minha conta|carrinho|resultados?|contato|fale conosco|percurso.*|local.*|data.*|"
+        r"page not found.*|p[aá]gina n[aã]o encontrada.*|erro.*|404.*|pol[ií]ticas?.*|fale com.*|termos.*|privacidade.*|"
+        r"ajuda|suporte|compartilhe.*|ingressos?|organizador.*|ver mais|saiba mais)", o)]
     # o nome de verdade tem palavras em comum com o endereço da página
     end = c.sem_acento(urllib.parse.unquote(url))
     for o in opcoes:
         p = [w for w in re.findall(r"[a-z0-9]{3,}", c.sem_acento(o))]
         if p and sum(w in end for w in p) >= max(1, len(p) * 0.4):
+            return o
+    # senão, o primeiro que parece nome de prova
+    for o in opcoes:
+        if RE_CORRIDA.search(c.sem_acento(o)) and len(o) <= 90:
             return o
     return opcoes[0] if opcoes else ""
 
@@ -198,6 +213,17 @@ def ler_evento(t, url, cidades):
         if re.match(r"\s*(?:as|a)\s*\d{1,2}[:h]\d{2}\s*(?:a|ate)\b", corpo[m.end():m.end() + 25]):
             peso *= 0.5
         votos[d] += peso
+    # "Data: 19/12" ou "Data e hora: 19/12 | 7:00" sem o ano: a próxima vez que esse dia chega
+    if not votos:
+        hoje = c.hoje_brasil()
+        for m in re.finditer(r"\b(?:data(?: e hora| do evento| da prova)?|dia|quando)\s*:?\s*(?:\w+,\s*)?(\d{1,2})\s*/\s*(\d{1,2})(?!\s*/\s*\d)\b", corpo[:5000]):
+            try:
+                d = date(hoje.year, int(m.group(2)), int(m.group(1)))
+            except ValueError:
+                continue
+            if d < hoje:
+                d = date(hoje.year + 1, d.month, d.day)
+            votos[d] += 3
     if not dia and votos:
         dia, v = votos.most_common(1)[0]
         resto = [x for d, x in votos.items() if d != dia]
@@ -250,6 +276,12 @@ def ler_evento(t, url, cidades):
         v = float(m.group(1).replace(",", "."))
         if 1 <= v <= 250:
             cont[v] += 1
+    # listas como "6 / 3 km", "5, 10 e 21 km" ou "Percurso: 10k e 5k"
+    for m in RE_LISTA_KM.finditer(alvo + " | " + corpo[:6000]):
+        for x in re.findall(r"\d{1,3}(?:[.,]\d{1,3})?", m.group(0)):
+            v = float(x.replace(",", "."))
+            if 1 <= v <= 250:
+                cont[v] += 2
     if re.search(r"\bmeia maratona\b", alvo):
         cont[21.0] += 2
     km = sorted([v for v, n in cont.items() if n >= 2], reverse=True)[:8] or sorted(cont, reverse=True)[:4]
@@ -286,10 +318,14 @@ def mesma(u):
 _BUSCAS = ("corrida", "corrida de rua", "run", "caminhada", "trail", "maratona", "night run")
 LISTAS = {
     "www.sympla.com.br": [f"https://www.sympla.com.br/eventos?s={urllib.parse.quote(q)}&page={n}"
-                          for q in _BUSCAS for n in range(1, 5)],
-    "www.ticketsports.com.br": [f"https://www.ticketsports.com.br/calendario/filters?state={uf}&country=BR" for uf in c.UFS] + [
-        f"https://www.ticketsports.com.br/calendario/search/{t}" for t in ("corrida-de-rua", "trail-run", "caminhada", "night-run")],
+                          for q in _BUSCAS for n in range(1, 9)],
+    # o filtro por estado do Ticket Sports não funciona pelo endereço; as listas por
+    # modalidade crescem com o botão "Carregar mais eventos" (20 por clique)
+    "www.ticketsports.com.br": [f"https://www.ticketsports.com.br/calendario/search/{t}"
+                                for t in ("corrida-de-rua", "trail-run", "night-run", "caminhada")],
 }
+CLIQUES_MAIS = 70          # "carregar mais" em cada lista das plataformas grandes
+MAX_POR_PLATAFORMA = 350   # páginas novas por rodada nas plataformas grandes
 SEM_CALENDARIO = re.compile(r"instagram|facebook|google|linktr|whatsapp|wa\.me|youtube|bit\.ly|gov\.br|corridasbr|forms|canva|"
                             r"mercadolivre|shopee|drive|docs\.")
 RE_LISTA = re.compile(r"calend|event|corrida|prova|proxim|inscri|agenda")
@@ -312,6 +348,11 @@ def repetida(a, b):
         return False  # circuitos têm etapas no mesmo dia em estados diferentes
     if c.sem_acento(a["cidade"]) != c.sem_acento(b["cidade"]):  # cidade vizinha: só com nome quase igual
         return comum >= 2 and comum >= 0.75 * min(len(pa), len(pb))
+    # nomes escritos juntos ou separados ("OuroXtrem" e "Ouro Xtrem - Corrida de Obstáculos")
+    ja, jb = re.sub(r"[^a-z0-9]", "", c.sem_acento(a["nome"])), re.sub(r"[^a-z0-9]", "", c.sem_acento(b["nome"]))
+    curto = min((ja, jb), key=len)
+    if len(curto) >= 6 and curto in (jb if curto == ja else ja):
+        return True
     if not pa or not pb:
         return a["data"] == b["data"]  # nomes genéricos ("1ª Corrida de Rua"): na dúvida, é a mesma
     return comum >= 1 and comum >= 0.4 * min(len(pa), len(pb))
@@ -338,19 +379,34 @@ class Leitor:
             t = c.baixar(url)
             if len(_texto(t)) >= 700 or _eventos_jsonld(t) or self.sem_ganho >= 3:
                 return t, c.URL_FINAL.get(url, url)
+        if not self._navegador():
+            return t or c.baixar(url), url
+        t2, final = self.nav.abrir(url)
+        return self._decidir(t, t2, final)
+
+    def _navegador(self):
+        """Abre o navegador do crawler na primeira vez. False se ele não estiver instalado."""
         if self.nav is None:
             try:
                 import crawler
             except ImportError:
                 self.sem_ganho = 99
-                return t or c.baixar(url), url
+                return False
             self.vagas.acquire()
             try:
                 self.nav = crawler.Navegador().__enter__()
             except Exception:
                 self.vagas.release()
                 raise
-        t2, final = self.nav.abrir(url)
+        return True
+
+    def lista(self, url):
+        """Página de lista de eventos: sempre no navegador, clicando em "carregar mais"."""
+        if not self._navegador():
+            return c.baixar(url), url
+        return self.nav.abrir(url, mais=CLIQUES_MAIS)
+
+    def _decidir(self, t, t2, final):
         if len(_texto(t2)) > len(_texto(t)) + 200:
             self.com_js, self.sem_ganho = True, 0
             return t2, final
@@ -445,7 +501,7 @@ def procurar_no_site(host, conhecidas, cache, cidades, fim, vagas):
                 continue
             abertas.add(u)
             try:
-                t, base = ler(u)
+                t, base = ler.lista(u) if u in listas else ler(u)
             except Exception:
                 continue
             for l, rot in links(t, base).items():
@@ -476,7 +532,7 @@ def procurar_no_site(host, conhecidas, cache, cidades, fim, vagas):
             ano = re.search(r"20[12]\d", u)
             if ano and int(ano.group(0)) < hoje.year:
                 continue
-            if n >= MAX_POR_SITE or time.monotonic() > fim:
+            if n >= (MAX_POR_PLATAFORMA if listas else MAX_POR_SITE) or time.monotonic() > fim:
                 break
             n += 1
             item = {"url": u, "visto": hoje.isoformat(), "versao": VERSAO}
@@ -504,6 +560,92 @@ def procurar_no_site(host, conhecidas, cache, cidades, fim, vagas):
     return lidas, estado
 
 
+# ---------- running.life: calendário aberto, com os dados estruturados em cada página ----------
+RL = "https://running.life"
+RL_PAGINAS = 30        # páginas de lista (20 provas cada) por estado
+RL_ABRIR = 300         # páginas de prova abertas por rodada (para achar o link da inscrição)
+RL_FORA = re.compile(r"running\.life|walking\.life|gotrail|openstreetmap|instagram|facebook|youtube|strava|google|"
+                     r"whatsapp|wa\.me|twitter|x\.com|tiktok|apple\.com|linkedin")
+
+
+def _km_texto(t):
+    t = c.sem_acento(t)
+    km = {float(x.replace(",", ".")) for x in re.findall(r"(?<![\d.,])(\d{1,3}(?:[.,]\d)?)\s?k(?:m|ms)?\b", t)}
+    for m in RE_LISTA_KM.finditer(t):
+        km |= {float(x.replace(",", ".")) for x in re.findall(r"\d{1,3}(?:[.,]\d{1,3})?", m.group(0))}
+    if re.search(r"\bmeia(?: maratona)?\b", t):
+        km.add(21.0)
+    if re.search(r"(?<!meia )\bmaratona\b(?! de revezamento)", t) and not re.search(r"\bmeia maratona\b", t):
+        km.add(42.0)
+    return sorted((k for k in km if 1 <= k <= 250), reverse=True)[:6]
+
+
+def running_life(cidades, cache, fim):
+    """Provas do calendário do running.life (um estado por vez). {chave: item} como os outros sites."""
+    hoje = c.hoje_brasil()
+    lidas, abrir = {}, []
+    if not c.permitido(RL + "/calendario-corridas/brasil/sao-paulo"):
+        return lidas
+    for nome_uf, uf in NOMES_UF.items():
+        slug = nome_uf.replace(" ", "-")
+        for n in range(1, RL_PAGINAS + 1):
+            if time.monotonic() > fim:
+                break
+            url = f"{RL}/calendario-corridas/brasil/{slug}" + (f"?page={n}" if n > 1 else "")
+            try:
+                t = c.baixar(url)
+            except Exception:
+                break
+            evs = [e for e in _eventos_jsonld(t) if "/event/" in str(e.get("url", ""))]
+            if not evs:
+                break
+            longe = 0
+            for e in evs:
+                u = str(e["url"]).split("?")[0]
+                k = "running.life#" + u.rstrip("/").split("/event/", 1)[1]
+                dia = str(e.get("startDate"))[:10]
+                end = (e.get("location") or {}).get("address") or {}
+                cid = c.sem_acento(re.split(r"\s*[-/,]\s*", str(end.get("addressLocality") or ""))[0])
+                if uf == "DF":
+                    cid = "brasilia"  # Planaltina, Lago Norte etc. são regiões de Brasília
+                nome = _limpar_nome(str(e["name"]))
+                texto = nome + " " + str(e.get("description") or "")
+                if not re.fullmatch(r"20\d\d-\d\d-\d\d", dia) or not hoje.isoformat() <= dia:
+                    continue
+                if dia > (hoje + timedelta(days=FUTURO_MAXIMO)).isoformat():
+                    longe += 1
+                    continue
+                item = {"url": u, "visto": hoje.isoformat(), "versao": VERSAO}
+                if (cid, uf) not in cidades:
+                    item["motivo"] = "cidade"
+                elif RE_OUTRO_ESPORTE.search(c.sem_acento(nome)) or not RE_CORRIDA.search(c.sem_acento(texto)):
+                    item["fora"] = "outro esporte: " + nome[:60]
+                else:
+                    item["prova"] = {"nome": nome, "data": dia, "cidade": cid, "uf": uf, "km": _km_texto(texto)}
+                    velho = cache.get(k) or {}
+                    if velho.get("site") and (hoje - date.fromisoformat(velho["visto"])).days < 20:
+                        item["site"], item["visto"] = velho["site"], velho["visto"]
+                    else:
+                        abrir.append(k)
+                lidas[k] = item
+            if longe == len(evs):
+                break  # o resto da lista é para depois do limite de datas
+    # página de cada prova: o link da inscrição oficial
+    for k in abrir[:RL_ABRIR]:
+        if time.monotonic() > fim:
+            break
+        item = lidas[k]
+        try:
+            t = c.baixar(item["url"])
+        except Exception:
+            continue
+        fora = [u for u in re.findall(r"href=\"(https?://[^\"]+)\"", html.unescape(t)) if not RL_FORA.search(u)]
+        if fora:
+            item["site"] = limpar_url(fora[0])
+        item["visto"] = hoje.isoformat()
+    return lidas
+
+
 def trecho_final(u):
     p = urllib.parse.urlsplit(limpar_url(u))
     q = urllib.parse.parse_qsl(p.query)
@@ -524,13 +666,20 @@ def juntar(provas, tabela, nomes_cidades):
     n = 0
     for k, item in sorted(eventos.items()):
         e = item.get("prova")
-        if not e or e["data"] < hoje or k in ja:
+        if not e or e["data"] < hoje or k in ja or (item.get("site") and mesma(item["site"]) in ja):
             continue
         e = {**e, "nome": ajustar_nome(e["nome"], item["url"])}
         km = e.get("km") or []
+        so_caminhada = re.search(r"caminhad", c.sem_acento(e["nome"])) and not re.search(
+            r"corrid|corre|run|maraton|trail|rustica|pedestre", c.sem_acento(e["nome"])) and not km
+        if so_caminhada:
+            continue  # passeio a pé sem corrida
+        if c.sem_acento(e["nome"]).strip() == e["cidade"]:
+            e["nome"] = ajustar_nome("", item["url"])  # o título era só a cidade
         # esporte de outro tipo, página de resultados ou só distâncias de ciclismo
         if (not e["nome"] or RE_OUTRO_ESPORTE.search(c.sem_acento(e["nome"]))
-                or not RE_CORRIDA.search(c.sem_acento(e["nome"] + " " + urllib.parse.unquote(trecho_final(item["url"])).replace("-", " ")))
+                or (not k.startswith("running.life#")  # no calendário, a descrição já foi conferida
+                    and not RE_CORRIDA.search(c.sem_acento(e["nome"] + " " + urllib.parse.unquote(trecho_final(item["url"])).replace("-", " "))))
                 or re.search(r"/(?:resultados?|results?|ranking)(?:/|$)", item["url"], re.I)
                 or (km and min(km) > 50 and not re.search(r"ultra|trail|corrida|run|maraton", c.sem_acento(e["nome"])))):
             continue
@@ -547,10 +696,11 @@ def juntar(provas, tabela, nomes_cidades):
             continue
         nova = {"id": f"{e['uf'].lower()}-x{hashlib.md5(k.encode()).hexdigest()[:8]}", **nova,
                 "distancias": "/".join(f"{x:g}".replace(".", ",") for x in km) + ("km" if km else ""),
-                "km": km, "faixas": c.faixas(km), "link": item["url"], "site": item["url"], "origem": "site"}
+                "km": km, "faixas": c.faixas(km), "link": item["url"], "site": item.get("site") or item["url"], "origem": "site"}
         lat_lon = tabela.get((e["cidade"], e["uf"]))
         nova["lat"], nova["lon"] = lat_lon if lat_lon else (None, None)
         provas.append(nova)
+        ja.add(mesma(nova["site"]))
         n += 1
     return n
 
@@ -599,8 +749,20 @@ def main():
             eventos.update(lidas)
             boas = sum(1 for x in lidas.values() if x.get("prova"))
             print(f"  {h}: teste {estado.get('teste')} links {estado.get('links')} provas {boas} {estado.get('motivo', '')}", flush=True)
+    def calendario():
+        if args.get("site") and args["site"] not in "running.life":
+            return
+        try:
+            lidas = running_life(cidades, eventos, fim)
+        except Exception as e:
+            print(f"  running.life: {type(e).__name__} {str(e)[:80]}", flush=True)
+            return
+        with trava:
+            eventos.update(lidas)
+            print(f"  running.life: provas {sum(1 for x in lidas.values() if x.get('prova'))}, "
+                  f"com link da inscrição {sum(1 for x in lidas.values() if x.get('site'))}", flush=True)
     with ThreadPoolExecutor(20) as ex:
-        for f in [ex.submit(um, h, l) for h, l in fila]:
+        for f in [ex.submit(calendario)] + [ex.submit(um, h, l) for h, l in fila]:
             f.result()
     corte = (hoje - timedelta(days=60)).isoformat()
     eventos = {k: v for k, v in eventos.items() if v["visto"] >= corte and (v.get("prova") or {"data": "9"})["data"] >= hoje.isoformat()}
