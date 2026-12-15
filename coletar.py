@@ -1088,7 +1088,7 @@ def main():
     except (OSError, ValueError):
         provas_anteriores = []
     # a partir do meio-dia, as provas do próprio dia contam como realizadas
-    # (data e hora lidas juntas: a coleta começa às 22h e pode terminar depois da meia-noite)
+    # (data e hora lidas juntas: a coleta começa às 20h11 e pode terminar depois da meia-noite)
     agora = datetime.now(BRASILIA)
     hoje = agora.date()
     limite_dia = hoje if agora.hour >= 12 else hoje - timedelta(days=1)

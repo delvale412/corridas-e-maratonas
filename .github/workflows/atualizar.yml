@@ -1,4 +1,4 @@
-# Atualiza dados/corridas.json todo dia às 22h (horário de Brasília = 01h UTC).
+# Atualiza dados/corridas.json todo dia às 20h11 (horário de Brasília = 23h11 UTC).
 # O calendário é lido inteiro todo dia; as páginas de cada prova só são reabertas
 # quando a prova é nova ou a informação está velha (detalhes: 10 dias; valor/kit: 7 dias).
 # Primeiro publica a lista rápida (2-3 min); depois completa os detalhes e publica de novo.
@@ -7,11 +7,11 @@ name: Atualizar corridas
 
 on:
   schedule:
-    # 22h17 de Brasília. O GitHub às vezes atrasa horários cheios (como 01:00) em
-    # muitas horas; os horários de reserva só coletam se a da noite não aconteceu.
-    - cron: "17 1 * * *"
-    - cron: "47 4 * * *"
-    - cron: "47 8 * * *"
+    # 20h11 de Brasília. O GitHub às vezes atrasa a rodada em muitas horas;
+    # os horários de reserva (23h41 e 3h41) só coletam se a das 20h11 não aconteceu.
+    - cron: "11 23 * * *"
+    - cron: "41 2 * * *"
+    - cron: "41 6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -32,7 +32,7 @@ jobs:
         run: |
           ultima=$(python3 -c "import json;print(json.load(open('dados/corridas.json'))['coletado_em'])" 2>/dev/null || echo 2000-01-01T00:00:00+00:00)
           idade=$(( $(date -u +%s) - $(date -u -d "$ultima" +%s) ))
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" != "17 1 * * *" ] && [ "$idade" -lt 36000 ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" != "11 23 * * *" ] && [ "$idade" -lt 36000 ]; then
             echo "Coleta feita há $((idade / 3600)) h; o horário de reserva não precisa rodar."
             echo "pular=sim" >> "$GITHUB_OUTPUT"
           fi

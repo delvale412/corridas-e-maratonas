@@ -1,6 +1,6 @@
 # Fotos de medalha colocadas à mão. Têm prioridade sobre as que o robô encontra.
 # Para editar: abra este arquivo no GitHub, clique no lápis (Edit), escreva e
-# clique em "Commit changes". A foto aparece no site na próxima atualização (22h)
+# clique em "Commit changes". A foto aparece no site na próxima atualização (20h11)
 # ou na hora, em Actions > "Atualizar corridas" > Run workflow.
 #
 # Uma prova por linha:   parte do nome da prova | link da foto (começando com https://)
