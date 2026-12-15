@@ -11,6 +11,11 @@
 "site": "https://www.even3.com.br/corridajesustransforma-797150",
 "visto": "2026-12-12"
 },
+"ac-66783": {
+"largada": "Em frente a Coliseu",
+"site": "https://www.braziltiming.com.br/evento/do-bar-a-pista-uma-historia-de-amizade-2026",
+"visto": "2026-12-15"
+},
 "al-56009": {
 "largada": "Estacionamento do Memorial à República",
 "organizador": "FMX Sports",
@@ -874,6 +879,18 @@
 "organizador": "Amanda Sousa",
 "site": "https://cronusride.com.br/event/corrida-full-energy",
 "visto": "2026-12-14"
+},
+"ce-66786": {
+"largada": "Náutico Atlético Cearense",
+"organizador": "Nova Letra Eventos Criativos",
+"site": "https://esportecorrida.com.br/v3/evento.php?evt=2965",
+"visto": "2026-12-15"
+},
+"ce-66787": {
+"largada": "Praça Capistrano de Abreu",
+"organizador": "Instituto Athos",
+"site": "https://esportecorrida.com.br/v3/evento.php?evt=2962",
+"visto": "2026-12-15"
 },
 "df-53125": {
 "largada": "Museu dos Povos Indígenas",
@@ -5138,6 +5155,17 @@
 "site": "https://www.cronometraeventos.com.br/evento.php?id=345",
 "visto": "2026-12-14"
 },
+"rs-66771": {
+"largada": "Av Ubatuba de Farias",
+"organizador": "Grupos Sinos",
+"site": "https://nexteventosbrasil.com/evento/day-run-tramandai",
+"visto": "2026-12-15"
+},
+"rs-66772": {
+"largada": "Pontal Shopping",
+"site": "https://nexteventosbrasil.com/evento/aquece-milhas-da-virada",
+"visto": "2026-12-15"
+},
 "sc-52910": {
 "largada": "Beira Mar Continental",
 "organizador": "Norte MKT Esportivo",
@@ -6491,6 +6519,11 @@
 "site": "https://www.onsport.com.br/events/280-1-corrida-jubileu-de-ouro-capao-bonito-sp",
 "visto": "2026-12-14"
 },
+"sp-66780": {
+"organizador": "Academia E-Fit",
+"site": "https://tvcomrunning.com.br/da-locutora-music-e-dance-fest-2027",
+"visto": "2026-12-15"
+},
 "to-66370": {
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2846",
 "visto": "2026-12-11"
@@ -6541,5 +6574,17 @@
 "organizador": "Instituto Agape",
 "site": "https://www.topchip.com.br/guara-run-2027",
 "visto": "2026-12-13"
+},
+"to-66776": {
+"largada": "Pista de Acesso Aeroporto Brig. Lysias Rodrigues",
+"organizador": "Igarana Carvalho",
+"site": "https://viaesporte.com/evento/treinao-fantasy-run",
+"visto": "2026-12-15"
+},
+"to-66777": {
+"largada": "Praia da Graciosa",
+"organizador": "Liga de Esporte de Araguaina",
+"site": "https://viaesporte.com/evento/25-meia-maratona-do-tocantins",
+"visto": "2026-12-15"
 }
 }
