@@ -27,6 +27,7 @@ import re
 import sys
 import threading
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import defaultdict
@@ -47,7 +48,7 @@ MODELO = PASTA_MODELO / "clip-visao.onnx"  # baixado na primeira vez (89 MB; for
 MODELO_URL = ("https://huggingface.co/Xenova/clip-vit-base-patch32/resolve/"
               "6b7c523703ae26e39be4b03774966f8571c7f523/onnx/vision_model_quantized.onnx")
 MODELO_SHA256 = "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299"
-VERSAO = 2              # aumente quando o leitor mudar, para reler tudo
+VERSAO = 3              # aumente quando o leitor mudar, para reler tudo
 NOTA_MINIMA = 0.86      # certeza mínima de que é uma medalha
 MAX_IMAGENS = 14        # por prova
 TEXTO_MINIMO = 900      # menos letras que isto = página montada com JavaScript
@@ -130,24 +131,34 @@ def com_folga(w, h, x, y, lado):
     return [round(w / novo, 3), round(x / novo, 3), round(y / novo, 3)]
 
 
+class Falha(Exception):
+    """Não deu para abrir agora. "recusada" = o site não mostra suas fotos fora dele."""
+
+
 def abrir_imagem(url):
-    """Lê a imagem na memória (nada é gravado). None se não der ou for pequena demais."""
+    """Lê a imagem na memória (nada é gravado). None se não servir (pequena, proibida de exibir)."""
     u = urllib.parse.quote(url, safe=":/?&=%#,;+@!()*'~$[]")
     if not c.permitido(u):
-        return None
+        raise Falha("robots")
     c.esperar(urllib.parse.urlsplit(u).netloc)
     try:
         with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": c.USER_AGENT}), timeout=25) as r:
             if not c.permitido(r.geturl()):
-                return None
+                raise Falha("robots")
             # o site pede ao navegador para não mostrar a imagem em outras páginas
             if (r.headers.get("Cross-Origin-Resource-Policy") or "cross-origin").strip().lower() != "cross-origin":
                 return None
             im = Image.open(io.BytesIO(r.read(9_000_000)))
             im.draft("RGB", (1300, 1300))
             im = ImageOps.exif_transpose(im).convert("RGBA")
+    except Falha:
+        raise
+    except urllib.error.HTTPError as e:
+        raise Falha("recusada" if e.code in (401, 403) else "rede")
+    except (OSError, ValueError, Image.DecompressionBombError) as e:
+        raise Falha("rede" if isinstance(e, (urllib.error.URLError, TimeoutError, ConnectionError)) else "ilegivel")
     except Exception:
-        return None
+        raise Falha("ilegivel")
     if min(im.size) < 110 or max(im.size) > 5 * min(im.size):
         return None
     im.thumbnail((720, 720))
@@ -320,6 +331,9 @@ def main():
     except (OSError, ValueError):
         cache = {}
     paginas, vistas = cache.get("paginas", {}), cache.get("imagens", {})
+    falhas = cache.get("falhas", {})  # imagem que não abriu: [dia, motivo]; tenta de novo depois
+    if cache.get("versao") != VERSAO:
+        vistas = {k: v for k, v in vistas.items() if v != [0]}  # antes, falha passageira ficava como "não é medalha"
     hoje = c.hoje_brasil()
     ids = {p["id"] for p in provas}
     paginas = {k: v for k, v in paginas.items() if k in ids}
@@ -383,7 +397,8 @@ def main():
                 continue
             ja.add(k)
             n += 1
-            if k not in vistas:
+            f = falhas.get(k)
+            if k not in vistas and not (f and (hoje - date.fromisoformat(f[0])).days < 5):
                 pedidos[urllib.parse.urlsplit(u).netloc].append((n, i, k, u))
         info["_lista"] = [(k, u) for k, u in lista if k in ja]
     unicas = {k for l in pedidos.values() for _, _, k, _ in l}
@@ -399,7 +414,10 @@ def main():
                 if k in pegas:
                     continue
                 pegas.add(k)
-            prontas.put((k, abrir_imagem(u)))
+            try:
+                prontas.put((k, abrir_imagem(u)))
+            except Falha as e:
+                prontas.put((k, e))
     if pedidos:
         olho = Olho()
         ex = ThreadPoolExecutor(24)
@@ -410,7 +428,10 @@ def main():
                 k, im = prontas.get(timeout=1)
             except queue.Empty:
                 continue
-            if im is None:
+            falhas.pop(k, None)
+            if isinstance(im, Falha):
+                falhas[k] = [hoje.isoformat(), str(im)]
+            elif im is None:
                 vistas[k] = [0]
             else:
                 nota, recorte = olho.procurar(im)
@@ -422,13 +443,16 @@ def main():
 
     for i, info in novas.items():
         # a foto que já é só da medalha vale mais que um recorte do cartaz
-        boas = [(len(vistas[k]) == 1, vistas[k][0], u, vistas[k][1:] or None) for k, u in info.pop("_lista", [])
+        lista = info.pop("_lista", [])
+        boas = [(len(vistas[k]) == 1, vistas[k][0], u, vistas[k][1:] or None) for k, u in lista
                 if vistas.get(k, [0])[0] >= NOTA_MINIMA]
         if boas:
             _, nota, u, rec = max(boas, key=lambda b: b[:2])
             info["foto"], info["nota"] = u, nota
             if rec:
                 info["recorte"] = rec[0]
+        elif any(falhas.get(k, ["", ""])[1] == "recusada" for k, _ in lista):
+            info["foto_no_site"] = True
         antiga = paginas.get(i, {})
         if (info.get("erro") or info.get("bloqueado")) and antiga.get("foto") and antiga.get("site") == info["site"]:
             info["foto"], info["nota"] = antiga["foto"], antiga.get("nota")
@@ -438,7 +462,8 @@ def main():
     usadas = {k for a in paginas.values() for k in a.get("chaves", [])} | {
         chave(p[f]) for p in provas for f in ("medalha_foto", "cartaz", "kit_foto") if p.get(f)}
     vistas = {k: v for k, v in vistas.items() if k in usadas}
-    CACHE.write_text(json.dumps({"paginas": paginas, "imagens": vistas}, ensure_ascii=False, sort_keys=True,
+    falhas = {k: v for k, v in falhas.items() if k in usadas}
+    CACHE.write_text(json.dumps({"versao": VERSAO, "paginas": paginas, "imagens": vistas, "falhas": falhas}, ensure_ascii=False, sort_keys=True,
                                 separators=(",", ":")).replace('},"', '},\n"'), encoding="utf-8")
     com = sum(1 for a in paginas.values() if a.get("foto"))
     print(f"Pronto em {(time.monotonic() - inicio) / 60:.0f} min: {com} provas com medalha reconhecida; "

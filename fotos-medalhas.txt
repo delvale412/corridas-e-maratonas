@@ -5,7 +5,10 @@
 #
 # Uma prova por linha:   parte do nome da prova | link da foto (começando com https://)
 # O link precisa ser da imagem (termina em .jpg, .png ou .webp, de preferência).
-# Links copiados do Instagram param de funcionar depois de alguns dias.
+# Link de foto copiado do Instagram para de funcionar depois de alguns dias.
+# Para o Instagram, use o link da PUBLICAÇÃO (no app: ... > Copiar link). Ela
+# aparece no painel da prova, no quadro oficial do Instagram:
+# One Move Run Brasil | https://www.instagram.com/p/XXXXXXXXXXX/
 #
 # Foto errada? Escreva "nenhuma" no lugar do link e ela sai do site:
 # Nome da prova | nenhuma

@@ -138,6 +138,18 @@ O reconhecimento pode errar de vez em quando. Para trocar uma foto errada,
 use fotos-medalhas.txt, que vale mais que o crawler (ou escreva "nenhuma"
 no lugar do link para só tirar a foto).
 
+PROVAS QUE NÃO ESTÃO NO CORRIDASBR (descobrir.py, grátis)
+Roda todo dia antes do crawler. Abre os calendários dos sites de inscrição
+que já aparecem nas provas (Chippower, Ticket Sports, Sympla e outros) e lê
+nome, data, cidade e distâncias das provas que faltam. Antes, testa cada
+site com provas já conhecidas: se errar, o site fica de fora. Uma prova
+nova só entra se não estiver repetida (mesmo dia, cidade e nome parecido).
+Respeita o robots.txt e espera 3 s entre acessos a cada site.
+
+PUBLICAÇÃO DO INSTAGRAM COM A MEDALHA
+Em fotos-medalhas.txt, cole o link da publicação (no app: ... > Copiar
+link). Ela aparece no painel da prova no quadro oficial do Instagram.
+
 FOTOS DA MEDALHA NO INSTAGRAM (grátis, pela busca do Google)
 O painel da prova pode mostrar um quadro oficial de busca do Google que
 procura "nome da prova medalha" só em publicações públicas do Instagram.

@@ -85,7 +85,9 @@ def _robots_de(raiz, partes):
             with urllib.request.urlopen(req, timeout=30) as r:
                 rp.parse(r.read().decode("utf-8", "replace").splitlines())
         except urllib.error.HTTPError as e:
-            if e.code in (400, 404, 410):  # sem robots.txt = sem restrições (padrão do protocolo, RFC 9309)
+            # Amazon S3 e parecidos respondem 403 "AccessDenied" em XML quando o arquivo não existe
+            deposito = e.code == 403 and b"<Code>AccessDenied</Code>" in e.read(2000)
+            if e.code in (400, 404, 410) or deposito:  # sem robots.txt = sem restrições (padrão do protocolo, RFC 9309)
                 rp.parse([])
             else:
                 print(f"  aviso: robots.txt de {raiz} deu erro {e.code}; não vou coletar", file=sys.stderr)
@@ -130,6 +132,9 @@ def sem_acento(s):
     return "".join(c for c in s if not unicodedata.combining(c)).lower().strip()
 
 
+NOMES_CIDADES = {}  # (cidade sem acento, UF) -> nome escrito certo
+
+
 def carregar_coordenadas():
     """Tabela (cidade sem acento, UF) -> (lat, lon). Dados públicos do IBGE via repositório MIT."""
     estados = {}
@@ -140,6 +145,7 @@ def carregar_coordenadas():
     txt = baixar(COORDS_URL).lstrip("﻿")
     for l in csv.DictReader(io.StringIO(txt)):
         uf = estados.get(l["codigo_uf"])
+        NOMES_CIDADES[(sem_acento(l["nome"]), uf)] = l["nome"]
         tabela[(sem_acento(l["nome"]), uf)] = (round(float(l["latitude"]), 4), round(float(l["longitude"]), 4))
     return tabela
 
@@ -270,6 +276,8 @@ def completar_detalhes(provas, limite=None):
     faltam = []
     for p in provas:
         c = cache.get(p["id"])
+        if p.get("origem"):
+            continue  # descoberta no site do organizador: não tem página no CorridasBR
         if not c or (hoje - date.fromisoformat(c.get("visto", "2000-01-01"))).days >= DIAS_VALIDADE:
             faltam.append(p)
     if limite is not None:
@@ -570,6 +578,8 @@ def aplicar_crawler(provas):
         # a página chamava de medalha, mas o reconhecimento olhou e não é (cartaz, tabela de medidas)
         if p.get("medalha_foto") and 0 < vistas.get(chave_imagem(p["medalha_foto"]), [0])[0] < 0.7:
             del p["medalha_foto"]
+        if a.get("foto_no_site") and not a.get("foto"):
+            p["foto_no_site"] = True  # o site não deixa mostrar as fotos dele em outra página
         if a.get("foto"):
             p["medalha_foto"], p["medalha_origem"] = a["foto"], "reconhecida"
             if a.get("recorte"):
@@ -898,11 +908,16 @@ def aplicar_fotos_manuais(provas):
             continue
         nome, url = (x.strip() for x in linha.split("|", 1))
         sem_foto = sem_acento(url) == "nenhuma"
+        post = re.match(r"https://(?:www\.)?instagram\.com/(?:[\w.]+/)?(p|reel)/([\w-]{6,40})", url)
         if not nome or not (sem_foto or url.startswith("https://")):
             continue
         alvo = sem_acento(nome)
         for p in provas:
             if alvo in sem_acento(p["nome"]):
+                if post:  # publicação do Instagram: aparece no quadro oficial deles, dentro do painel
+                    p["medalha_instagram"] = f"https://www.instagram.com/{post.group(1)}/{post.group(2)}/"
+                    n += 1
+                    continue
                 if sem_foto:
                     for k in ("medalha_foto", "medalha_origem", "medalha_fonte", "medalha_recorte"):
                         p.pop(k, None)
@@ -1047,6 +1062,9 @@ def main():
     todas.sort(key=lambda p: (p["data"], p["uf"], p["cidade"], p["nome"]))
     if not sem_detalhes:
         completar_detalhes(todas, limite)
+        if len(ufs) == len(UFS):
+            import descobrir  # provas que só aparecem nos sites de inscrição
+            print(f"Provas descobertas nos sites de inscrição: {descobrir.juntar(todas, coords, NOMES_CIDADES)}")
         if "--sem-inscricoes" not in args:
             completar_inscricoes(todas, limite_insc)
 
@@ -1064,7 +1082,7 @@ def main():
     # Nada é retirado por inscrição encerrada, prova realizada ou cancelada: tudo fica
     # na lista com um aviso (pedido do usuário). Provas realizadas que saíram do
     # calendário do CorridasBR são mantidas do arquivo anterior por DIAS_REALIZADAS dias.
-    antes = len(todas)
+    antes = sum(1 for p in todas if not p.get("origem"))  # só as do CorridasBR contam na trava
     try:
         provas_anteriores = json.loads(SAIDA.read_text(encoding="utf-8")).get("provas", [])
     except (OSError, ValueError):
@@ -1097,7 +1115,7 @@ def main():
     # Trava de segurança: se o site mudou e a coleta veio muito menor, não publica.
     try:
         # compara só com as provas futuras da vez anterior (as realizadas mantidas não contam)
-        anterior = sum(1 for p in provas_anteriores if not p.get("realizada"))
+        anterior = sum(1 for p in provas_anteriores if not p.get("realizada") and not p.get("origem"))
     except (OSError, ValueError):
         anterior = 0
     if len(ufs) == len(UFS) and anterior and antes < anterior * 0.5:
@@ -1107,6 +1125,7 @@ def main():
         "coletado_em": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "fonte": {"nome": "CorridasBR", "url": BASE + "/"},
         "total": len(todas),
+        "dos_sites_de_inscricao": sum(1 for p in todas if p.get("origem")),
         "com_aviso": {"realizadas": n_real, "canceladas": n_canc, "inscricoes_encerradas": n_enc},
         "cobertura": {
             "com_link_inscricao": sum(1 for p in todas if p.get("site")),

@@ -556,6 +556,9 @@ a.acao { text-decoration: none; display: inline-flex; align-items: center; }
 
 /* busca de fotos (quadro do Google) */
 .busca-fotos { grid-column: 1 / -1; }
+a.painel-foto.vazia { color: var(--destaque, inherit); text-decoration: none; font-weight: 600; }
+.painel-secao:has(.instagram-post) { grid-column: 1 / -1; }
+.instagram-post { display: block; width: min(100%, 420px); height: 560px; margin: 0 auto; border: 0; border-radius: 12px; background: #fff; }
 .painel-secao:has(.busca-fotos) { grid-column: 1 / -1; }
 .busca-fotos-resultado { min-height: 120px; }
 .busca-fotos-resultado .gsc-control-cse { padding: 0; background: transparent; border: 0; font-family: var(--corpo); }

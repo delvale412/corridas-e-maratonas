@@ -7,7 +7,11 @@ name: Atualizar corridas
 
 on:
   schedule:
-    - cron: "0 1 * * *"
+    # 22h17 de Brasília. O GitHub às vezes atrasa horários cheios (como 01:00) em
+    # muitas horas; os horários de reserva só coletam se a da noite não aconteceu.
+    - cron: "17 1 * * *"
+    - cron: "47 4 * * *"
+    - cron: "47 8 * * *"
   workflow_dispatch:
 
 permissions:
@@ -23,35 +27,58 @@ jobs:
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
+      - name: Ver se a coleta de hoje já foi feita
+        id: guarda
+        run: |
+          ultima=$(python3 -c "import json;print(json.load(open('dados/corridas.json'))['coletado_em'])" 2>/dev/null || echo 2000-01-01T00:00:00+00:00)
+          idade=$(( $(date -u +%s) - $(date -u -d "$ultima" +%s) ))
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" != "17 1 * * *" ] && [ "$idade" -lt 36000 ]; then
+            echo "Coleta feita há $((idade / 3600)) h; o horário de reserva não precisa rodar."
+            echo "pular=sim" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v5
+        if: steps.guarda.outputs.pular != 'sim'
         with:
           python-version: "3.12"
       - name: Lista rápida (calendário + o que já foi lido antes)
+        if: steps.guarda.outputs.pular != 'sim'
         run: python -u coletar.py --max-detalhes=0 --max-inscricoes=0
       - name: Publicar a lista rápida
+        if: steps.guarda.outputs.pular != 'sim'
         run: bash .github/gravar.sh "Atualiza calendário de corridas"
+      # Navegador e modelo de reconhecimento (crawler.py e descobrir.py). Se algo falhar
+      # aqui, a coleta comum continua valendo.
+      - name: Guardar o modelo de reconhecimento entre as rodadas
+        if: steps.guarda.outputs.pular != 'sim'
+        uses: actions/cache@v4
+        with:
+          path: modelo/clip-visao.onnx
+          key: clip-visao-583fd1110a51
+      - name: Instalar o navegador do crawler
+        if: steps.guarda.outputs.pular != 'sim'
+        continue-on-error: true
+        run: pip install -q -r requirements-crawler.txt
+      - name: Procurar provas novas nos sites de inscrição
+        if: steps.guarda.outputs.pular != 'sim'
+        continue-on-error: true
+        run: python -u descobrir.py --minutos=45
       - name: Coletar detalhes, valores, kits e fotos
+        if: steps.guarda.outputs.pular != 'sim'
         run: python -u coletar.py
         env:
           # chave da busca de imagens (Brave Search API); sem ela, a busca de medalhas fica desligada
           BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
           BRAVE_MAX_POR_DIA: ${{ vars.BRAVE_MAX_POR_DIA || '30' }}
       - name: Publicar os detalhes
+        if: steps.guarda.outputs.pular != 'sim'
         run: bash .github/gravar.sh "Atualiza detalhes das corridas"
-      # Crawler de medalhas: abre as páginas num navegador e reconhece a medalha nas imagens.
-      # Se falhar, o resto da coleta continua valendo.
-      - name: Guardar o modelo de reconhecimento entre as rodadas
-        uses: actions/cache@v4
-        with:
-          path: modelo/clip-visao.onnx
-          key: clip-visao-583fd1110a51
       - name: Procurar medalhas nas páginas e imagens
+        if: steps.guarda.outputs.pular != 'sim'
         continue-on-error: true
-        run: |
-          pip install -q -r requirements-crawler.txt
-          python -u crawler.py --minutos=90
+        run: python -u crawler.py --minutos=90
       - name: Juntar as medalhas à lista
+        if: steps.guarda.outputs.pular != 'sim'
         run: python -u coletar.py --max-detalhes=0 --max-inscricoes=0
       - name: Gravar se mudou
-        if: always()
+        if: always() && steps.guarda.outputs.pular != 'sim'
         run: bash .github/gravar.sh "Atualiza medalhas das corridas"

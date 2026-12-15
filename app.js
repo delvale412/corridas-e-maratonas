@@ -564,7 +564,7 @@ function secaoBuscaFotos(p, secao) {
   const b = botaoAcao("🔎 Ver fotos da medalha", null, buscar, "acao");
   caixa.appendChild(b);
   // sem foto oficial da medalha, a busca já abre sozinha junto com o painel
-  if (!p.medalha_foto) setTimeout(buscar, 0);
+  if (!p.medalha_foto && !p.foto_no_site) setTimeout(buscar, 0);
   return secao("Medalha no Instagram", caixa);
 }
 
@@ -583,8 +583,10 @@ function montarPainel(p, painel) {
     const par = lista.find(([x]) => x === t);
     if (!par) {
       if (t === "cartaz") continue;
-      fotos.appendChild(criar("div", "painel-foto vazia",
-        t === "medalha" ? "🏅 Sem foto oficial" : "🎽 Sem foto do kit"));
+      const site = t === "medalha" && p.foto_no_site && linkSeguro(p.site);
+      // o site da prova não deixa mostrar as fotos dele aqui: atalho direto para elas
+      fotos.appendChild(site ? linkExterno(site, "painel-foto vazia", "🏅 Fotos no site da prova ↗")
+        : criar("div", "painel-foto vazia", t === "medalha" ? "🏅 Sem foto oficial" : "🎽 Sem foto do kit"));
       continue;
     }
     const b = botaoAcao("", `Ampliar: ${TIPO_FOTO[t]}`, () => abrirFoto(p, t, par[1]), "painel-foto");
@@ -598,7 +600,16 @@ function montarPainel(p, painel) {
     fotos.appendChild(b);
   }
   painel.appendChild(secao("Fotos", fotos));
-  if (GOOGLE_CX) painel.appendChild(secaoBuscaFotos(p, secao));
+  const post = linkSeguro(p.medalha_instagram, true);
+  if (post && /^https:\/\/www\.instagram\.com\/(p|reel)\/[\w-]+\/$/.test(post)) {
+    // quadro oficial do Instagram com a publicação da medalha (público, sem login)
+    const quadro = document.createElement("iframe");
+    quadro.className = "instagram-post";
+    quadro.title = `Medalha no Instagram – ${p.nome}`;
+    quadro.loading = "lazy";
+    quadro.src = post + "embed/";
+    painel.appendChild(secao("Medalha no Instagram", quadro));
+  } else if (GOOGLE_CX) painel.appendChild(secaoBuscaFotos(p, secao));
 
   // kit
   const kit = criar("ul", "painel-kit");
@@ -731,7 +742,7 @@ function cartao({ p, km }) {
   abrir.setAttribute("aria-expanded", "false");
   abrir.setAttribute("aria-controls", painel.id);
   acoes.prepend(abrir);
-  const pag = linkSeguro(p.link, true);
+  const pag = !p.origem && linkSeguro(p.link, true);
   if (pag) acoes.appendChild(linkExterno(pag, "link-sutil", site ? "Detalhes no CorridasBR" : "Ver página da prova ↗"));
 
   li.append(blocoData(p), corpo, figuraMedalha(p, li), acoes, painel);
