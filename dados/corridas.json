@@ -1,24 +1,24 @@
 {
- "coletado_em": "2026-12-15T18:33:04+00:00",
+ "coletado_em": "2026-12-16T10:12:35+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
  },
- "total": 2962,
+ "total": 2964,
  "dos_sites_de_inscricao": 1351,
  "com_aviso": {
   "realizadas": 426,
   "canceladas": 6,
-  "inscricoes_encerradas": 218
+  "inscricoes_encerradas": 245
  },
  "cobertura": {
   "com_link_inscricao": 2957,
-  "com_valor": 1299,
-  "com_kit": 1426,
+  "com_valor": 1298,
+  "com_kit": 1425,
   "com_foto_medalha": 285,
   "com_foto_kit": 200,
-  "com_cartaz": 1197,
-  "com_instagram": 982
+  "com_cartaz": 1196,
+  "com_instagram": 981
  },
  "estados_com_erro": [],
  "provas": [
@@ -14949,7 +14949,8 @@
    "cartaz": "https://rogeriocustela.com.br/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-23-at-05.38.25.jpeg",
    "instagram": [
     "https://www.instagram.com/assessoriarogeriocustela/"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "mt-66375",
@@ -15337,7 +15338,8 @@
    "site": "https://www.084sports.com.br/evento/2nso",
    "inscricoes_ate": "2026-12-15",
    "preco_max": 90.0,
-   "preco_min": 45.0
+   "preco_min": 45.0,
+   "encerradas": true
   },
   {
    "id": "pi-x6cc8298c",
@@ -15414,7 +15416,8 @@
    "cartaz": "https://foureventos.com/uploads/1794075428200.jpg",
    "instagram": [
     "https://www.instagram.com/foureventosesportivos/"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "pr-63405",
@@ -16230,7 +16233,8 @@
     "Chip",
     "Sacola/mochila",
     "Hidratação"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "sc-65400",
@@ -16387,7 +16391,8 @@
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/628/5345627112026171723.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "sp-64280",
@@ -16992,7 +16997,8 @@
     "Número de peito"
    ],
    "preco_max": 40.0,
-   "preco_min": 40.0
+   "preco_min": 40.0,
+   "encerradas": true
   },
   {
    "id": "al-63932",
@@ -17133,7 +17139,8 @@
    "instagram": [
     "https://www.instagram.com/bergrunning/",
     "https://www.instagram.com/sporting.crono/"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "am-65936",
@@ -18265,7 +18272,8 @@
     "Número de peito",
     "Frutas/lanche"
    ],
-   "cartaz": "https://fpcorridas.com/upload/2026_11_08_10_11_50WhatsApp Image 2026-11-08 at 10.47.24.jpeg"
+   "cartaz": "https://fpcorridas.com/upload/2026_11_08_10_11_50WhatsApp Image 2026-11-08 at 10.47.24.jpeg",
+   "encerradas": true
   },
   {
    "id": "ce-xac56c37f",
@@ -19539,7 +19547,8 @@
    "inscricoes_ate": "2026-12-15",
    "instagram": [
     "https://www.instagram.com/atalaiachronos/"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "mg-66335",
@@ -19615,7 +19624,8 @@
     "Frutas/lanche"
    ],
    "preco_max": 100.0,
-   "preco_min": 100.0
+   "preco_min": 100.0,
+   "encerradas": true
   },
   {
    "id": "mg-66492",
@@ -20376,7 +20386,8 @@
     "Chip"
    ],
    "preco_max": 100.0,
-   "preco_min": 50.0
+   "preco_min": 50.0,
+   "encerradas": true
   },
   {
    "id": "pa-xfe245463",
@@ -20893,7 +20904,8 @@
     "Medalha",
     "Número de peito",
     "Chip"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "pe-xe8678ac9",
@@ -20940,11 +20952,11 @@
    "local_lon": -35.1008671
   },
   {
-   "id": "pe-64412",
-   "nome": "I Desafio da Cova da Onça",
+   "id": "pe-xbb12e324",
+   "nome": "Desafio da Cova da Onça",
    "data": "2026-12-20",
-   "cidade": "Jaboatão dos Guararapes",
    "uf": "PE",
+   "cidade": "Jaboatão dos Guararapes",
    "distancias": "10/5km",
    "km": [
     10.0,
@@ -20954,17 +20966,11 @@
     "5K",
     "10K"
    ],
-   "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64412",
+   "link": "https://running.life/pt/event/desafio-da-cova-da-onca",
+   "site": "https://running.life/pt/event/desafio-da-cova-da-onca",
+   "origem": "site",
    "lat": -8.113,
-   "lon": -35.015,
-   "largada": "Praça Ecológica do Curado III",
-   "site": "https://www.ticketsports.com.br/e/DESAFIO+DA+COVA+DA+ON%C3%87A+2026-88736",
-   "endereco": "Praça da Bíblia, Curado III, Jaboatão dos Guararapes/PE, Jaboatão dos Guararapes, PE, Brasil",
-   "inscricoes_ate": "2026-12-15",
-   "kit": [
-    "Medalha",
-    "Número de peito"
-   ]
+   "lon": -35.015
   },
   {
    "id": "pe-63679",
@@ -21333,7 +21339,8 @@
    "preco_max": 119.9,
    "preco_min": 29.9,
    "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/88710/5ebb6b5f285d4e19a9e7890160a06632639274887963050339.png",
-   "medalha_origem": "reconhecida"
+   "medalha_origem": "reconhecida",
+   "encerradas": true
   },
   {
    "id": "pr-xa4bb8f23",
@@ -22742,7 +22749,8 @@
    ],
    "endereco": "Avenida do Santuário, Içara, Santa Catarina",
    "local_lat": -28.730725150429244,
-   "local_lon": -49.328194856643684
+   "local_lon": -49.328194856643684,
+   "encerradas": true
   },
   {
    "id": "sc-62232",
@@ -23757,7 +23765,8 @@
    "inscricoes_ate": "2026-12-15",
    "kit": [
     "Número de peito"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "sp-52954",
@@ -23846,7 +23855,8 @@
     "Hidratação"
    ],
    "preco_max": 149.9,
-   "preco_min": 74.9
+   "preco_min": 74.9,
+   "encerradas": true
   },
   {
    "id": "sp-52898",
@@ -24450,7 +24460,8 @@
     "Frutas/lanche"
    ],
    "preco_max": 70.0,
-   "preco_min": 50.0
+   "preco_min": 50.0,
+   "encerradas": true
   },
   {
    "id": "pe-x3a7635ac",
@@ -28339,7 +28350,8 @@
     "Número de peito"
    ],
    "preco_max": 55.0,
-   "preco_min": 55.0
+   "preco_min": 55.0,
+   "encerradas": true
   },
   {
    "id": "ce-65234",
@@ -29145,7 +29157,8 @@
    "preco_max": 189.0,
    "preco_min": 79.5,
    "medalha_foto": "https://www.trichip.com.br/painel/upload/doc/inscricao/doc-023-23112026150535-2078750ea356ba9fd472655dec36c068.jpg",
-   "medalha_origem": "reconhecida"
+   "medalha_origem": "reconhecida",
+   "encerradas": true
   },
   {
    "id": "sc-61241",
@@ -29574,7 +29587,8 @@
    "kit": [
     "Camiseta",
     "Medalha"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "sp-59951",
@@ -29906,7 +29920,8 @@
     "Hidratação"
    ],
    "preco_max": 60.0,
-   "preco_min": 60.0
+   "preco_min": 60.0,
+   "encerradas": true
   },
   {
    "id": "ba-x94591b11",
@@ -30516,7 +30531,8 @@
    "site": "https://www.centraldasinscricoes.com.br/evento/9854/rafael-cunha-run-2027",
    "inscricoes_ate": "2026-12-15",
    "preco_max": 130.0,
-   "preco_min": 130.0
+   "preco_min": 130.0,
+   "encerradas": true
   },
   {
    "id": "ba-66621",
@@ -34280,7 +34296,8 @@
     "https://www.instagram.com/viaesporteoficial/"
    ],
    "medalha_foto": "https://viaesporte.com/assets/upload/evento/139950713f09bebdbe2da991b0a93361.webp",
-   "medalha_origem": "manual"
+   "medalha_origem": "manual",
+   "encerradas": true
   },
   {
    "id": "al-x63f5b214",
@@ -39646,38 +39663,21 @@
    "local_lon": -50.977439
   },
   {
-   "id": "rj-x5635e03f",
+   "id": "rj-66800",
    "nome": "Corrida Toca Raul Penedo",
    "data": "2027-01-23",
-   "uf": "RJ",
    "cidade": "Itatiaia",
-   "distancias": "7/2km",
+   "uf": "RJ",
+   "distancias": "7km",
    "km": [
-    7.0,
-    2.0
+    7.0
    ],
    "faixas": [
     "outras"
    ],
-   "link": "https://www.corridao.com.br/site/corrida/index/corrida-toca-raul-penedo.html",
-   "site": "https://www.corridao.com.br/site/corrida/index/corrida-toca-raul-penedo.html",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66800",
    "lat": -22.4897,
-   "lon": -44.5675,
-   "preco_min": 65.0,
-   "preco_max": 130.0,
-   "inscricoes_ate": "2027-01-18",
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Squeeze/garrafa"
-   ],
-   "cartaz": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1738_850770820261214.jpg",
-   "instagram": [
-    "https://www.instagram.com/corridaobr/"
-   ]
+   "lon": -44.5675
   },
   {
    "id": "rj-63522",
@@ -41584,6 +41584,23 @@
    "instagram": [
     "https://www.instagram.com/streetracebrasil1/"
    ]
+  },
+  {
+   "id": "mt-66788",
+   "nome": "Corrida Socorro",
+   "data": "2027-01-24",
+   "cidade": "Alta Floresta",
+   "uf": "MT",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/MT/mostracorrida.asp?escolha=66788",
+   "lat": -9.8667,
+   "lon": -56.0867
   },
   {
    "id": "mt-61490",
@@ -50479,6 +50496,34 @@
    "endereco": "Largada na Academia Profit, Praia de Campina, Rio Tinto - PB, Rio Tinto, PB"
   },
   {
+   "id": "pe-64412",
+   "nome": "I Desafio da Cova da Onça",
+   "data": "2027-02-14",
+   "cidade": "Jaboatão dos Guararapes",
+   "uf": "PE",
+   "distancias": "10/5km",
+   "km": [
+    10.0,
+    5.0
+   ],
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=64412",
+   "lat": -8.113,
+   "lon": -35.015,
+   "largada": "Praça Ecológica do Curado III",
+   "site": "https://www.ticketsports.com.br/e/DESAFIO+DA+COVA+DA+ON%C3%87A+2026-88736",
+   "endereco": "Praça da Bíblia, Curado III, Jaboatão dos Guararapes/PE, Jaboatão dos Guararapes, PE, Brasil",
+   "inscricoes_ate": "2026-12-15",
+   "kit": [
+    "Medalha",
+    "Número de peito"
+   ],
+   "encerradas": true
+  },
+  {
    "id": "pe-63925",
    "nome": "Ouro Xtrem - Corrida de Obstáculos",
    "data": "2027-02-14",
@@ -59161,7 +59206,8 @@
    "instagram": [
     "https://www.instagram.com/kmaisclube/"
    ],
-   "endereco": "Local e percurso: divulgação pela organização até 10/02/2027, Campo Grande, MS"
+   "endereco": "Local e percurso: divulgação pela organização até 10/02/2027, Campo Grande, MS",
+   "encerradas": true
   },
   {
    "id": "ms-65512",
@@ -63934,7 +63980,8 @@
    "inscricoes_ate": "2026-12-15",
    "instagram": [
     "https://www.instagram.com/corrida.vivermulher/"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "pb-66288",
@@ -64275,7 +64322,8 @@
    "cartaz": "https://viaesporte.com/assets/upload/evento/6d1e27c631432031f4b65f01e959561d.webp",
    "instagram": [
     "https://www.instagram.com/viaesporteoficial/"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "rs-x92238111",

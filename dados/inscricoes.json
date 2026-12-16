@@ -3541,12 +3541,6 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"ce-x944a3e5e": {
-"bloqueado": true,
-"site": "https://novopace.pagtickets.com.br/treinao-samuka-icapui__27685/",
-"versao": 7,
-"visto": "2026-12-15"
-},
 "ce-x9c08b083": {
 "cartaz": "https://cawnlooeeagopcqgegzh.supabase.co/storage/v1/object/sign/event-images/cce40808-bdc2-4660-9aa4-633ed441f958/bfa02aa7-7f4e-48e0-8781-3383aa97f81f.png?token=eyJraWQiOiI3NGI3NDI4Ny02MzVkLTQzNDAtYjVhYy0zMTliMjZiYjA2YTgiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJldmVudC1pbWFnZXMvY2NlNDA4MDgtYmRjMi00NjYwLTlhYTQtNjMzZWQ0NDFmOTU4L2JmYTAyYWE3LTdmNGUtNDhlMC04NzgxLTMzODNhYTk3ZjgxZi5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk0NDk3NDE2LCJleHAiOjIxMDk4NTc0MTZ9.A4_Im9eC0Wiz2Uqt_PmH8Qq76GV4_AG9xwdSsNiL5Ho",
 "instagram": [
@@ -10840,18 +10834,6 @@
 "versao": 7,
 "visto": "2026-12-12"
 },
-"pb-65557": {
-"cartaz": "https://correparaiba.com.br/uploads/eventos/277/5920827102026090648.jpeg",
-"encerradas": true,
-"inscricoes_ate": "2026-11-05",
-"instagram": [
-"https://www.instagram.com/web5.digital/",
-"https://www.instagram.com/correparaiba_/"
-],
-"site": "https://correparaiba.com.br/2-corrida-da-saude",
-"versao": 7,
-"visto": "2026-12-15"
-},
 "pb-65579": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/thumb/BJD5LYQ92KQRDO5UVM0O2QKZLV302T9XG0DUNAZ8L1OBUV4630.png",
 "endereco": "Avenida Cabo Branco, 2970, João Pessoa, PB, Brasil",
@@ -13486,18 +13468,6 @@
 "versao": 7,
 "visto": "2026-12-14"
 },
-"pr-x2f1c3e2d": {
-"cartaz": "https://images.sympla.com.br/6b1972f90c061-lg.jpg",
-"endereco": "DHOUSE, Rua José Sikorski 46, Curitiba - PR",
-"kit": [
-"Camiseta"
-],
-"local_lat": -25.42738,
-"local_lon": -49.3212,
-"site": "https://www.sympla.com.br/evento/confraternizacao-toda-joana-run/3679877",
-"versao": 7,
-"visto": "2026-12-15"
-},
 "pr-x2f400b77": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Curitiba, Paraná",
@@ -14943,17 +14913,6 @@
 "versao": 7,
 "visto": "2026-12-14"
 },
-"rj-x295d8050": {
-"cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/og/alem-da-corrida---iguacu-run-1797097183612.webp",
-"endereco": "Nova Iguaçu, Nova Iguaçu, RJ",
-"local_lat": -22.6955964,
-"local_lon": -43.4654372,
-"preco_max": 20.0,
-"preco_min": 20.0,
-"site": "https://giroingressos.com.br/e/alem-da-corrida-iguacu-run",
-"versao": 7,
-"visto": "2026-12-15"
-},
 "rj-x2b3079d3": {
 "instagram": [
 "https://www.instagram.com/esportecorrida/"
@@ -15034,25 +14993,6 @@
 "https://www.instagram.com/esportecorrida/"
 ],
 "site": "https://esportecorrida.com.br/v3/evento.php?evt=2856",
-"versao": 7,
-"visto": "2026-12-14"
-},
-"rj-x5635e03f": {
-"cartaz": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1738_850770820261214.jpg",
-"inscricoes_ate": "2027-01-18",
-"instagram": [
-"https://www.instagram.com/corridaobr/"
-],
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip",
-"Squeeze/garrafa"
-],
-"preco_max": 130.0,
-"preco_min": 65.0,
-"site": "https://www.corridao.com.br/site/corrida/index/corrida-toca-raul-penedo.html",
 "versao": 7,
 "visto": "2026-12-14"
 },
@@ -15909,15 +15849,6 @@
 "local_lat": -5.5755928,
 "local_lon": -36.9150235,
 "site": "https://running.life/pt/event/corrida-e-caminhada-irma-lindalva",
-"versao": 7,
-"visto": "2026-12-15"
-},
-"rn-x5077dd28": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Baraúna, State of Rio Grande do Norte",
-"local_lat": -5.0793353,
-"local_lon": -37.6171644,
-"site": "https://running.life/pt/event/corrida-da-saude-barauna",
 "versao": 7,
 "visto": "2026-12-15"
 },
@@ -20648,14 +20579,6 @@
 "site": "https://www.tfsports.com.br/eventos/5e108e0e-ef8a-46e9-8ee1-2766d12bdc1e",
 "versao": 7,
 "visto": "2026-12-12"
-},
-"sp-65339": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/R6FLTA2QLQ4V8PHC522SK8XDBOUVU117ZBXIROMY6AUSLC62AE.png",
-"encerradas": true,
-"endereco": "Flamma Bar :  R. Fortunato Faraone, 1427 - Vila Frezzarin, Americana - SP, 13465-660, 1427 , Americana, SP, Brasil",
-"site": "https://www.ticketsports.com.br/e/+7%C2%AA+CORRIDA+BAR+EM+BAR+-88913",
-"versao": 7,
-"visto": "2026-12-15"
 },
 "sp-65340": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/EWETVM1P6WX629CDYWV4FKE4HOZUZG7G451R98NAOIANGPJDDM.png",
