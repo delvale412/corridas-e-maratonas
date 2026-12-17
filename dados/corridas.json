@@ -1,18 +1,18 @@
 {
- "coletado_em": "2026-12-16T10:55:27+00:00",
+ "coletado_em": "2026-12-17T03:13:51+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
  },
- "total": 2974,
- "dos_sites_de_inscricao": 1357,
+ "total": 2987,
+ "dos_sites_de_inscricao": 1346,
  "com_aviso": {
-  "realizadas": 426,
-  "canceladas": 6,
-  "inscricoes_encerradas": 258
+  "realizadas": 432,
+  "canceladas": 5,
+  "inscricoes_encerradas": 265
  },
  "cobertura": {
-  "com_link_inscricao": 2969,
+  "com_link_inscricao": 2958,
   "com_valor": 1363,
   "com_kit": 1501,
   "com_foto_medalha": 295,
@@ -12895,7 +12895,8 @@
    "cartaz": "https://sportbro.com.br/sportbro/evento_img/web_679d374e97530ab2c195a9a195462ebd.jpeg",
    "instagram": [
     "https://www.instagram.com/sport.bro/"
-   ]
+   ],
+   "realizada": true
   },
   {
    "id": "pa-66672",
@@ -12917,7 +12918,8 @@
    "organizador": "Prefeitura Municipal",
    "site": "https://doity.com.br/auroradopara35anos",
    "cartaz": "https://grcmlesydpcd.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/OQwcvnO-c63O08Gc2Kv4OTbJttj5ik60dguiDIyyQ0wuo5SWn-jHOLW9wNbylNqI/n/grcmlesydpcd/b/dtysppobjmntbkp01/o/media/doity/eventos/evento-308183-banner.jpeg",
-   "endereco": "Rua Benedito Almeida (Rua Almeida), nº 196 / 198, Aurora do Pará, PA"
+   "endereco": "Rua Benedito Almeida (Rua Almeida), nº 196 / 198, Aurora do Pará, PA",
+   "realizada": true
   },
   {
    "id": "pe-66602",
@@ -12943,7 +12945,8 @@
    ],
    "instagram": [
     "https://www.instagram.com/realtiming_cronometragem/"
-   ]
+   ],
+   "realizada": true
   },
   {
    "id": "rn-x67e878bd",
@@ -12964,7 +12967,8 @@
    "cancelada": true,
    "instagram": [
     "https://www.instagram.com/wix/"
-   ]
+   ],
+   "realizada": true
   },
   {
    "id": "rs-x629d4c54",
@@ -12984,7 +12988,8 @@
    "lon": -55.7949,
    "endereco": "Alegrete, Rio Grande do Sul",
    "local_lat": -29.7906626,
-   "local_lon": -55.7953983
+   "local_lon": -55.7953983,
+   "realizada": true
   },
   {
    "id": "sp-xf787d358",
@@ -13005,7 +13010,8 @@
    "cartaz": "https://images.sympla.com.br/6b21218b21b9a-lg.jpg",
    "endereco": "Parque da Cidade de Itapevi, Rua Professor Dimarães Antônio Sandei Vila, Itapevi - SP",
    "local_lat": -23.54132,
-   "local_lon": -46.93466
+   "local_lon": -46.93466,
+   "realizada": true
   },
   {
    "id": "ce-64957",
@@ -14722,6 +14728,23 @@
    "endereco": "Praça da Estação centro de Raposos, Raposos, MG"
   },
   {
+   "id": "mg-66847",
+   "nome": "Treinão Especial De Natal Real Gym",
+   "data": "2026-12-19",
+   "cidade": "Tombos",
+   "uf": "MG",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66847",
+   "lat": -20.9086,
+   "lon": -42.0228
+  },
+  {
    "id": "mg-66119",
    "nome": "1º Treinão da Nutri - Corra com Propósito",
    "data": "2026-12-19",
@@ -15445,11 +15468,11 @@
    "preco_min": 19.9
   },
   {
-   "id": "pr-x7c655f3a",
+   "id": "pr-66839",
    "nome": "Peabiru Night Run",
    "data": "2026-12-19",
-   "uf": "PR",
    "cidade": "Peabiru",
+   "uf": "PR",
    "distancias": "5/2,5km",
    "km": [
     5.0,
@@ -15458,14 +15481,9 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/peabiru-night-run",
-   "site": "https://running.life/pt/event/peabiru-night-run",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=66839",
    "lat": -23.914,
-   "lon": -52.3431,
-   "endereco": "Peabiru, State of Paraná",
-   "local_lat": -23.9150011,
-   "local_lon": -52.3452448
+   "lon": -52.3431
   },
   {
    "id": "pr-66537",
@@ -18006,6 +18024,23 @@
    ]
   },
   {
+   "id": "ce-66811",
+   "nome": "Treinão Solidário Bike Sports",
+   "data": "2026-12-20",
+   "cidade": "Aracati",
+   "uf": "CE",
+   "distancias": "3km",
+   "km": [
+    3.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=66811",
+   "lat": -4.5583,
+   "lon": -37.7679
+  },
+  {
    "id": "ce-65536",
    "nome": "3ª Corrida de São Francisco de Paula",
    "data": "2026-12-20",
@@ -18630,7 +18665,8 @@
     "Boné/viseira"
    ],
    "preco_max": 99.9,
-   "preco_min": 99.9
+   "preco_min": 99.9,
+   "encerradas": true
   },
   {
    "id": "es-40852",
@@ -20133,6 +20169,40 @@
    "preco_min": 99.9
   },
   {
+   "id": "mt-66833",
+   "nome": "Tropa do Noel",
+   "data": "2026-12-20",
+   "cidade": "Sinop",
+   "uf": "MT",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/MT/mostracorrida.asp?escolha=66833",
+   "lat": -11.8604,
+   "lon": -55.5091
+  },
+  {
+   "id": "mt-66832",
+   "nome": "Tropa do Noel",
+   "data": "2026-12-20",
+   "cidade": "Sinop",
+   "uf": "MT",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/MT/mostracorrida.asp?escolha=66832",
+   "lat": -11.8604,
+   "lon": -55.5091
+  },
+  {
    "id": "mt-66500",
    "nome": "Cross Race Xtreme",
    "data": "2026-12-20",
@@ -21163,7 +21233,8 @@
     "Frutas/lanche"
    ],
    "preco_max": 120.0,
-   "preco_min": 50.0
+   "preco_min": 50.0,
+   "encerradas": true
   },
   {
    "id": "pe-64337",
@@ -21448,29 +21519,22 @@
    "organizador": "Patrick e Barzil Eventos"
   },
   {
-   "id": "pr-x01736a60",
-   "nome": "Corrida CFP - Batalhão Polícia Militar do Paraná",
+   "id": "pr-66846",
+   "nome": "Corrida CFP 26/27",
    "data": "2026-12-20",
-   "uf": "PR",
    "cidade": "Campo Mourão",
-   "distancias": "10/5/2,5km",
+   "uf": "PR",
+   "distancias": "5/2,5km",
    "km": [
-    10.0,
     5.0,
     2.5
    ],
    "faixas": [
-    "5K",
-    "10K"
+    "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-cfp-batalhao-policia-militar-do-parana",
-   "site": "https://running.life/pt/event/corrida-cfp-batalhao-policia-militar-do-parana",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=66846",
    "lat": -24.0463,
-   "lon": -52.378,
-   "endereco": "Campo Mourão, Paraná",
-   "local_lat": -24.0437988,
-   "local_lon": -52.3810674
+   "lon": -52.378
   },
   {
    "id": "pr-60968",
@@ -21575,6 +21639,23 @@
    "preco_max": 220.0,
    "preco_min": 24.0,
    "medalha_origem": "reconhecida"
+  },
+  {
+   "id": "pr-66838",
+   "nome": "5ª Corrida Porto a Porto - Vanderlei Cordeiro de Lima",
+   "data": "2026-12-20",
+   "cidade": "Porto Rico",
+   "uf": "PR",
+   "distancias": "13km",
+   "km": [
+    13.0
+   ],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=66838",
+   "lat": -22.7747,
+   "lon": -53.2677
   },
   {
    "id": "pr-63624",
@@ -23243,7 +23324,8 @@
     1.988,
     0.0,
     1.374
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "sp-64123",
@@ -23534,7 +23616,8 @@
     2.001,
     0.0,
     0.536
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "sp-66040",
@@ -24469,7 +24552,8 @@
     "Seguro"
    ],
    "preco_max": 59.9,
-   "preco_min": 19.9
+   "preco_min": 19.9,
+   "encerradas": true
   },
   {
    "id": "rn-xb811b040",
@@ -24845,7 +24929,8 @@
     "Sacola/mochila"
    ],
    "preco_max": 99.9,
-   "preco_min": 99.9
+   "preco_min": 99.9,
+   "encerradas": true
   },
   {
    "id": "mg-x1c495b05",
@@ -26787,11 +26872,11 @@
    "local_lon": -42.8023065
   },
   {
-   "id": "pr-x17dcf091",
-   "nome": "Dezember Fest Run - Japurá",
+   "id": "pr-66845",
+   "nome": "Dezember Fest Run - 6ª Edição",
    "data": "2026-12-27",
-   "uf": "PR",
    "cidade": "Japurá",
+   "uf": "PR",
    "distancias": "6km",
    "km": [
     6.0
@@ -26799,14 +26884,9 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/dezember-fest-run-japura",
-   "site": "https://running.life/pt/event/dezember-fest-run-japura",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=66845",
    "lat": -23.4693,
-   "lon": -52.5557,
-   "endereco": "Japurá, State of Paraná",
-   "local_lat": -23.4706237,
-   "local_lon": -52.5549638
+   "lon": -52.5557
   },
   {
    "id": "rj-66496",
@@ -28351,7 +28431,8 @@
    "preco_max": 170.0,
    "preco_min": 85.0,
    "medalha_foto": "https://grq09ypzhk2c.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/8ttIrx1MivcdOV1YVXzZgweT0TSuIgJ_NJojPzoVHjodWRW4Qo906EuCTujSpTyh/n/grq09ypzhk2c/b/quantoskm/o/evento-kit-capa/9afd1335-5995-4555-8324-bd3e8b315c1c.jpg",
-   "medalha_origem": "reconhecida"
+   "medalha_origem": "reconhecida",
+   "encerradas": true
   },
   {
    "id": "al-56009",
@@ -30724,11 +30805,11 @@
    ]
   },
   {
-   "id": "ce-x32abb10c",
-   "nome": "Corrida da Boa Viagem - Itaiçaba",
+   "id": "ce-66813",
+   "nome": "1ª Corrida da Boa Viagem",
    "data": "2027-01-09",
-   "uf": "CE",
    "cidade": "Itaiçaba",
+   "uf": "CE",
    "distancias": "5/3km",
    "km": [
     5.0,
@@ -30737,9 +30818,7 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-da-boa-viagem-itaicaba",
-   "site": "https://novopace.pagtickets.com.br/1a-corrida-da-boa-viagem__27362/",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=66813",
    "lat": -4.6715,
    "lon": -37.833
   },
@@ -34701,6 +34780,23 @@
    ]
   },
   {
+   "id": "mg-66831",
+   "nome": "Marchão Delas",
+   "data": "2027-01-16",
+   "cidade": "Nova Lima",
+   "uf": "MG",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66831",
+   "lat": -19.9758,
+   "lon": -43.8509
+  },
+  {
    "id": "mg-63941",
    "nome": "Pousão Night Run",
    "data": "2027-01-16",
@@ -35384,6 +35480,21 @@
    "endereco": "Itapetininga, São Paulo",
    "local_lat": -23.5823667,
    "local_lon": -48.0360803
+  },
+  {
+   "id": "sp-66835",
+   "nome": "Capoava Backyard",
+   "data": "2027-01-16",
+   "cidade": "Porto Feliz",
+   "uf": "SP",
+   "distancias": "",
+   "km": [],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66835",
+   "lat": -23.2093,
+   "lon": -47.5251
   },
   {
    "id": "sp-66780",
@@ -37884,27 +37995,21 @@
    ]
   },
   {
-   "id": "pr-x3f28c66c",
-   "nome": "Corrida do Padroeiro São Sebastião - Paranavaí",
+   "id": "pr-66842",
+   "nome": "2ª Corrida do Padroeiro",
    "data": "2027-01-17",
-   "uf": "PR",
    "cidade": "Paranavaí",
-   "distancias": "5/2,5km",
+   "uf": "PR",
+   "distancias": "5km",
    "km": [
-    5.0,
-    2.5
+    5.0
    ],
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-do-padroeiro-sao-sebastiao-paranavai",
-   "site": "https://running.life/pt/event/corrida-do-padroeiro-sao-sebastiao-paranavai",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=66842",
    "lat": -23.0816,
-   "lon": -52.4617,
-   "endereco": "Paranavaí, Paraná",
-   "local_lat": -23.0818946,
-   "local_lon": -52.4624412
+   "lon": -52.4617
   },
   {
    "id": "rj-65343",
@@ -38648,6 +38753,23 @@
    "local_lon": -49.5835665
   },
   {
+   "id": "sp-66820",
+   "nome": "XXV Corrida de Pedestre 7K",
+   "data": "2027-01-17",
+   "cidade": "Bálsamo",
+   "uf": "SP",
+   "distancias": "7km",
+   "km": [
+    7.0
+   ],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66820",
+   "lat": -20.7348,
+   "lon": -49.5865
+  },
+  {
    "id": "sp-63088",
    "nome": "Corrida Caminho do Ouro",
    "data": "2027-01-17",
@@ -38783,6 +38905,23 @@
    "instagram": [
     "https://www.instagram.com/oticketplay/"
    ]
+  },
+  {
+   "id": "sp-66834",
+   "nome": "4,3km da Gi",
+   "data": "2027-01-17",
+   "cidade": "São José dos Campos",
+   "uf": "SP",
+   "distancias": "4,3km",
+   "km": [
+    4.3
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66834",
+   "lat": -23.1896,
+   "lon": -45.8841
   },
   {
    "id": "sp-x73f00b4a",
@@ -39811,11 +39950,11 @@
    "local_lon": -42.8023065
   },
   {
-   "id": "pr-xa483063a",
-   "nome": "Force Run - Maringá",
+   "id": "pr-66844",
+   "nome": "Force Run - 2ª Edição",
    "data": "2027-01-23",
-   "uf": "PR",
    "cidade": "Maringá",
+   "uf": "PR",
    "distancias": "5km",
    "km": [
     5.0
@@ -39823,21 +39962,16 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/force-run-maringa",
-   "site": "https://running.life/pt/event/force-run-maringa",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=66844",
    "lat": -23.4205,
-   "lon": -51.9333,
-   "endereco": "Maringá, State of Paraná",
-   "local_lat": -23.4209995,
-   "local_lon": -51.9330558
+   "lon": -51.9333
   },
   {
-   "id": "pr-x20c8bc31",
-   "nome": "Corrida do Fogo de Paranavaí",
+   "id": "pr-66841",
+   "nome": "1ª Corrida do Fogo",
    "data": "2027-01-23",
-   "uf": "PR",
    "cidade": "Paranavaí",
+   "uf": "PR",
    "distancias": "5km",
    "km": [
     5.0
@@ -39845,14 +39979,9 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-do-fogo-de-paranavai",
-   "site": "https://running.life/pt/event/corrida-do-fogo-de-paranavai",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=66841",
    "lat": -23.0816,
-   "lon": -52.4617,
-   "endereco": "Paranavaí, Paraná",
-   "local_lat": -23.0818946,
-   "local_lon": -52.4624412
+   "lon": -52.4617
   },
   {
    "id": "pr-63978",
@@ -40321,11 +40450,11 @@
    "local_lon": -46.5536333
   },
   {
-   "id": "sp-x50249a8a",
-   "nome": "Corrida Run Connect - Votuporanga",
+   "id": "sp-66815",
+   "nome": "Corrida Run Connect",
    "data": "2027-01-23",
-   "uf": "SP",
    "cidade": "Votuporanga",
+   "uf": "SP",
    "distancias": "5km",
    "km": [
     5.0
@@ -40333,14 +40462,9 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-run-connect-votuporanga",
-   "site": "https://running.life/pt/event/corrida-run-connect-votuporanga",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66815",
    "lat": -20.4237,
-   "lon": -49.9781,
-   "endereco": "Votuporanga, São Paulo",
-   "local_lat": -20.4182055,
-   "local_lon": -49.976268
+   "lon": -49.9781
   },
   {
    "id": "al-66603",
@@ -44782,11 +44906,11 @@
    "inscricoes_ate": "2027-01-26"
   },
   {
-   "id": "ce-x36308553",
-   "nome": "Circuito Farmafórmula Run - Aracati",
+   "id": "ce-66812",
+   "nome": "Circuito FarmaFórmula Run - Etapa Aracati",
    "data": "2027-01-30",
-   "uf": "CE",
    "cidade": "Aracati",
+   "uf": "CE",
    "distancias": "5/3km",
    "km": [
     5.0,
@@ -44795,9 +44919,7 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/circuito-farmaformula-run-aracati",
-   "site": "https://novopace.pagtickets.com.br/circuito-farmaformula-run-etapa-aracati__26745/",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=66812",
    "lat": -4.5583,
    "lon": -37.7679
   },
@@ -46664,6 +46786,23 @@
    "endereco": "CAREAÇU MG"
   },
   {
+   "id": "mg-66824",
+   "nome": "AvantePro Race",
+   "data": "2027-01-31",
+   "cidade": "Congonhas",
+   "uf": "MG",
+   "distancias": "6km",
+   "km": [
+    6.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66824",
+   "lat": -20.4958,
+   "lon": -43.851
+  },
+  {
    "id": "mg-65777",
    "nome": "Corrida Rústica do 89º Aniversário de Governador Valadares",
    "data": "2027-01-31",
@@ -46684,6 +46823,23 @@
    "largada": "Av. Minas Gerais",
    "organizador": "LM Esportes",
    "site": "https://www.inscricaodecorrida.com.br/evento/corrida-rustica-do-89o-aniversario-de-governador-valadares"
+  },
+  {
+   "id": "mg-66828",
+   "nome": "Olhae Açai 2 Anos",
+   "data": "2027-01-31",
+   "cidade": "Ipatinga",
+   "uf": "MG",
+   "distancias": "5,6km",
+   "km": [
+    5.6
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66828",
+   "lat": -19.4703,
+   "lon": -42.5476
   },
   {
    "id": "mg-65937",
@@ -52765,6 +52921,25 @@
    ]
   },
   {
+   "id": "ce-66829",
+   "nome": "KTR Experience",
+   "data": "2027-02-21",
+   "cidade": "Iguatu",
+   "uf": "CE",
+   "distancias": "20/12km",
+   "km": [
+    20.0,
+    12.0
+   ],
+   "faixas": [
+    "10K",
+    "21K"
+   ],
+   "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=66829",
+   "lat": -6.3628,
+   "lon": -39.2892
+  },
+  {
    "id": "df-66023",
    "nome": "Desafio Cerrado Raiz Running",
    "data": "2027-02-21",
@@ -54039,11 +54214,11 @@
    "preco_min": 44.95
   },
   {
-   "id": "pr-x0118a94a",
+   "id": "pr-66840",
    "nome": "Rotary Run Paranavaí",
    "data": "2027-02-21",
-   "uf": "PR",
    "cidade": "Paranavaí",
+   "uf": "PR",
    "distancias": "5km",
    "km": [
     5.0
@@ -54051,14 +54226,9 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/rotary-run-paranavai",
-   "site": "https://running.life/pt/event/rotary-run-paranavai",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=66840",
    "lat": -23.0816,
-   "lon": -52.4617,
-   "endereco": "Paranavaí, Paraná",
-   "local_lat": -23.0818946,
-   "local_lon": -52.4624412
+   "lon": -52.4617
   },
   {
    "id": "rj-66645",
@@ -54087,6 +54257,25 @@
     "Número de peito",
     "Hidratação"
    ]
+  },
+  {
+   "id": "rj-66830",
+   "nome": "RunKazi",
+   "data": "2027-02-21",
+   "cidade": "Itaguaí",
+   "uf": "RJ",
+   "distancias": "10/5km",
+   "km": [
+    10.0,
+    5.0
+   ],
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=66830",
+   "lat": -22.8636,
+   "lon": -43.7798
   },
   {
    "id": "rj-xb09d1098",
@@ -57176,11 +57365,11 @@
    ]
   },
   {
-   "id": "pr-x3434f78b",
-   "nome": "Coop Run - Maringá",
+   "id": "pr-66843",
+   "nome": "2ª Coop Run",
    "data": "2027-02-28",
-   "uf": "PR",
    "cidade": "Maringá",
+   "uf": "PR",
    "distancias": "7km",
    "km": [
     7.0
@@ -57188,14 +57377,9 @@
    "faixas": [
     "outras"
    ],
-   "link": "https://running.life/pt/event/coop-run-maringa",
-   "site": "https://running.life/pt/event/coop-run-maringa",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=66843",
    "lat": -23.4205,
-   "lon": -51.9333,
-   "endereco": "Maringá, State of Paraná",
-   "local_lat": -23.4209995,
-   "local_lon": -51.9330558
+   "lon": -51.9333
   },
   {
    "id": "pr-65981",
@@ -75255,7 +75439,8 @@
     1.988,
     0.988,
     1.373
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "ma-xac94129c",

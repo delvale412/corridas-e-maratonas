@@ -3458,12 +3458,6 @@
 "versao": 7,
 "visto": "2026-12-14"
 },
-"ce-x32abb10c": {
-"bloqueado": true,
-"site": "https://novopace.pagtickets.com.br/1a-corrida-da-boa-viagem__27362/",
-"versao": 7,
-"visto": "2026-12-15"
-},
 "ce-x34c9be65": {
 "cartaz": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/55673a58-37d1-458f-a32c-8a48e134ea66/id-preview-d7d3de33--53fb6785-1139-47d7-aa9e-873a96f0e454.lovable.app-1773605270716.png",
 "site": "https://fcbsports.com.br/eventos/corrida-retro-70s-divas-e-velozes-7e5594",
@@ -3474,12 +3468,6 @@
 "site": "https://uticket.com.br/event/corridao-do-brigadista-treinao-beneficente/01MMIMW0W7L3Y6",
 "versao": 7,
 "visto": "2026-12-16"
-},
-"ce-x36308553": {
-"bloqueado": true,
-"site": "https://novopace.pagtickets.com.br/circuito-farmaformula-run-etapa-aracati__26745/",
-"versao": 7,
-"visto": "2026-12-15"
 },
 "ce-x47863142": {
 "cartaz": "https://images.sympla.com.br/6b12e79f8f59d-lg.jpg",
@@ -6322,22 +6310,6 @@
 "mg-65170": {
 "cartaz": "https://static.wixstatic.com/media/e8f06e_57433b4bab27403891d93868736c0c73~mv2.png/v1/fill/w_1671,h_941,al_c/e8f06e_57433b4bab27403891d93868736c0c73~mv2.png",
 "site": "https://www.multsportseventos.com/event-details/3-corrida-rustica-de-alto-caparao-mg",
-"versao": 7,
-"visto": "2026-12-16"
-},
-"mg-65207": {
-"cartaz": "https://sportbro.com.br/sportbro/evento_img/web_679d374e97530ab2c195a9a195462ebd.jpeg",
-"encerradas": true,
-"instagram": [
-"https://www.instagram.com/sport.bro/"
-],
-"kit": [
-"Camiseta",
-"Número de peito",
-"Chip",
-"Hidratação"
-],
-"site": "https://sportbro.com.br/v3/abcz-walk-n-run-kids-2026",
 "versao": 7,
 "visto": "2026-12-16"
 },
@@ -10468,13 +10440,6 @@
 "versao": 7,
 "visto": "2026-12-12"
 },
-"pa-66672": {
-"cartaz": "https://grcmlesydpcd.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/OQwcvnO-c63O08Gc2Kv4OTbJttj5ik60dguiDIyyQ0wuo5SWn-jHOLW9wNbylNqI/n/grcmlesydpcd/b/dtysppobjmntbkp01/o/media/doity/eventos/evento-308183-banner.jpeg",
-"endereco": "Rua Benedito Almeida (Rua Almeida), nº 196 / 198, Aurora do Pará, PA",
-"site": "https://doity.com.br/auroradopara35anos",
-"versao": 7,
-"visto": "2026-12-16"
-},
 "pa-66674": {
 "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1793712576603x191706057792182750/WhatsApp%20Image%202026-11-03%20at%2010.10.02.jpeg",
 "site": "https://centraldacorrida.com.br/evento/9%C2%B0corrida-lobos-da-amaz%C3%B4nia",
@@ -11934,21 +11899,6 @@
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/2HXESV4SM8ZYXF6DCWD9BYFC25MTJ2PII9NG0W1N2558V8SFQ2.png",
 "endereco": "Mouton Beach Club: Pousada Praia dos Carneiros, Tamandaré, PE, Brasil",
 "site": "https://www.ticketsports.com.br/e/CARNEIROS+RUN+2027-89283",
-"versao": 7,
-"visto": "2026-12-16"
-},
-"pe-66602": {
-"instagram": [
-"https://www.instagram.com/realtiming_cronometragem/"
-],
-"kit": [
-"Chip",
-"Hidratação",
-"Seguro"
-],
-"preco_max": 10.0,
-"preco_min": 10.0,
-"site": "https://www.realtiming.com.br/evento/treinao-tropa-dos-gemeos2026",
 "versao": 7,
 "visto": "2026-12-16"
 },
@@ -13462,15 +13412,6 @@
 "versao": 7,
 "visto": "2026-12-14"
 },
-"pr-x0118a94a": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Paranavaí, Paraná",
-"local_lat": -23.0818946,
-"local_lon": -52.4624412,
-"site": "https://running.life/pt/event/rotary-run-paranavai",
-"versao": 7,
-"visto": "2026-12-15"
-},
 "pr-x01537f88": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Cascavel, Paraná",
@@ -13479,15 +13420,6 @@
 "site": "https://running.life/pt/event/circuito-da-onca-cascavel",
 "versao": 7,
 "visto": "2026-12-15"
-},
-"pr-x01736a60": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Campo Mourão, Paraná",
-"local_lat": -24.0437988,
-"local_lon": -52.3810674,
-"site": "https://running.life/pt/event/corrida-cfp-batalhao-policia-militar-do-parana",
-"versao": 7,
-"visto": "2026-12-16"
 },
 "pr-x03a6b786": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
@@ -13577,15 +13509,6 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"pr-x17dcf091": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Japurá, State of Paraná",
-"local_lat": -23.4706237,
-"local_lon": -52.5549638,
-"site": "https://running.life/pt/event/dezember-fest-run-japura",
-"versao": 7,
-"visto": "2026-12-16"
-},
 "pr-x1998fade": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Ponta Grossa, Paraná",
@@ -13617,15 +13540,6 @@
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/DLTMBJW3N8T29BL4WIWVUNU120D9ZUKPCBDGBY9LQSH7IGIV8I.png",
 "endereco": "Madalosso: Avenida Manoel Ribas, 5875, Curitiba, PR, Brasil",
 "site": "https://www.ticketsports.com.br/e/premio-corridas-aent-2026-87640",
-"versao": 7,
-"visto": "2026-12-15"
-},
-"pr-x20c8bc31": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Paranavaí, Paraná",
-"local_lat": -23.0818946,
-"local_lon": -52.4624412,
-"site": "https://running.life/pt/event/corrida-do-fogo-de-paranavai",
 "versao": 7,
 "visto": "2026-12-15"
 },
@@ -13692,15 +13606,6 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"pr-x3434f78b": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Maringá, State of Paraná",
-"local_lat": -23.4209995,
-"local_lon": -51.9330558,
-"site": "https://running.life/pt/event/coop-run-maringa",
-"versao": 7,
-"visto": "2026-12-15"
-},
 "pr-x348e697b": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Matinhos, Paraná",
@@ -13739,15 +13644,6 @@
 "local_lat": -23.1087262,
 "local_lon": -50.3675124,
 "site": "https://running.life/pt/event/guaira-running",
-"versao": 7,
-"visto": "2026-12-15"
-},
-"pr-x3f28c66c": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Paranavaí, Paraná",
-"local_lat": -23.0818946,
-"local_lon": -52.4624412,
-"site": "https://running.life/pt/event/corrida-do-padroeiro-sao-sebastiao-paranavai",
 "versao": 7,
 "visto": "2026-12-15"
 },
@@ -13867,15 +13763,6 @@
 "versao": 7,
 "visto": "2026-12-14"
 },
-"pr-x7c655f3a": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Peabiru, State of Paraná",
-"local_lat": -23.9150011,
-"local_lon": -52.3452448,
-"site": "https://running.life/pt/event/peabiru-night-run",
-"versao": 7,
-"visto": "2026-12-16"
-},
 "pr-x7ddf9088": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Curitiba, Paraná",
@@ -13979,15 +13866,6 @@
 "local_lat": -25.3688228,
 "local_lon": -49.0753277,
 "site": "https://running.life/pt/event/the-hill-race",
-"versao": 7,
-"visto": "2026-12-15"
-},
-"pr-xa483063a": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Maringá, State of Paraná",
-"local_lat": -23.4209995,
-"local_lon": -51.9330558,
-"site": "https://running.life/pt/event/force-run-maringa",
 "versao": 7,
 "visto": "2026-12-15"
 },
@@ -16119,15 +15997,6 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"rn-x67e878bd": {
-"cancelada": true,
-"instagram": [
-"https://www.instagram.com/wix/"
-],
-"site": "https://www.mccrono.com.br/event-details/5-corrida-caico-em-movimento",
-"versao": 7,
-"visto": "2026-12-16"
-},
 "rn-x7d2b7d24": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "João Câmara, Rio Grande do Norte",
@@ -17593,15 +17462,6 @@
 "site": "https://running.life/pt/event/meia-maratona-do-mercado-publico",
 "versao": 7,
 "visto": "2026-12-15"
-},
-"rs-x629d4c54": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Alegrete, Rio Grande do Sul",
-"local_lat": -29.7906626,
-"local_lon": -55.7953983,
-"site": "https://running.life/pt/event/corre-night-alegrete",
-"versao": 7,
-"visto": "2026-12-16"
 },
 "rs-x645ede25": {
 "encerradas": true,
@@ -22487,15 +22347,6 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"sp-x50249a8a": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Votuporanga, São Paulo",
-"local_lat": -20.4182055,
-"local_lon": -49.976268,
-"site": "https://running.life/pt/event/corrida-run-connect-votuporanga",
-"versao": 7,
-"visto": "2026-12-15"
-},
 "sp-x515e1558": {
 "cartaz": "https://www.podiumchip.com.br/eventos/866-850535.jpeg",
 "inscricoes_ate": "2027-06-10",
@@ -24292,15 +24143,6 @@
 "site": "https://minhasinscricoes.com.br/Evento/MeiaMaratonaMaeAparecida",
 "versao": 7,
 "visto": "2026-12-14"
-},
-"sp-xf787d358": {
-"cartaz": "https://images.sympla.com.br/6b21218b21b9a-lg.jpg",
-"endereco": "Parque da Cidade de Itapevi, Rua Professor Dimarães Antônio Sandei Vila, Itapevi - SP",
-"local_lat": -23.54132,
-"local_lon": -46.93466,
-"site": "https://www.sympla.com.br/evento/treinao-nucorre/3683579",
-"versao": 7,
-"visto": "2026-12-16"
 },
 "sp-xf845f3b2": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
