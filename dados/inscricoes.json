@@ -3078,18 +3078,6 @@
 "versao": 7,
 "visto": "2026-12-12"
 },
-"ce-64957": {
-"cartaz": "https://runlife-events-banners.s3.sa-east-1.amazonaws.com/uploads/production/banners/863eea11-ee19-4176-ae13-37861372c38d_banner-treino-de-natal_thumbnail.webp",
-"endereco": "Arco Do Triunfo, Sobral, CE",
-"kit": [
-"Medalha",
-"Hidratação",
-"Frutas/lanche"
-],
-"site": "https://runlife.com.br/evento/treinao-natal-solidario",
-"versao": 7,
-"visto": "2026-12-17"
-},
 "ce-64958": {
 "cartaz": "https://runlife-events-banners.s3.sa-east-1.amazonaws.com/uploads/production/banners/1f8437e3-a1c4-415b-b638-8a8f76d5281f_banner_thumbnail.webp",
 "endereco": "Academia Muay Thai Pit Bull Fight, Sobral, CE",
@@ -9941,19 +9929,6 @@
 "versao": 7,
 "visto": "2026-12-17"
 },
-"mt-66498": {
-"instagram": [
-"https://www.instagram.com/racemtbr/"
-],
-"kit": [
-"Chip"
-],
-"preco_max": 70.0,
-"preco_min": 8.0,
-"site": "https://racemt.com.br/evento/corrida-so-francisco-xavier",
-"versao": 7,
-"visto": "2026-12-17"
-},
 "mt-66499": {
 "instagram": [
 "https://www.instagram.com/racemtbr/"
@@ -12636,18 +12611,6 @@
 "versao": 7,
 "visto": "2026-12-17"
 },
-"pe-x9e7452d6": {
-"cartaz": "https://images.even3.com/NzYSrgncVapArD3tWnzS6PtcO5Q=/1100x440/smart/https://static.even3.com/banner/26D3A8C1-418D-4D02-B6A0-3747B90EF41F.434f505a86f64aeda22d.png",
-"encerradas": true,
-"endereco": "Cabo de Santo Agostinho, Pernambuco",
-"kit": [
-"Hidratação",
-"Frutas/lanche"
-],
-"site": "https://www.even3.com.br/e/corre-mauriti-ultima-corrida-do-ano-2026-816727",
-"versao": 7,
-"visto": "2026-12-17"
-},
 "pe-xab801d95": {
 "site": "https://www.ticketsports.com.br/e/89286",
 "versao": 7,
@@ -14197,11 +14160,6 @@
 "versao": 7,
 "visto": "2026-12-14"
 },
-"pr-x596ecac0": {
-"site": "https://disposicao.com.br/corre-londrina-lupo-sport-2026",
-"versao": 7,
-"visto": "2026-12-17"
-},
 "pr-x6ca10fe2": {
 "site": "https://www.ticketsports.com.br/e/89291",
 "versao": 7,
@@ -15155,18 +15113,6 @@
 "site": "https://esportecorrida.com.br/v3/evento.php?evt=2934",
 "versao": 7,
 "visto": "2026-12-12"
-},
-"rj-66235": {
-"cartaz": "https://images.sympla.com.br/6b081069d29f7-lg.png",
-"endereco": "Palácio de Cristal, Rua Alfredo Pachá s/n, Centro, Petrópolis - RJ",
-"kit": [
-"Medalha"
-],
-"local_lat": -22.50578,
-"local_lon": -43.18398,
-"site": "https://www.sympla.com.br/evento/15-edicao-noel-runners-corrida-e-caminhada-solidaria/3667321?utm_campaign=race-15-edicao-noel-runners-corrida-e-caminhada-solidaria-2026",
-"versao": 7,
-"visto": "2026-12-17"
 },
 "rj-66239": {
 "cartaz": "https://corre.sfo3.cdn.digitaloceanspaces.com/31e86fc52cd7f43f16171c17c62604101.webp",
@@ -24889,19 +24835,6 @@
 "site": "https://www.onsport.com.br/events/279-body-run-5k-itarare-sp",
 "versao": 7,
 "visto": "2026-12-14"
-},
-"sp-xef3d5462": {
-"endereco": "Golden Square Shopping, Avenida Kennedy 700, São Bernardo do Campo - SP",
-"kit": [
-"Medalha",
-"Número de peito",
-"Hidratação"
-],
-"local_lat": -23.68352,
-"local_lon": -46.55734,
-"site": "https://www.sympla.com.br/evento/corre-golden-contra-a-fome-2a-edicao/3667689",
-"versao": 7,
-"visto": "2026-12-17"
 },
 "sp-xf03a5a18": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
