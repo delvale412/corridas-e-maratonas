@@ -32,7 +32,7 @@ jobs:
         run: |
           ultima=$(python3 -c "import json;print(json.load(open('dados/corridas.json'))['coletado_em'])" 2>/dev/null || echo 2000-01-01T00:00:00+00:00)
           idade=$(( $(date -u +%s) - $(date -u -d "$ultima" +%s) ))
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" != "11 23 * * *" ] && [ "$idade" -lt 36000 ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" != "11 23 * * *" ] && [ "$idade" -lt 72000 ]; then
             echo "Coleta feita há $((idade / 3600)) h; o horário de reserva não precisa rodar."
             echo "pular=sim" >> "$GITHUB_OUTPUT"
           fi

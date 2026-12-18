@@ -1040,23 +1040,30 @@ def main():
     print("Baixando coordenadas dos municípios...")
     coords = carregar_coordenadas()
     todas, erros, vistos = [], [], set()
-    for uf in ufs:
-        url = f"{BASE}/{uf.lower()}/Calendario.asp"
-        try:
-            texto = baixar(url, "cp1252")
-        except Exception as e:
-            print(f"{uf}: falhou ({e})")
-            erros.append(f"{uf}: {e}")
-            continue
-        provas = analisar_pagina(texto, uf, hoje)
-        print(f"{uf}: {len(provas)} provas")
-        for p in provas:
-            if p["id"] in vistos:
+    for tentativa in range(3):
+        if tentativa:  # o CorridasBR às vezes fica fora do ar por alguns minutos
+            print(f"Nada veio do CorridasBR; tentando de novo em 5 min ({tentativa}/2)...")
+            time.sleep(300)
+            erros.clear()
+        for uf in ufs:
+            url = f"{BASE}/{uf.lower()}/Calendario.asp"
+            try:
+                texto = baixar(url, "cp1252")
+            except Exception as e:
+                print(f"{uf}: falhou ({e})")
+                erros.append(f"{uf}: {e}")
                 continue
-            vistos.add(p["id"])
-            c = coords.get((sem_acento(p["cidade"]), uf))
-            p["lat"], p["lon"] = c if c else (None, None)
-            todas.append(p)
+            provas = analisar_pagina(texto, uf, hoje)
+            print(f"{uf}: {len(provas)} provas")
+            for p in provas:
+                if p["id"] in vistos:
+                    continue
+                vistos.add(p["id"])
+                c = coords.get((sem_acento(p["cidade"]), uf))
+                p["lat"], p["lon"] = c if c else (None, None)
+                todas.append(p)
+        if todas:
+            break
     if not todas:
         sys.exit("Nada coletado; mantendo o arquivo anterior.")
     todas.sort(key=lambda p: (p["data"], p["uf"], p["cidade"], p["nome"]))
