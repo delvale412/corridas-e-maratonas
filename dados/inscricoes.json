@@ -2811,13 +2811,6 @@
 "versao": 7,
 "visto": "2026-12-14"
 },
-"ba-xe25077f8": {
-"preco_max": 110.0,
-"preco_min": 110.0,
-"site": "https://tickets.siuni.com.br/eventos/2-desafio-da-starfitness",
-"versao": 7,
-"visto": "2026-12-15"
-},
 "ba-xe55ccd72": {
 "cartaz": "https://momentomajestoso.com.br/wp-content/uploads/mm-social/evento-13043-15358-d353a7f166a26faffda3.jpg",
 "instagram": [
@@ -4633,16 +4626,6 @@
 "versao": 7,
 "visto": "2026-12-16"
 },
-"es-xa61b6d0a": {
-"cartaz": "https://suainscricao.com/sistema/admin/uploads/images/padrao.jpg?v=1775481977",
-"encerradas": true,
-"endereco": "LARANJA DA TERRA - ES, LARANJA DA TERRA, ES",
-"preco_max": 80.0,
-"preco_min": 80.0,
-"site": "https://suainscricao.com/evento/1636",
-"versao": 7,
-"visto": "2026-12-17"
-},
 "es-xa6db6f94": {
 "cartaz": "https://suainscricao.com/organizador/uploads/eventos/fb20b5f992549f3ac9babf8106572f0d55b7f968.jpg?v=1793192718",
 "encerradas": true,
@@ -4756,12 +4739,6 @@
 "preco_max": 70.0,
 "preco_min": 60.0,
 "site": "https://suainscricao.com/evento/1a-corrida-pestalozzi-em-movimento",
-"versao": 7,
-"visto": "2026-12-15"
-},
-"es-xc97459a4": {
-"bloqueado": true,
-"site": "https://www.atleta.app/evento/2-corrida-studio-pirovanj",
 "versao": 7,
 "visto": "2026-12-15"
 },
@@ -7603,12 +7580,6 @@
 "versao": 7,
 "visto": "2026-12-14"
 },
-"mg-x1c495b05": {
-"bloqueado": true,
-"site": "https://www.atleta.app/evento/5km-com-jesus-carangola-2-edicao-2026",
-"versao": 7,
-"visto": "2026-12-17"
-},
 "mg-x1cbac557": {
 "cartaz": "https://static.even3.com/ogimage/815790.png",
 "endereco": "Pista Internacional de Bicicross (Aquileu Franco do Amaral) ???????, Betim, Minas Gerais",
@@ -7639,12 +7610,6 @@
 "Número de peito"
 ],
 "site": "https://extremecorridas.net.br/evento/corrida-paraiso-em-movimento-padre-paraiso-mg/",
-"versao": 7,
-"visto": "2026-12-17"
-},
-"mg-x24a90dfa": {
-"bloqueado": true,
-"site": "https://www.atleta.app/evento/2-corrida-de-reveillon",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -7823,12 +7788,6 @@
 "mg-x35ea627d": {
 "bloqueado": true,
 "site": "https://www.atleta.app/evento/2-corrida-tapabruba",
-"versao": 7,
-"visto": "2026-12-17"
-},
-"mg-x366a763c": {
-"bloqueado": true,
-"site": "https://www.atleta.app/evento/1-aniversario-orizania-runners",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -8026,12 +7985,6 @@
 "versao": 7,
 "visto": "2026-12-16"
 },
-"mg-x54279026": {
-"bloqueado": true,
-"site": "https://www.atleta.app/evento/2-trail-running-circuito-na-lama",
-"versao": 7,
-"visto": "2026-12-15"
-},
 "mg-x559613b3": {
 "cartaz": "https://storage.googleapis.com/amamoscorrer-3ad88.firebasestorage.app/events/de0d04a0-0a96-48d3-ad74-2fde1bc8032a/banner/3bbbeeeedd794bc0994ec866be50c0b1.png",
 "endereco": "Avenida Argentina, Parque do Bariri, Pará de Minas, MG",
@@ -8160,12 +8113,6 @@
 "versao": 7,
 "visto": "2026-12-17"
 },
-"mg-x6509ec78": {
-"bloqueado": true,
-"site": "https://www.atleta.app/evento/longao-de-natal-23k-fervedouro-miradouro",
-"versao": 7,
-"visto": "2026-12-17"
-},
 "mg-x65deb545": {
 "cartaz": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1715_743236820261215.jpg",
 "inscricoes_ate": "2027-02-25",
@@ -8224,22 +8171,6 @@
 },
 "mg-x6a3bf265": {
 "site": "https://gominhasinscricoes.com.br/evento/1-corrida-da-paroquia-sao-sebastiao-de-bugremg",
-"versao": 7,
-"visto": "2026-12-15"
-},
-"mg-x6c041970": {
-"inscricoes_ate": "2026-12-22",
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip",
-"Hidratação",
-"Frutas/lanche"
-],
-"preco_max": 120.0,
-"preco_min": 95.0,
-"site": "https://www.inscricaodecorrida.com.br/evento/corrida-rustica-95-anos-do-7bpm",
 "versao": 7,
 "visto": "2026-12-15"
 },
@@ -8691,12 +8622,6 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"mg-xa051a226": {
-"bloqueado": true,
-"site": "https://www.atleta.app/evento/1-corrida-de-rua-carlos-chagas",
-"versao": 7,
-"visto": "2026-12-17"
-},
 "mg-xa2e1900f": {
 "cartaz": "https://comp-01.keepsporting.com/images/big/99adf0cc-0a7b-4e1d-aa33-3dc56b08f9fa.jpg",
 "site": "https://keepsporting.com/cr/6aede5509a1c794cfeb047d2/2-corrida-ejc-sao-sebastiao-de-capitolio",
@@ -9063,12 +8988,6 @@
 "site": "https://www.inscricaodecorrida.com.br/evento/iv-festival-esquece-o-pace-de-corrida-em-trilhas",
 "versao": 7,
 "visto": "2026-12-16"
-},
-"mg-xea9a0c22": {
-"bloqueado": true,
-"site": "https://www.atleta.app/evento/4-treinao-de-aniversario-do-sangy",
-"versao": 7,
-"visto": "2026-12-15"
 },
 "mg-xee413dc8": {
 "cartaz": "https://images.sympla.com.br/6b136b4637084-lg.jpg",
@@ -14084,19 +14003,6 @@
 "versao": 7,
 "visto": "2026-12-14"
 },
-"pr-x5e533362": {
-"cartaz": "https://images.sympla.com.br/6b201ff4ede5d-lg.jpg",
-"endereco": "Parque Náutico, Avenida Marechal Floriano Peixoto s/n, Curitiba - PR",
-"gratuita": true,
-"kit": [
-"Frutas/lanche"
-],
-"local_lat": -25.50724,
-"local_lon": -49.23457,
-"site": "https://www.sympla.com.br/evento/versao-brasileira-cannes-run-club/3682912",
-"versao": 7,
-"visto": "2026-12-14"
-},
 "pr-x6ca10fe2": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Ponta Grossa, Paraná",
@@ -14169,16 +14075,6 @@
 "preco_max": 40.0,
 "preco_min": 40.0,
 "site": "https://www.timeticket.com.br/evento/meia-maratona-10-mx2is4mr",
-"versao": 7,
-"visto": "2026-12-14"
-},
-"pr-x8e265c82": {
-"cartaz": "https://images.sympla.com.br/6b203a084f646-lg.jpg",
-"endereco": "Parque Náutico, Avenida Marechal Floriano Peixoto s/n, Curitiba - PR",
-"gratuita": true,
-"local_lat": -25.50724,
-"local_lon": -49.23457,
-"site": "https://www.sympla.com.br/evento/corrida-e-caminhada-correndo-para-o-alvo-e-gp-trainer/3683134",
 "versao": 7,
 "visto": "2026-12-14"
 },
@@ -17496,24 +17392,6 @@
 "versao": 7,
 "visto": "2026-12-17"
 },
-"rs-x0b254667": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Três Forquilhas, Rio Grande do Sul",
-"local_lat": -29.5376347,
-"local_lon": -50.0623652,
-"site": "https://running.life/pt/event/circuito-trail-estacoes-tres-forquilhas",
-"versao": 7,
-"visto": "2026-12-15"
-},
-"rs-x10c363f9": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio Grande, Rio Grande do Sul",
-"local_lat": -32.0407893,
-"local_lon": -52.1016953,
-"site": "https://running.life/pt/event/corrida-por-do-sol-rio-grande",
-"versao": 7,
-"visto": "2026-12-15"
-},
 "rs-x13a1aee4": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Encantado, Rio Grande do Sul",
@@ -18146,15 +18024,6 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"rs-x9f376616": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio Grande, Rio Grande do Sul",
-"local_lat": -32.0407893,
-"local_lon": -52.1016953,
-"site": "https://running.life/pt/event/corrida-tchau-rio-grande",
-"versao": 7,
-"visto": "2026-12-17"
-},
 "rs-xa17fdb91": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Caxias do Sul, Rio Grande do Sul",
@@ -18326,15 +18195,6 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"rs-xbfd6a508": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Capão da Canoa, Rio Grande do Sul",
-"local_lat": -29.7579686,
-"local_lon": -50.0173399,
-"site": "https://running.life/pt/event/rustica-do-42o-bpm",
-"versao": 7,
-"visto": "2026-12-15"
-},
 "rs-xc060fc47": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "São Luiz Gonzaga, State of Rio Grande do Sul",
@@ -18395,15 +18255,6 @@
 "local_lat": -28.2622601,
 "local_lon": -52.4102795,
 "site": "https://running.life/pt/event/circuito-sesc-de-corridas-passo-fundo",
-"versao": 7,
-"visto": "2026-12-15"
-},
-"rs-xd2465c30": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "São Leopoldo, Rio Grande do Sul",
-"local_lat": -29.7607417,
-"local_lon": -51.1480174,
-"site": "https://running.life/pt/event/night-run-casa-do-celular-sao-leopoldo",
 "versao": 7,
 "visto": "2026-12-15"
 },
@@ -18476,15 +18327,6 @@
 "versao": 7,
 "visto": "2026-12-17"
 },
-"rs-xe7cdf25a": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Palmeira das Missões, State of Rio Grande do Sul",
-"local_lat": -27.9013019,
-"local_lon": -53.311712,
-"site": "https://running.life/pt/event/trail-run-sesc-palmeira-das-missoes",
-"versao": 7,
-"visto": "2026-12-17"
-},
 "rs-xebcdd3b1": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Veranópolis, Rio Grande do Sul",
@@ -18500,15 +18342,6 @@
 "local_lat": -29.2238257,
 "local_lon": -51.3456056,
 "site": "https://running.life/pt/event/corre-trilhas-e-montanhas-nova-milano",
-"versao": 7,
-"visto": "2026-12-15"
-},
-"rs-xefc31a09": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Pinto Bandeira, State of Rio Grande do Sul",
-"local_lat": -29.0973841,
-"local_lon": -51.4503562,
-"site": "https://running.life/pt/event/rustica-e-caminhada-da-festa-do-pessego-pinto-bandeira",
 "versao": 7,
 "visto": "2026-12-15"
 },
@@ -18539,15 +18372,6 @@
 "site": "https://running.life/pt/event/corre-carazinho",
 "versao": 7,
 "visto": "2026-12-17"
-},
-"rs-xfb28a6a0": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "São José do Norte, State of Rio Grande do Sul",
-"local_lat": -32.0156276,
-"local_lon": -52.0336194,
-"site": "https://running.life/pt/event/corrida-verao-alto-astral",
-"versao": 7,
-"visto": "2026-12-15"
 },
 "sc-52910": {
 "site": "https://www.circuitodasestacoes.com.br/florianopolis/verao",
@@ -24050,23 +23874,6 @@
 "site": "https://www.ticketsports.com.br/e/urban-trail-run-pedra-grande-88810",
 "versao": 7,
 "visto": "2026-12-15"
-},
-"sp-xbb64940b": {
-"cartaz": "https://images.sympla.com.br/6b218d1007fba-lg.jpg",
-"endereco": "Praça 9 de Julho, Praça Nove de Julho 49, Fartura - SP",
-"inscricoes_ate": "2026-12-29",
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip",
-"Hidratação"
-],
-"local_lat": -23.38866,
-"local_lon": -49.51034,
-"site": "https://www.sympla.com.br/evento/1-corrida-de-fim-de-ano-fartura-2026/3684061",
-"versao": 7,
-"visto": "2026-12-17"
 },
 "sp-xbb6636af": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",

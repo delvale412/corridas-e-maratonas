@@ -1,23 +1,23 @@
 {
- "coletado_em": "2026-12-17T04:03:00+00:00",
+ "coletado_em": "2026-12-18T02:11:24+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
  },
- "total": 3005,
- "dos_sites_de_inscricao": 1364,
+ "total": 3020,
+ "dos_sites_de_inscricao": 1342,
  "com_aviso": {
-  "realizadas": 432,
+  "realizadas": 437,
   "canceladas": 6,
-  "inscricoes_encerradas": 296
+  "inscricoes_encerradas": 293
  },
  "cobertura": {
-  "com_link_inscricao": 3000,
-  "com_valor": 1441,
-  "com_kit": 1583,
+  "com_link_inscricao": 2978,
+  "com_valor": 1436,
+  "com_kit": 1580,
   "com_foto_medalha": 319,
   "com_foto_kit": 227,
-  "com_cartaz": 1324,
+  "com_cartaz": 1323,
   "com_instagram": 1098
  },
  "estados_com_erro": [],
@@ -13042,7 +13042,8 @@
    "encerradas": true,
    "instagram": [
     "https://www.instagram.com/runlife_inscricoes/"
-   ]
+   ],
+   "realizada": true
   },
   {
    "id": "mt-66498",
@@ -13070,7 +13071,8 @@
    ],
    "instagram": [
     "https://www.instagram.com/racemtbr/"
-   ]
+   ],
+   "realizada": true
   },
   {
    "id": "pe-x9e7452d6",
@@ -13097,7 +13099,8 @@
     "Frutas/lanche"
    ],
    "cartaz": "https://images.even3.com/NzYSrgncVapArD3tWnzS6PtcO5Q=/1100x440/smart/https://static.even3.com/banner/26D3A8C1-418D-4D02-B6A0-3747B90EF41F.434f505a86f64aeda22d.png",
-   "endereco": "Cabo de Santo Agostinho, Pernambuco"
+   "endereco": "Cabo de Santo Agostinho, Pernambuco",
+   "realizada": true
   },
   {
    "id": "rj-66235",
@@ -13124,7 +13127,8 @@
    "cartaz": "https://images.sympla.com.br/6b081069d29f7-lg.png",
    "endereco": "Palácio de Cristal, Rua Alfredo Pachá s/n, Centro, Petrópolis - RJ",
    "local_lat": -22.50578,
-   "local_lon": -43.18398
+   "local_lon": -43.18398,
+   "realizada": true
   },
   {
    "id": "sp-xef3d5462",
@@ -13149,7 +13153,8 @@
    ],
    "endereco": "Golden Square Shopping, Avenida Kennedy 700, São Bernardo do Campo - SP",
    "local_lat": -23.68352,
-   "local_lon": -46.55734
+   "local_lon": -46.55734,
+   "realizada": true
   },
   {
    "id": "ap-65267",
@@ -13202,6 +13207,23 @@
    "organizador": "Cleison Aguiar",
    "site": "https://centraldacorrida.com.br/evento/1corrida-da-galera-do-poste",
    "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1797385456641x362680772300250100/1003919153.jpg"
+  },
+  {
+   "id": "mg-66859",
+   "nome": "Treinão Solidário - Cada Passo Faz A Diferença",
+   "data": "2026-12-18",
+   "cidade": "Caparaó",
+   "uf": "MG",
+   "distancias": "4km",
+   "km": [
+    4.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66859",
+   "lat": -20.5289,
+   "lon": -41.9061
   },
   {
    "id": "pr-xadbafc59",
@@ -14372,6 +14394,23 @@
    "endereco": "Parque do Rangedor, Avenida Deputado Luís Eduardo Magalhães SN, São Luís - MA",
    "local_lat": -2.49362,
    "local_lon": -44.26362
+  },
+  {
+   "id": "mg-66860",
+   "nome": "Corrida Das Luzes - Aniversário Da Grazi",
+   "data": "2026-12-19",
+   "cidade": "Alto Caparaó",
+   "uf": "MG",
+   "distancias": "4,5km",
+   "km": [
+    4.5
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66860",
+   "lat": -20.431,
+   "lon": -41.8738
   },
   {
    "id": "mg-65542",
@@ -18643,25 +18682,23 @@
    ]
   },
   {
-   "id": "es-xa61b6d0a",
-   "nome": "The End - Laranja da Terra",
+   "id": "es-66861",
+   "nome": "Treinão Coletivo: The End - 2ª Edição",
    "data": "2026-12-20",
-   "uf": "ES",
    "cidade": "Laranja da Terra",
-   "distancias": "",
-   "km": [],
-   "faixas": [
-    "outras"
+   "uf": "ES",
+   "distancias": "10/5km",
+   "km": [
+    10.0,
+    5.0
    ],
-   "link": "https://running.life/pt/event/the-end-laranja-da-terra",
-   "site": "https://suainscricao.com/evento/1636",
-   "origem": "site",
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://www.corridasbr.com.br/ES/mostracorrida.asp?escolha=66861",
    "lat": -19.8994,
-   "lon": -41.0621,
-   "preco_min": 80.0,
-   "preco_max": 80.0,
-   "encerradas": true,
-   "endereco": "LARANJA DA TERRA - ES, LARANJA DA TERRA, ES"
+   "lon": -41.0621
   },
   {
    "id": "es-64552",
@@ -19323,6 +19360,23 @@
    "cartaz": "https://img.uticket.com.br/event/01MEQQ9F7EFIRO/l"
   },
   {
+   "id": "mg-66856",
+   "nome": "Treinão Fim De Ano Carangola Running",
+   "data": "2026-12-20",
+   "cidade": "Carangola",
+   "uf": "MG",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66856",
+   "lat": -20.7343,
+   "lon": -42.0313
+  },
+  {
    "id": "mg-66533",
    "nome": "Desafio Superação 2026",
    "data": "2026-12-20",
@@ -19343,11 +19397,11 @@
    "site": "https://silksports.com.br/desafio-superacao-corrida-rustica-5km__27601/"
   },
   {
-   "id": "mg-xa051a226",
-   "nome": "Corrida de Rua Carlos Chagas",
+   "id": "mg-66854",
+   "nome": "1ª Corrida de Rua de Carlos Chagas",
    "data": "2026-12-20",
-   "uf": "MG",
    "cidade": "Carlos Chagas",
+   "uf": "MG",
    "distancias": "5km",
    "km": [
     5.0
@@ -19355,9 +19409,7 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-de-rua-carlos-chagas",
-   "site": "https://www.atleta.app/evento/1-corrida-de-rua-carlos-chagas",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66854",
    "lat": -17.6973,
    "lon": -40.7723
   },
@@ -19473,6 +19525,23 @@
    ]
   },
   {
+   "id": "mg-66849",
+   "nome": "Longão De Natal 23k - Fervedouro A Miradouro",
+   "data": "2026-12-20",
+   "cidade": "Fervedouro",
+   "uf": "MG",
+   "distancias": "23km",
+   "km": [
+    23.0
+   ],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66849",
+   "lat": -20.726,
+   "lon": -42.279
+  },
+  {
    "id": "mg-62598",
    "nome": "Toca do Índio Run",
    "data": "2026-12-20",
@@ -19567,31 +19636,6 @@
    "instagram": [
     "https://www.instagram.com/corridaobr/"
    ]
-  },
-  {
-   "id": "mg-x6509ec78",
-   "nome": "Longao De Natal 23k Fervedouro Miradouro",
-   "data": "2026-12-20",
-   "uf": "MG",
-   "cidade": "Miradouro",
-   "distancias": "23/20/15/10/5km",
-   "km": [
-    23.0,
-    20.0,
-    15.0,
-    10.0,
-    5.0
-   ],
-   "faixas": [
-    "5K",
-    "10K",
-    "21K"
-   ],
-   "link": "https://www.atleta.app/evento/longao-de-natal-23k-fervedouro-miradouro",
-   "site": "https://www.atleta.app/evento/longao-de-natal-23k-fervedouro-miradouro",
-   "origem": "site",
-   "lat": -20.8899,
-   "lon": -42.3458
   },
   {
    "id": "mg-66332",
@@ -19853,6 +19897,23 @@
    "link": "https://www.atleta.app/evento/2-corrida-tapabruba",
    "site": "https://www.atleta.app/evento/2-corrida-tapabruba",
    "origem": "site",
+   "lat": -19.7621,
+   "lon": -41.608
+  },
+  {
+   "id": "mg-66858",
+   "nome": "2° Corrida De Taparuba - A Terra Que Produz",
+   "data": "2026-12-20",
+   "cidade": "Taparuba",
+   "uf": "MG",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66858",
    "lat": -19.7621,
    "lon": -41.608
   },
@@ -22702,11 +22763,11 @@
    "preco_min": 55.0
   },
   {
-   "id": "rs-xe7cdf25a",
-   "nome": "Trail Run Sesc Palmeira das Missões",
+   "id": "rs-66863",
+   "nome": "1º Trail Run SESC Palmeira das Missões",
    "data": "2026-12-20",
-   "uf": "RS",
    "cidade": "Palmeira das Missões",
+   "uf": "RS",
    "distancias": "10/5km",
    "km": [
     10.0,
@@ -22716,14 +22777,9 @@
     "5K",
     "10K"
    ],
-   "link": "https://running.life/pt/event/trail-run-sesc-palmeira-das-missoes",
-   "site": "https://running.life/pt/event/trail-run-sesc-palmeira-das-missoes",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66863",
    "lat": -27.9007,
-   "lon": -53.3134,
-   "endereco": "Palmeira das Missões, State of Rio Grande do Sul",
-   "local_lat": -27.9013019,
-   "local_lon": -53.311712
+   "lon": -53.3134
   },
   {
    "id": "rs-66191",
@@ -24790,11 +24846,11 @@
    "preco_min": 50.0
   },
   {
-   "id": "mg-x366a763c",
-   "nome": "Aniversário Orizânia Runners",
+   "id": "mg-66848",
+   "nome": "1º Aniversário Orizânia Runners",
    "data": "2026-12-23",
-   "uf": "MG",
    "cidade": "Orizânia",
+   "uf": "MG",
    "distancias": "5km",
    "km": [
     5.0
@@ -24802,9 +24858,7 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/aniversario-orizania-runners",
-   "site": "https://www.atleta.app/evento/1-aniversario-orizania-runners",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66848",
    "lat": -20.5142,
    "lon": -42.1991
   },
@@ -24878,6 +24932,23 @@
    "largada": "Praça Central",
    "organizador": "Prefeitura Municipal",
    "site": "https://www.ucrsm.com.br/2rusticadeitacurubi/"
+  },
+  {
+   "id": "mg-66903",
+   "nome": "Minas Trail - Treinão De Natal",
+   "data": "2026-12-24",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "distancias": "10km",
+   "km": [
+    10.0
+   ],
+   "faixas": [
+    "10K"
+   ],
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66903",
+   "lat": -19.9102,
+   "lon": -43.9266
   },
   {
    "id": "mg-65210",
@@ -25139,11 +25210,11 @@
    "encerradas": true
   },
   {
-   "id": "mg-x1c495b05",
-   "nome": "Corrida 5km com Jesus - Carangola",
+   "id": "mg-66855",
+   "nome": "2ª Corrida 5km Com Jesus",
    "data": "2026-12-26",
-   "uf": "MG",
    "cidade": "Carangola",
+   "uf": "MG",
    "distancias": "5km",
    "km": [
     5.0
@@ -25151,18 +25222,16 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-5km-com-jesus-carangola",
-   "site": "https://www.atleta.app/evento/5km-com-jesus-carangola-2-edicao-2026",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66855",
    "lat": -20.7343,
    "lon": -42.0313
   },
   {
-   "id": "mg-x24a90dfa",
-   "nome": "Corrida de Réveillon - Manhumirim",
+   "id": "mg-66852",
+   "nome": "2ª Corrida De Réveillon",
    "data": "2026-12-26",
-   "uf": "MG",
    "cidade": "Manhumirim",
+   "uf": "MG",
    "distancias": "5km",
    "km": [
     5.0
@@ -25170,9 +25239,7 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-de-reveillon-manhumirim",
-   "site": "https://www.atleta.app/evento/2-corrida-de-reveillon",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66852",
    "lat": -20.3591,
    "lon": -41.9589
   },
@@ -25540,7 +25607,7 @@
   },
   {
    "id": "sp-59019",
-   "nome": "32ª Night Run Show",
+   "nome": "30ª Night Run Show",
    "data": "2026-12-26",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -27706,11 +27773,11 @@
    "local_lon": -53.49908
   },
   {
-   "id": "rs-x9f376616",
-   "nome": "Corrida Tchau - Rio Grande",
+   "id": "rs-66864",
+   "nome": "Corrida Tchau 2026",
    "data": "2026-12-27",
-   "uf": "RS",
    "cidade": "Rio Grande",
+   "uf": "RS",
    "distancias": "10/5/3km",
    "km": [
     10.0,
@@ -27721,14 +27788,9 @@
     "5K",
     "10K"
    ],
-   "link": "https://running.life/pt/event/corrida-tchau-rio-grande",
-   "site": "https://running.life/pt/event/corrida-tchau-rio-grande",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66864",
    "lat": -32.0349,
-   "lon": -52.1071,
-   "endereco": "Rio Grande, Rio Grande do Sul",
-   "local_lat": -32.0407893,
-   "local_lon": -52.1016953
+   "lon": -52.1071
   },
   {
    "id": "rs-66192",
@@ -28592,36 +28654,21 @@
    ]
   },
   {
-   "id": "sp-xbb64940b",
-   "nome": "1 Corrida de Fim de Ano - Fartura- 2026",
+   "id": "sp-66913",
+   "nome": "1ª Corrida de Fim de Ano",
    "data": "2026-12-30",
-   "uf": "SP",
    "cidade": "Fartura",
-   "distancias": "5/2km",
+   "uf": "SP",
+   "distancias": "5km",
    "km": [
-    5.0,
-    2.0
+    5.0
    ],
    "faixas": [
     "5K"
    ],
-   "link": "https://www.sympla.com.br/evento/1-corrida-de-fim-de-ano-fartura-2026/3684061",
-   "site": "https://www.sympla.com.br/evento/1-corrida-de-fim-de-ano-fartura-2026/3684061",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66913",
    "lat": -23.3916,
-   "lon": -49.5124,
-   "inscricoes_ate": "2026-12-29",
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Hidratação"
-   ],
-   "cartaz": "https://images.sympla.com.br/6b218d1007fba-lg.jpg",
-   "endereco": "Praça 9 de Julho, Praça Nove de Julho 49, Fartura - SP",
-   "local_lat": -23.38866,
-   "local_lon": -49.51034
+   "lon": -49.5124
   },
   {
    "id": "sp-x70d8e927",
@@ -30229,6 +30276,23 @@
    "local_lon": -46.727
   },
   {
+   "id": "sp-66900",
+   "nome": "11ª Corrida Corre Silvestre",
+   "data": "2026-12-31",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66900",
+   "lat": -23.5329,
+   "lon": -46.6395
+  },
+  {
    "id": "sp-55497",
    "nome": "Corrida da Virada",
    "data": "2026-12-31",
@@ -30303,6 +30367,23 @@
    "endereco": "Bar 1, Avenida Central 2060, XANGRI-LÁ, Xangri-lá - RS",
    "local_lat": -29.77418,
    "local_lon": -50.04266
+  },
+  {
+   "id": "al-66914",
+   "nome": "10ª Corrida Emancipatória de Rua de Ibateguara",
+   "data": "2027-01-02",
+   "cidade": "Ibateguara",
+   "uf": "AL",
+   "distancias": "3km",
+   "km": [
+    3.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/AL/mostracorrida.asp?escolha=66914",
+   "lat": -8.9782,
+   "lon": -35.9373
   },
   {
    "id": "es-x6e26c993",
@@ -31408,31 +31489,21 @@
    "foto_no_site": true
   },
   {
-   "id": "pr-x5e533362",
-   "nome": "Versão brasileira - Cannes Run Club",
+   "id": "pr-66909",
+   "nome": "Cannes Run Club - Versão Brasileira",
    "data": "2027-01-09",
-   "uf": "PR",
    "cidade": "Curitiba",
-   "distancias": "2,5km",
+   "uf": "PR",
+   "distancias": "5km",
    "km": [
-    2.5
+    5.0
    ],
    "faixas": [
-    "outras"
+    "5K"
    ],
-   "link": "https://www.sympla.com.br/evento/versao-brasileira-cannes-run-club/3682912",
-   "site": "https://www.sympla.com.br/evento/versao-brasileira-cannes-run-club/3682912",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=66909",
    "lat": -25.4195,
-   "lon": -49.2646,
-   "gratuita": true,
-   "kit": [
-    "Frutas/lanche"
-   ],
-   "cartaz": "https://images.sympla.com.br/6b201ff4ede5d-lg.jpg",
-   "endereco": "Parque Náutico, Avenida Marechal Floriano Peixoto s/n, Curitiba - PR",
-   "local_lat": -25.50724,
-   "local_lon": -49.23457
+   "lon": -49.2646
   },
   {
    "id": "pr-65064",
@@ -34306,6 +34377,24 @@
    ]
   },
   {
+   "id": "rs-66865",
+   "nome": "3ª Corrida Verão Alto Astral",
+   "data": "2027-01-10",
+   "cidade": "Rio Grande",
+   "uf": "RS",
+   "distancias": "5/3km",
+   "km": [
+    5.0,
+    3.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66865",
+   "lat": -32.0349,
+   "lon": -52.1071
+  },
+  {
    "id": "rs-xa7392e8c",
    "nome": "Circuito de Corrida do 38º BPM - Soledade",
    "data": "2027-01-10",
@@ -34328,29 +34417,6 @@
    "endereco": "Soledade, Rio Grande do Sul",
    "local_lat": -28.8302898,
    "local_lon": -52.5133554
-  },
-  {
-   "id": "rs-xfb28a6a0",
-   "nome": "Corrida Verão Alto Astral",
-   "data": "2027-01-10",
-   "uf": "RS",
-   "cidade": "São José do Norte",
-   "distancias": "5/3km",
-   "km": [
-    5.0,
-    3.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://running.life/pt/event/corrida-verao-alto-astral",
-   "site": "https://running.life/pt/event/corrida-verao-alto-astral",
-   "origem": "site",
-   "lat": -32.0151,
-   "lon": -52.0331,
-   "endereco": "São José do Norte, State of Rio Grande do Sul",
-   "local_lat": -32.0156276,
-   "local_lon": -52.0336194
   },
   {
    "id": "rs-66199",
@@ -34789,6 +34855,23 @@
    "encerradas": true,
    "cartaz": "https://static.even3.com/ogimage/817473.png",
    "endereco": "Salinópolis, Pará"
+  },
+  {
+   "id": "rs-66884",
+   "nome": "6ª Rústica Chapadafest SESC",
+   "data": "2027-01-12",
+   "cidade": "Chapada",
+   "uf": "RS",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66884",
+   "lat": -28.0559,
+   "lon": -53.0665
   },
   {
    "id": "ba-66164",
@@ -38805,27 +38888,21 @@
    "local_lon": -51.7272349
   },
   {
-   "id": "rs-xefc31a09",
-   "nome": "Rústica e Caminhada da Festa do Pêssego - Pinto Bandeira",
+   "id": "rs-66866",
+   "nome": "Rústica e Caminhada da 7ª Festa do Pêssego",
    "data": "2027-01-17",
-   "uf": "RS",
    "cidade": "Pinto Bandeira",
-   "distancias": "6/3km",
+   "uf": "RS",
+   "distancias": "6km",
    "km": [
-    6.0,
-    3.0
+    6.0
    ],
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/rustica-e-caminhada-da-festa-do-pessego-pinto-bandeira",
-   "site": "https://running.life/pt/event/rustica-e-caminhada-da-festa-do-pessego-pinto-bandeira",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66866",
    "lat": -29.0975,
-   "lon": -51.4503,
-   "endereco": "Pinto Bandeira, State of Rio Grande do Sul",
-   "local_lat": -29.0973841,
-   "local_lon": -51.4503562
+   "lon": -51.4503
   },
   {
    "id": "rs-66200",
@@ -38851,6 +38928,24 @@
    "site": "https://gominhasinscricoes.com.br/evento/corrida-de-aniversario-de-33-anos-da-acorrg",
    "preco_max": 70.0,
    "preco_min": 70.0
+  },
+  {
+   "id": "rs-66885",
+   "nome": "5ª Rústica Colorada Do Litoral",
+   "data": "2027-01-17",
+   "cidade": "Tramandaí",
+   "uf": "RS",
+   "distancias": "6/3km",
+   "km": [
+    6.0,
+    3.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66885",
+   "lat": -29.9841,
+   "lon": -50.1322
   },
   {
    "id": "rs-64952",
@@ -39416,6 +39511,23 @@
     1.236,
     0.429
    ]
+  },
+  {
+   "id": "sp-66901",
+   "nome": "Circuito Verão 2027",
+   "data": "2027-01-17",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=66901",
+   "lat": -23.5329,
+   "lon": -46.6395
   },
   {
    "id": "sp-65682",
@@ -42297,11 +42409,11 @@
    "endereco": "Praça Felix Martins - Centro, Leopoldina - MG, 36700-000, Brasil"
   },
   {
-   "id": "mg-xea9a0c22",
-   "nome": "4 Treinao De Aniversario Do Sangy",
+   "id": "mg-66851",
+   "nome": "4° Treinão De Aniversário Do Sangy",
    "data": "2027-01-24",
-   "uf": "MG",
    "cidade": "Manhumirim",
+   "uf": "MG",
    "distancias": "5km",
    "km": [
     5.0
@@ -42309,9 +42421,7 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://www.atleta.app/evento/4-treinao-de-aniversario-do-sangy",
-   "site": "https://www.atleta.app/evento/4-treinao-de-aniversario-do-sangy",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66851",
    "lat": -20.3591,
    "lon": -41.9589
   },
@@ -43355,26 +43465,19 @@
    "foto_no_site": true
   },
   {
-   "id": "pr-x8e265c82",
+   "id": "pr-66910",
    "nome": "Corrida e Caminhada Correndo para o Alvo e GP Trainer",
    "data": "2027-01-24",
-   "uf": "PR",
    "cidade": "Curitiba",
+   "uf": "PR",
    "distancias": "",
    "km": [],
    "faixas": [
     "outras"
    ],
-   "link": "https://www.sympla.com.br/evento/corrida-e-caminhada-correndo-para-o-alvo-e-gp-trainer/3683134",
-   "site": "https://www.sympla.com.br/evento/corrida-e-caminhada-correndo-para-o-alvo-e-gp-trainer/3683134",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/PR/mostracorrida.asp?escolha=66910",
    "lat": -25.4195,
-   "lon": -49.2646,
-   "gratuita": true,
-   "cartaz": "https://images.sympla.com.br/6b203a084f646-lg.jpg",
-   "endereco": "Parque Náutico, Avenida Marechal Floriano Peixoto s/n, Curitiba - PR",
-   "local_lat": -25.50724,
-   "local_lon": -49.23457
+   "lon": -49.2646
   },
   {
    "id": "pr-65842",
@@ -44018,6 +44121,26 @@
     "https://www.instagram.com/wix/"
    ],
    "endereco": "Umarizal, RN, 59865-000, Brasil"
+  },
+  {
+   "id": "rs-66867",
+   "nome": "Rústica 96º anos de Carazinho",
+   "data": "2027-01-24",
+   "cidade": "Carazinho",
+   "uf": "RS",
+   "distancias": "10/5/3km",
+   "km": [
+    10.0,
+    5.0,
+    3.0
+   ],
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66867",
+   "lat": -28.2958,
+   "lon": -52.7933
   },
   {
    "id": "rs-66201",
@@ -45138,6 +45261,23 @@
    "site": "https://sporttimer.com.br/site/eventosel.php?ev=2846"
   },
   {
+   "id": "rs-66868",
+   "nome": "Corrida de Aniversário Sicoob Veranópolis",
+   "data": "2027-01-25",
+   "cidade": "Veranópolis",
+   "uf": "RS",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66868",
+   "lat": -28.9312,
+   "lon": -51.5516
+  },
+  {
    "id": "sp-66712",
    "nome": "11ª Corrida Aniversário de São Paulo",
    "data": "2027-01-25",
@@ -46175,11 +46315,11 @@
    "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1796345690309x710740550049088600/WhatsApp%20Image%202026-12-01%20at%2015.22.18.jpeg"
   },
   {
-   "id": "rs-x10c363f9",
-   "nome": "Corrida Pôr do Sol - Rio Grande",
+   "id": "rs-66886",
+   "nome": "Corrida Por do Sol",
    "data": "2027-01-30",
-   "uf": "RS",
    "cidade": "Rio Grande",
+   "uf": "RS",
    "distancias": "3km",
    "km": [
     3.0
@@ -46187,21 +46327,16 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-por-do-sol-rio-grande",
-   "site": "https://running.life/pt/event/corrida-por-do-sol-rio-grande",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66886",
    "lat": -32.0349,
-   "lon": -52.1071,
-   "endereco": "Rio Grande, Rio Grande do Sul",
-   "local_lat": -32.0407893,
-   "local_lon": -52.1016953
+   "lon": -52.1071
   },
   {
-   "id": "rs-xd2465c30",
-   "nome": "Night Run Casa do Celular - São Leopoldo",
+   "id": "rs-66888",
+   "nome": "Night Run Casa do Celular",
    "data": "2027-01-30",
-   "uf": "RS",
    "cidade": "São Leopoldo",
+   "uf": "RS",
    "distancias": "5/3km",
    "km": [
     5.0,
@@ -46210,14 +46345,9 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/night-run-casa-do-celular-sao-leopoldo",
-   "site": "https://running.life/pt/event/night-run-casa-do-celular-sao-leopoldo",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66888",
    "lat": -29.7545,
-   "lon": -51.1498,
-   "endereco": "São Leopoldo, Rio Grande do Sul",
-   "local_lat": -29.7607417,
-   "local_lon": -51.1480174
+   "lon": -51.1498
   },
   {
    "id": "rs-61450",
@@ -48965,6 +49095,23 @@
    "preco_min": 66.9
   },
   {
+   "id": "rs-66887",
+   "nome": "3° Run Filosófica",
+   "data": "2027-01-31",
+   "cidade": "Canela",
+   "uf": "RS",
+   "distancias": "3,2",
+   "km": [
+    3.2
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66887",
+   "lat": -29.356,
+   "lon": -50.8119
+  },
+  {
    "id": "rs-xb32f2e14",
    "nome": "Serra Jump OCR",
    "data": "2027-01-31",
@@ -49898,6 +50045,23 @@
    "kit": [
     "Medalha"
    ]
+  },
+  {
+   "id": "mg-66850",
+   "nome": "Treinão da Meia Maluca",
+   "data": "2027-02-06",
+   "cidade": "Manhumirim",
+   "uf": "MG",
+   "distancias": "4km",
+   "km": [
+    4.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66850",
+   "lat": -20.3591,
+   "lon": -41.9589
   },
   {
    "id": "mg-xf33f7907",
@@ -51221,11 +51385,11 @@
    "site": "https://sporttimer.com.br/site/eventosel.php?ev=2860"
   },
   {
-   "id": "mg-x54279026",
-   "nome": "Circuito na Lama",
+   "id": "mg-66857",
+   "nome": "2° Trail Running - Circuito Na Lama",
    "data": "2027-02-14",
+   "cidade": "Alto Jequitiba",
    "uf": "MG",
-   "cidade": "Alto Jequitibá",
    "distancias": "5km",
    "km": [
     5.0
@@ -51233,9 +51397,7 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/trail-running-circuito-na-lama",
-   "site": "https://www.atleta.app/evento/2-trail-running-circuito-na-lama",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66857",
    "lat": -20.4208,
    "lon": -41.967
   },
@@ -51889,11 +52051,11 @@
    "local_lon": -61.79993
   },
   {
-   "id": "rs-xbfd6a508",
-   "nome": "Rústica do 42º BPM",
+   "id": "rs-66889",
+   "nome": "1ª Rústica do 42º BPM",
    "data": "2027-02-14",
-   "uf": "RS",
    "cidade": "Capão da Canoa",
+   "uf": "RS",
    "distancias": "10/5/3km",
    "km": [
     10.0,
@@ -51904,14 +52066,9 @@
     "5K",
     "10K"
    ],
-   "link": "https://running.life/pt/event/rustica-do-42o-bpm",
-   "site": "https://running.life/pt/event/rustica-do-42o-bpm",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66889",
    "lat": -29.7642,
-   "lon": -50.0282,
-   "endereco": "Capão da Canoa, Rio Grande do Sul",
-   "local_lat": -29.7579686,
-   "local_lon": -50.0173399
+   "lon": -50.0282
   },
   {
    "id": "rs-63046",
@@ -53912,11 +54069,11 @@
    "preco_min": 115.0
   },
   {
-   "id": "mg-x6c041970",
-   "nome": "Corrida Rústica 95 Anos do 7°BPM",
+   "id": "mg-66907",
+   "nome": "Corrida Rústica 95 Anos do 7º BPM",
    "data": "2027-02-21",
-   "uf": "MG",
    "cidade": "Bom Despacho",
+   "uf": "MG",
    "distancias": "10/5km",
    "km": [
     10.0,
@@ -53926,22 +54083,9 @@
     "5K",
     "10K"
    ],
-   "link": "https://www.inscricaodecorrida.com.br/evento/corrida-rustica-95-anos-do-7bpm",
-   "site": "https://www.inscricaodecorrida.com.br/evento/corrida-rustica-95-anos-do-7bpm",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/MG/mostracorrida.asp?escolha=66907",
    "lat": -19.7386,
-   "lon": -45.2622,
-   "preco_min": 95.0,
-   "preco_max": 120.0,
-   "inscricoes_ate": "2026-12-22",
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Hidratação",
-    "Frutas/lanche"
-   ]
+   "lon": -45.2622
   },
   {
    "id": "mg-66656",
@@ -56251,23 +56395,23 @@
    "foto_no_site": true
   },
   {
-   "id": "ba-xe25077f8",
-   "nome": "Desafio da Starfitness",
+   "id": "ba-66911",
+   "nome": "2º Desafio da Starfitness",
    "data": "2027-02-27",
+   "cidade": "Curaça",
    "uf": "BA",
-   "cidade": "Curaçá",
-   "distancias": "",
-   "km": [],
-   "faixas": [
-    "outras"
+   "distancias": "10/5km",
+   "km": [
+    10.0,
+    5.0
    ],
-   "link": "https://running.life/pt/event/desafio-da-starfitness",
-   "site": "https://tickets.siuni.com.br/eventos/2-desafio-da-starfitness",
-   "origem": "site",
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://www.corridasbr.com.br/BA/mostracorrida.asp?escolha=66911",
    "lat": -8.9846,
-   "lon": -39.8997,
-   "preco_min": 110.0,
-   "preco_max": 110.0
+   "lon": -39.8997
   },
   {
    "id": "ba-56896",
@@ -56410,19 +56554,19 @@
    ]
   },
   {
-   "id": "es-xc97459a4",
-   "nome": "Corrida Studio Pirovani",
+   "id": "es-66862",
+   "nome": "2ª Corrida Studio Pirovani",
    "data": "2027-02-27",
-   "uf": "ES",
    "cidade": "Ibitirama",
-   "distancias": "",
-   "km": [],
-   "faixas": [
-    "outras"
+   "uf": "ES",
+   "distancias": "5km",
+   "km": [
+    5.0
    ],
-   "link": "https://running.life/pt/event/corrida-studio-pirovani",
-   "site": "https://www.atleta.app/evento/2-corrida-studio-pirovanj",
-   "origem": "site",
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/ES/mostracorrida.asp?escolha=66862",
    "lat": -20.5466,
    "lon": -41.6667
   },
@@ -58394,6 +58538,26 @@
    "local_lon": -61.4548539
   },
   {
+   "id": "rs-66870",
+   "nome": "Rústica Verão Sesc 2027",
+   "data": "2027-02-28",
+   "cidade": "Pelotas",
+   "uf": "RS",
+   "distancias": "10/5/3km",
+   "km": [
+    10.0,
+    5.0,
+    3.0
+   ],
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66870",
+   "lat": -31.7649,
+   "lon": -52.3371
+  },
+  {
    "id": "rs-65158",
    "nome": "Rústica da Cuca 2027",
    "data": "2027-02-28",
@@ -58427,11 +58591,11 @@
    "preco_min": 10.0
   },
   {
-   "id": "rs-x0b254667",
+   "id": "rs-66890",
    "nome": "Circuito Trail Estações - Três Forquilhas",
    "data": "2027-02-28",
-   "uf": "RS",
    "cidade": "Três Forquilhas",
+   "uf": "RS",
    "distancias": "14km",
    "km": [
     14.0
@@ -58439,14 +58603,9 @@
    "faixas": [
     "outras"
    ],
-   "link": "https://running.life/pt/event/circuito-trail-estacoes-tres-forquilhas",
-   "site": "https://running.life/pt/event/circuito-trail-estacoes-tres-forquilhas",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/RS/mostracorrida.asp?escolha=66890",
    "lat": -29.5384,
-   "lon": -50.0708,
-   "endereco": "Três Forquilhas, Rio Grande do Sul",
-   "local_lat": -29.5376347,
-   "local_lon": -50.0623652
+   "lon": -50.0708
   },
   {
    "id": "sc-65176",
@@ -64938,6 +65097,7 @@
    "preco_min": 80.0,
    "preco_max": 80.0,
    "encerradas": true,
+   "cartaz": "https://suainscricao.com/sistema/admin/uploads/images/padrao.jpg?v=1775481977",
    "endereco": "Linhares - ES, Linhares, ES"
   },
   {
@@ -73778,6 +73938,7 @@
    "lon": -40.0643,
    "preco_min": 80.0,
    "preco_max": 80.0,
+   "cartaz": "https://suainscricao.com/sistema/admin/uploads/images/padrao.jpg?v=1775481977",
    "endereco": "Linhares - ES, Linhares, ES"
   },
   {
