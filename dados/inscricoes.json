@@ -490,6 +490,16 @@
 "versao": 7,
 "visto": "2026-12-16"
 },
+"al-66914": {
+"cartaz": "https://grcmlesydpcd.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/OQwcvnO-c63O08Gc2Kv4OTbJttj5ik60dguiDIyyQ0wuo5SWn-jHOLW9wNbylNqI/n/grcmlesydpcd/b/dtysppobjmntbkp01/o/media/doity/eventos/evento-308551-banner.jpeg",
+"endereco": "PRAÇA PE. FRANCISCO, Ibateguara, AL",
+"instagram": [
+"https://www.instagram.com/doitybrasil/"
+],
+"site": "https://doity.com.br/10-corrida-emancipatria-de-rua-de-ibateguaraal",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "al-x059e2cbf": {
 "inscricoes_ate": "2027-01-31",
 "instagram": [
@@ -1624,6 +1634,13 @@
 "versao": 7,
 "visto": "2026-12-16"
 },
+"ba-66911": {
+"preco_max": 110.0,
+"preco_min": 110.0,
+"site": "https://tickets.siuni.com.br/eventos/2-desafio-da-starfitness",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "ba-x01023091": {
 "cartaz": "https://www.races.com.br/upload/bannerq/819_abb42ac9b5c126e39e2c967168a540b8.jpg",
 "endereco": "VITÓRIA DA CONQUISTA - BA, Avenida Juracy Magalhães, VITÓRIA DA CONQUISTA, BA",
@@ -2696,6 +2713,11 @@
 "site": "https://www.races.com.br/eunarunning2027",
 "versao": 7,
 "visto": "2026-12-14"
+},
+"ba-xc22ab459": {
+"site": "https://www.corridasjardelmoura.com.br/evento/guardioes-do-ouro-negro",
+"versao": 7,
+"visto": "2026-12-17"
 },
 "ba-xc57dab65": {
 "site": "https://www.centraldasinscricoes.com.br/evento/6101/corrida-serrana-2-edio-cruz-das-almas",
@@ -4197,6 +4219,23 @@
 "versao": 7,
 "visto": "2026-12-14"
 },
+"df-xcf70b8b2": {
+"cartaz": "https://static.wixstatic.com/media/a0c7b1_7cfb60c14e6844df9cf63dd34c2f5bdd~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+"instagram": [
+"https://www.instagram.com/onthego_sports/"
+],
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip"
+],
+"preco_max": 110.0,
+"preco_min": 110.0,
+"site": "https://www.onthegosports.com.br/product-page/night-owl-santa-maria-df-2027",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "df-xdf5dec9c": {
 "cartaz": "https://pub-f82f16f6ede440929600be014d00acc2.r2.dev/eventos/cmx66iylj0uftjpnc848vdxpp/card/1796467456644-f8de6a2b-2f0f-4450-808c-b988fe11c178.webp",
 "kit_foto": "https://contapassos.com.br/_next/image?url=%2Fnovidades%2Fteladadosinscricao-recorte.png&w=1920&q=75&dpl=dpl_CZwStP6VdB4an5VXfMrC6oAYktDt",
@@ -4485,6 +4524,18 @@
 "site": "https://www.ticketsports.com.br/e/3%C2%AA+CORRIDA+ITAPEMIRIM+6K-89310",
 "versao": 7,
 "visto": "2026-12-14"
+},
+"es-66861": {
+"bloqueado": true,
+"site": "https://www.atleta.app/evento/2-edicao-the-end-laranja-da-terra",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"es-66862": {
+"bloqueado": true,
+"site": "https://www.atleta.app/evento/2-corrida-studio-pirovanj",
+"versao": 7,
+"visto": "2026-12-17"
 },
 "es-x1a4278c9": {
 "cartaz": "https://ticketez.com.br/ticketez.png",
@@ -7387,6 +7438,109 @@
 "versao": 7,
 "visto": "2026-12-17"
 },
+"mg-66848": {
+"bloqueado": true,
+"site": "https://www.atleta.app/evento/1-aniversario-orizania-runners",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"mg-66849": {
+"bloqueado": true,
+"site": "https://www.atleta.app/evento/longao-de-natal-23k-fervedouro-miradouro",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"mg-66850": {
+"bloqueado": true,
+"site": "https://www.atleta.app/evento/treinao-da-meia-maluca",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"mg-66851": {
+"bloqueado": true,
+"site": "https://www.atleta.app/evento/4-treinao-de-aniversario-do-sangy",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"mg-66852": {
+"bloqueado": true,
+"site": "https://www.atleta.app/evento/2-corrida-de-reveillon",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"mg-66854": {
+"bloqueado": true,
+"site": "https://www.atleta.app/evento/1-corrida-de-rua-carlos-chagas",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"mg-66855": {
+"bloqueado": true,
+"site": "https://www.atleta.app/evento/5km-com-jesus-carangola-2-edicao-2026",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"mg-66856": {
+"bloqueado": true,
+"site": "https://www.atleta.app/evento/treinao-fim-de-ano-carangola-running",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"mg-66857": {
+"bloqueado": true,
+"site": "https://www.atleta.app/evento/2-trail-running-circuito-na-lama",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"mg-66858": {
+"bloqueado": true,
+"site": "https://www.atleta.app/evento/2-corrida-tapabruba",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"mg-66859": {
+"bloqueado": true,
+"site": "https://www.atleta.app/evento/treinao-cada-passo-faz-a-diferenca",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"mg-66860": {
+"bloqueado": true,
+"site": "https://www.atleta.app/evento/corrida-das-luzes-alto-caparao",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"mg-66903": {
+"cartaz": "https://images.sympla.com.br/6b2308fe6fbac-lg.png",
+"endereco": "R. Prof. Moacir Gomes de Freitas, 688, Rua Professor Moacir Gomes de Freitas 688, São Luiz, Belo Horizonte - MG",
+"gratuita": true,
+"kit": [
+"Sacola/mochila",
+"Hidratação",
+"Frutas/lanche"
+],
+"local_lat": -19.87241,
+"local_lon": -43.97387,
+"site": "https://www.sympla.com.br/evento/minas-trail-treinao-de-natal/3672598",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"mg-66907": {
+"inscricoes_ate": "2026-12-22",
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Hidratação",
+"Frutas/lanche"
+],
+"preco_max": 120.0,
+"preco_min": 95.0,
+"site": "https://www.inscricaodecorrida.com.br/evento/corrida-rustica-95-anos-do-7bpm",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "mg-x0123a566": {
 "cartaz": "https://images.sympla.com.br/6b1c6727bcc96-lg.jpg",
 "endereco": "Praça da Pampulha (Geralda Damata Pimentel), Rua Versília s/n, Belo Horizonte - MG",
@@ -7429,6 +7583,24 @@
 "mg-x0a608ec8": {
 "cartaz": "https://comp-01.keepsporting.com/images/big/82cac1d0-55c5-4ac5-91b6-8d4acf7f99db.jpeg",
 "site": "https://keepsporting.com/cr/6a1998fcc0d53afaec06cc0a/1-corrida-supermercados-alvorada",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"mg-x0b635e51": {
+"cartaz": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1742_821766820261217.jpg",
+"inscricoes_ate": "2027-02-13",
+"instagram": [
+"https://www.instagram.com/corridaobr/"
+],
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip"
+],
+"preco_max": 77.0,
+"preco_min": 77.0,
+"site": "https://www.corridao.com.br/site/corrida/index/1-aniver-run-imperium-fitness.html",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -7785,12 +7957,6 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"mg-x35ea627d": {
-"bloqueado": true,
-"site": "https://www.atleta.app/evento/2-corrida-tapabruba",
-"versao": 7,
-"visto": "2026-12-17"
-},
 "mg-x36c99004": {
 "endereco": "Escola Municipal Professor Antônio Pascoal, Rua Antônio Carlos Pereira 1, Centro, São Félix de Minas - MG",
 "local_lat": -18.59329,
@@ -7860,6 +8026,21 @@
 "site": "https://www.rnsports.com.br/event-details/terras-raras-trail-run-2027",
 "versao": 7,
 "visto": "2026-12-14"
+},
+"mg-x3f5753f6": {
+"endereco": "Local a definir, Santo Antônio do Monte - MG",
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Hidratação"
+],
+"local_lat": -20.08691,
+"local_lon": -45.29037,
+"site": "https://www.sympla.com.br/evento/2a-corrida-solidaria-santa-casa-de-misericordia-de-santo-antonio-do-monte-mg/3683479",
+"versao": 7,
+"visto": "2026-12-17"
 },
 "mg-x4289da50": {
 "cartaz": "https://www.corridao.com.br/assets/aguarde.png",
@@ -8260,6 +8441,14 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
+"mg-x77d7fcee": {
+"endereco": "PRAÇA DO LOTEAMENTO VALE DAS PEDRAS, Piranguçu, MG",
+"preco_max": 400.0,
+"preco_min": 230.0,
+"site": "https://ticketrunning.com.br/evento/58/pirangucu-trail-run-edicao-2027",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "mg-x78bb9a7e": {
 "cartaz": "https://comp-01.keepsporting.com/images/big/8ec6dd8f-28ea-4296-bbe8-ea0aab747aa1.png",
 "site": "https://keepsporting.com/cr/6b19514c9a1c794cfeb7222d/6-corrida-da-estacao-ferroviaria-de-chiador-mg",
@@ -8544,6 +8733,12 @@
 "versao": 7,
 "visto": "2026-12-16"
 },
+"mg-x97969aa0": {
+"endereco": "Distrito do Aranha, Brumadinho, MG",
+"site": "https://ticketrunning.com.br/evento/81/corrida-do-futuro",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "mg-x98d8d576": {
 "cartaz": "https://storage.googleapis.com/amamoscorrer-3ad88.firebasestorage.app/events/eaebd8fc-ecc0-4457-b823-73751167dd9e/banner/f11bfd68860a43b481c5077a00e4192e.png",
 "endereco": "Poliesportivo municipal, Pompéu, MG",
@@ -8713,12 +8908,6 @@
 "site": "https://savagetrailrun.com.br/paraisopolis-mg-2027/",
 "versao": 7,
 "visto": "2026-12-16"
-},
-"mg-xb7115eb7": {
-"bloqueado": true,
-"site": "https://www.atleta.app/evento/corrida-das-luzes-alto-caparao",
-"versao": 7,
-"visto": "2026-12-15"
 },
 "mg-xb7c25864": {
 "cartaz": "https://images.sympla.com.br/6aca19149e7cb-lg.jpg",
@@ -9482,6 +9671,11 @@
 "site": "https://www.racems.com.br/evento/4339/3-corrida-e-caminhada-pantanus-runners-8k",
 "versao": 7,
 "visto": "2026-12-14"
+},
+"ms-x58b5320c": {
+"site": "https://www.edaventuras.com.br/evento/7153/1-corrida-oficina-do-corpo-3w-run",
+"versao": 7,
+"visto": "2026-12-17"
 },
 "ms-x63080adf": {
 "cartaz": "https://firebasestorage.googleapis.com/v0/b/kmais-app.appspot.com/o/images%2F1792013238580_WhatsApp%20Image%202026-10-14%20at%2017.02.37.webp?alt=media&token=24c3be27-3c79-4482-95be-c1fb937e04f5",
@@ -12197,6 +12391,13 @@
 "versao": 7,
 "visto": "2026-12-17"
 },
+"pe-x2a1190f0": {
+"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/6M9PQ99S8D6K5HG5SRYEO27V6B1X6WS205SJXPPMB258XE7CNO.png",
+"endereco": "Praça Barão do Rio Branco, na Av. Alfredo Lisboa, Recife, PE, Brasil",
+"site": "https://www.ticketsports.com.br/e/a-corrida-da-paixao-do-recife-89375",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "pe-x311017dc": {
 "site": "https://corredoresdovalepnz.com.br/events/7e458d2c-40fa-4cd1-ba12-5a8d2a0d0900",
 "versao": 7,
@@ -12395,6 +12596,12 @@
 "Chip"
 ],
 "site": "https://godream.com.br/evento/3a-corrida-de-aniversario-do-25-bpm-2543153",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"pe-x880694b9": {
+"endereco": "Cabo de Santo Agostinho - PE, Cabo de Santo Agostinho, PE",
+"site": "https://ticketrunning.com.br/evento/87/corrida-mar-de-trilhas-2027",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -13669,6 +13876,29 @@
 "versao": 7,
 "visto": "2026-12-17"
 },
+"pr-66909": {
+"cartaz": "https://images.sympla.com.br/6b201ff4ede5d-lg.jpg",
+"endereco": "Parque Náutico, Avenida Marechal Floriano Peixoto s/n, Curitiba - PR",
+"gratuita": true,
+"kit": [
+"Frutas/lanche"
+],
+"local_lat": -25.50724,
+"local_lon": -49.23457,
+"site": "https://www.sympla.com.br/evento/versao-brasileira-cannes-run-club/3682912",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"pr-66910": {
+"cartaz": "https://images.sympla.com.br/6b203a084f646-lg.jpg",
+"endereco": "Parque Náutico, Avenida Marechal Floriano Peixoto s/n, Curitiba - PR",
+"gratuita": true,
+"local_lat": -25.50724,
+"local_lon": -49.23457,
+"site": "https://www.sympla.com.br/evento/corrida-e-caminhada-correndo-para-o-alvo-e-gp-trainer/3683134",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "pr-x01537f88": {
 "cartaz": "https://foureventos.com/uploads/IMG-20261025-WA8272.jpg",
 "inscricoes_ate": "2027-03-07",
@@ -13689,31 +13919,23 @@
 "visto": "2026-12-17"
 },
 "pr-x03a6b786": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Foz do Iguaçu, Paraná",
-"local_lat": -25.5165101,
-"local_lon": -54.585403,
-"site": "https://running.life/pt/event/meia-maratona-das-cataratas",
+"cartaz": "https://meiamaratona.cataratasdoiguacu.com.br/wp-content/themes/meia-cataratas-2027/assets/img/og-share-1200x630.jpg",
+"instagram": [
+"https://www.instagram.com/meiadascataratas/"
+],
+"site": "https://meiamaratona.cataratasdoiguacu.com.br/",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x059fc022": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Curitiba, Paraná",
-"local_lat": -25.4268985,
-"local_lon": -49.2651984,
-"site": "https://running.life/pt/event/meia-maratona-internacional-de-curitiba",
+"site": "https://www.ticketsports.com.br/e/88966",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x094263af": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Pinhais, Paraná",
-"local_lat": -25.4323659,
-"local_lon": -49.1933233,
-"site": "https://running.life/pt/event/desafio-das-aguas-ultramaratona-12-horas",
+"site": "https://www.ticketsports.com.br/e/88188",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x0e0174f9": {
 "cartaz": "https://feraesportes.com.br/assets/img/img_eventos/117/secundaria_117_1795175828.jpeg",
@@ -13756,58 +13978,45 @@
 "visto": "2026-12-17"
 },
 "pr-x12cf530e": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Maringá, State of Paraná",
-"local_lat": -23.4209995,
-"local_lon": -51.9330558,
-"site": "https://running.life/pt/event/maratona-internacional-de-maringa",
+"site": "https://www.ticketsports.com.br/e/89049",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x145f74d6": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Ponta Grossa, Paraná",
-"local_lat": -25.0993943,
-"local_lon": -50.1582998,
-"site": "https://running.life/pt/event/maratona-internacional-de-ponta-grossa",
+"site": "https://www.ticketsports.com.br/e/88123",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x170658e7": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Londrina, Paraná",
-"local_lat": -23.3197305,
-"local_lon": -51.1662008,
-"site": "https://running.life/pt/event/corrida-das-fadas-londrina",
+"site": "https://gominhasinscricoes.com.br/evento/corrida-das-fadas-2027",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x1998fade": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Ponta Grossa, Paraná",
-"local_lat": -25.0993943,
-"local_lon": -50.1582998,
-"site": "https://running.life/pt/event/rock-and-run-ponta-grossa",
+"site": "https://www.ticketsports.com.br/e/88905",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x19ab513d": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Guaratuba, Paraná",
-"local_lat": -25.8843865,
-"local_lon": -48.5762979,
-"site": "https://running.life/pt/event/maratona-internacional-do-parana",
+"site": "https://www.ticketsports.com.br/e/88364",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x1f2f0656": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Cafeara, Paraná",
-"local_lat": -22.7893821,
-"local_lon": -51.7135703,
-"site": "https://running.life/pt/event/abril-azul-run-5k-cafeara",
+"cartaz": "https://tvcomrunning.com.br/uploads/eventos/543/887927052026151226.jpeg",
+"inscricoes_ate": "2027-04-07",
+"instagram": [
+"https://www.instagram.com/tvcomrunning/"
+],
+"kit": [
+"Camiseta",
+"Medalha"
+],
+"preco_max": 99.9,
+"preco_min": 69.9,
+"site": "https://tvcomrunning.com.br/2-abril-azul-run-5k-cafeara-pr",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x1f97e45c": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/DLTMBJW3N8T29BL4WIWVUNU120D9ZUKPCBDGBY9LQSH7IGIV8I.png",
@@ -13817,13 +14026,9 @@
 "visto": "2026-12-15"
 },
 "pr-x21001170": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Ponta Grossa, Paraná",
-"local_lat": -25.0993943,
-"local_lon": -50.1582998,
-"site": "https://running.life/pt/event/corrida-unicesumar-ponta-grossa",
+"site": "https://www.ticketsports.com.br/e/88319",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x238afa41": {
 "cartaz": "https://tvcomrunning.com.br/uploads/eventos/636/9353316122026145717.jpeg",
@@ -13853,13 +14058,10 @@
 "visto": "2026-12-17"
 },
 "pr-x25f79287": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Jacarezinho, Paraná",
-"local_lat": -23.1593295,
-"local_lon": -49.9717654,
-"site": "https://running.life/pt/event/circuito-sesc-de-corridas-jacarezinho",
+"bloqueado": true,
+"site": "https://www.sescpr.com.br/circuito/etapa/jacarezinho-2027/",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x26730bf8": {
 "inscricoes_ate": "2027-09-05",
@@ -13880,40 +14082,33 @@
 "visto": "2026-12-14"
 },
 "pr-x2f400b77": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Curitiba, Paraná",
-"local_lat": -25.4268985,
-"local_lon": -49.2651984,
-"site": "https://running.life/pt/event/tech-run-curitiba",
+"site": "https://www.ticketsports.com.br/e/89202",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x32ebde89": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Paranaguá, State of Paraná",
-"local_lat": -25.515148,
-"local_lon": -48.5224133,
-"site": "https://running.life/pt/event/meia-de-paranagua",
+"site": "https://www.ticketsports.com.br/e/89276",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x348e697b": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Matinhos, Paraná",
-"local_lat": -25.8167999,
-"local_lon": -48.5383013,
-"site": "https://running.life/pt/event/maratona-do-litoral",
+"instagram": [
+"https://www.instagram.com/maratonadolitoral/"
+],
+"kit": [
+"Medalha",
+"Boné/viseira"
+],
+"medalha_foto": "https://maratonadolitoral.com.br/wp-content/uploads/MLP_Medalha_5K10K_Mockup-1.png",
+"site": "https://maratonadolitoral.com.br/",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x39253b6b": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Campo Mourão, Paraná",
-"local_lat": -24.0437988,
-"local_lon": -52.3810674,
-"site": "https://running.life/pt/event/circuito-sesc-de-corridas-campo-mourao",
+"bloqueado": true,
+"site": "https://www.sescpr.com.br/circuito/etapa/campo-mourao-2027/",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x39f6d087": {
 "site": "https://www.paguecorridas.com.br/evento/2318/9-corrida-comercial-runners",
@@ -13921,22 +14116,21 @@
 "visto": "2026-12-14"
 },
 "pr-x3a031c4d": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Cascavel, Paraná",
-"local_lat": -24.9541356,
-"local_lon": -53.4802406,
-"site": "https://running.life/pt/event/elas-no-asfalto-cascavel",
+"cartaz": "https://aorbr.s3.sa-east-1.amazonaws.com/etapas/elasnoasfalto2027/anexos/AC518902CF4D6B1505EE9430DB1D04BA-ujk4.jpeg_20260326T120026.jpeg",
+"encerradas": true,
+"endereco": "Cascavel, PR",
+"instagram": [
+"https://www.instagram.com/agendaoffroad/",
+"https://www.instagram.com/velhooeste_oficial/"
+],
+"site": "https://agendaoffroad.com.br/elasnoasfalto2027",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x3fbc5823": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Londrina, Paraná",
-"local_lat": -23.3197305,
-"local_lon": -51.1662008,
-"site": "https://running.life/pt/event/maratona-de-londrina",
+"site": "https://www.ticketsports.com.br/e/87777",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x4108f925": {
 "cartaz": "https://aorbr.s3.sa-east-1.amazonaws.com/etapas/corridadavirada2026/anexos/virada.jpeg_20261036T180636.jpeg",
@@ -14003,23 +14197,26 @@
 "versao": 7,
 "visto": "2026-12-14"
 },
-"pr-x6ca10fe2": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Ponta Grossa, Paraná",
-"local_lat": -25.0993943,
-"local_lon": -50.1582998,
-"site": "https://running.life/pt/event/ta-on-shopping-palladium",
+"pr-x596ecac0": {
+"site": "https://disposicao.com.br/corre-londrina-lupo-sport-2026",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
+},
+"pr-x6ca10fe2": {
+"site": "https://www.ticketsports.com.br/e/89291",
+"versao": 7,
+"visto": "2026-12-17"
 },
 "pr-x702b9442": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Cascavel, Paraná",
-"local_lat": -24.9541356,
-"local_lon": -53.4802406,
-"site": "https://running.life/pt/event/circuito-prosperita-investimentos-de-corrida-de-rua-cascavel/2027-02-28",
+"cartaz": "https://aorbr.s3.sa-east-1.amazonaws.com/etapas/1etapa_circuitoprosperita2027/anexos/infos-em-breve_%281%29.jpg_20260830T162930.jpg",
+"endereco": "Cascavel, PR",
+"instagram": [
+"https://www.instagram.com/agendaoffroad/",
+"https://www.instagram.com/velhooeste_oficial/"
+],
+"site": "https://agendaoffroad.com.br/1etapa_circuitoprosperita2027",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x73af7b66": {
 "cartaz": "https://aorbr.s3.sa-east-1.amazonaws.com/etapas/2trailrun_charnei/anexos/1636897750726828-0MFk.jpeg_20260605T154905.jpeg",
@@ -14041,31 +14238,31 @@
 "visto": "2026-12-14"
 },
 "pr-x7ddf9088": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Curitiba, Paraná",
-"local_lat": -25.4268985,
-"local_lon": -49.2651984,
-"site": "https://running.life/pt/event/meia-de-curita",
+"cartaz": "https://meiadecurita.com.br/wp-content/uploads/2026/11/MeiadeCurita_SocialPreview_1260x628.webp",
+"endereco": "Praça Nossa Senhora de Salete, Centro Cívico, Curitiba, PR",
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Boné/viseira"
+],
+"kit_foto": "https://meiadecurita.com.br/wp-content/uploads/2026/11/TS_Kit-Smart-300x300-1.webp",
+"preco_max": 50.0,
+"preco_min": 50.0,
+"site": "https://meiadecurita.com.br/",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x81334c72": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio Negro, Paraná",
-"local_lat": -26.0874162,
-"local_lon": -49.7809498,
-"site": "https://running.life/pt/event/meia-maratona-interestadual-riomafra",
+"site": "https://www.ticketsports.com.br/e/88819",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x82478a58": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Maringá, State of Paraná",
-"local_lat": -23.4209995,
-"local_lon": -51.9330558,
-"site": "https://running.life/pt/event/conecta-run-maringa",
+"site": "https://www.ticketsports.com.br/e/88952",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-x85a69095": {
 "endereco": "Avenida José Palma Rennó — Av. Oliveira Motta, Santo Antônio da Platina, 86430, Brasil, Santo Antônio da Platina, PR",
@@ -14131,13 +14328,19 @@
 "visto": "2026-12-15"
 },
 "pr-xa3dc6869": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Quatro Barras, Paraná",
-"local_lat": -25.3688228,
-"local_lon": -49.0753277,
-"site": "https://running.life/pt/event/the-hill-race",
+"cartaz": "https://thehillrace.com.br/wp-content/uploads/2026/01/Banner-The-Hill-Race-Mascara-Instagram-1350x1080-1.png",
+"instagram": [
+"https://www.instagram.com/thehillrace/",
+"https://www.instagram.com/pixelsoul.ca/"
+],
+"kit": [
+"Hidratação",
+"Frutas/lanche"
+],
+"kit_foto": "https://thehillrace.com.br/wp-content/uploads/2026/11/TheHill-Info-2027-Kit-do-Atleta.webp",
+"site": "https://thehillrace.com.br/",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-xa4bb8f23": {
 "encerradas": true,
@@ -14162,22 +14365,14 @@
 "visto": "2026-12-17"
 },
 "pr-xa55a99b7": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Maringá, State of Paraná",
-"local_lat": -23.4209995,
-"local_lon": -51.9330558,
-"site": "https://running.life/pt/event/night-run-delas-maringa",
+"site": "https://www.ticketsports.com.br/e/88919",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-xa60ddd0b": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Ponta Grossa, Paraná",
-"local_lat": -25.0993943,
-"local_lon": -50.1582998,
-"site": "https://running.life/pt/event/corrida-da-mulher-ponta-grossa",
+"site": "https://www.ticketsports.com.br/e/88944",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-xac2f266c": {
 "cartaz": "https://foureventos.com/uploads/8ª%20Cascavel%20XTrail%20Run%20na%20Cachoeira.png",
@@ -14199,13 +14394,10 @@
 "visto": "2026-12-17"
 },
 "pr-xacde2d96": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio Negro, Paraná",
-"local_lat": -26.0874162,
-"local_lon": -49.7809498,
-"site": "https://running.life/pt/event/circuito-sesc-de-corridas-rio-negro",
+"bloqueado": true,
+"site": "https://www.sescpr.com.br/circuito/etapa/rio-negro-2027/",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-xadbafc59": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/2M2Z24DBLK3BBEYO5WX9RMJ1JIQZNEWFQB2I29XTJ2134Z2BZU.png",
@@ -14214,13 +14406,9 @@
 "visto": "2026-12-17"
 },
 "pr-xb31add5c": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Londrina, Paraná",
-"local_lat": -23.3197305,
-"local_lon": -51.1662008,
-"site": "https://running.life/pt/event/ultramaratona-100k-night-run-londrina",
+"site": "https://www.ticketsports.com.br/e/88149",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-xb3622987": {
 "site": "https://www.b22reventos.com.br/evento/2-marathon-das-cachoeiras-trail-run-2027",
@@ -14228,22 +14416,37 @@
 "visto": "2026-12-17"
 },
 "pr-xc61cdfdd": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Guaraqueçaba, State of Paraná",
-"local_lat": -25.2987433,
-"local_lon": -48.3297216,
-"site": "https://running.life/pt/event/ultra-guaraquecaba-126k",
+"cartaz": "https://www.correrenadar.com.br/wp-content/uploads/2025/05/126k-2027-2a.jpg",
+"instagram": [
+"https://www.instagram.com/correr_e_nadar/"
+],
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Hidratação",
+"Frutas/lanche"
+],
+"preco_max": 600.0,
+"preco_min": 400.0,
+"site": "https://www.correrenadar.com.br/evento/ultra-guaraquecaba-126k-100k-80k-52k/",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-xc63a3fd5": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Mandirituba, Paraná",
-"local_lat": -25.7769706,
-"local_lon": -49.3273835,
-"site": "https://running.life/pt/event/ultra-maratona-parana",
+"cartaz": "https://www.correrenadar.com.br/wp-content/uploads/2025/04/24hs-2027-1-1.jpg",
+"kit": [
+"Medalha",
+"Chip",
+"Hidratação"
+],
+"medalha_foto": "https://www.correrenadar.com.br/wp-content/uploads/2025/04/medalha-ultra-pr-2025-600x450.jpg",
+"preco_max": 100.0,
+"preco_min": 100.0,
+"site": "https://www.correrenadar.com.br/evento/ultra-pr-mandirituba/",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-xd1d51a0e": {
 "bloqueado": true,
@@ -14252,31 +14455,35 @@
 "visto": "2026-12-17"
 },
 "pr-xd60bba0a": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "São José dos Pinhais, Paraná",
-"local_lat": -25.5345818,
-"local_lon": -49.2032653,
-"site": "https://running.life/pt/event/desafio-braves-mud-race",
+"cartaz": "https://desafiobraves.com.br/wp-content/uploads/2026/05/Img-Social.jpg",
+"kit": [
+"Camiseta",
+"Medalha",
+"Chip",
+"Hidratação",
+"Frutas/lanche"
+],
+"site": "https://desafiobraves.com.br/",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-xd776a0e6": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Ponta Grossa, Paraná",
-"local_lat": -25.0993943,
-"local_lon": -50.1582998,
-"site": "https://running.life/pt/event/corrida-herois-dos-campos-gerais",
+"site": "https://www.ticketsports.com.br/e/88943",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-xe2175ece": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Curitiba, Paraná",
-"local_lat": -25.4268985,
-"local_lon": -49.2651984,
-"site": "https://running.life/pt/event/corrida-gp-brasil-curitiba",
+"cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/D14871D5-BEE9-43CD-B327-D345D74CA8F7.jpg",
+"kit": [
+"Camiseta",
+"Medalha"
+],
+"kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/3722/119284/capa-ajustada-yDPNo1.jpg",
+"preco_max": 499.9,
+"preco_min": 84.5,
+"site": "https://mi.minhasinscricoes.com.br/pt-br/ClickEventos/Redirecionar?origem=1&keycode=b7118750-fff7-4da6-a2fe-c9f3be2dc826",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-xef6b7581": {
 "bloqueado": true,
@@ -14285,31 +14492,20 @@
 "visto": "2026-12-17"
 },
 "pr-xf9e08896": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Maringá, State of Paraná",
-"local_lat": -23.4209995,
-"local_lon": -51.9330558,
-"site": "https://running.life/pt/event/corrida-bem-parana-em-prol-do-lar-escola-da-crianca-de-maringa",
+"site": "https://www.ticketsports.com.br/e/89078",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-xfd27b9e9": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Tijucas do Sul, State of Paraná",
-"local_lat": -25.9251091,
-"local_lon": -49.1785388,
-"site": "https://running.life/pt/event/ultramaratona-dos-perdidos",
+"site": "https://www.ticketsports.com.br/e/88586",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "pr-xfee8bc37": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Marechal Cândido Rondon, State of Paraná",
-"local_lat": -24.5561687,
-"local_lon": -54.0590073,
-"site": "https://running.life/pt/event/circuito-sesc-de-corridas-marechal-candido-rondon",
+"bloqueado": true,
+"site": "https://www.sescpr.com.br/circuito/etapa/marechal-candido-rondon-2027/",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-53140": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/4N88JQ3LVW3V6JXGOUF3I6AIM5VJD6VSXNDLAVAJQQVW0GALYB.png",
@@ -15236,23 +15432,26 @@
 "versao": 7,
 "visto": "2026-12-17"
 },
-"rj-x08d250b4": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/inclusao-a-toda-prova-rio-de-janeiro/2027-04-04",
+"rj-x07a9ad48": {
+"endereco": "Ilha de Paqueta, Rio de Janeiro, RJ",
+"kit": [
+"Medalha"
+],
+"preco_max": 70.0,
+"preco_min": 30.0,
+"site": "https://ticketrunning.com.br/evento/82/2-corrida-das-aguas",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
+},
+"rj-x08d250b4": {
+"site": "https://www.ticketsports.com.br/e/89258",
+"versao": 7,
+"visto": "2026-12-17"
 },
 "rj-x137ba274": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Arraial do Cabo, Rio de Janeiro",
-"local_lat": -22.9667613,
-"local_lon": -42.0277716,
-"site": "https://running.life/pt/event/wtr-arraial-do-cabo",
+"site": "https://www.ticketsports.com.br/e/88848",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-x1f72a56c": {
 "cartaz": "https://images.sympla.com.br/6af4d0574930e-lg.jpg",
@@ -15264,29 +15463,26 @@
 "visto": "2026-12-17"
 },
 "rj-x21f8c29c": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Cabo Frio, Rio de Janeiro",
-"local_lat": -22.8868932,
-"local_lon": -42.0266621,
-"site": "https://running.life/pt/event/meia-maratona-regiao-dos-lagos",
+"cartaz": "https://meiamaratonaregiaodoslagos.com.br/wp-content/themes/eventos-seven/imgs/capa.jpg",
+"instagram": [
+"https://www.instagram.com/meiamaratonaregiaodoslagos/"
+],
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Frutas/lanche"
+],
+"kit_foto": "https://meiamaratonaregiaodoslagos.com.br/wp-content/themes/eventos-seven/assets/img/kit-padrao-2027.png",
+"preco_max": 129.9,
+"preco_min": 95.0,
+"site": "https://meiamaratonaregiaodoslagos.com.br/",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-x2483fe41": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "São Pedro da Aldeia, Rio de Janeiro",
-"local_lat": -22.8376247,
-"local_lon": -42.1032541,
-"site": "https://running.life/pt/event/corrida-e-caminhada-da-apae-de-sao-pedro-da-aldeia",
-"versao": 7,
-"visto": "2026-12-15"
-},
-"rj-x24902026": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Paty do Alferes, Rio de Janeiro",
-"local_lat": -22.4260278,
-"local_lon": -43.422273,
-"site": "https://running.life/pt/event/corrida-do-tomate",
+"site": "https://www.ticketsports.com.br/e/88679",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -15312,40 +15508,24 @@
 "visto": "2026-12-14"
 },
 "rj-x3525b49b": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Volta Redonda, Rio de Janeiro",
-"local_lat": -22.5077705,
-"local_lon": -44.0946137,
-"site": "https://running.life/pt/event/desafio-da-mulher-volta-redonda",
+"site": "https://www.cronovr.com.br/corrida/318/desafio-da-mulher-sider-shopping-2027",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-x37e1e27b": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Santo Antônio de Pádua, Rio de Janeiro",
-"local_lat": -21.5399838,
-"local_lon": -42.1802674,
-"site": "https://running.life/pt/event/maratona-de-padua",
+"site": "https://www.ticketsports.com.br/e/88199",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-x38012a85": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Tanguá, State of Rio de Janeiro",
-"local_lat": -22.734992,
-"local_lon": -42.7202473,
-"site": "https://running.life/pt/event/corre-vertice-tangua",
+"site": "https://app.sprinta.com.br/event/4036286b0993fdca16a",
 "versao": 7,
 "visto": "2026-12-17"
 },
 "rj-x38a4f8d0": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Itaperuna, Rio de Janeiro",
-"local_lat": -21.2037367,
-"local_lon": -41.8912637,
-"site": "https://running.life/pt/event/corrida-do-amor-itaperuna",
+"site": "https://guardalugar.com/evento/1pq8v4iO8UND28kyx1AxfQ",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-x3d7bbe0d": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/1WV5KRD4ICQPDTW7ZCSWJAL63X5I5W5L2LZ5Q96OL6NSF1IFU5.png",
@@ -15355,11 +15535,7 @@
 "visto": "2026-12-15"
 },
 "rj-x4db6d54c": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Niterói, Rio de Janeiro",
-"local_lat": -22.8807073,
-"local_lon": -43.1013526,
-"site": "https://running.life/pt/event/aj-corrida-da-virada-niteroi",
+"site": "https://www.ticketsports.com.br/e/85548",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -15379,103 +15555,131 @@
 "visto": "2026-12-14"
 },
 "rj-x580b4a66": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Resende, Rio de Janeiro",
-"local_lat": -22.4680711,
-"local_lon": -44.4479203,
-"site": "https://running.life/pt/event/meia-maratona-de-resende-rj",
+"cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/51134462-22F5-4D27-AE34-27815478A70E.jpg",
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Boné/viseira",
+"Hidratação",
+"Frutas/lanche"
+],
+"preco_max": 150.0,
+"preco_min": 110.0,
+"site": "https://mi.minhasinscricoes.com.br/pt-br/ClickEventos/Redirecionar?origem=1&keycode=974757d1-478f-4579-b5a7-c9481ce04acb",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-x59df2ea2": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Niterói, Rio de Janeiro",
-"local_lat": -22.8807073,
-"local_lon": -43.1013526,
-"site": "https://running.life/pt/event/nit-ultra-run",
+"site": "https://www.ticketsports.com.br/e/88884",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-x5a012152": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/circuito-allrunning-recreio-dos-bandeirantes",
+"site": "https://www.ticketsports.com.br/e/89151",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-x5d4e6779": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/meia-maratona-intl-do-rio-rio-half-marathon",
+"instagram": [
+"https://www.instagram.com/yescom/"
+],
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Sacola/mochila",
+"Boné/viseira",
+"Hidratação"
+],
+"kit_foto": "https://www.yescom.com.br/meiadorio/2027/assets/kits/basico_aguarde.png",
+"preco_max": 784.0,
+"preco_min": 302.4,
+"site": "https://mi.minhasinscricoes.com.br/pt-br/ClickEventos/Redirecionar?origem=1&keycode=14bb3388-ae02-4455-a725-bddc75f34372",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-x5e6d06da": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/corrida-copa-delas-run",
+"site": "https://www.ticketsports.com.br/e/88799",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-x5ec2f5a4": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/maratona-do-rio",
+"instagram": [
+"https://www.instagram.com/maratonadoriooficial/",
+"https://www.instagram.com/govrj/"
+],
+"site": "https://www.maratonadorio.com.br/pt",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-x5eea861c": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/corrida-de-carnaval-rio-de-janeiro",
+"site": "https://www.ticketsports.com.br/e/88744",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
+},
+"rj-x627ed65c": {
+"cartaz": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1740_786744820261215.jpg",
+"inscricoes_ate": "2027-03-05",
+"instagram": [
+"https://www.instagram.com/corridaobr/"
+],
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Squeeze/garrafa"
+],
+"preco_max": 110.0,
+"preco_min": 71.5,
+"site": "https://www.corridao.com.br/site/corrida/index/corrida-toca-raul-resende.html",
+"versao": 7,
+"visto": "2026-12-17"
 },
 "rj-x642bd168": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/wtr-floresta-da-tijuca",
+"site": "https://www.ticketsports.com.br/e/88847",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-x686a535c": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/asics-golden-run-etapa-rj",
+"cartaz": "https://page.ticketsports.com.br/wp-content/uploads/2025/02/2022-02-10.png",
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Sacola/mochila",
+"Hidratação"
+],
+"preco_max": 20.0,
+"preco_min": 20.0,
+"site": "https://page.ticketsports.com.br/asics-golden-run-2027-etapa-rj/",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-x760362ec": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Resende, Rio de Janeiro",
-"local_lat": -22.4680711,
-"local_lon": -44.4479203,
-"site": "https://running.life/pt/event/corridas-populares-rj-resende",
+"cartaz": "https://pub-ec2535896a2e4ec5858e51b36d26a931.r2.dev/events/67e937aa-d940-4a1d-b44f-3c213ef0be68/branding/coverImage.png",
+"kit": [
+"Medalha",
+"Número de peito",
+"Chip"
+],
+"preco_max": 69.99,
+"preco_min": 69.99,
+"site": "https://tickets.siuni.com.br/eventos/corridaspopularesresende",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-x866ed163": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Saquarema, Rio de Janeiro",
-"local_lat": -22.8935085,
-"local_lon": -42.4683252,
-"site": "https://running.life/pt/event/desafio-da-pedra-branca-saquarema",
+"instagram": [
+"https://www.instagram.com/esportecorrida/"
+],
+"site": "https://esportecorrida.com.br/v3/evento.php?evt=2961",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-x8c21bce5": {
 "cartaz": "https://images.sympla.com.br/6b18687e82c5d-lg.jpg",
@@ -15487,22 +15691,9 @@
 "visto": "2026-12-14"
 },
 "rj-x8decb021": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Angra dos Reis, Rio de Janeiro",
-"local_lat": -23.006885,
-"local_lon": -44.3185105,
-"site": "https://running.life/pt/event/corrida-natal-solidario-angra-dos-reis",
+"site": "https://www.cronovr.com.br/conecta-evento/315/corrida-natal-solidario",
 "versao": 7,
 "visto": "2026-12-17"
-},
-"rj-x8e3178a6": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/errejota-run-5k",
-"versao": 7,
-"visto": "2026-12-15"
 },
 "rj-x9211589c": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/YWBU25V19J11WPSTN1P33N5UJ9T20JUQK8H57E665QN2E5S930.png",
@@ -15512,22 +15703,31 @@
 "visto": "2026-12-15"
 },
 "rj-x934d8574": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Saquarema, Rio de Janeiro",
-"local_lat": -22.8935085,
-"local_lon": -42.4683252,
-"site": "https://running.life/pt/event/aloha-spirit-run-saquarema",
+"site": "https://www.ticketsports.com.br/e/89125",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
+},
+"rj-x942d16b0": {
+"endereco": "Itaboraí - RJ, Itaboraí, RJ",
+"kit": [
+"Medalha"
+],
+"preco_max": 84.99,
+"preco_min": 64.99,
+"site": "https://ticketrunning.com.br/evento/65/corre-itambi",
+"versao": 7,
+"visto": "2026-12-17"
 },
 "rj-x9b486beb": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Angra dos Reis, Rio de Janeiro",
-"local_lat": -23.006885,
-"local_lon": -44.3185105,
-"site": "https://running.life/pt/event/xterra-ilha-grande",
+"cartaz": "https://coremedia.fra1.cdn.digitaloceanspaces.com/187686/conversions/UhMDupXcSuk2AAvnnrMujD7oowRivQxrq22GE6qw-web.jpg",
+"endereco": "Praia do Abrãao: Parque Estadual de Ilha Grande - R. da Praia, S/N - Vila do Abraão, 23968-000, Angra dos Reis, RJ, Rio de Janeiro",
+"instagram": [
+"https://www.instagram.com/xterraplanet/",
+"https://www.instagram.com/xterrabr/"
+],
+"site": "https://www.xterraplanet.com/event/xterra-ilha-grande",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-x9d05e42a": {
 "cartaz": "https://cdn.cemporcentosports.com/banners/2027-04-21-rio-de-janeiro-og.jpg",
@@ -15539,20 +15739,30 @@
 "visto": "2026-12-15"
 },
 "rj-xa6b580e5": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Petrópolis, Rio de Janeiro",
-"local_lat": -22.5120883,
-"local_lon": -43.1795083,
-"site": "https://running.life/pt/event/corrida-e-caminhada-das-mulheres-petropolis",
+"cartaz": "https://images.sympla.com.br/6b084243d4fb0-lg.jpg",
+"encerradas": true,
+"endereco": "Palácio de Cristal, Rua Alfredo Pachá s/n, Centro, Petrópolis - RJ",
+"inscricoes_ate": "2026-11-29",
+"kit": [
+"Medalha",
+"Número de peito",
+"Chip",
+"Boné/viseira"
+],
+"local_lat": -22.50578,
+"local_lon": -43.18398,
+"preco_max": 155.0,
+"preco_min": 60.0,
+"site": "https://www.sympla.com.br/evento/8a-corrida-e-caminhada-das-mulheres/3667611",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-xab3413b3": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/corre-que-e-festa-por-mim-e-por-todas",
+"cartaz": "https://images.sympla.com.br/6af61af5d3d21-lg.jpg",
+"endereco": "Parque Realengo Susana Naspolini, Rua Professor Carlos Wenceslau 290, Realengo, Rio de Janeiro - RJ",
+"local_lat": -22.87996,
+"local_lon": -43.43195,
+"site": "https://www.sympla.com.br/evento/corre-que-e-festa-corrida-4km-por-mim-e-por-todas/3653729",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -15562,13 +15772,9 @@
 "visto": "2026-12-14"
 },
 "rj-xb09d1098": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Macaé, Rio de Janeiro",
-"local_lat": -22.3837126,
-"local_lon": -41.7827578,
-"site": "https://running.life/pt/event/areia-branca-updown-macae",
+"site": "https://www.ticketsports.com.br/e/86823",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-xb1669b16": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/Y41NJTDVU95O7OW2WP14D5PEF81AC06P5D307JIKVMBB3K32XA.png",
@@ -15585,31 +15791,19 @@
 "visto": "2026-12-15"
 },
 "rj-xb3bf732a": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/corrida-do-chaves-rio-de-janeiro",
+"site": "https://www.ticketsports.com.br/e/89239",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-xba90e065": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Macaé, Rio de Janeiro",
-"local_lat": -22.3837126,
-"local_lon": -41.7827578,
-"site": "https://running.life/pt/event/ultramaratona-12-6-3-e-1-horas-macae",
+"site": "https://www.ticketsports.com.br/e/87468",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-xc79d1b92": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Macaé, Rio de Janeiro",
-"local_lat": -22.3837126,
-"local_lon": -41.7827578,
-"site": "https://running.life/pt/event/macahe-beach-run",
+"site": "https://www.ticketsports.com.br/e/88946",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-xce4f9c8b": {
 "cartaz": "https://viaesporte.com/assets/upload/evento/2ffdd55bbd285cec16994cccde521a6c.webp",
@@ -15637,13 +15831,9 @@
 "visto": "2026-12-14"
 },
 "rj-xd3c61e99": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Macaé, Rio de Janeiro",
-"local_lat": -22.3837126,
-"local_lon": -41.7827578,
-"site": "https://running.life/pt/event/macaetri",
+"site": "https://www.ticketsports.com.br/e/89216",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-xd8eb9ace": {
 "instagram": [
@@ -15654,58 +15844,64 @@
 "visto": "2026-12-14"
 },
 "rj-xd97995f9": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Niterói, Rio de Janeiro",
-"local_lat": -22.8807073,
-"local_lon": -43.1013526,
-"site": "https://running.life/pt/event/night-run-icarai-beach-niteroi",
+"site": "https://www.ticketsports.com.br/e/89306",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-xdcb7ddcb": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Armação dos Búzios, Rio de Janeiro",
-"local_lat": -22.7553281,
-"local_lon": -41.8833455,
-"site": "https://running.life/pt/event/brasil-ultra-tri",
+"inscricoes_ate": "2026-12-31",
+"instagram": [
+"https://www.instagram.com/mov_now/"
+],
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip"
+],
+"preco_max": 2000.0,
+"preco_min": 360.0,
+"site": "https://www.movnow.com.br/eventos/406-brasil-ultra-tri",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-xde6849bf": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/corrida-mulher-maravilha-rio-de-janeiro",
+"cartaz": "https://yescom.com.br/corridamulhermaravilha/2027/rj/assets/img/img06.png",
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip"
+],
+"kit_foto": "https://yescom.com.br/corridamulhermaravilha/2027/rj/assets/img/kits/kit-mulhermaravilha.png",
+"preco_max": 302.4,
+"preco_min": 165.0,
+"site": "https://yescom.com.br/corridamulhermaravilha/2027/rj/index.html",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-xe0e6bb30": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/rj-half-marathon",
+"site": "https://www.ticketsports.com.br/e/88786",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-xe114e197": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/corrida-e-caminhada-contos-classicos-branca-de-neve/2027-03-20",
+"site": "https://www.ticketsports.com.br/e/89088",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-xe19ec422": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/treinao-errejota-pilad",
+"inscricoes_ate": "2027-01-10",
+"instagram": [
+"https://www.instagram.com/floweventosesportivos/",
+"https://www.instagram.com/el1.of/"
+],
+"kit": [
+"Hidratação"
+],
+"site": "https://www.flowesportes.com.br/corridas/corrida_detalhe.php?slug=3-trein-o-errejota-pilad",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-xe38e8f20": {
 "cartaz": "https://images.sympla.com.br/6b21af1b6e783-lg.jpg",
@@ -15717,22 +15913,20 @@
 "visto": "2026-12-17"
 },
 "rj-xe960a633": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Campos dos Goytacazes, Rio de Janeiro",
-"local_lat": -21.7623859,
-"local_lon": -41.3186913,
-"site": "https://running.life/pt/event/circuito-adventure-run/2026-12-19",
+"cartaz": "https://images.sympla.com.br/6aea8523ce7ef-lg.jpg",
+"endereco": "Campos dos Goytacazes, em frente ao Condomínio Damha I., Rua Aires de Souza 289, Parque Rodoviário, Campos dos Goytacazes - RJ",
+"local_lat": -21.75647,
+"local_lon": -41.36315,
+"site": "https://www.sympla.com.br/evento/adventure-night-run/3642768",
 "versao": 7,
 "visto": "2026-12-17"
 },
 "rj-xed0f7bca": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Itatiaia, Rio de Janeiro",
-"local_lat": -22.4912927,
-"local_lon": -44.5721228,
-"site": "https://running.life/pt/event/a-muralha-up-and-down-marathon",
+"cartaz": "https://static.wixstatic.com/media/436ec8_383d393b70fb46d9aa1a68adafdc185b%7Emv2.png/v1/fit/w_2500,h_1330,al_c/436ec8_383d393b70fb46d9aa1a68adafdc185b%7Emv2.png",
+"encerradas": true,
+"site": "https://www.amuralha.com.br/",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-xf3cbeb33": {
 "instagram": [
@@ -15756,67 +15950,38 @@
 "visto": "2026-12-17"
 },
 "rj-xf570ca48": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/corrida-soldado-do-bope-nas-trevas",
+"site": "https://www.ticketsports.com.br/e/89333",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
-"rj-xf896f040": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Resende, Rio de Janeiro",
-"local_lat": -22.4680711,
-"local_lon": -44.4479203,
-"site": "https://running.life/pt/event/corrida-toca-raul-resende",
+"rj-xf65b25f1": {
+"inscricoes_ate": "2027-03-12",
+"instagram": [
+"https://www.instagram.com/mov_now/"
+],
+"kit": [
+"Medalha"
+],
+"preco_max": 119.0,
+"preco_min": 89.0,
+"site": "https://www.movnow.com.br/eventos/446-circuito-cervejeiro-de-corrida-etapa-maringa-itatiaia",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-xfa88f913": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Resende, Rio de Janeiro",
-"local_lat": -22.4680711,
-"local_lon": -44.4479203,
-"site": "https://running.life/pt/event/desafio-pedra-selada",
+"site": "https://gominhasinscricoes.com.br/evento/desfio-pedra-selada-vargem-grande-resende-rj",
 "versao": 7,
-"visto": "2026-12-15"
-},
-"rj-xfaaded7c": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/corrida-e-caminhada-contos-classicos-branca-de-neve/2027-02-28",
-"versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-xfb3f4aba": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Niterói, Rio de Janeiro",
-"local_lat": -22.8807073,
-"local_lon": -43.1013526,
-"site": "https://running.life/pt/event/circuito-oceanico-piratininga",
+"site": "https://www.ticketsports.com.br/e/88828",
 "versao": 7,
-"visto": "2026-12-15"
-},
-"rj-xfec91152": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Niterói, Rio de Janeiro",
-"local_lat": -22.8807073,
-"local_lon": -43.1013526,
-"site": "https://running.life/pt/event/rio-open-run-niteroi",
-"versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rj-xff7e5191": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rio de Janeiro, Rio de Janeiro",
-"local_lat": -22.9068467,
-"local_lon": -43.1728965,
-"site": "https://running.life/pt/event/corrida-e-caminhada-contos-classicos-branca-de-neve/2027-04-04",
+"site": "https://www.ticketsports.com.br/e/89102",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-54872": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/PZYHB71APNTLIYLTBXIX3W3KYMUO1TB2M678IHA2I0TP8994WD.png",
@@ -16164,39 +16329,47 @@
 "visto": "2026-12-14"
 },
 "rn-x05826ace": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Natal, Rio Grande do Norte",
-"local_lat": -5.7841695,
-"local_lon": -35.1999708,
-"site": "https://running.life/pt/event/corrida-gp-brasil-rio-grande-do-norte",
+"cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/0A03FC7A-1D53-4AB8-B204-740746E18E75.jpg",
+"kit": [
+"Camiseta",
+"Medalha"
+],
+"kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/3722/119290/capa-ajustada-SzybB1.jpg",
+"preco_max": 499.9,
+"preco_min": 84.5,
+"site": "https://mi.minhasinscricoes.com.br/pt-br/ClickEventos/Redirecionar?origem=1&keycode=fbe7e3e6-d368-424c-918c-28a6ca54600c",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-x1399ab40": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Montanhas, State of Rio Grande do Norte",
-"local_lat": -6.4865947,
-"local_lon": -35.2868486,
-"site": "https://running.life/pt/event/corrida-de-reis-de-montanhas",
+"cartaz": "https://www.ingresso84.com.br/static/uploads/eventos/850/2026-11-03%20162300.jpg",
+"endereco": "MONTANHAS RN",
+"preco_max": 50.0,
+"preco_min": 50.0,
+"site": "https://www.ingresso84.com.br/evento/850/1-corrida-de-reis-de-montanhas",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-x13bb4d16": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Extremoz, Rio Grande do Norte",
-"local_lat": -5.7059293,
-"local_lon": -35.3032604,
-"site": "https://running.life/pt/event/dromedarius-trail",
+"cartaz": "https://www.ingresso84.com.br/static/uploads/eventos/860/2026-11-25%20115056-521d8ea7.jpg",
+"endereco": "EXTREMOZ - RN",
+"preco_max": 149.0,
+"preco_min": 79.0,
+"site": "https://www.ingresso84.com.br/evento/860/dromedarius-trail",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-x2560793b": {
 "cancelada": true,
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Caicó, Rio Grande do Norte",
-"local_lat": -6.4593895,
-"local_lon": -37.0972383,
-"site": "https://running.life/pt/event/corrida-pet-solidaria-caico",
+"cartaz": "https://static.wixstatic.com/media/ae6cb7_0557296018c14d778eda10f49f9245bc~mv2.jpg/v1/fill/w_1280,h_853,al_c,q_85/ae6cb7_0557296018c14d778eda10f49f9245bc~mv2.jpg",
+"encerradas": true,
+"endereco": "Caicó, RN, 59300-000, Brasil",
+"instagram": [
+"https://www.instagram.com/wix/"
+],
+"preco_max": 55.0,
+"preco_min": 55.0,
+"site": "https://www.mccrono.com.br/event-details/3-corrida-pet-solidaria-caico",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -16217,130 +16390,136 @@
 "visto": "2026-12-15"
 },
 "rn-x277f6a4e": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Grossos, Rio Grande do Norte",
-"local_lat": -4.9810914,
-"local_lon": -37.1623821,
-"site": "https://running.life/pt/event/corrida-do-sal-grossos",
+"cartaz": "https://s3.sa-east-1.amazonaws.com/estatico.inscricoes.com.br/eventos-banner/zDcrMegfSwn7fmpxiHlmZdrsdW0UC8RRy3nyl440.jpg",
+"endereco": "Moinho Holandês, Grossos, RN",
+"kit": [
+"Camiseta",
+"Medalha",
+"Hidratação",
+"Frutas/lanche",
+"Seguro"
+],
+"preco_max": 79.99,
+"preco_min": 39.99,
+"site": "https://inscricoes.com.br/eventos/1a-corrida-do-sal",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-x2a5f49ff": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Patu, Rio Grande do Norte",
-"local_lat": -6.1069935,
-"local_lon": -37.6359824,
-"site": "https://running.life/pt/event/jd-run-bday",
+"site": "https://www.cronosport.com.br/evento/2-jd-run-bday-2026",
 "versao": 7,
 "visto": "2026-12-17"
 },
 "rn-x2fb18fc6": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Grossos, Rio Grande do Norte",
-"local_lat": -4.9810914,
-"local_lon": -37.1623821,
-"site": "https://running.life/pt/event/pernambuquinho-run",
+"site": "https://www.cronosport.com.br/evento/pernambuquinho-run-2027-2026",
 "versao": 7,
 "visto": "2026-12-17"
 },
 "rn-x39b8c155": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Açu, Rio Grande do Norte",
-"local_lat": -5.5755928,
-"local_lon": -36.9150235,
-"site": "https://running.life/pt/event/corrida-e-caminhada-irma-lindalva",
+"site": "https://www.cronosport.com.br/evento/4-corrida-beata-irma-lindalva-2026",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-x51dd79e7": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Taboleiro Grande, Rio Grande do Norte",
-"local_lat": -5.9282864,
-"local_lon": -38.0446955,
-"site": "https://running.life/pt/event/space-silk-run",
+"cartaz": "https://spacesilk.com.br/assets/img/hero-corrida.webp",
+"instagram": [
+"https://www.instagram.com/spacesilksublimacoes/"
+],
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Boné/viseira",
+"Hidratação"
+],
+"kit_foto": "https://spacesilk.com.br/uploads/event-kits/2026/09/2d9dd1f007f1d85d0556daf9dd576ea6f026.webp",
+"preco_max": 95.0,
+"preco_min": 49.9,
+"site": "https://spacesilk.com.br/corridas/silk-run",
 "versao": 7,
 "visto": "2026-12-17"
 },
 "rn-x55bd3487": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Areia Branca, Rio Grande do Norte",
-"local_lat": -4.9524179,
-"local_lon": -37.1278947,
-"site": "https://running.life/pt/event/missao-move",
+"cartaz": "https://www.ingresso84.com.br/static/uploads/eventos/802/2026-11-17%20143738-1b7fc231.jpg",
+"endereco": "AREIA BRANCA - RN",
+"preco_max": 99.9,
+"preco_min": 99.9,
+"site": "https://www.ingresso84.com.br/evento/802/missao-move-2027",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-x61fd20cb": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Natal, Rio Grande do Norte",
-"local_lat": -5.7841695,
-"local_lon": -35.1999708,
-"site": "https://running.life/pt/event/trackfield-run-series-natal-shopping",
+"cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
+"instagram": [
+"https://www.instagram.com/tfsportsoficial/"
+],
+"site": "https://www.tfsports.com.br/eventos/216e999f-f5c1-4850-8b8e-f7d5084fc7e3/",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-x62507aec": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Grossos, Rio Grande do Norte",
-"local_lat": -4.9810914,
-"local_lon": -37.1623821,
-"site": "https://running.life/pt/event/circuito-4-elementos-etapa-agua",
+"inscricoes_ate": "2027-01-10",
+"instagram": [
+"https://www.instagram.com/circuitoquatroelementos/"
+],
+"preco_max": 199.9,
+"preco_min": 99.95,
+"site": "https://tiquet.com.br/evento/2027-13-circuito-4-elementos-2027-etapa-agua/",
 "versao": 7,
-"visto": "2026-12-16"
+"visto": "2026-12-17"
 },
 "rn-x641e5254": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Natal, Rio Grande do Norte",
-"local_lat": -5.7841695,
-"local_lon": -35.1999708,
-"site": "https://running.life/pt/event/ultramaratona-internacional-do-natal",
+"cartaz": "https://grcmlesydpcd.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/OQwcvnO-c63O08Gc2Kv4OTbJttj5ik60dguiDIyyQ0wuo5SWn-jHOLW9wNbylNqI/n/grcmlesydpcd/b/dtysppobjmntbkp01/o/media/doity/eventos/evento-302183-banner.jpeg",
+"endereco": "CAIC -  Lagoa Nova - Centro de Atenção Integrada à Criança, Avenida Jerônimo Câmara, Natal, RN",
+"instagram": [
+"https://www.instagram.com/ultramaratona24hcidadedonatal/",
+"https://www.instagram.com/doitybrasil/"
+],
+"site": "https://doity.com.br/7ultramaratonanatal",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-x664f129c": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Natal, Rio Grande do Norte",
-"local_lat": -5.7841695,
-"local_lon": -35.1999708,
-"site": "https://running.life/pt/event/maratona-internacional-do-natal",
+"site": "https://www.ticketsports.com.br/e/87879",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-x7d2b7d24": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "João Câmara, Rio Grande do Norte",
-"local_lat": -5.536729,
-"local_lon": -35.8141034,
-"site": "https://running.life/pt/event/corrida-cardio-club",
+"cartaz": "https://www.ingresso84.com.br/static/uploads/eventos/863/2026-12-03%20084252-a0f61738.jpg",
+"endereco": "JOÃO CÂMARA - RN",
+"preco_max": 50.0,
+"preco_min": 25.0,
+"site": "https://www.ingresso84.com.br/evento/863/2-corrida-cardio-club",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-x876403d6": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Touros, Rio Grande do Norte",
-"local_lat": -5.2001105,
-"local_lon": -35.4590878,
-"site": "https://running.life/pt/event/corrida-do-guepardos-runners",
+"cartaz": "https://www.ingresso84.com.br/static/uploads/eventos/837/2026-09-21%20190314.jpg",
+"endereco": "TOUROS - RN",
+"preco_max": 90.0,
+"preco_min": 45.0,
+"site": "https://www.ingresso84.com.br/evento/837/corrida-do-guepardos-runners",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-x937d86b3": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Natal, Rio Grande do Norte",
-"local_lat": -5.7841695,
-"local_lon": -35.1999708,
-"site": "https://running.life/pt/event/trackfield-run-series-midway-mall",
+"cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
+"instagram": [
+"https://www.instagram.com/tfsportsoficial/"
+],
+"site": "https://www.tfsports.com.br/eventos/75ab2b87-1bcc-4abc-a27a-eea270a8a04a/",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-x97e11c1d": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Extremoz, Rio Grande do Norte",
-"local_lat": -5.7059293,
-"local_lon": -35.3032604,
-"site": "https://running.life/pt/event/desafio-dos-navegantes",
+"cartaz": "https://www.ingresso84.com.br/static/uploads/eventos/854/2026-11-11%20092659.jpg",
+"endereco": "EXTREMOZ/RN",
+"preco_max": 60.0,
+"preco_min": 30.0,
+"site": "https://www.ingresso84.com.br/evento/854/desafio-dos-navegantes",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-xa849c102": {
 "endereco": "Caicó, RN, 59300-000, Brasil",
@@ -16369,65 +16548,59 @@
 "visto": "2026-12-17"
 },
 "rn-xbaf1873f": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Baía Formosa, State of Rio Grande do Norte",
-"local_lat": -6.3691613,
-"local_lon": -35.007313,
-"site": "https://running.life/pt/event/corrida-encontro-dos-amigos-baia-formosa",
+"cartaz": "https://www.ingresso84.com.br/static/uploads/eventos/861/2026-11-25%20120023-6808cedd.jpg",
+"endereco": "BAÍA FORMOSA - RN",
+"inscricoes_ate": "2027-02-15",
+"preco_max": 85.0,
+"preco_min": 50.0,
+"site": "https://www.ingresso84.com.br/evento/861/14-corrida-dos-amigos",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-xcd6001f7": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Macaíba, Rio Grande do Norte",
-"local_lat": -5.8567493,
-"local_lon": -35.3521828,
-"site": "https://running.life/pt/event/corrida-sao-jose-assentamento-jose-coelho",
+"cartaz": "https://images.even3.com/AnhZQMGcXwIWj3xj2bmzwC9-9Eg=/1100x440/smart/https://static.even3.com/banner/IMG_1531.11c4f04656b843beab58.jpeg",
+"endereco": "Assentamento José Coelho Rio grade do norte, Macaíba, Rio Grande do Norte",
+"kit": [
+"Medalha",
+"Número de peito",
+"Hidratação",
+"Frutas/lanche"
+],
+"preco_max": 44.0,
+"preco_min": 44.0,
+"site": "https://www.even3.com.br/e/2-edicao-da-corrida-ass-jose-coelho-corrida-sao-jose-805245",
 "versao": 7,
 "visto": "2026-12-17"
 },
 "rn-xcd8c4a10": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Tibau do Sul, State of Rio Grande do Norte",
-"local_lat": -6.1868146,
-"local_lon": -35.0918639,
-"site": "https://running.life/pt/event/trun-pipa",
+"site": "https://www.ticketsports.com.br/e/89280",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-xcfff6418": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
+"cartaz": "https://images.even3.com/78QrhS0nb96BvLRODj8995LvxQc=/1100x440/smart/https://static.even3.com/banner/e953bc20-bdb5-48a3-a642-d06f5a37ed14.72702a3b78424798a306.jpeg",
+"encerradas": true,
 "endereco": "Natal, Rio Grande do Norte",
-"local_lat": -5.7841695,
-"local_lon": -35.1999708,
-"site": "https://running.life/pt/event/corridao-do-mandacaru-belico",
+"preco_max": 93.5,
+"preco_min": 93.5,
+"site": "https://www.even3.com.br/e/1-edicao-corridao-mandacaru-belico-807008",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-xe07648d4": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Mossoró, Rio Grande do Norte",
-"local_lat": -5.1919109,
-"local_lon": -37.3423886,
-"site": "https://running.life/pt/event/corrida-da-umic",
+"site": "https://www.cronosport.com.br/evento/corrida-da-umic-2027-2026",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-xe0d203f2": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Bom Jesus, Rio Grande do Norte",
-"local_lat": -5.9868836,
-"local_lon": -35.5795156,
-"site": "https://running.life/pt/event/bom-jesus-run",
+"cartaz": "https://www.ingresso84.com.br/static/uploads/eventos/835/2026-09-18%20185225.jpg",
+"endereco": "BOM JESUS - RN",
+"site": "https://www.ingresso84.com.br/evento/835/bom-jesus-run",
 "versao": 7,
 "visto": "2026-12-17"
 },
 "rn-xe39ae522": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Mossoró, Rio Grande do Norte",
-"local_lat": -5.1919109,
-"local_lon": -37.3423886,
-"site": "https://running.life/pt/event/treinao-solidario-de-natal-mossoro",
+"site": "https://www.cronosport.com.br/evento/3-treinao-solidario-de-natal-2026",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -16448,20 +16621,30 @@
 "visto": "2026-12-14"
 },
 "rn-xfbf3142f": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Poço Branco, State of Rio Grande do Norte",
-"local_lat": -5.6224144,
-"local_lon": -35.6635068,
-"site": "https://running.life/pt/event/corrida-da-economia-poco-branco",
+"cartaz": "https://www.ingresso84.com.br/static/uploads/eventos/827/2026-08-26%20152117.jpg",
+"endereco": "POÇO BRANCO- RN",
+"preco_max": 75.0,
+"preco_min": 35.0,
+"site": "https://www.ingresso84.com.br/evento/827/1-corrida-da-economia",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rn-xfc3b212f": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Nísia Floresta, Rio Grande do Norte",
-"local_lat": -6.0914535,
-"local_lon": -35.208231,
-"site": "https://running.life/pt/event/melhores-do-ano-htr",
+"instagram": [
+"https://www.instagram.com/realtiming_cronometragem/",
+"https://www.instagram.com/trailrun_htr/"
+],
+"kit": [
+"Medalha",
+"Número de peito",
+"Chip",
+"Hidratação",
+"Frutas/lanche",
+"Seguro"
+],
+"preco_max": 100.0,
+"preco_min": 100.0,
+"site": "https://www.realtiming.com.br/evento/melhores-do-ano-2026-htr",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -16651,65 +16834,47 @@
 "visto": "2026-12-14"
 },
 "ro-x6298d58f": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Porto Velho, Rondônia",
-"local_lat": -8.7635576,
-"local_lon": -63.8971704,
-"site": "https://running.life/pt/event/corrida-gp-brasil-porto-velho",
+"cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/1B96B4D1-297D-43D1-B6F2-9634E5ACA9B8.jpg",
+"kit": [
+"Camiseta",
+"Medalha"
+],
+"kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/3722/119292/capa-ajustada-W0M6O1.jpg",
+"preco_max": 499.9,
+"preco_min": 84.5,
+"site": "https://mi.minhasinscricoes.com.br/pt-br/ClickEventos/Redirecionar?origem=1&keycode=53369e4f-41fb-47a8-942f-62eba90906ab",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "ro-x652733b5": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Rolim de Moura, Rondônia",
-"local_lat": -11.7256983,
-"local_lon": -61.7781409,
-"site": "https://running.life/pt/event/corrida-e-caminhada-do-autismo-rolim-de-moura",
+"cartaz": "https://i9cronometragem.com.br/og/events/eeb9cefe-ab6d-4d1e-88de-a6f03a666b97.jpg?v=1789570024381",
+"site": "https://i9cronometragem.com.br/events/eeb9cefe-ab6d-4d1e-88de-a6f03a666b97",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "ro-x6540c227": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
+"cartaz": "https://images.even3.com/9o6dMhtPzmEXGYKAFnNxSufI8_w=/1100x440/smart/https://static.even3.com/banner/WhatsAppImage2026-12-10at17.07.51.7ba88ae4736445818318.jpeg",
 "endereco": "Chupinguaia, Rondônia",
-"local_lat": -12.5551459,
-"local_lon": -60.9022975,
-"site": "https://running.life/pt/event/corre-chupinguaia",
+"inscricoes_ate": "2026-12-18",
+"site": "https://www.even3.com.br/e/2-corre-chupinguaia-817197",
 "versao": 7,
 "visto": "2026-12-17"
 },
 "ro-x96783c35": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Cacoal, Rondônia",
-"local_lat": -11.4319111,
-"local_lon": -61.4548539,
-"site": "https://running.life/pt/event/corrida-e-caminhada-do-chopp-cacoal",
+"cartaz": "https://i9cronometragem.com.br/og/events/eda3016c-a56f-4eb4-a4a6-1fd000ece365.jpg?v=1795464173528",
+"site": "https://i9cronometragem.com.br/events/eda3016c-a56f-4eb4-a4a6-1fd000ece365",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "ro-xc39059c9": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Cacoal, Rondônia",
-"local_lat": -11.4319111,
-"local_lon": -61.4548539,
-"site": "https://running.life/pt/event/corrida-equilibrio-gym",
+"cartaz": "https://i9cronometragem.com.br/og/events/a65d7a14-26fa-4593-80d6-37494cffae8c.jpg?v=1796137929146",
+"site": "https://i9cronometragem.com.br/events/a65d7a14-26fa-4593-80d6-37494cffae8c",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "ro-xc4d7a5da": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Cacoal, Rondônia",
-"local_lat": -11.4319111,
-"local_lon": -61.4548539,
-"site": "https://running.life/pt/event/speed-run-night-cacoal",
-"versao": 7,
-"visto": "2026-12-15"
-},
-"ro-xcf083964": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Porto Velho, Rondônia",
-"local_lat": -8.7635576,
-"local_lon": -63.8971704,
-"site": "https://running.life/pt/event/corrida-da-virada-porto-velho",
+"cartaz": "https://i9cronometragem.com.br/og/events/be87f560-0105-4f25-81c7-d621a64766f3.jpg?v=1794236750110",
+"site": "https://i9cronometragem.com.br/events/be87f560-0105-4f25-81c7-d621a64766f3",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -16744,13 +16909,9 @@
 "visto": "2026-12-17"
 },
 "rr-x2ce32aff": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Boa Vista, Roraima",
-"local_lat": 2.8206339,
-"local_lon": -60.6737553,
-"site": "https://running.life/pt/event/corrida-duque-de-caxias-boa-vista",
+"site": "https://inscricoesroraima.com.br/corridas/duque-de-caxias-2027",
 "versao": 7,
-"visto": "2026-12-15"
+"visto": "2026-12-17"
 },
 "rs-55182": {
 "bloqueado": true,
@@ -17359,6 +17520,106 @@
 "versao": 7,
 "visto": "2026-12-17"
 },
+"rs-66863": {
+"erro": "conteúdo application/pdf ignorado",
+"site": "https://www.sesc-rs.com.br/wp-content/uploads/2019/03/REGULAMENTO-1%C2%BA-trail-run-sesc-Palmeira-das-Miss%C3%B5es-2026-PRONTO-Att.pdf",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"rs-66864": {
+"erro": "conteúdo application/pdf ignorado",
+"site": "https://www.sesc-rs.com.br/wp-content/uploads/2019/03/2026-Regulamento-ATUALIZADO-Corrida_Tchau-2026.pdf",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"rs-66865": {
+"erro": "conteúdo application/pdf ignorado",
+"site": "https://www.sesc-rs.com.br/wp-content/uploads/2019/03/Regulamento-2026.27-nova-data-3%C2%AA-Corrida-Ver%C3%A3o-Alto-Astral-S%C3%A3o-Jos%C3%A9-do-Norte.pdf",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"rs-66866": {
+"erro": "conteúdo application/pdf ignorado",
+"site": "https://www.sesc-rs.com.br/wp-content/uploads/2019/03/Regulamento-Ru%CC%81stica-e-Caminhada-da-7%C2%AA-Festa-do-Pe%CC%82ssego-Pinto-Bandeira-2027.pdf",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"rs-66867": {
+"erro": "conteúdo application/pdf ignorado",
+"site": "https://www.sesc-rs.com.br/wp-content/uploads/2019/03/REGULAMENTO-R%C3%9ASTICA-96-ANOS-CARAZINHO.pdf",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"rs-66868": {
+"erro": "conteúdo application/pdf ignorado",
+"site": "https://www.sesc-rs.com.br/wp-content/uploads/2019/03/Regulamento-Corrida-de-Anivers%C3%A1rio-Sicoob-Veran%C3%B3polis-2027.pdf",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"rs-66870": {
+"erro": "conteúdo application/pdf ignorado",
+"site": "https://www.sesc-rs.com.br/wp-content/uploads/2019/03/VER%C3%83O-.pdf",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"rs-66884": {
+"bloqueado": true,
+"site": "https://sescnet.sesc-rs.com.br/Producao/sescnet/ARQUIVOS/PRODUTOECOMMERCE/4461/Anexo/8_REGULAMENTO%206%C2%AA%20R%C3%9ASTICA%20CHAPADAFEST.pdf",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"rs-66885": {
+"cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1797262676876x651166982795503700/card%20site%20inter.jpg",
+"site": "https://centraldacorrida.com.br/evento/5%C2%B0-r%C3%BAstica-colorada-do-litoral",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"rs-66886": {
+"site": "https://gominhasinscricoes.com.br/evento/corrida-por-do-sol",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"rs-66887": {
+"cartaz": "https://lh6.googleusercontent.com/wKKnS7QsAKKQRQQ6emb3H6y5BzPZ3NVGti1K5Co3ub-JAQBIIx8nx-coKTMa4KIoeE57aqXj6MUDekQ=w1200-h630-p",
+"kit": [
+"Camiseta",
+"Medalha",
+"Frutas/lanche"
+],
+"preco_max": 90.0,
+"preco_min": 48.0,
+"site": "https://docs.google.com/forms/d/e/1FAIpQLSe8XUZttXuVjZ_V_U2zWNctQdEnawT404hFzUtM_gY43Mi-tg/viewform",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"rs-66888": {
+"cartaz": "https://vqvcorridas.com.br/uploads/capa_site_celular.jpeg",
+"inscricoes_ate": "2027-01-24",
+"instagram": [
+"https://www.instagram.com/vqvcorridas/",
+"https://www.instagram.com/bananasestancia/"
+],
+"kit": [
+"Camiseta",
+"Medalha"
+],
+"kit_foto": "https://vqvcorridas.com.br/uploads/kits/kit_106_1796338153.jpg",
+"preco_max": 109.9,
+"preco_min": 19.9,
+"site": "https://vqvcorridas.com.br/todos-os-eventos/night-run-casa-do-celular",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"rs-66889": {
+"site": "https://www.trichip.com.br/evento/1-rustica-do-42-bpm-2026",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"rs-66890": {
+"site": "https://app.sprinta.com.br/event/26376b1202fc6f45d",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "rs-x038db66a": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Arroio do Meio, State of Rio Grande do Sul",
@@ -17893,15 +18154,6 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"rs-x8761c0fb": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Vera Cruz, Rio Grande do Sul",
-"local_lat": -29.7152773,
-"local_lon": -52.5016429,
-"site": "https://running.life/pt/event/vera-cruz-night-run",
-"versao": 7,
-"visto": "2026-12-17"
-},
 "rs-x882eb72c": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Porto Alegre, Rio Grande do Sul",
@@ -17978,15 +18230,6 @@
 "site": "https://running.life/pt/event/circuito-trilhas-montanhas-garibaldi",
 "versao": 7,
 "visto": "2026-12-15"
-},
-"rs-x99b86137": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Santo Ângelo, Rio Grande do Sul",
-"local_lat": -28.3001866,
-"local_lon": -54.2658317,
-"site": "https://running.life/pt/event/rustica-natalina-santo-angelo",
-"versao": 7,
-"visto": "2026-12-17"
 },
 "rs-x9a307c47": {
 "cartaz": "https://images.sympla.com.br/6b0ecc954ea4e-lg.png",
@@ -18130,11 +18373,7 @@
 "visto": "2026-12-17"
 },
 "rs-xb8374d34": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Vespasiano Correa, Rio Grande do Sul",
-"local_lat": -29.0688904,
-"local_lon": -51.8595398,
-"site": "https://running.life/pt/event/esperanca-night-run",
+"site": "https://www.trichip.com.br/evento/esperanca-night-run-2026",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -18169,11 +18408,20 @@
 "visto": "2026-12-14"
 },
 "rs-xbd27c57f": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Tucunduva, State of Rio Grande do Sul",
-"local_lat": -27.6586187,
-"local_lon": -54.4418865,
-"site": "https://running.life/pt/event/corrida-natalina-de-tucunduva",
+"cartaz": "https://img.atletis.com.br/800x800,fit/eventos/c2d/a01/aa3/HTMDIG5CUEY-IN7A.jpg",
+"endereco": "Rua Doutor Osvaldo Teixeira, Tucunduva, Rio Grande do Sul",
+"instagram": [
+"https://www.instagram.com/corridasm1running/"
+],
+"kit": [
+"Camiseta",
+"Medalha"
+],
+"local_lat": -27.652085821598213,
+"local_lon": -54.431333529027356,
+"preco_max": 35.0,
+"preco_min": 35.0,
+"site": "https://eventos.m1running.com.br/evento/corrida-natalina-de-tucunduva-9591",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -18241,11 +18489,7 @@
 "visto": "2026-12-15"
 },
 "rs-xcb4db391": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "São Luiz Gonzaga, State of Rio Grande do Sul",
-"local_lat": -28.4081313,
-"local_lon": -54.9615193,
-"site": "https://running.life/pt/event/etapa-luz-circuito-dos-7-elementos",
+"site": "https://corresaoluiz.com.br/evento.php?evento=etapa-luz-circuito-dos-7-elementos-20260816195258",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -18365,11 +18609,10 @@
 "visto": "2026-12-15"
 },
 "rs-xfb1e5b0b": {
-"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
-"endereco": "Carazinho, Rio Grande do Sul",
-"local_lat": -28.2954326,
-"local_lon": -52.7976024,
-"site": "https://running.life/pt/event/corre-carazinho",
+"cartaz": "https://fls-a25835ca-6f4e-4d46-b117-0b68913a4e52.laravel.cloud/eventos/228/capa-1785156866.jpg?v=1785156866",
+"preco_max": 105.0,
+"preco_min": 105.0,
+"site": "https://smartevento.com/pagina/evento/correcarazinho20262026",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -18896,6 +19139,13 @@
 "versao": 7,
 "visto": "2026-12-17"
 },
+"sc-x129ce53b": {
+"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/B73E9DQL58USWX8EZYSZDE75OMZ5ILWDL38FS1X9LMWH0IE6US.png",
+"endereco": "Brusque, SC, Brasil",
+"site": "https://www.ticketsports.com.br/e/corridas-do-bem-sesi-saude-2027-etapa-brusque-89385",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "sc-x163fd965": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Timbó, Santa Catarina",
@@ -18932,6 +19182,13 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
+"sc-x2133bdfe": {
+"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/PW3E28VZT9QF7FMXK1QRK9MQPPMJ05N6DMPF7HZLA4CUUFTH8W.png",
+"endereco": "Blumenau, SC, Brasil",
+"site": "https://www.ticketsports.com.br/e/corridas-do-bem-sesi-saude-2027-etapa-blumenau-89390",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "sc-x2199d959": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Pôrto Belo, State of Santa Catarina",
@@ -18940,6 +19197,20 @@
 "site": "https://running.life/pt/event/costa-esmeralda-trail",
 "versao": 7,
 "visto": "2026-12-15"
+},
+"sc-x25093f97": {
+"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/CBFSXHYCANYJ2UDLOXI7BPUA24BDCPW0OVP6D7DKZ10B4BLMLP.png",
+"endereco": "São Bento do Sul, SC, Brasil",
+"site": "https://www.ticketsports.com.br/e/corridas-do-bem-sesi-saude-2027-etapa-sao-bento-do-sul-89392",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"sc-x2604df21": {
+"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/CV0A8FJNW5VBPVBBF11XQXJBSPDWLZ6VEXPYM2IC4UV5XCQX2D.png",
+"endereco": "PARQUE VILA GERMÂNICA - BAIRRO:  Velha, Blumenau, SC, Brasil",
+"site": "https://www.ticketsports.com.br/e/2o-a-policia-militar-night-run-blumenausc-89377",
+"versao": 7,
+"visto": "2026-12-17"
 },
 "sc-x29829aea": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
@@ -18993,6 +19264,13 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
+"sc-x2dc5c004": {
+"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/VCVK2J0SNGAO227GEN3NOX3STIEOXS0U61G9XDZOAPYMVGMO2G.png",
+"endereco": "Itajaí, SC, Brasil",
+"site": "https://www.ticketsports.com.br/e/corridas-do-bem-sesi-saude-2027-etapa-itajai-89394",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "sc-x3457e1d7": {
 "site": "https://www.kweventosesportivos.com.br/evento/viii-meia-maratona-timbo-2027",
 "versao": 7,
@@ -19036,6 +19314,20 @@
 "site": "https://www.onsportsoficial.com.br/evento/6107/paulo-lopes-trail-run-2027",
 "versao": 7,
 "visto": "2026-12-14"
+},
+"sc-x3e2a1822": {
+"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/CZMLYJFERZJGWT7UOS6HNR07TXYCVU8W24X6FKLYQ0C01GWHE4.png",
+"endereco": "Joinville, SC, Brasil",
+"site": "https://www.ticketsports.com.br/e/corridas-do-bem-sesi-saude-2027-etapa-joinville-89391",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"sc-x3fff2dc0": {
+"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/ULICUNV4PF36V80D0BQ69QMLU1MI228W93F7YUV1SI4RZS5E9F.png",
+"endereco": "Lages, SC, Brasil",
+"site": "https://www.ticketsports.com.br/e/corridas-do-bem-sesi-saude-2027-etapa-lages-89396",
+"versao": 7,
+"visto": "2026-12-17"
 },
 "sc-x43ac8c95": {
 "site": "https://www.onsportsoficial.com.br/evento/5501/treze-run-2027-circuito-cortuba",
@@ -19164,6 +19456,13 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
+"sc-x5872d4e1": {
+"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/5PE4ILV6NPTKH642CRONFCM7I77HVO14F3DZX1OHB7TBLUM5QG.png",
+"endereco": "Sociedade Musical Rio Negrinho: R. do Seminário, 886, Rio Negrinho, SC, Brasil",
+"site": "https://www.ticketsports.com.br/e/2a-femme-run-edition-89405",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "sc-x5a3d65d5": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Guabiruba, State of Santa Catarina",
@@ -19231,6 +19530,13 @@
 "site": "https://www.onsportsoficial.com.br/evento/5618/imarui-ultra-trail-2027",
 "versao": 7,
 "visto": "2026-12-14"
+},
+"sc-x6865bb57": {
+"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/ZNDOOAVBIF61LTUN69XB7Q0BO4UC1CLWAEVQRKXW1WWYY6TTA4.png",
+"endereco": "Concórdia, SC, Brasil",
+"site": "https://www.ticketsports.com.br/e/corridas-do-bem-sesi-saude-2027-etapa-concordia-89376",
+"versao": 7,
+"visto": "2026-12-17"
 },
 "sc-x72043ff2": {
 "inscricoes_ate": "2027-02-28",
@@ -19361,6 +19667,13 @@
 "site": "https://app.sprinta.com.br/e/meia-maratona-internacional-de-balneario-camboriu_2229",
 "versao": 7,
 "visto": "2026-12-15"
+},
+"sc-x8828e34e": {
+"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/8A4NE9D0Q5VOBQO65DMSLA3L90IBF3MT29Z42XM8BKYYM5BLHE.png",
+"endereco": "Caçador, SC, Brasil",
+"site": "https://www.ticketsports.com.br/e/corridas-do-bem-sesi-saude-2027-etapa-cacador-89395",
+"versao": 7,
+"visto": "2026-12-17"
 },
 "sc-x884d6fd0": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
@@ -19542,6 +19855,13 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
+"sc-xb6c30690": {
+"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/VSN421RSG0SS4M8OEEOT8PJ9XILTYXKOC9H3C9YRK8FX4DKHDC.png",
+"endereco": "Joaçaba, SC, Brasil",
+"site": "https://www.ticketsports.com.br/e/corridas-do-bem-sesi-saude-2027-etapa-joacaba-89389",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "sc-xbb5fc827": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Balneário Piçarras, Santa Catarina",
@@ -19619,6 +19939,13 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
+"sc-xc80d5a8b": {
+"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/U9DTZ1OSFW4OSN49E2CXU822OFAJKIOLPS7RS4149LQG7YE970.png",
+"endereco": "Praia Central em frente a Praça Almirante  Tamandaré, Balneário Camboriú, SC, Brasil",
+"site": "https://www.ticketsports.com.br/e/fantasia-beach-running-2027-89400",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "sc-xc9aea5be": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Florianópolis, Santa Catarina",
@@ -19679,6 +20006,13 @@
 "site": "https://running.life/pt/event/maratona-de-tubarao-circuito-cortuba",
 "versao": 7,
 "visto": "2026-12-15"
+},
+"sc-xdb2aa0c4": {
+"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/KCPONDI5NPRZY0JMV1DJEB51BWK6X96TB61UGKS33YR6UIELNC.png",
+"endereco": "Tubarão, SC, Brasil",
+"site": "https://www.ticketsports.com.br/e/corridas-do-bem-sesi-saude-2027-etapa-tubarao-89393",
+"versao": 7,
+"visto": "2026-12-17"
 },
 "sc-xdb864265": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
@@ -21843,6 +22177,55 @@
 "versao": 7,
 "visto": "2026-12-17"
 },
+"sp-66900": {
+"cartaz": "https://images.sympla.com.br/6b22af6f4ae45-lg.jpg",
+"endereco": "Parque Cidade de Toronto, Avenida Cardeal Motta 84, City América, São Paulo - SP",
+"kit": [
+"Camiseta",
+"Medalha"
+],
+"local_lat": -23.50354,
+"local_lon": -46.727,
+"preco_max": 240.0,
+"preco_min": 89.9,
+"site": "https://www.sympla.com.br/evento/11-corrida-corre-silvestre/3657567",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"sp-66901": {
+"cartaz": "https://images.sympla.com.br/6b233d41dab72-lg.jpg",
+"endereco": "Parque Cidade de Toronto, Avenida Cardeal Motta 84, City América, São Paulo - SP",
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip"
+],
+"local_lat": -23.50354,
+"local_lon": -46.727,
+"preco_max": 159.9,
+"preco_min": 59.9,
+"site": "https://www.sympla.com.br/evento/circuito-verao-2027/3685309",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"sp-66913": {
+"cartaz": "https://images.sympla.com.br/6b218d1007fba-lg.jpg",
+"endereco": "Praça 9 de Julho, Praça Nove de Julho 49, Fartura - SP",
+"inscricoes_ate": "2026-12-29",
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Hidratação"
+],
+"local_lat": -23.38866,
+"local_lon": -49.51034,
+"site": "https://www.sympla.com.br/evento/1-corrida-de-fim-de-ano-fartura-2026/3684061",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "sp-x007ba9a4": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Guarulhos, São Paulo",
@@ -22058,10 +22441,9 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"sp-x1e1c50a4": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/ELQRKR1K1UFTS1PD2K3HA6EC1DG4MHGKEQFDFFVPGB7GSSS5QC.png",
-"endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil",
-"site": "https://www.ticketsports.com.br/e/21a-night-run-novo-rio-pinheiros-89381",
+"sp-x1cf1750d": {
+"cartaz": "https://sportpulse.pro/uploads/og/a5be9f51b8bbc13bd4b5eec945cb3183.jpg",
+"site": "https://sportpulse.pro/prova/jesus-running-2027-2027",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -22784,6 +23166,12 @@
 "versao": 7,
 "visto": "2026-12-17"
 },
+"sp-x59f23c42": {
+"cartaz": "https://sportpulse.pro/uploads/og/0d03d38fcf84956061c264fb6df7aff9.jpg",
+"site": "https://sportpulse.pro/prova/run-avoa-2026",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "sp-x5a1fefa6": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Viradouro, State of São Paulo",
@@ -23216,6 +23604,12 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
+"sp-x7cb7b4b5": {
+"cartaz": "https://sportpulse.pro/uploads/og/e0a4f66af6ce164770ec88cd41ec81b8.jpg",
+"site": "https://sportpulse.pro/prova/corrida-de-sao-silvestrinha-de-engenheiro-schmidtt-2026",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "sp-x7d0b9c6d": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "São José do Rio Preto, São Paulo",
@@ -23300,6 +23694,12 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
+"sp-x82136f2a": {
+"cartaz": "https://sportpulse.pro/uploads/og/ecd738f867ab864de826d4c054eaffdc.jpg",
+"site": "https://sportpulse.pro/prova/capi-run-2027-2027",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "sp-x82e2706b": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/QP5PPAHP7N3QME0SDTFWYJZ7FWQUQSNKJ3SG1ACP8W9GNDZ4X3.png",
 "endereco": "Parque Cidade de Limeira: Rua João Kuhl Filho, 461, Limeira, SP, Brasil",
@@ -23342,6 +23742,15 @@
 "site": "https://running.life/pt/event/litrao-run",
 "versao": 7,
 "visto": "2026-12-15"
+},
+"sp-x84f7bb64": {
+"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
+"endereco": "Guarulhos, São Paulo",
+"local_lat": -23.4596858,
+"local_lon": -46.5328559,
+"site": "https://running.life/pt/event/corrida-gatas-do-asfalto",
+"versao": 7,
+"visto": "2026-12-17"
 },
 "sp-x85cd3564": {
 "cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/1794600539114RIFAINARUN2027appimage.png",
@@ -23562,6 +23971,23 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
+"sp-x9d4bc076": {
+"cartaz": "https://images.sympla.com.br/6b242f84a63dd-lg.png",
+"endereco": "Rua Canuto Abreu, Rua Canuto Abreu sem número, Vila Regente Feijó, São Paulo - SP",
+"kit": [
+"Camiseta",
+"Medalha",
+"Squeeze/garrafa",
+"Frutas/lanche"
+],
+"local_lat": -23.55568,
+"local_lon": -46.55971,
+"preco_max": 128.9,
+"preco_min": 69.9,
+"site": "https://www.sympla.com.br/evento/corridinha-da-espuma-by-analia-fest-7-de-fevereiro-2027/3685873",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "sp-x9e338964": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Buritama, São Paulo",
@@ -23725,6 +24151,36 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
+"sp-xaa88c7c0": {
+"cartaz": "https://images.sympla.com.br/6b2347734ddc6-lg.jpg",
+"endereco": "Parque Bruno Covas, Avenida Guido Caloi 43, São Paulo - SP",
+"kit": [
+"Medalha"
+],
+"local_lat": -23.64694,
+"local_lon": -46.72747,
+"site": "https://www.sympla.com.br/evento/21a-night-run-rio-pinheiros/3685318",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"sp-xad7ba29a": {
+"cartaz": "https://topinscricoes.com.br/wp-content/uploads/2026/12/COLONIA-360-GRAUS-Corrida-Rustica-Noturna-Guaratingueta-SP.jpg",
+"instagram": [
+"https://www.instagram.com/topinscricoes/"
+],
+"kit": [
+"Camiseta",
+"Número de peito",
+"Chip",
+"Sacola/mochila",
+"Hidratação"
+],
+"preco_max": 130.0,
+"preco_min": 80.0,
+"site": "https://topinscricoes.com.br/produto/colonia-360-graus-corrida-rustica-noturna-guaratingueta-sp/",
+"versao": 7,
+"visto": "2026-12-17"
+},
 "sp-xaddf244b": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
 "endereco": "Campinas, São Paulo",
@@ -23874,6 +24330,20 @@
 "site": "https://www.ticketsports.com.br/e/urban-trail-run-pedra-grande-88810",
 "versao": 7,
 "visto": "2026-12-15"
+},
+"sp-xba7cbfca": {
+"cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
+"endereco": "São José do Rio Preto, São Paulo",
+"local_lat": -20.8126993,
+"local_lon": -49.3765372,
+"site": "https://running.life/pt/event/seguralta-marathon",
+"versao": 7,
+"visto": "2026-12-17"
+},
+"sp-xbae6ffc6": {
+"site": "https://www.ravelisports.com.br/evento/41-corrida-pedestre-de-itu-2026",
+"versao": 7,
+"visto": "2026-12-17"
 },
 "sp-xbb6636af": {
 "cartaz": "https://running.life/img/country-banner/running/brasil_pt_1200x630.webp",
