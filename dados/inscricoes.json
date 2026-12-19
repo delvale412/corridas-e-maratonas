@@ -2653,11 +2653,6 @@
 "versao": 7,
 "visto": "2026-12-14"
 },
-"ba-xb3bb0ff4": {
-"site": "https://www.centraldasinscricoes.com.br/evento/1-corrida-e-caminhada-do-padroeiro-sao-sebastiao-do-passe-2027",
-"versao": 7,
-"visto": "2026-12-14"
-},
 "ba-xb858c297": {
 "cartaz": "https://www.races.com.br/upload/bannerq/866_48099e38afa664d8d42ec09a7427c430.jpg",
 "encerradas": true,
@@ -2890,20 +2885,6 @@
 "preco_max": 62.99,
 "preco_min": 31.5,
 "site": "https://platoon.com.br/amarun",
-"versao": 7,
-"visto": "2026-12-15"
-},
-"ba-xf046e780": {
-"cartaz": "https://www.races.com.br/upload/bannerq/910_6d23b85c25be54869ecad496cffb765e.jpg",
-"endereco": "Cândido Sales - BA, Lagoa do Timóteo - Em frente a Igreja Católica, Cândido Sales, BA",
-"kit": [
-"Medalha",
-"Número de peito",
-"Frutas/lanche"
-],
-"preco_max": 30.0,
-"preco_min": 30.0,
-"site": "https://www.races.com.br/1-corrida-de-sao-sebastiao-2027",
 "versao": 7,
 "visto": "2026-12-15"
 },
@@ -4592,15 +4573,6 @@
 "site": "https://www.ticketsports.com.br/e/corrida-do-bem-night-run-2027-89319",
 "versao": 7,
 "visto": "2026-12-15"
-},
-"es-x5376eaf1": {
-"cartaz": "https://images.sympla.com.br/6b21d1272d35d-lg.jpg",
-"endereco": "Farol Comunidade Cristã, Av. Meridional, Cidade Continental, Serra - ES",
-"local_lat": -20.21134,
-"local_lon": -40.22135,
-"site": "https://www.sympla.com.br/evento/corrida-e-caminhada-de-aniversario-5-2km/3684396",
-"versao": 7,
-"visto": "2026-12-16"
 },
 "es-x60e6f09a": {
 "cartaz": "https://ticketez.com.br/ticketez.png",
@@ -8282,26 +8254,6 @@
 "versao": 7,
 "visto": "2026-12-17"
 },
-"mg-x65deb545": {
-"cartaz": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1715_743236820261215.jpg",
-"inscricoes_ate": "2027-02-25",
-"instagram": [
-"https://www.instagram.com/corridaobr/"
-],
-"kit": [
-"Medalha",
-"Número de peito",
-"Chip",
-"Hidratação",
-"Frutas/lanche",
-"Seguro"
-],
-"preco_max": 109.0,
-"preco_min": 59.0,
-"site": "https://www.corridao.com.br/site/corrida/index/1-corrida-alta-run.html",
-"versao": 7,
-"visto": "2026-12-15"
-},
 "mg-x67992660": {
 "kit": [
 "Camiseta",
@@ -11623,18 +11575,6 @@
 "versao": 7,
 "visto": "2026-12-17"
 },
-"pb-x591a7938": {
-"cartaz": "https://images.sympla.com.br/6b2140761005a-lg.jpg",
-"endereco": "Pátio da Balsa de Costinha, Rua Desportista João Araújo Dantas, Costinha, Lucena - PB",
-"kit": [
-"Número de peito"
-],
-"local_lat": -6.96781,
-"local_lon": -34.85626,
-"site": "https://www.sympla.com.br/evento/corrida-das-estrelas-lucena-run-sparta/3683604",
-"versao": 7,
-"visto": "2026-12-15"
-},
 "pb-x66925679": {
 "instagram": [
 "https://www.instagram.com/adriannons/"
@@ -12839,15 +12779,6 @@
 "site": "https://www.timecrono.com.br/evento/1695/2-caminhando-e-correndo-com-ailton-burguer",
 "versao": 7,
 "visto": "2026-12-17"
-},
-"pe-xe06c3065": {
-"cartaz": "https://cdn.cemporcentosports.com/banners/2027-02-27-recife-og.jpg",
-"endereco": "Centro de Convenções de Pernambuco, Av. Professor Andrade Bezerra, S/N, Recife, PE",
-"preco_max": 469.0,
-"preco_min": 99.5,
-"site": "https://cemporcentosports.com/2027-02-27-corrida-100-voce-recife",
-"versao": 7,
-"visto": "2026-12-15"
 },
 "pe-xe8678ac9": {
 "site": "https://www.timecrono.com.br/evento/1665/correndo-com-cesar-2-edicao",
@@ -15603,19 +15534,6 @@
 "preco_max": 20.0,
 "preco_min": 20.0,
 "site": "https://page.ticketsports.com.br/asics-golden-run-2027-etapa-rj/",
-"versao": 7,
-"visto": "2026-12-17"
-},
-"rj-x760362ec": {
-"cartaz": "https://pub-ec2535896a2e4ec5858e51b36d26a931.r2.dev/events/67e937aa-d940-4a1d-b44f-3c213ef0be68/branding/coverImage.png",
-"kit": [
-"Medalha",
-"Número de peito",
-"Chip"
-],
-"preco_max": 69.99,
-"preco_min": 69.99,
-"site": "https://tickets.siuni.com.br/eventos/corridaspopularesresende",
 "versao": 7,
 "visto": "2026-12-17"
 },
@@ -24532,19 +24450,6 @@
 "site": "https://running.life/pt/event/super-mulher-aracatuba",
 "versao": 7,
 "visto": "2026-12-15"
-},
-"sp-xd590d764": {
-"cartaz": "https://images.sympla.com.br/6b22ca7677a3a-lg.png",
-"endereco": "Espaço Funcional Trainning, Rua José Francisco dos Santos 175, Jardim Tiete, São Paulo - SP",
-"kit": [
-"Medalha",
-"Número de peito"
-],
-"local_lat": -23.5952,
-"local_lon": -46.48959,
-"site": "https://www.sympla.com.br/evento/bloco-do-bora-correr-corrida-pre-carnaval/3684731",
-"versao": 7,
-"visto": "2026-12-17"
 },
 "sp-xd7962407": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/0FQMTA4US0RI69701NVREDUFPMZ6VFOQLK6ZROXMTZHXE70YFQ.png",
