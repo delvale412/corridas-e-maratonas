@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-20T02:31:49+00:00",
+ "coletado_em": "2026-12-20T02:40:37+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -9,16 +9,16 @@
  "com_aviso": {
   "realizadas": 588,
   "canceladas": 6,
-  "inscricoes_encerradas": 302
+  "inscricoes_encerradas": 305
  },
  "cobertura": {
   "com_link_inscricao": 3098,
-  "com_valor": 1662,
-  "com_kit": 1792,
-  "com_foto_medalha": 345,
-  "com_foto_kit": 266,
-  "com_cartaz": 1510,
-  "com_instagram": 1275
+  "com_valor": 1680,
+  "com_kit": 1811,
+  "com_foto_medalha": 358,
+  "com_foto_kit": 272,
+  "com_cartaz": 1511,
+  "com_instagram": 1283
  },
  "estados_com_erro": [],
  "provas": [
@@ -17436,7 +17436,7 @@
    "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/0C0OOI5BB0960KZF0T4SVF4YSOOHJM9GCOK2328KLFYFLPXU0V.png",
    "endereco": "ESTACIONAMENTO EM FRENTE AO RESTAURANTE DRAGÃO - PAJUÇARA: Avenida Doutor Antônio Gouveia, S/N, Maceió, AL, Brasil",
-   "inscricoes_ate": "2026-12-17",
+   "inscricoes_ate": "2026-12-19",
    "kit": [
     "Camiseta",
     "Medalha"
@@ -20467,10 +20467,7 @@
    "lat": -16.0764,
    "lon": -57.6818,
    "cartaz": "https://i9cronometragem.com.br/og/events/196c4c6c-bae8-4ed1-8186-1c0871d8a0c0.jpg?v=1797547617300",
-   "encerradas": true,
-   "inscricoes_ate": "2026-12-17",
-   "preco_max": 99.9,
-   "preco_min": 99.9
+   "encerradas": true
   },
   {
    "id": "mt-66833",
@@ -20902,6 +20899,7 @@
    "origem": "site",
    "lat": -5.1327,
    "lon": -49.3358,
+   "encerradas": true,
    "inscricoes_ate": "2026-12-18",
    "instagram": [
     "https://www.instagram.com/chipcarajas/"
@@ -20915,8 +20913,7 @@
     "Frutas/lanche"
    ],
    "preco_max": 110.0,
-   "preco_min": 55.0,
-   "encerradas": true
+   "preco_min": 55.0
   },
   {
    "id": "pa-60921",
@@ -23383,7 +23380,21 @@
    "origem": "site",
    "lat": -10.6649,
    "lon": -37.3004,
-   "cartaz": "https://storage.googleapis.com/tickets-85322.firebasestorage.app/public%2F3-corrida-mais-milhas-2026-bgr%2Fimage_Aj019c4c5f83776CA8C06ACbd8b268B054"
+   "cartaz": "https://storage.googleapis.com/tickets-85322.firebasestorage.app/public%2F3-corrida-mais-milhas-2026-bgr%2Fimage_Aj019c4c5f83776CA8C06ACbd8b268B054",
+   "encerradas": true,
+   "endereco": "Malhador, SE",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Squeeze/garrafa",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "kit_foto": "https://storage.googleapis.com/tickets-85322.firebasestorage.app/public%2F3-corrida-mais-milhas-2026-bgr%2Fkit_3_Aj019c4a18e1eca3CF6E69B64214B2D523",
+   "preco_max": 99.9,
+   "preco_min": 60.0
   },
   {
    "id": "se-x740e3822",
@@ -23417,7 +23428,14 @@
    "instagram": [
     "https://www.instagram.com/desafiodocandieiro/"
    ],
-   "endereco": "Lagoa da Porta, Tobias Barreto, SE"
+   "endereco": "Lagoa da Porta, Tobias Barreto, SE",
+   "medalha_foto": "https://s3.sa-east-1.amazonaws.com/estatico.inscricoes.com.br/eventos-banner/01M5DG53589Q8GCRCAD91TTSCK.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.429,
+    0.0,
+    0.429
+   ]
   },
   {
    "id": "sp-66248",
@@ -25859,7 +25877,18 @@
    "origem": "site",
    "lat": -11.0729,
    "lon": -37.731,
-   "cartaz": "https://storage.googleapis.com/tickets-85322.firebasestorage.app/public%2F2-corrida-e-caminhada-solidaria-irma-dulce-oHw%2Fimage_Aj01a02597a5695AA014306F7d3E6f1403"
+   "cartaz": "https://storage.googleapis.com/tickets-85322.firebasestorage.app/public%2F2-corrida-e-caminhada-solidaria-irma-dulce-oHw%2Fimage_Aj01a02597a5695AA014306F7d3E6f1403",
+   "encerradas": true,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "kit_foto": "https://storage.googleapis.com/tickets-85322.firebasestorage.app/public%2F2-corrida-e-caminhada-solidaria-irma-dulce-oHw%2Fkit_1_Aj01a02599960fF638e623B0A82028F64e",
+   "preco_max": 75.0,
+   "preco_min": 75.0
   },
   {
    "id": "sp-xa17336c5",
@@ -28345,7 +28374,14 @@
     "Número de peito",
     "Seguro"
    ],
-   "kit_foto": "https://goupcorrida.com.br/wp-content/uploads/2024/02/Combo-1-300x170.png"
+   "kit_foto": "https://goupcorrida.com.br/wp-content/uploads/2024/02/Combo-1-300x170.png",
+   "medalha_foto": "https://goupcorrida.com.br/wp-content/uploads/2024/02/@colinsfotografia-1978-300x300.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.984,
+    0.492,
+    0.984
+   ]
   },
   {
    "id": "sp-64862",
@@ -31023,6 +31059,7 @@
    "largada": "Em frente ao Instituto Érica Boson",
    "organizador": "Alesson Oliveira Souza",
    "site": "https://app.sprinta.com.br/e/1-corrida-beneficente-do-instituto-erica-boson_2245",
+   "encerradas": true,
    "inscricoes_ate": "2026-12-15",
    "instagram": [
     "https://www.instagram.com/instasprinta/"
@@ -31033,8 +31070,7 @@
     "Hidratação"
    ],
    "preco_max": 60.0,
-   "preco_min": 60.0,
-   "encerradas": true
+   "preco_min": 60.0
   },
   {
    "id": "ba-x94591b11",
@@ -31140,6 +31176,7 @@
    "largada": "AABB",
    "organizador": "Pereira Eventos",
    "site": "https://www.braziltiming.com.br/evento/corrida-da-vitoria-2027",
+   "encerradas": true,
    "inscricoes_ate": "2026-12-26",
    "instagram": [
     "https://www.instagram.com/wanbrazil48/"
@@ -36429,7 +36466,15 @@
    "site": "https://bluesports.com.br/events/15",
    "origem": "site",
    "lat": -23.5886,
-   "lon": -48.0483
+   "lon": -48.0483,
+   "instagram": [
+    "https://www.instagram.com/evolutionsports/"
+   ],
+   "kit": [
+    "Medalha"
+   ],
+   "preco_max": 79.9,
+   "preco_min": 49.9
   },
   {
    "id": "sp-66835",
@@ -41909,7 +41954,20 @@
    "lon": -39.2781,
    "instagram": [
     "https://www.instagram.com/quantos.km/"
-   ]
+   ],
+   "inscricoes_ate": "2027-01-15",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Boné/viseira",
+    "Squeeze/garrafa",
+    "Hidratação"
+   ],
+   "kit_foto": "https://grq09ypzhk2c.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/8ttIrx1MivcdOV1YVXzZgweT0TSuIgJ_NJojPzoVHjodWRW4Qo906EuCTujSpTyh/n/grq09ypzhk2c/b/quantoskm/o/evento-kit-capa/9ef82e76-7a29-4c99-9f6b-b586f7f1933c.jpg",
+   "preco_max": 149.0,
+   "preco_min": 99.0
   },
   {
    "id": "ba-xf331cf2b",
@@ -43399,7 +43457,14 @@
    "preco_min": 63.0,
    "preco_max": 63.0,
    "cartaz": "https://images.even3.com/yqcbGOoQRi3xpMjXHA2Qepupd0A=/1100x440/smart/https://static.even3.com/banner/IMG_5752.db7e8f43e89744988249.png",
-   "endereco": "Abaetetuba, Pará"
+   "endereco": "Abaetetuba, Pará",
+   "medalha_foto": "https://images.even3.com/yqcbGOoQRi3xpMjXHA2Qepupd0A=/1100x440/smart/https://static.even3.com/banner/IMG_5752.db7e8f43e89744988249.png",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    2.559,
+    0.0,
+    0.0
+   ]
   },
   {
    "id": "pa-65282",
@@ -46781,6 +46846,13 @@
    "cartaz": "https://viaesporte.com/assets/upload/evento/57f0d2f1b6a2108505b70101abbe436d.webp",
    "instagram": [
     "https://www.instagram.com/viaesporteoficial/"
+   ],
+   "medalha_foto": "https://viaesporte.com/assets/upload/evento/57f0d2f1b6a2108505b70101abbe436d.webp",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.986,
+    0.0,
+    0.534
    ]
   },
   {
@@ -49530,7 +49602,11 @@
    "site": "https://uticket.com.br/event/corre-da-ary/01MIQOFUIYJIFV",
    "origem": "site",
    "lat": -22.7858,
-   "lon": -43.3049
+   "lon": -43.3049,
+   "cartaz": "https://img.uticket.com.br/event/01MIQOFUIYJIFV/",
+   "endereco": "Vila Olímpica Oscar Schmidt - Lote XV, Avenida Governador Leonel de Moura Brizola, 11, Duque de Caxias, RJ",
+   "preco_max": 25.0,
+   "preco_min": 25.0
   },
   {
    "id": "rj-xd3c61e99",
@@ -50267,7 +50343,15 @@
    "site": "https://gominhasinscricoes.com.br/evento/circuito-em-movimento-etapa-atibaia",
    "origem": "site",
    "lat": -23.1171,
-   "lon": -46.5563
+   "lon": -46.5563,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 149.9,
+   "preco_min": 79.9
   },
   {
    "id": "sp-65377",
@@ -50957,7 +51041,18 @@
    "site": "https://bluesports.com.br/events/24",
    "origem": "site",
    "lat": -23.5503,
-   "lon": -47.898
+   "lon": -47.898,
+   "instagram": [
+    "https://www.instagram.com/evolutionsports/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Hidratação"
+   ],
+   "preco_max": 69.9,
+   "preco_min": 49.9
   },
   {
    "id": "ma-x3b6c323d",
@@ -51248,6 +51343,13 @@
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/633/7781611122026175644.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
+   ],
+   "medalha_foto": "https://tvcomrunning.com.br/uploads/eventos/633/7781611122026175644.jpeg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.429,
+    0.429,
+    0.471
    ]
   },
   {
@@ -51588,7 +51690,24 @@
    "origem": "site",
    "lat": -10.758,
    "lon": -37.3251,
-   "cartaz": "https://storage.googleapis.com/tickets-85322.firebasestorage.app/public%2F2-edicao-guidinha-renners-zzh%2Fimage_Aj01a241d44237c72b97b798Ad5be38272"
+   "cartaz": "https://storage.googleapis.com/tickets-85322.firebasestorage.app/public%2F2-edicao-guidinha-renners-zzh%2Fimage_Aj01a241d44237c72b97b798Ad5be38272",
+   "endereco": "Areia Branca, SE",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "kit_foto": "https://storage.googleapis.com/tickets-85322.firebasestorage.app/public%2F2-edicao-guidinha-renners-zzh%2Fkit_Aj01a2550017ca3C1B2ecA93cCCF8AB91c",
+   "preco_max": 75.0,
+   "preco_min": 55.0,
+   "medalha_foto": "https://storage.googleapis.com/tickets-85322.firebasestorage.app/public%2F2-edicao-guidinha-renners-zzh%2Fbanner_Aj01a241d44237c72b97b798Ad5be38272",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    2.721,
+    0.0,
+    0.0
+   ]
   },
   {
    "id": "sp-x4f4d5c01",
@@ -53477,13 +53596,14 @@
     "Frutas/lanche",
     "Seguro"
    ],
-   "medalha_foto": "https://chelso.com.br/site/wp-content/uploads/2026/01/MEDAL-1-295x300.png",
+   "medalha_foto": "https://chelso.com.br/site/wp-content/uploads/2026/11/KIT-INCENTIVE-2-300x300.png",
    "kit_foto": "https://chelso.com.br/site/wp-content/uploads/2026/11/KIT-INCENTIVE-2-300x300.png",
    "cartaz": "https://chelso.com.br/site/wp-content/uploads/2026/11/Destaque-Chelso-INDAIATUBA.png",
    "instagram": [
     "https://www.instagram.com/chelsosports/"
    ],
-   "endereco": "Parque do Mirim, Indaiatuba, SP"
+   "endereco": "Parque do Mirim, Indaiatuba, SP",
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "sp-xeeddb9a6",
@@ -53644,7 +53764,17 @@
    "site": "https://www.tbfsports.com.br/evento/2-angels-run-2027",
    "origem": "site",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "inscricoes_ate": "2027-02-09",
+   "instagram": [
+    "https://www.instagram.com/tbfsports/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Número de peito"
+   ],
+   "preco_max": 129.99,
+   "preco_min": 69.99
   },
   {
    "id": "sp-x12165769",
@@ -56630,7 +56760,14 @@
    "preco_max": 93.5,
    "encerradas": true,
    "cartaz": "https://images.even3.com/78QrhS0nb96BvLRODj8995LvxQc=/1100x440/smart/https://static.even3.com/banner/e953bc20-bdb5-48a3-a642-d06f5a37ed14.72702a3b78424798a306.jpeg",
-   "endereco": "Natal, Rio Grande do Norte"
+   "endereco": "Natal, Rio Grande do Norte",
+   "medalha_foto": "https://images.even3.com/78QrhS0nb96BvLRODj8995LvxQc=/1100x440/smart/https://static.even3.com/banner/e953bc20-bdb5-48a3-a642-d06f5a37ed14.72702a3b78424798a306.jpeg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    4.993,
+    0.773,
+    0.0
+   ]
   },
   {
    "id": "ro-64691",
@@ -57162,7 +57299,15 @@
    "site": "https://gominhasinscricoes.com.br/evento/farm-run-2a-edicao-fazenda-quilombo",
    "origem": "site",
    "lat": -22.566,
-   "lon": -47.397
+   "lon": -47.397,
+   "inscricoes_ate": "2027-01-15",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito"
+   ],
+   "preco_max": 149.9,
+   "preco_min": 99.9
   },
   {
    "id": "sp-xe45cd6de",
@@ -57383,7 +57528,15 @@
    "site": "https://gominhasinscricoes.com.br/evento/caveiras-na-pedra-do-elefante-2-edicao",
    "origem": "site",
    "lat": -23.5448,
-   "lon": -46.3112
+   "lon": -46.3112,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 85.0,
+   "preco_min": 45.0
   },
   {
    "id": "sp-x326ac0a3",
@@ -58347,7 +58500,15 @@
    "organizador": "FTA Sports",
    "site": "https://www.ticketsports.com.br/e/2%C2%BA+A+POL%C3%8DCIA+MILITAR+NIGHT+RUN+BLUMENAUSC-89377",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/CV0A8FJNW5VBPVBBF11XQXJBSPDWLZ6VEXPYM2IC4UV5XCQX2D.png",
-   "endereco": "PARQUE VILA GERMÂNICA - BAIRRO:  Velha, Blumenau, SC, Brasil"
+   "endereco": "PARQUE VILA GERMÂNICA - BAIRRO:  Velha, Blumenau, SC, Brasil",
+   "inscricoes_ate": "2027-02-21",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito"
+   ],
+   "preco_max": 169.0,
+   "preco_min": 39.0
   },
   {
    "id": "sp-x3d5f77c9",
@@ -58419,7 +58580,18 @@
    "site": "https://app.sprinta.com.br/event/297037699deb4cd9f7f",
    "origem": "site",
    "lat": -21.1316,
-   "lon": -47.9875
+   "lon": -47.9875,
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ],
+   "preco_max": 125.0,
+   "preco_min": 69.9
   },
   {
    "id": "sp-xd3a464ec",
@@ -59980,7 +60152,16 @@
    "organizador": "ON Eventos Esportivos",
    "site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+CONC%C3%93RDIA-89376",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/ZNDOOAVBIF61LTUN69XB7Q0BO4UC1CLWAEVQRKXW1WWYY6TTA4.png",
-   "endereco": "Concórdia, SC, Brasil"
+   "endereco": "Concórdia, SC, Brasil",
+   "inscricoes_ate": "2027-02-22",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 109.0,
+   "preco_min": 32.0
   },
   {
    "id": "sc-65176",
@@ -60286,6 +60467,13 @@
    "cartaz": "https://images.esporte3.com.br/_/size:0/plain/s3://esporte3-backend/posts/images/1790971826_6a3314ed-f777-487e-9de3-64e3f78908f3.jpeg",
    "instagram": [
     "https://www.instagram.com/esporte3esporteaocubo/"
+   ],
+   "medalha_foto": "https://www.esporte3.com.br/_next/image?url=https%3A%2F%2Fimages.esporte3.com.br%2F_%2Fsize%3A0%2Fplain%2Fs3%3A%2F%2Fesporte3-backend%2Fposts%2Fimages%2F1790971825_e4d53765-cbe3-44f2-971d-27f7f065fc08.jpeg&w=3840&q=75",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.915,
+    0.609,
+    0.0
    ]
   },
   {
@@ -67462,7 +67650,19 @@
    "site": "https://www.racems.com.br/evento/858/3-corrida-de-sao-jose-padroeiro-de-ponta-pora",
    "origem": "site",
    "lat": -22.5296,
-   "lon": -55.7203
+   "lon": -55.7203,
+   "inscricoes_ate": "2027-03-14",
+   "instagram": [
+    "https://www.instagram.com/racems_crono/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 218.0,
+   "preco_min": 79.0
   },
   {
    "id": "mt-x87f34050",
@@ -69319,7 +69519,21 @@
    "lon": -56.0974,
    "largada": "Em frente ao Ginásio do Verdinho",
    "organizador": "A2 Eventos",
-   "site": "https://www.acronomt.com.br/evento/35-6-corrida-rotary-club-de-cuiaba-cpa-edicao-2027"
+   "site": "https://www.acronomt.com.br/evento/35-6-corrida-rotary-club-de-cuiaba-cpa-edicao-2027",
+   "inscricoes_ate": "2027-03-15",
+   "instagram": [
+    "https://www.instagram.com/acronomt/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "preco_max": 113.0,
+   "preco_min": 7.0
   },
   {
    "id": "pa-xf8976388",
@@ -70073,6 +70287,13 @@
    "instagram": [
     "https://www.instagram.com/corridaimparaveis/",
     "https://www.instagram.com/sporting.crono/"
+   ],
+   "medalha_foto": "https://sportingcrono.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-17.48.26.jpeg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.023,
+    0.0,
+    0.338
    ]
   },
   {
@@ -73992,7 +74213,26 @@
    "site": "https://jrticket.store/eventos/1-corrida-do-xiko-arraia-run-klc6",
    "origem": "site",
    "lat": -1.298,
-   "lon": -47.9167
+   "lon": -47.9167,
+   "instagram": [
+    "https://www.instagram.com/forrodoxiko/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "kit_foto": "https://c--5d53518b-40cf-4dc6-a8cb-284012fdc68c-prod.lovable.cloud/storage/v1/object/sign/events/7b73e82b-5639-4580-a6a2-6ab6730eb8b1/1797425701878-12casv.png?token=eyJraWQiOiI2N2JiOTZkYi01MGM0LTRkMDYtOTUxMi01ODUxZjZhMWI1MDEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJldmVudHMvN2I3M2U4MmItNTYzOS00NTgwLWE2YTItNmFiNjczMGViOGIxLzE3OTc0MjU3MDE4NzgtMTJjYXN2LnBuZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTc0MjU3MDUsImV4cCI6MjExMjc4NTcwNX0.G_usjLsXu2r4SZi66CutxnNFqfm_gUMozR6Z8M5cfIk",
+   "preco_max": 100.0,
+   "preco_min": 40.0,
+   "medalha_foto": "https://c--5d53518b-40cf-4dc6-a8cb-284012fdc68c-prod.lovable.cloud/storage/v1/object/sign/events/7b73e82b-5639-4580-a6a2-6ab6730eb8b1/1797425701878-12casv.png?token=eyJraWQiOiI2N2JiOTZkYi01MGM0LTRkMDYtOTUxMi01ODUxZjZhMWI1MDEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJldmVudHMvN2I3M2U4MmItNTYzOS00NTgwLWE2YTItNmFiNjczMGViOGIxLzE3OTc0MjU3MDE4NzgtMTJjYXN2LnBuZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTc0MjU3MDUsImV4cCI6MjExMjc4NTcwNX0.G_usjLsXu2r4SZi66CutxnNFqfm_gUMozR6Z8M5cfIk",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.429,
+    0.333,
+    0.138
+   ]
   },
   {
    "id": "pb-x66925679",
@@ -74439,7 +74679,12 @@
    "lon": -47.8099,
    "endereco": "Ribeirão Preto, São Paulo",
    "local_lat": -21.1694018,
-   "local_lon": -47.8110855
+   "local_lon": -47.8110855,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito"
+   ]
   },
   {
    "id": "sp-x79676703",
@@ -74495,6 +74740,13 @@
    "instagram": [
     "https://www.instagram.com/corridadasserrasbm/",
     "https://www.instagram.com/sporting.crono/"
+   ],
+   "medalha_foto": "https://sportingcrono.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-20.01.40-1-300x200.jpeg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.531,
+    0.531,
+    0.02
    ]
   },
   {
@@ -75470,7 +75722,23 @@
    "lat": -21.1699,
    "lon": -47.8099,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/MS4TUYE6DLUQ1W5X3HN2MTG0M6EIGY5UQ0X99DKWYY60T54RMS.png",
-   "endereco": "Av. Maurílio Biagi, Ribeirão Preto, SP, Brasil"
+   "endereco": "Av. Maurílio Biagi, Ribeirão Preto, SP, Brasil",
+   "inscricoes_ate": "2027-04-09",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito"
+   ],
+   "kit_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/89026/f124fa542b594a2ba56052114fe8963a639304416957950323.jpeg",
+   "preco_max": 5.0,
+   "preco_min": 5.0,
+   "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/89026/1cbee52294474e018d842ff824f95dfb639304417280300968.jpeg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.429,
+    0.429,
+    0.436
+   ]
   },
   {
    "id": "sp-xba7cbfca",
@@ -86152,6 +86420,13 @@
    "cartaz": "https://mountaindo.com.br/raizes/pantanal/wp-content/uploads/2024/11/Share-Image.webp",
    "instagram": [
     "https://www.instagram.com/mountaindo.sports/"
+   ],
+   "medalha_foto": "https://mountaindo.com.br/wp-content/uploads/2025/09/10.-PANTANAL.png",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.99,
+    0.0,
+    0.496
    ]
   },
   {
@@ -86937,7 +87212,20 @@
    "origem": "site",
    "lat": -22.8894,
    "lon": -42.0286,
-   "endereco": "Hotel Mandai : Av Litorânea 400, Cabo Frio - RJ, 400, Cabo Frio, RJ, Brasil"
+   "endereco": "Hotel Mandai : Av Litorânea 400, Cabo Frio - RJ, 400, Cabo Frio, RJ, Brasil",
+   "inscricoes_ate": "2027-10-31",
+   "instagram": [
+    "https://www.instagram.com/meiamaratonadecabofrio/"
+   ],
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Boné/viseira"
+   ],
+   "preco_max": 210.0,
+   "preco_min": 40.0
   },
   {
    "id": "rj-xb2e1f9c2",
