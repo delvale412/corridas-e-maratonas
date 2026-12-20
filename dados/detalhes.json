@@ -288,12 +288,6 @@
 "site": "https://esportecorrida.com.br/v3/evento.php?evt=2884",
 "visto": "2026-12-12"
 },
-"ap-65267": {
-"largada": "Praça da Samaúma",
-"organizador": "Peruara Adventure",
-"site": "https://esportecorrida.com.br/v3/evento.php?evt=2825",
-"visto": "2026-12-12"
-},
 "ap-65646": {
 "largada": "Praça da Samaúma",
 "site": "https://esportecorrida.com.br/v3/evento.php?evt=2903",
@@ -1666,12 +1660,6 @@
 "site": "https://www.topchip.com.br/autismo2027",
 "visto": "2026-12-11"
 },
-"ma-65106": {
-"largada": "Itapiracó",
-"organizador": "Cleison Aguiar",
-"site": "https://centraldacorrida.com.br/evento/1corrida-da-galera-do-poste",
-"visto": "2026-12-12"
-},
 "ma-65442": {
 "organizador": "Prefeitura Municipal",
 "site": "https://www.topchip.com.br/montesaltos2026",
@@ -2489,12 +2477,6 @@
 "largada": "Parque de Exposições",
 "organizador": "Josué da silva Franco",
 "site": "https://www.atleta.app/evento/2-corrida-tapabruba",
-"visto": "2026-12-17"
-},
-"mg-66859": {
-"largada": "Praça da Estação",
-"organizador": "Jessica Reis",
-"site": "https://www.atleta.app/evento/treinao-cada-passo-faz-a-diferenca",
 "visto": "2026-12-17"
 },
 "mg-66860": {
@@ -3883,12 +3865,6 @@
 "site": "https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+NOTURNA+ROTAM+LAPA-88407",
 "visto": "2026-12-12"
 },
-"pr-63567": {
-"largada": "Autódromo Internacional Ayrton Senna",
-"organizador": "Prof° Neuri Dantas",
-"site": "https://www.ticketsports.com.br/e/LONDRINA+NIGHT+RUN-88441",
-"visto": "2026-12-12"
-},
 "pr-63624": {
 "largada": "Estádio Municipal Ervino Metzger",
 "organizador": "Rotary Club de Rio Negro",
@@ -4105,12 +4081,6 @@
 "largada": "Em frente à indústria Maxinutri",
 "site": "https://app.assessocor.online/evento/1a-mxn-run--20-anos-maxinutri/923",
 "visto": "2026-12-11"
-},
-"pr-66687": {
-"largada": "Copa Open Mall",
-"organizador": "Luiz Felipe Rabello",
-"site": "https://www.sympla.com.br/evento/copa-run-2-0-by-circle-running-edicao-especial-de-natal-2026/3679281",
-"visto": "2026-12-13"
 },
 "pr-66722": {
 "largada": "Praça de Eventos de Matinhos",
@@ -5817,12 +5787,6 @@
 "site": "https://centraldacorrida.com.br/evento/meiadoparque2027",
 "visto": "2026-12-11"
 },
-"se-63920": {
-"largada": "Em frente ao CT Powpay",
-"organizador": "CT Powpay",
-"site": "https://www.sportschrono.com.br/evento/2026/corrida-de-rua/1-corrida-ct-powpay",
-"visto": "2026-12-12"
-},
 "se-65363": {
 "site": "https://www.meubilhete.com.br/corre-fofo-aracaju",
 "visto": "2026-12-11"
@@ -6635,12 +6599,6 @@
 "site": "https://www.even3.com.br/2-corrida-tk-runners-809532",
 "visto": "2026-12-12"
 },
-"sp-66032": {
-"largada": "CSU Lins",
-"organizador": "DM Eventos Esportivos",
-"site": "https://dmeventosesportivos.com.br/produto/2o-bazar-da-dmeventos/",
-"visto": "2026-12-12"
-},
 "sp-66033": {
 "largada": "Ginásio de Esportes",
 "organizador": "Prefeitura Municipal",
@@ -6859,10 +6817,6 @@
 "largada": "Shopping Light",
 "organizador": "Shopping Light",
 "site": "https://www.sympla.com.br/evento/corre-no-light-edicao-especial-final-de-ano/3679202",
-"visto": "2026-12-14"
-},
-"sp-66716": {
-"site": "https://www.sympla.com.br/evento/aura-run-night-especial-de-natal/3679052",
 "visto": "2026-12-14"
 },
 "sp-66731": {
