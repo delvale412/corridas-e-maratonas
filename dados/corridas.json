@@ -1,23 +1,23 @@
 {
- "coletado_em": "2026-12-21T03:00:03+00:00",
+ "coletado_em": "2026-12-22T03:53:36+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
  },
- "total": 3157,
- "dos_sites_de_inscricao": 1405,
+ "total": 3161,
+ "dos_sites_de_inscricao": 1409,
  "com_aviso": {
-  "realizadas": 868,
+  "realizadas": 869,
   "canceladas": 5,
-  "inscricoes_encerradas": 193
+  "inscricoes_encerradas": 196
  },
  "cobertura": {
-  "com_link_inscricao": 3152,
+  "com_link_inscricao": 3156,
   "com_valor": 1757,
   "com_kit": 1886,
   "com_foto_medalha": 389,
   "com_foto_kit": 296,
-  "com_cartaz": 1595,
+  "com_cartaz": 1599,
   "com_instagram": 1380
  },
  "estados_com_erro": [],
@@ -25429,7 +25429,8 @@
     1.429,
     0.0,
     0.429
-   ]
+   ],
+   "realizada": true
   },
   {
    "id": "ms-xd54f9ba8",
@@ -26337,7 +26338,8 @@
    "instagram": [
     "https://www.instagram.com/web5.digital/",
     "https://www.instagram.com/crono.ms/"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "sp-66515",
@@ -27663,7 +27665,7 @@
    ]
   },
   {
-   "id": "pe-67026",
+   "id": "pe-67025",
    "nome": "Noronha Trail - 42k Reveza",
    "data": "2026-12-27",
    "cidade": "Fernando de Noronha",
@@ -27675,7 +27677,7 @@
    "faixas": [
     "42K"
    ],
-   "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=67026",
+   "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=67025",
    "lat": -3.8396,
    "lon": -32.4107,
    "largada": "Estacionamento do Porto Santo Antônio",
@@ -27695,7 +27697,7 @@
    "cartaz": "https://sportix.com.vc/static/uploads/eventos/eaf78b4377f24f818632b14c33fa122e.png"
   },
   {
-   "id": "pe-67025",
+   "id": "pe-67026",
    "nome": "Noronha Trail - 42k Reveza",
    "data": "2026-12-27",
    "cidade": "Fernando de Noronha",
@@ -27707,7 +27709,7 @@
    "faixas": [
     "42K"
    ],
-   "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=67025",
+   "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=67026",
    "lat": -3.8396,
    "lon": -32.4107,
    "largada": "Estacionamento do Porto Santo Antônio",
@@ -28477,7 +28479,8 @@
     "https://www.instagram.com/crono_sport/"
    ],
    "preco_max": 80.0,
-   "preco_min": 45.0
+   "preco_min": 45.0,
+   "encerradas": true
   },
   {
    "id": "ro-x6540c227",
@@ -30817,6 +30820,7 @@
     "Medalha",
     "Chip"
    ],
+   "cartaz": "https://myrnning.com.br/img/running-brand.png",
    "instagram": [
     "https://www.instagram.com/running.lhgs/"
    ]
@@ -32118,7 +32122,8 @@
    ],
    "kit_foto": "https://corre77.com.br/api/events/attachments/view/95b0b19c-5b22-42e6-bd31-a48fdb3498a5",
    "preco_max": 42.0,
-   "preco_min": 42.0
+   "preco_min": 42.0,
+   "encerradas": true
   },
   {
    "id": "ba-63378",
@@ -34331,6 +34336,7 @@
    "largada": "Praça do bairro Piraubinha",
    "organizador": "DSF Sports",
    "site": "https://keepsporting.com/cr/6afd93573619925b08716f74/",
+   "cartaz": "https://stage.keepsporting.com/assets/img/ks_fb.jpg",
    "instagram": [
     "https://www.instagram.com/keepsporting/"
    ]
@@ -37394,6 +37400,27 @@
    "instagram": [
     "https://www.instagram.com/agresteeventos/"
    ]
+  },
+  {
+   "id": "ap-x94f447f8",
+   "nome": "Corrida na Selva Brasil - França",
+   "data": "2027-01-17",
+   "uf": "AP",
+   "cidade": "Oiapoque",
+   "distancias": "10/5km",
+   "km": [
+    10.0,
+    5.0
+   ],
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://running.life/pt/event/corrida-na-selva-brasil-franca",
+   "site": "https://esportecorrida.com.br/v3/evento.php?evt=2884",
+   "origem": "site",
+   "lat": 3.8407,
+   "lon": -51.8331
   },
   {
    "id": "ba-x025ae995",
@@ -42696,7 +42723,7 @@
    "nome": "Corrida e Caminhada em Homenagem Ao Bom Jesus",
    "data": "2027-01-24",
    "uf": "BA",
-   "cidade": "Condeuba",
+   "cidade": "Condeúba",
    "distancias": "5/3/1km",
    "km": [
     5.0,
@@ -46561,6 +46588,23 @@
     0.021,
     0.0
    ]
+  },
+  {
+   "id": "sp-x8a139822",
+   "nome": "Circuito Fazendo Campeões",
+   "data": "2027-01-24",
+   "uf": "SP",
+   "cidade": "Jacupiranga",
+   "distancias": "",
+   "km": [],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://running.life/pt/event/circuito-fazendo-campeoes/2027-01-24",
+   "site": "https://agendaoffroad.com.br/4etapa_fazendocampeoes2026",
+   "origem": "site",
+   "lat": -24.6963,
+   "lon": -48.0064
   },
   {
    "id": "sp-65910",
@@ -56520,6 +56564,7 @@
    "largada": "Praça Central - Santana do Campestre",
    "organizador": "DSF Sports",
    "site": "https://keepsporting.com/cr/6b173d5a3619925b08740c99/",
+   "cartaz": "https://stage.keepsporting.com/assets/img/ks_fb.jpg",
    "instagram": [
     "https://www.instagram.com/keepsporting/"
    ]
@@ -61783,6 +61828,7 @@
     "Número de peito",
     "Chip"
    ],
+   "cartaz": "https://myrnning.com.br/img/running-brand.png",
    "instagram": [
     "https://www.instagram.com/running.lhgs/"
    ]
@@ -73590,6 +73636,27 @@
    "lon": -38.5011
   },
   {
+   "id": "ba-xbe8aeb57",
+   "nome": "UPP Trail Run",
+   "data": "2027-04-11",
+   "uf": "BA",
+   "cidade": "Santa Teresinha",
+   "distancias": "21/15/7km",
+   "km": [
+    21.0,
+    15.0,
+    7.0
+   ],
+   "faixas": [
+    "21K"
+   ],
+   "link": "https://running.life/pt/event/upp-trail-run",
+   "site": "https://www.centraldasinscricoes.com.br/evento/2026/trail-run/upp-trail-run",
+   "origem": "site",
+   "lat": -12.7697,
+   "lon": -39.5215
+  },
+  {
    "id": "ba-xc992e70e",
    "nome": "Corrida O Ovo - Senhor do Bonfim",
    "data": "2027-04-11",
@@ -83329,6 +83396,28 @@
    "kit": [
     "Chip"
    ]
+  },
+  {
+   "id": "mg-x1503b56f",
+   "nome": "Corrida do Popeye BH",
+   "data": "2027-06-27",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "distancias": "10/5/3km",
+   "km": [
+    10.0,
+    5.0,
+    3.0
+   ],
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://running.life/pt/event/corrida-do-popeye-bh",
+   "site": "https://www.resultadofinal.com/popeyebh",
+   "origem": "site",
+   "lat": -19.9102,
+   "lon": -43.9266
   },
   {
    "id": "mg-x116f24aa",

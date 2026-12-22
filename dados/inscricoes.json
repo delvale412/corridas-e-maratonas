@@ -1,9 +1,4 @@
 {
-"ac-66783": {
-"site": "https://www.braziltiming.com.br/evento/do-bar-a-pista-uma-historia-de-amizade-2026",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ac-67034": {
 "instagram": [
 "https://www.instagram.com/acrerunning/"
@@ -79,18 +74,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"al-63932": {
-"encerradas": true,
-"inscricoes_ate": "2026-09-21",
-"instagram": [
-"https://www.instagram.com/agresteeventos/"
-],
-"preco_max": 149.0,
-"preco_min": 70.0,
-"site": "https://tiquet.com.br/evento/2026-13-uniao-run-2026/",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "al-64006": {
 "instagram": [
 "https://www.instagram.com/realtiming_cronometragem/"
@@ -130,25 +113,6 @@
 "site": "https://www.ticketsports.com.br/e/2%C2%AA+CIRCUITO+DA+LUA+-88650",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"al-64365": {
-"cartaz": "https://sportingcrono.com.br/wp-content/uploads/2026/10/CARTAZ-BERG-RUNNING_.png",
-"encerradas": true,
-"inscricoes_ate": "2026-12-15",
-"instagram": [
-"https://www.instagram.com/bergrunning/",
-"https://www.instagram.com/sporting.crono/"
-],
-"preco_max": 50.0,
-"preco_min": 50.0,
-"site": "https://sportingcrono.com.br/evento/2o-edicao-berg-running-ultima-do-ano/",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"al-64366": {
-"site": "https://jrs-eventos-6dfd6a8a118b.herokuapp.com/modalidades-grupo/254/corrida/",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "al-64413": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/thumb/PJNLXU0AMBNNOTCBQ96M43T2TPZHR18ODWY0FEYFHN5T6WM2VW.png",
@@ -195,26 +159,6 @@
 "site": "https://www.realtiming.com.br/evento/vida-corrida-trail-run-2027",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"al-64781": {
-"encerradas": true,
-"instagram": [
-"https://www.instagram.com/nolimitetrailrun/",
-"https://www.instagram.com/realtiming_cronometragem/"
-],
-"kit": [
-"Medalha",
-"Número de peito",
-"Chip",
-"Hidratação",
-"Frutas/lanche",
-"Seguro"
-],
-"preco_max": 200.0,
-"preco_min": 50.0,
-"site": "https://www.realtiming.com.br/evento/nltr5_2026",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "al-65224": {
 "encerradas": true,
@@ -445,14 +389,6 @@
 "site": "https://www.sympla.com.br/evento/1-corrida-do-treinao-da-liberdade/3679065",
 "versao": 7,
 "visto": "2026-12-14"
-},
-"al-66802": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/0C0OOI5BB0960KZF0T4SVF4YSOOHJM9GCOK2328KLFYFLPXU0V.png",
-"encerradas": true,
-"endereco": "ESTACIONAMENTO EM FRENTE AO RESTAURANTE DRAGÃO - PAJUÇARA: Avenida Doutor Antônio Gouveia, S/N, Maceió, AL, Brasil",
-"site": "https://www.ticketsports.com.br/e/5%C2%BA+CIRCUITO+ARNON+DE+MELLO-89108",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "al-66808": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/A1TTJSMF1AYNQMUNQ2TBQ330MHNG03PF35SJFD8TL53G0LXE2D.png",
@@ -875,12 +811,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"am-65936": {
-"bloqueado": true,
-"site": "https://sporttimer.com.br/site/eventosel.php?ev=2779",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "am-65979": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/ELCY6X4BUP9PHLFJTQ0RO0XT3FBD3P5YHBN2SXSTL309BQBDHP.png",
 "endereco": "Sitio da Miriam: Sitio da Miriam  -  Ramal no Pontal - Tarumã, Manaus - AM, Manaus, AM, Brasil",
@@ -988,14 +918,6 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"ap-65266": {
-"instagram": [
-"https://www.instagram.com/esportecorrida/"
-],
-"site": "https://esportecorrida.com.br/v3/evento.php?evt=2884",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ap-65646": {
 "instagram": [
 "https://www.instagram.com/esportecorrida/"
@@ -1056,25 +978,6 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"ba-53570": {
-"cartaz": "https://www.races.com.br/upload/bannerq/647_03dc07b6c7dcf80df241ddb913e67e1c.jpg",
-"encerradas": true,
-"endereco": "Ilhéus - BA, Rio do Engenho, Ilhéus, BA",
-"inscricoes_ate": "2026-12-15",
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Sacola/mochila",
-"Hidratação",
-"Seguro"
-],
-"preco_max": 224.99,
-"preco_min": 120.0,
-"site": "https://www.races.com.br/rio-do-engenho-adventure",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ba-53579": {
 "cartaz": "https://www.races.com.br/upload/bannerq/658_154d10b492ac1c9bdf29058d41236682.jpg",
 "encerradas": true,
@@ -1104,12 +1007,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"ba-56204": {
-"bloqueado": true,
-"site": "https://www.liverun.com.br/etapa/live21k-salvador-2026",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ba-56896": {
 "cartaz": "https://www.races.com.br/upload/bannerq/722_edf1cc31b92f17bb56d35ffd638c65cb.jpg",
 "endereco": "Santa Cruz Cabrália - Praia do Guaiú - BA, Praia do Guaiú - Restaurante / praia Maria Nilza, Santa Cruz Cabrália - Praia do Guaiú, BA",
@@ -1129,11 +1026,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"ba-61689": {
-"site": "https://www.centraldasinscricoes.com.br/evento/2026/trail-run/upp-trail-run",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ba-62199": {
 "cartaz": "https://momentomajestoso.com.br/wp-content/uploads/mm-social/evento-11967-15539-fa0ebb6d6e40411b894f.jpg",
 "instagram": [
@@ -1149,23 +1041,6 @@
 "site": "https://momentomajestoso.com.br/evento/corrida-da-gruta-de-iramaia/",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"ba-62582": {
-"cartaz": "https://www.races.com.br/upload/bannerq/833_3e7d5dc2d0d47f52aa31b37dc8e7e439.jpg",
-"encerradas": true,
-"endereco": "Condeuba - BA, Praça da Igreja Santo Antonio - Centro, Condeuba, BA",
-"kit": [
-"Medalha",
-"Número de peito",
-"Chip",
-"Hidratação",
-"Frutas/lanche"
-],
-"preco_max": 80.0,
-"preco_min": 70.4,
-"site": "https://www.races.com.br/corrida-de-rua-sou-atleta-run-condeuba-ba",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "ba-62648": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/YZA73CSFQ7CL3ZSUBOL2OG071DUH4Y34Q4SDXER8NGOFGIW74E.png",
@@ -1192,23 +1067,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"ba-63359": {
-"cartaz": "https://images.sympla.com.br/6a9dcad79ea7e-lg.jpg",
-"encerradas": true,
-"endereco": "Queimadas, POVOADO DE QUEIMADAS SN, ZONA RURAL, Central - BA",
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito"
-],
-"local_lat": -11.14447,
-"local_lon": -42.09796,
-"preco_max": 70.0,
-"preco_min": 50.0,
-"site": "https://www.sympla.com.br/evento/queimadas-run/3569145",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ba-63378": {
 "site": "https://www.centraldasinscricoes.com.br/evento/9854/rafael-cunha-run-2027",
 "versao": 7,
@@ -1224,16 +1082,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"ba-64588": {
-"site": "https://www.centraldasinscricoes.com.br/evento/2064/mariposa-run",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"ba-64621": {
-"site": "https://www.centraldasinscricoes.com.br/evento/2026/corrida-de-rua/cedic-run",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ba-64624": {
 "site": "https://www.centraldasinscricoes.com.br/evento/4232/10-corrida-asa-branca",
 "versao": 7,
@@ -1243,18 +1091,6 @@
 "site": "https://www.centraldasinscricoes.com.br/evento/aerorun-2027",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"ba-64792": {
-"encerradas": true,
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip"
-],
-"site": "https://platoon.com.br/corridaevolution2026",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "ba-64914": {
 "cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/og/2-corrida-arqueologica-1797355203339.webp",
@@ -1278,20 +1114,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"ba-65028": {
-"cartaz": "https://www.races.com.br/upload/bannerq/877_e0bfdc4af55114357dc7841d8ec91789.jpg",
-"encerradas": true,
-"endereco": "Catolés - BA, Praça João Hipólito Rodrigues, Catolés, BA",
-"kit": [
-"Medalha",
-"Número de peito",
-"Hidratação",
-"Frutas/lanche"
-],
-"site": "https://www.races.com.br/catoles-runners2",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ba-65101": {
 "cartaz": "https://static.wixstatic.com/media/ae6cb7_97fcfb3c0e9b4bcdb42c72ccbb753a55~mv2.jpg/v1/fill/w_1080,h_1072,al_c,q_85/ae6cb7_97fcfb3c0e9b4bcdb42c72ccbb753a55~mv2.jpg",
 "endereco": "Santa Terezinha, PE, 56750-000, Brasil",
@@ -1304,45 +1126,10 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"ba-65110": {
-"site": "https://www.centraldasinscricoes.com.br/evento/corrida-da-serenidade-2026",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"ba-65417": {
-"cartaz": "https://images.sympla.com.br/6aea9ebc80f1a-lg.png",
-"encerradas": true,
-"endereco": "Bar e Restaurante Cabana Guarany, BA-001, Ilhéus - BA",
-"kit": [
-"Medalha",
-"Número de peito",
-"Hidratação"
-],
-"local_lat": -14.78546,
-"local_lon": -39.04241,
-"site": "https://www.sympla.com.br/evento/corre-pro-pagode/3642846",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ba-65468": {
 "site": "https://www.centraldasinscricoes.com.br/evento/8328/2-corrida-do-bahea-serrinha",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"ba-65483": {
-"cartaz": "https://www.races.com.br/upload/bannerq/889_69b5c447bb26a45bda040d1be82d9e28.jpg",
-"encerradas": true,
-"endereco": "Ubaitaba - BA, Rua Edson Martins 362 Conceição, Ubaitaba, BA",
-"inscricoes_ate": "2026-12-18",
-"kit": [
-"Medalha",
-"Número de peito"
-],
-"preco_max": 45.0,
-"preco_min": 25.0,
-"site": "https://www.races.com.br/km-beneficente-iii-edicao-ubaitaba-ba",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "ba-65630": {
 "erro": "HTTP Error 404: Not Found",
@@ -1372,51 +1159,16 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"ba-65865": {
-"cartaz": "https://sportingcrono.com.br/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-11-at-17.02.13.jpeg",
-"instagram": [
-"https://www.instagram.com/running.chritmas/",
-"https://www.instagram.com/sporting.crono/"
-],
-"kit": [
-"Camiseta"
-],
-"preco_max": 60.0,
-"preco_min": 60.0,
-"site": "https://sportingcrono.com.br/evento/christmas-running-2026-alagoinhas-pe",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ba-65894": {
 "erro": "HTTP Error 404: Not Found",
 "site": "https://www.sympla.com.br/evento/2-corrida-conexao/3662307",
 "versao": 7,
 "visto": "2026-12-19"
 },
-"ba-66037": {
-"instagram": [
-"https://www.instagram.com/movimenta_prado/",
-"https://www.instagram.com/sigoinscricao/"
-],
-"kit": [
-"Medalha",
-"Número de peito"
-],
-"preco_max": 49.9,
-"preco_min": 49.9,
-"site": "https://sigoinscricao.com.br/inscricao/corridakidsmovimentaprado/",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ba-66076": {
 "site": "https://corre77.com.br/event/corre-mariquita",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"ba-66077": {
-"site": "https://corre77.com.br/event/corrida-solidaria-dos-corredores-do-orobo",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "ba-66078": {
 "site": "https://corre77.com.br/event/corrida-com-cristo",
@@ -1427,11 +1179,6 @@
 "site": "https://corre77.com.br/event/10-anos-runners-lem",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"ba-66082": {
-"site": "https://corre77.com.br/event/lapao-city-run",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "ba-66088": {
 "site": "https://corre77.com.br/event/corrida-cojab-2027",
@@ -1463,11 +1210,6 @@
 "local_lat": -12.41782,
 "local_lon": -38.20432,
 "site": "https://www.sympla.com.br/evento/21-corrida-rustica-de-praia-do-forte/3668956",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"ba-66245": {
-"site": "https://www.centraldasinscricoes.com.br/evento/2026/treino/1-treino-kary-run",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -1616,21 +1358,6 @@
 "ba-67017": {
 "bloqueado": true,
 "site": "https://www.instagram.com/p/DhGg8zjT_6b/",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"ba-67021": {
-"cartaz": "https://ingressosmais.com.br/storage/events/December2026/1797442265xo0AbOi0Gu.webp",
-"site": "https://ingressosmais.com.br/events/corrida-da-igualdade#/",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"ba-67022": {
-"cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
-"instagram": [
-"https://www.instagram.com/tfsportsoficial/"
-],
-"site": "https://www.tfsports.com.br/eventos/b7381b04-6ff1-4bc6-9a5d-0858e5358f59",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -3000,11 +2727,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"ce-63173": {
-"site": "https://cronoscariri.com.br/event/corrida-senhor-do-bonfim-2026--3-edicao",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ce-63460": {
 "encerradas": true,
 "instagram": [
@@ -3042,17 +2764,6 @@
 "site": "https://runlife.com.br/inscricao/beberibe-night-run",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"ce-64057": {
-"cartaz": "https://grcmlesydpcd.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/OQwcvnO-c63O08Gc2Kv4OTbJttj5ik60dguiDIyyQ0wuo5SWn-jHOLW9wNbylNqI/n/grcmlesydpcd/b/dtysppobjmntbkp01/o/media/doity/eventos/evento-302529-banner.jpeg",
-"endereco": "Praça São Sebastião, Rua Silvestre almeida Duarte, Cariús, CE",
-"instagram": [
-"https://www.instagram.com/corridasaosebastiao2026/",
-"https://www.instagram.com/doitybrasil/"
-],
-"site": "https://doity.com.br/ii-corrida-e-caminhada-beneficente-de-so-sebastio",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "ce-64405": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/DNWEC8IVA9KFJCCNBPU7IWXQ6AR3BE0AS8RDJ3Q6XAWPLZY1GR.png",
@@ -3146,31 +2857,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"ce-65535": {
-"cartaz": "https://tempuscrono.com.br/wp-content/uploads/2026/11/Corrida-Boa-Viagem-NS.jpg",
-"encerradas": true,
-"endereco": "Paróquia Nossa Senhora da Boa Viagem, Pc Mons José Cândido, 25 - Centro, Boa Viagem - CE, 63870-000",
-"instagram": [
-"https://www.instagram.com/tempuscrono/"
-],
-"site": "https://tempuscrono.com.br/eventos/1a-corrida-da-paroquia-nossa-senhora-da-boa-viagem/",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"ce-65536": {
-"cartaz": "https://tempuscrono.com.br/wp-content/uploads/2026/11/3a-corrida-francisco-de-paula.jpg",
-"encerradas": true,
-"endereco": "Praça Adolfo Lima Aratuba-CE, Pça Adolfo Lima - Aratuba, CE, 62762-000",
-"instagram": [
-"https://www.instagram.com/tempuscrono/"
-],
-"kit": [
-"Frutas/lanche"
-],
-"site": "https://tempuscrono.com.br/eventos/3a-corrida-sao-francisco-de-paula/",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ce-65562": {
 "cartaz": "https://correparaiba.com.br/uploads/eventos/279/7058105112026113038.PNG",
 "inscricoes_ate": "2026-12-25",
@@ -3205,12 +2891,6 @@
 "site": "https://www.tfsports.com.br/eventos/aedf365a-8d35-4a34-9d5d-ae8bf128a713/",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"ce-65999": {
-"cartaz": "https://supabase.novoticket.tech/storage/v1/object/public/banners/3d1c4525-833a-4104-a5d5-7d02cb90c60d/corrida-adv-e-mail-mkt-inscricoes-abertas.webp",
-"site": "https://novoticket.com.br/evento/be7c2243-7430-49c3-ae84-e7e812bc0218",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "ce-66050": {
 "cartaz": "https://tempuscrono.com.br/wp-content/uploads/2026/11/2o-Corre-Capistrano.jpg",
@@ -3318,12 +2998,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"ce-66443": {
-"bloqueado": true,
-"site": "https://ebeventosesportivos.pagtickets.com.br/corrida-do-fogo__25809/",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ce-66444": {
 "bloqueado": true,
 "site": "https://ebeventosesportivos.pagtickets.com.br/corrida-e-caminhada-rainha-do-sertao__26857/",
@@ -3382,12 +3056,6 @@
 "site": "https://esportecorrida.com.br/v3/evento.php?evt=2962",
 "versao": 7,
 "visto": "2026-12-15"
-},
-"ce-66811": {
-"bloqueado": true,
-"site": "https://novopace.pagtickets.com.br/treinao-solidario-bike-sport__27910/",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "ce-66812": {
 "bloqueado": true,
@@ -4027,23 +3695,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"df-66520": {
-"cartaz": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/AvDaTrJ5XZek1RepPDADBM6IOdojaj5AI5fmT1wk.jpg",
-"encerradas": true,
-"instagram": [
-"https://www.instagram.com/amigosdacorridadf/",
-"https://www.instagram.com/arenna_run/"
-],
-"kit": [
-"Medalha",
-"Hidratação"
-],
-"preco_max": 20.0,
-"preco_min": 20.0,
-"site": "https://arenna.run/event/longao-fim-de-ano",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "df-66744": {
 "site": "https://brasilcorrida.com.br/#/evento/corrida-da-virada-2026",
 "versao": 7,
@@ -4247,11 +3898,6 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"es-40852": {
-"site": "https://www.circuitodasestacoes.com.br/vitoria/verao",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "es-61044": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/UQAGTQ81JVVYYD3MAS2TGUBSSXX6C81ZJX7XFVA6E54G2Q0WXJ.png",
 "endereco": "Praça Duque de Caxias, Centro, Vila Velha, ES.  , Vila Velha, ES, Brasil",
@@ -4291,15 +3937,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"es-64449": {
-"encerradas": true,
-"instagram": [
-"https://www.instagram.com/esportecorrida/"
-],
-"site": "https://esportecorrida.com.br/v3/evento.php?evt=2841",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "es-64540": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/QN6JX28PF9X284VCK5RR4RSDBYEOAG1ZUIUFMPWM7BX7NPDDML.png",
 "endereco": "Areia da orla da Praia da Costa, Avenida Gil Veloso, em frente à Avenida Champagnat, Vila Velha/ES, Vila Velha, ES, Brasil",
@@ -4307,36 +3944,12 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"es-64552": {
-"cartaz": "https://suainscricao.com/organizador/uploads/eventos/5b63f2b874af8c478382024e4bf8620c69712fbf.jpg?v=1792595820",
-"encerradas": true,
-"endereco": "VILA VALÉRIO - ES, VILA VALÉRIO, ES",
-"kit": [
-"Medalha",
-"Número de peito",
-"Chip",
-"Sacola/mochila"
-],
-"preco_max": 79.9,
-"preco_min": 79.9,
-"site": "https://suainscricao.com/evento/1o-corrida-de-vila-valerio",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "es-64964": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/DJCOMYILGPDU0PLR1EQAU9IY37JTTY296EHIPCB07SCFDLCG67.png",
 "endereco": "Afonso Claudio: Praça Adherbal Galvão, 286, Afonso Cláudio, ES, Brasil",
 "site": "https://www.ticketsports.com.br/e/CORRIDA+S%C3%83O+SEBASTI%C3%83O-88864",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"es-65161": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/I8AZYCZZQRX4XYM1KOYQHY1XKDPSS9BX1ESKGGRV2SDDZXICU7.png",
-"encerradas": true,
-"endereco": "Estádio Salvador Venâncio da Costa, Vitória, ES, Brasil",
-"site": "https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+OFICIAL+DO+VIT%C3%93RIA+FUTEBOL+CLUBE-88894",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "es-65577": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/JEMXG7V6OFOGHSU9UTWSQUICEY90WI6XTROWYNB2JDRBE814JM.png",
@@ -4492,12 +4105,6 @@
 "versao": 7,
 "visto": "2026-12-14"
 },
-"es-66861": {
-"bloqueado": true,
-"site": "https://www.atleta.app/evento/2-edicao-the-end-laranja-da-terra",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "es-66862": {
 "bloqueado": true,
 "site": "https://www.atleta.app/evento/2-corrida-studio-pirovanj",
@@ -4516,12 +4123,6 @@
 "es-67012": {
 "cartaz": "https://ticketez.com.br/ticketez.png",
 "site": "https://ticketez.com.br/events/maratona-de-revezamento",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"es-67019": {
-"bloqueado": true,
-"site": "https://www.instagram.com/p/DhBFwQ7iQyo/?img_index=1",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -4829,16 +4430,6 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"go-55423": {
-"site": "https://www.circuitodasestacoes.com.br/goiania/verao/",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"go-56390": {
-"site": "https://correagora.com.br/event/v2/8DgH50V8Q0TNoCdIIiKA",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "go-58927": {
 "site": "https://www.ticketsports.com.br/e/rosa-chock-etapa-violencia-contra-a-mulher-87024",
 "versao": 7,
@@ -4875,11 +4466,6 @@
 "site": "https://correagora.com.br/event/v2/K9PZxAo3s1SAR4b3zSGm",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"go-64168": {
-"site": "https://www.oxyscrono.com.br/evento/corrida-extra-popular",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "go-64601": {
 "bloqueado": true,
@@ -4957,12 +4543,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"go-65022": {
-"bloqueado": true,
-"site": "https://sporttimer.com.br/site/eventosel.php?ev=2730",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "go-65057": {
 "bloqueado": true,
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2775",
@@ -5029,12 +4609,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"go-65465": {
-"bloqueado": true,
-"site": "https://sporttimer.com.br/site/eventosel.php?ev=2784",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "go-65481": {
 "bloqueado": true,
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2792",
@@ -5071,12 +4645,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"go-65783": {
-"bloqueado": true,
-"site": "https://sporttimer.com.br/site/eventosel.php?ev=2818",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "go-65795": {
 "bloqueado": true,
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2810",
@@ -5104,12 +4672,6 @@
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2825",
 "versao": 7,
 "visto": "2026-12-14"
-},
-"go-65939": {
-"bloqueado": true,
-"site": "https://sporttimer.com.br/site/eventosel.php?ev=2723",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "go-66038": {
 "cartaz": "https://corridasdemontanha.com.br/eventos/chapada-dos-veadeiros-2027/compartilhamento?v=7c22ea7a3eb11f637d3006f4cecc8bf6164fe5e2552c847c414c14f37e72ab0a",
@@ -5228,11 +4790,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"go-66664": {
-"site": "https://www.oxyscrono.com.br/evento/corrida-30-anos-de-vila-propicio",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "go-66665": {
 "site": "https://www.oxyscrono.com.br/evento/2-corrida-da-mercearia-e-conveniencia-dos-gauchos",
 "versao": 7,
@@ -5240,12 +4797,6 @@
 },
 "go-66666": {
 "site": "https://www.oxyscrono.com.br/evento/corre-crixas",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"go-66758": {
-"bloqueado": true,
-"site": "https://sporttimer.com.br/site/eventosel.php?ev=2851",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -5510,18 +5061,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"ma-65442": {
-"erro": "HTTP Error 404: Not Found",
-"site": "https://www.topchip.com.br/montesaltos2026",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"ma-65460": {
-"bloqueado": true,
-"site": "https://sporttimer.com.br/site/eventosel.php?ev=2710",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ma-65787": {
 "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1794916584026x414979311278640400/WhatsApp%20Image%202026-11-17%20at%2008.37.51.jpeg",
 "site": "https://centraldacorrida.com.br/evento/corrida-juscelinense-2026",
@@ -5541,11 +5080,6 @@
 "site": "https://centraldacorrida.com.br/evento/corrida70anoscolegiobatista",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"ma-66548": {
-"site": "https://www.sacrono.com.br/evento/corre-dom-pedro-2026",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "ma-66549": {
 "site": "https://www.sacrono.com.br/evento/iii-corrida-da-amizade-2026",
@@ -5907,23 +5441,6 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"mg-57094": {
-"encerradas": true,
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip",
-"Hidratação",
-"Frutas/lanche",
-"Seguro"
-],
-"preco_max": 280.0,
-"preco_min": 20.0,
-"site": "https://www.inscricaodecorrida.com.br/evento/circuito-de-corrida-minas-uai-2026-conselheiro-lafaiete",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "mg-58449": {
 "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/837A6C51-57F7-4897-A4F8-F0AB05346420.jpg",
 "kit": [
@@ -5946,30 +5463,6 @@
 "site": "https://www.oxyscrono.com.br/evento/9225/playnet-corrida-de-rua-edicao-patos-2027",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"mg-59480": {
-"cartaz": "https://static.wixstatic.com/media/d4bbc0_1de9bfa2f240452e960d24f93e7bd207~mv2.png/v1/fill/w_2001,h_411,al_c/d4bbc0_1de9bfa2f240452e960d24f93e7bd207~mv2.png",
-"instagram": [
-"https://www.instagram.com/resultadofinal/"
-],
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip",
-"Hidratação"
-],
-"kit_foto": "https://static.wixstatic.com/media/d4bbc0_74b24bd57a6248838915bb3200711f57~mv2.png/v1/fill/w_252,h_280,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/kits%20popeye%20-%20final.png",
-"preco_max": 149.99,
-"preco_min": 9.99,
-"site": "https://www.resultadofinal.com/popeyebh",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"mg-59865": {
-"site": "https://www.inscricaodecorrida.com.br/evento/2o-circuito-de-corrida-santana-do-riacho",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "mg-61313": {
 "encerradas": true,
@@ -6024,12 +5517,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"mg-62598": {
-"bloqueado": true,
-"site": "https://sporttimer.com.br/site/eventosel.php?ev=2190",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "mg-62625": {
 "cartaz": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1663_834700820261014.png",
 "inscricoes_ate": "2027-01-22",
@@ -6066,15 +5553,6 @@
 "site": "https://www.corridao.com.br/site/corrida/index/1-corrida-chico-cruz-9-3.html",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"mg-63126": {
-"encerradas": true,
-"instagram": [
-"https://www.instagram.com/esportecorrida/"
-],
-"site": "https://esportecorrida.com.br/v3/evento.php?evt=2750",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "mg-63149": {
 "inscricoes_ate": "2027-01-22",
@@ -6202,14 +5680,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"mg-64278": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/WZ53VNHR2EEI2J5JJDHTGNZAJZIF8EWBZYJLW2E3ROQ4B1YVKQ.png",
-"encerradas": true,
-"endereco": "Power Shopping Centerminas: Av. Pastor Anselmo Silvestre, 1495 - União, Belo Horizonte - MG, 31170-678, 1495 , Belo Horizonte, MG, Brasil",
-"site": "https://www.ticketsports.com.br/e/NOEL+RUN+2026-88635",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "mg-64358": {
 "cartaz": "https://static.wixstatic.com/media/235a19_8f3aff09bf4b494e94c075b11b5dfb94~mv2.jpg/v1/fill/w_1376,h_768,al_c,q_85/235a19_8f3aff09bf4b494e94c075b11b5dfb94~mv2.jpg",
 "endereco": "Camanducaia, MG",
@@ -6281,12 +5751,6 @@
 "site": "https://www.sympla.com.br/evento/corrida-aniversario-de-igarape-2027/3622334",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"mg-64639": {
-"bloqueado": true,
-"site": "https://sporttimer.com.br/site/eventosel.php?ev=2672",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "mg-64824": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/64TIAYATP3PC6UQQNPOKROP92NYAC6O63U5BW2XG0NHC6X17UV.png",
@@ -6430,12 +5894,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"mg-65170": {
-"cartaz": "https://static.wixstatic.com/media/e8f06e_57433b4bab27403891d93868736c0c73~mv2.png/v1/fill/w_1671,h_941,al_c/e8f06e_57433b4bab27403891d93868736c0c73~mv2.png",
-"site": "https://www.multsportseventos.com/event-details/3-corrida-rustica-de-alto-caparao-mg",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "mg-65210": {
 "cartaz": "https://img.atletis.com.br/800x800,fit/eventos/223/297/4d8/HSZGJ17TFK3-8L67.jpg",
 "endereco": "Rua Princesa Diana, Nova Lima, Minas Gerais",
@@ -6490,11 +5948,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"mg-65276": {
-"site": "https://estounessa.com.br/#/evento/meia-maratona-de-passa-quatro-2026",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "mg-65362": {
 "cartaz": "https://images.sympla.com.br/6af60c4b97ee5-lg.png",
 "endereco": "Parque Municipal Juscelino Kubitschek, Avenida dos Bandeirantes 240, Sion, Belo Horizonte - MG",
@@ -6508,12 +5961,6 @@
 "site": "https://www.sympla.com.br/evento/corrida-rara-bh-2027-3-edicao/3653329",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"mg-65379": {
-"cartaz": "https://comp-01.keepsporting.com/images/big/7177106e-803e-4b1e-a322-921772793070.png",
-"site": "https://keepsporting.com/cr/6af50cf39a1c794cfeb21d90/corrida-comemorativa-do-aniversario-de-bom-jardim-de-minas-88-anos",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "mg-65393": {
 "cartaz": "https://images.sympla.com.br/6b0570981ac3e-lg.png",
@@ -6600,25 +6047,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"mg-65757": {
-"encerradas": true,
-"inscricoes_ate": "2026-12-17",
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip",
-"Sacola/mochila",
-"Hidratação",
-"Frutas/lanche",
-"Seguro"
-],
-"preco_max": 70.0,
-"preco_min": 50.0,
-"site": "https://www.inscricaodecorrida.com.br/evento/corrida-af-em-movimento-1a-edicao-aguas-formosas",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "mg-65777": {
 "kit": [
 "Camiseta",
@@ -6648,12 +6076,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"mg-65961": {
-"cartaz": "https://ticketez.com.br/ticketez.png",
-"site": "https://ticketez.com.br/events/corrida-bob-esponja-de-natal",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "mg-65962": {
 "cartaz": "https://ticketez.com.br/ticketez.png",
 "site": "https://ticketez.com.br/events/park-run-2027",
@@ -6671,12 +6093,6 @@
 "site": "https://ticketez.com.br/events/6-ouro-verde-run-2027",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"mg-66098": {
-"cartaz": "https://img.uticket.com.br/event/01MEQQ9F7EFIRO/l",
-"site": "https://uticket.com.br/evento/4-e-ultimo-treinao-do-ano/01MEQQ9F7EFIRO",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "mg-66149": {
 "site": "https://www.oxyscrono.com.br/evento/corrida-do-queijo-2027",
@@ -6826,19 +6242,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"mg-66277": {
-"cartaz": "https://static.wixstatic.com/media/563f28_3cfcdba6b1574682b9458b05a82e92a9~mv2.jpeg/v1/fill/w_1254,h_1254,al_c,q_85/563f28_3cfcdba6b1574682b9458b05a82e92a9~mv2.jpeg",
-"encerradas": true,
-"endereco": "Academia Espaço JJ, Centro Comercial Antuérpia - MG-280, Km 7 - Viçosa, MG, 36570-000, Brasil",
-"instagram": [
-"https://www.instagram.com/acar.asscorreamadoresregional/"
-],
-"preco_max": 60.0,
-"preco_min": 30.0,
-"site": "https://www.acarcorredores.com/events/desafio-up-and-down-vicosa",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "mg-66278": {
 "cartaz": "https://static.wixstatic.com/media/563f28_220a8d6f5ce24becbdd9ac567232090b~mv2.png/v1/fill/w_1254,h_1254,al_c/563f28_220a8d6f5ce24becbdd9ac567232090b~mv2.png",
 "endereco": "Praça Felix Martins - Centro, Leopoldina - MG, 36700-000, Brasil",
@@ -6860,52 +6263,6 @@
 "preco_max": 40.0,
 "preco_min": 20.0,
 "site": "https://www.acarcorredores.com/events/3-corre-vinte-alqueires",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"mg-66325": {
-"kit": [
-"Medalha",
-"Número de peito"
-],
-"preco_max": 60.0,
-"preco_min": 60.0,
-"site": "https://www.inscricaodecorrida.com.br/evento/circuito-addra-de-corridas-de-rua-2026-17a-corrida-rustica-de-nossa-senhora-da-conc?",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"mg-66328": {
-"cartaz": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1728_857592820261130.jpg",
-"encerradas": true,
-"inscricoes_ate": "2026-12-13",
-"instagram": [
-"https://www.instagram.com/corridaobr/"
-],
-"kit": [
-"Medalha"
-],
-"site": "https://www.corridao.com.br/site/corrida/index/corrida-da-camara-leopoldina-em-movimento.html",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"mg-66332": {
-"cartaz": "https://images.sympla.com.br/6b11c223b47a3-lg.jpg",
-"encerradas": true,
-"endereco": "Av. do Comércio - Moeda, Avenida do Comércio, CENTRO, Moeda - MG",
-"kit": [
-"Medalha",
-"Número de peito",
-"Frutas/lanche"
-],
-"local_lat": -20.33302,
-"local_lon": -44.05404,
-"site": "https://www.sympla.com.br/evento/1-corrida-de-natal-73-anos-moeda-mg/3674681",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"mg-66335": {
-"cartaz": "https://stage.keepsporting.com/assets/img/ks_fb.jpg",
-"site": "https://keepsporting.com/cr/6b101ad89a1c794cfeb5eeb7/",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -6933,12 +6290,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"mg-66362": {
-"bloqueado": true,
-"site": "https://sporttimer.com.br/site/eventosel.php?ev=2841",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "mg-66372": {
 "bloqueado": true,
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2838",
@@ -6958,22 +6309,6 @@
 "site": "https://extremecorridas.net.br/evento/trail-run-146-pecanha-mg/",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"mg-66483": {
-"encerradas": true,
-"inscricoes_ate": "2026-12-10",
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip",
-"Hidratação"
-],
-"preco_max": 110.0,
-"preco_min": 90.0,
-"site": "https://extremecorridas.net.br/evento/circuito-historico-a-ultima-do-ano-minas-novas-mg/",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "mg-66484": {
 "inscricoes_ate": "2027-02-15",
@@ -7044,23 +6379,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"mg-66492": {
-"encerradas": true,
-"inscricoes_ate": "2026-12-10",
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip",
-"Hidratação",
-"Frutas/lanche"
-],
-"preco_max": 100.0,
-"preco_min": 100.0,
-"site": "https://extremecorridas.net.br/evento/15a-maratona-de-ponto-dos-volantes/",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "mg-66507": {
 "cartaz": "https://wdierpkzvpowtqbcyvtf.supabase.co/storage/v1/object/public/event-images/8a1d846c-d230-44d2-bb0b-f85f619f60cd/events/event-b11bc86e-8d4b-4fcf-ac4f-4f3a98187f5c-1797024492847.jpg",
 "endereco": "TEATRO MUNICIPAL, Avenida Governador Rondon Pacheco 7070, Brasil, Uberlândia - Minas Gerais, 38400, Brasil, Uberlândia, MG",
@@ -7115,28 +6433,6 @@
 "site": "https://silksports.com.br/corrida-e-mtb-sao-sebastiao-2027__27563/",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"mg-66533": {
-"bloqueado": true,
-"site": "https://silksports.com.br/desafio-superacao-corrida-rustica-5km__27601/",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"mg-66561": {
-"cartaz": "https://runff-imagens.s3.us-east-2.amazonaws.com/organizador/assets/uploads/cd088856c30306ec32b19541b3f70582.webp",
-"encerradas": true,
-"inscricoes_ate": "2026-11-05",
-"instagram": [
-"https://www.instagram.com/runffoficial/"
-],
-"kit": [
-"Camiseta"
-],
-"preco_max": 160.9,
-"preco_min": 79.9,
-"site": "https://runff.com.br/evento/464",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "mg-66586": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/W749GL00HFE3L2ZEJUH0MO08A5NSLHV8CF0W3YJ7JEF6X5AT8K.png",
@@ -7376,12 +6672,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"mg-66849": {
-"bloqueado": true,
-"site": "https://www.atleta.app/evento/longao-de-natal-23k-fervedouro-miradouro",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "mg-66850": {
 "bloqueado": true,
 "site": "https://www.atleta.app/evento/treinao-da-meia-maluca",
@@ -7400,21 +6690,9 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"mg-66854": {
-"bloqueado": true,
-"site": "https://www.atleta.app/evento/1-corrida-de-rua-carlos-chagas",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "mg-66855": {
 "bloqueado": true,
 "site": "https://www.atleta.app/evento/5km-com-jesus-carangola-2-edicao-2026",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"mg-66856": {
-"bloqueado": true,
-"site": "https://www.atleta.app/evento/treinao-fim-de-ano-carangola-running",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -7423,12 +6701,6 @@
 "site": "https://www.atleta.app/evento/2-trail-running-circuito-na-lama",
 "versao": 7,
 "visto": "2026-12-17"
-},
-"mg-66858": {
-"bloqueado": true,
-"site": "https://www.atleta.app/evento/2-corrida-tapabruba",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "mg-66903": {
 "cartaz": "https://images.sympla.com.br/6b2308fe6fbac-lg.png",
@@ -9213,14 +8485,6 @@
 "versao": 7,
 "visto": "2026-12-14"
 },
-"ms-56596": {
-"instagram": [
-"https://www.instagram.com/kmaisclube/"
-],
-"site": "https://www.kmaisclube.com.br/eventos/desafio-de-corrida-trilha-do-agriao/ygAcscrT2tu2X1N4YHIJ",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ms-57875": {
 "site": "https://www.chipower.com.br/evento/2027/trail-run/elements-trail-run-2027",
 "versao": 7,
@@ -9269,15 +8533,6 @@
 "site": "https://www.kmaisclube.com.br/eventos/pantanal-ultra-2027/obMHliyrn1XkTg5Xb3cV",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"ms-63675": {
-"cartaz": "https://firebasestorage.googleapis.com/v0/b/kmais-app.appspot.com/o/images%2F1789184344725_DZB%20200x800%20(2).webp?alt=media&token=f906d807-5965-49ec-afcb-0c7e839dc948",
-"instagram": [
-"https://www.instagram.com/kmaisclube/"
-],
-"site": "https://www.kmaisclube.com.br/eventos/corrida-do-91-aniversario-de-dourados-ms/214fGvaM3S29zSh03xQz",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "ms-63820": {
 "site": "https://www.cronocorridas.com.br/evento/558/1-corrida-crist-movimente-corredor",
@@ -9407,16 +8662,6 @@
 "site": "https://www.kmaisclube.com.br/eventos/1-corrida-mr-fitness-ms/0S7xboGmLUi0yvTgWQC2",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"ms-66529": {
-"site": "https://www.racems.com.br/evento/4-treinao-de-encerramento-2026-bonito-runners-club-2026",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"ms-66631": {
-"site": "https://www.edaventuras.com.br/evento/2314/7-sao-silvestre-coxinense",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "ms-66637": {
 "cartaz": "https://firebasestorage.googleapis.com/v0/b/kmais-app.appspot.com/o/images%2F1796399088256_image%20(3).webp?alt=media&token=1fecfc87-f66d-4c0e-86b3-dbb26968b8c4",
@@ -9637,23 +8882,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"mt-58316": {
-"cartaz": "https://morro-br.com/storage/cache/1200x443/events/731/69f90e0875658.jpg",
-"endereco": "Cuiabá - MT, Cuiabá, MT",
-"instagram": [
-"https://www.instagram.com/morro_mt/"
-],
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip",
-"Hidratação"
-],
-"site": "https://www.morro-mt.com.br/eventos/3a-maratona-meia-maratona-de-cuiaba-731",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "mt-60930": {
 "site": "https://www.acronoesportes.com.br/evento/6040/13-desafio-bristoh-coxip-do-ouro-2026",
 "versao": 7,
@@ -9782,22 +9010,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"mt-66500": {
-"cartaz": "https://static.wixstatic.com/media/1142a2_179dc72fde9c4ee5a90237b0623f69f4~mv2.jpeg/v1/fill/w_1600,h_900,al_c,q_85/1142a2_179dc72fde9c4ee5a90237b0623f69f4~mv2.jpeg",
-"encerradas": true,
-"endereco": "Tangará da Serra-MT",
-"instagram": [
-"https://www.instagram.com/podioassessoriaeventos/"
-],
-"kit": [
-"Medalha"
-],
-"preco_max": 66.0,
-"preco_min": 55.0,
-"site": "https://www.podioeventos.com.br/event-details/cross-race-xtreme",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "mt-66502": {
 "cartaz": "https://static.wixstatic.com/media/1142a2_4c79143915214303be35a256c8b4b40d~mv2.jpeg/v1/fill/w_1376,h_768,al_c,q_85/1142a2_4c79143915214303be35a256c8b4b40d~mv2.jpeg",
 "endereco": "Beer Garden Music, R. da Traíra, 29 - Loteamento Cidezal VI, Sapezal - MT, 78365-000, Brasil",
@@ -9858,24 +9070,6 @@
 "site": "https://www.ticketsports.com.br/e/S%C3%93CORRO+5K+-+ALTA+FLORESTA-89362",
 "versao": 7,
 "visto": "2026-12-16"
-},
-"mt-66832": {
-"encerradas": true,
-"endereco": "CHÁCARA RECANTO DA LAGOA, Sinop, MT",
-"preco_max": 250.0,
-"preco_min": 40.0,
-"site": "https://ticketrunning.com.br/evento/72/tropa-do-noel",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"mt-66833": {
-"encerradas": true,
-"endereco": "CHÁCARA RECANTO DA LAGOA, Sinop, MT",
-"preco_max": 250.0,
-"preco_min": 40.0,
-"site": "https://ticketrunning.com.br/evento/72/tropa-do-noel",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "mt-66948": {
 "site": "https://www.acronomt.com.br/evento/35-6-corrida-rotary-club-de-cuiaba-cpa-edicao-2027",
@@ -10251,16 +9445,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"pa-60921": {
-"site": "https://www.chipbreubranco.com.br/evento/2026/corrida-de-rua/2-corrida-missionaria",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"pa-60924": {
-"site": "https://www.chipbreubranco.com.br/evento/corrida-ttico-extreme-run-2026",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "pa-61222": {
 "site": "https://app.sprinta.com.br/event/3108136a58cc7f872e2",
 "versao": 7,
@@ -10271,44 +9455,10 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"pa-63055": {
-"cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/og/1-corrida-da-apae-1796245184793.webp",
-"encerradas": true,
-"endereco": "APAE, Itaituba, PA",
-"local_lat": -4.24180724488071,
-"local_lon": -55.981457233429,
-"preco_max": 65.0,
-"preco_min": 65.0,
-"site": "https://giroingressos.com.br/e/1-corrida-da-apae",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"pa-63139": {
-"cartaz": "https://img.atletis.com.br/800x800,fit/eventos/e5e/12e/ea6/YU3TR54MFIP-1CE2.jpg",
-"encerradas": true,
-"endereco": "Rua da Paz, Belém, Pará",
-"kit": [
-"Medalha",
-"Número de peito",
-"Chip"
-],
-"local_lat": -1.4531937628703437,
-"local_lon": -48.493695259094245,
-"preco_max": 100.0,
-"preco_min": 50.0,
-"site": "https://www.atletis.com.br/evento/corrida-de-entretenimento-papai-noel-4859",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "pa-63431": {
 "site": "https://www.cronosantarem.com.br/evento/corrida-do-marinheiro-2026",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"pa-63772": {
-"site": "https://www.chipcarajas.com.br/evento/corridasaudesemlimite",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "pa-63776": {
 "site": "https://www.chipcarajas.com.br/evento/rondon-cityrun",
@@ -10351,22 +9501,11 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"pa-64810": {
-"cartaz": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8a8e0d73-06eb-4bfb-9632-64e5caf2dc63/id-preview-3444bacf--79742101-1481-41c2-92ab-bc0993692505.lovable.app-1785007289774.png",
-"site": "https://jrticket.store/eventos/corrida-campeao-run-2-edicao-rgg1",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "pa-64813": {
 "cartaz": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/8a8e0d73-06eb-4bfb-9632-64e5caf2dc63/id-preview-3444bacf--79742101-1481-41c2-92ab-bc0993692505.lovable.app-1785007289774.png",
 "site": "https://jrticket.store/eventos/corrida-10-anos-jr-consultoria-esportiva-12ul",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"pa-64869": {
-"site": "https://www.chipbreubranco.com.br/evento/6174/yamandu-corre-5km",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "pa-64871": {
 "site": "https://www.chipbreubranco.com.br/evento/4681/1-corrida-de-aniversario-do-comercial-plantao-10-anos",
@@ -10391,27 +9530,6 @@
 },
 "pa-65285": {
 "site": "https://pscronos.com.br/#/evento/4-treinao-sao-silvestre-de-paragominas---solidario",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"pa-65330": {
-"cartaz": "https://evantos.com.br/uploads/banners/banner_24_1794673978.jpg",
-"encerradas": true,
-"endereco": "Orla de Augusto Corrêa, Augusto Corrêa, PA",
-"instagram": [
-"https://www.instagram.com/evantosbr/"
-],
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Hidratação"
-],
-"local_lat": -1.022241,
-"local_lon": -46.6349861,
-"preco_max": 55.0,
-"preco_min": 55.0,
-"site": "https://evantos.com.br/corridadasblogues",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -10472,17 +9590,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"pa-65863": {
-"cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1795112369261x838160701664997900/BANNER%20SITE.jpeg",
-"site": "https://centraldacorrida.com.br/evento/the-best-run",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"pa-65997": {
-"site": "https://www.tapajosrun.com.br/evento/1-corrida-e-caminhada-dia-do-atleta-2026",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "pa-66156": {
 "cartaz": "https://evantos.com.br/images/og-evantos.jpg?v=3",
 "instagram": [
@@ -10522,11 +9629,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"pa-66440": {
-"site": "https://www.superachipcrono.com.br/evento/5577/corrida-perola-do-tocantis",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "pa-66441": {
 "site": "https://www.superachipcrono.com.br/evento/3018/corrida-dos-power-rangers",
 "versao": 7,
@@ -10548,24 +9650,6 @@
 "site": "https://viaesporte.com/evento/corrida-arena10-vc-sports-run-2027",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"pa-66463": {
-"cartaz": "https://viaesporte.com/assets/upload/evento/6dbaa5fa6548de6dffccaa388286776f.webp",
-"encerradas": true,
-"inscricoes_ate": "2026-12-19",
-"instagram": [
-"https://www.instagram.com/viaesporteoficial/"
-],
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito"
-],
-"preco_max": 70.0,
-"preco_min": 50.0,
-"site": "https://viaesporte.com/evento/1-corrida-diaconoluizcazzulani",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "pa-66464": {
 "cartaz": "https://viaesporte.com/assets/upload/evento/0c209dc7e99943da4018dbd5600e9d07.webp",
@@ -11074,19 +10158,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"pb-64606": {
-"cartaz": "https://static.wixstatic.com/media/ae6cb7_a3ba45ef38934d52ab43935842545c37~mv2.png/v1/fill/w_1080,h_1350,al_c/ae6cb7_a3ba45ef38934d52ab43935842545c37~mv2.png",
-"encerradas": true,
-"endereco": "Belém do Brejo do Cruz, PB, 58895-000, Brasil",
-"instagram": [
-"https://www.instagram.com/wix/"
-],
-"preco_max": 65.81,
-"preco_min": 32.9,
-"site": "https://www.mccrono.com.br/event-details/4-corrida-de-emancipacao-de-belem-do-brejo-do-cruz-pb",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "pb-64879": {
 "site": "https://www.sportschrono.com.br/evento/corrida-da-amizade-kids-2026",
 "versao": 7,
@@ -11263,14 +10334,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"pb-65849": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/A5Z5CK9L1A5LOBBFIJDTTBOLURLUSG6T0DNPWM0LD2KGJEIF72.png",
-"encerradas": true,
-"endereco": "Praça central : Nova Palmeira, PB, Brasil",
-"site": "https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+EMANCIPA%C3%87%C3%83O+POL%C3%8DTICA+NOVA+PALMEIRAS+-89072",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "pb-65972": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/ITORUWVTDKPW3ADNPGEAG7G14XFIJPFALYAMNZQI7YQ1N8TI7P.png",
 "endereco": "Avenida Juscelino Kubitscheck, Campina Grande, PB, Brasil",
@@ -11313,18 +10376,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"pb-66138": {
-"encerradas": true,
-"inscricoes_ate": "2026-12-17",
-"instagram": [
-"https://www.instagram.com/14bpm.pmpb/"
-],
-"preco_max": 59.9,
-"preco_min": 29.95,
-"site": "https://tiquet.com.br/evento/2026-13-iii-corrida-do-14o-bpm/",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "pb-66140": {
 "inscricoes_ate": "2026-12-31",
 "instagram": [
@@ -11352,18 +10403,8 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"pb-66445": {
-"site": "https://www.smcrono.com.br/evento/2026/corrida-de-rua/1-corrida-vibbe-fitness",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "pb-66446": {
 "site": "https://www.smcrono.com.br/evento/1-corrida-de-santos-rei-2026",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"pb-66447": {
-"site": "https://www.smcrono.com.br/evento/4-edicao-circuito-ladera-acima-2026",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -11594,16 +10635,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"pe-60473": {
-"site": "https://pacetimecrono.com.br/evento/8842/1-meia-maratona-motivacional-rd-fitness",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"pe-60567": {
-"site": "https://www.timecrono.com.br/evento/2026/corrida-de-rua/varzea-run-5-edicao",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "pe-62065": {
 "encerradas": true,
 "instagram": [
@@ -11618,14 +10649,6 @@
 "preco_max": 296.0,
 "preco_min": 121.0,
 "site": "https://www.movnow.com.br/eventos/331-1-a-virada-run-recife",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"pe-62274": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/TBBD4GXW5IKKJ50KI80SE8JVRES8U95IU31NAWW6KWWQE02F1H.png",
-"encerradas": true,
-"endereco": "Parque e Biblioteca Maria dos Anjos: Cidade de Toritama - PE, Toritama, PE, Brasil",
-"site": "https://www.ticketsports.com.br/e/MOTIVA+TORITAMA+2026-88104",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -11664,11 +10687,6 @@
 "site": "https://eventosesportes.com.br/256/1-edicao-corridinhas-team",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"pe-63679": {
-"site": "https://eventosesportes.com.br/257/Treinao-Superacao-Jupi",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "pe-63807": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/5N67BPVTM62TK2O4VEONRM4WA9XOEWUS4Z48KWGYCVIEDKEB4M.png",
@@ -11746,14 +10764,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"pe-64214": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/XEOWZ0MHXNKER2WP79M0W4UBXVD6JK7U4G8QYDZ661PBOI2AN9.png",
-"encerradas": true,
-"endereco": "Pe Ozeas Cavalcante: Rua Manoel Honorato, S?N, Camaragibe, PE, Brasil",
-"site": "https://www.ticketsports.com.br/e/25%C2%AA+Corrida+e+Caminhada+Para+Luz+2025-88522",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "pe-64256": {
 "cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/og/corrida-lacos-de-esperanca--2-1790962895547.webp",
 "endereco": "Igreja Adventista de Jardim Paulista   (Praça Anibal Fernandes, Jardim Paulista Baixo), Paulista, PE",
@@ -11772,16 +10782,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"pe-64337": {
-"site": "https://eventosesportes.com.br/269/Construcao-Run",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"pe-64338": {
-"site": "https://eventosesportes.com.br/267/Corre-M1",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "pe-64339": {
 "site": "https://eventosesportes.com.br/271/Corrida-Vale-Das-Colinas",
 "versao": 7,
@@ -11789,14 +10789,6 @@
 },
 "pe-64352": {
 "site": "https://www.timecrono.com.br/evento/2027/corrida-de-rua/2-corrida-caminhada-de-reis-em-umari",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"pe-64401": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/MCSGR4WAC2EPHJO8MJRNJ9SPZ3LH6VXHD9DU4BQO5JSD1BPYZT.png",
-"encerradas": true,
-"endereco": "Rua Visconde de Inhaúma,  1030, Caruaru, PE, Brasil",
-"site": "https://www.ticketsports.com.br/e/MINHA+CORRIDA-88655",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -12727,24 +11719,10 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"pi-64429": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/JYPNCCATVJ9RW2BQLV905MZKAA2YM6H2YIVY9QIXBHGTLT0AZC.png",
-"encerradas": true,
-"endereco": "Fabrica Bem Leves: R. Lino Rodrigues, 3078, Santo Antônio de Lisboa, PI, Brasil",
-"site": "https://www.ticketsports.com.br/e/BEM+LEVES+RUN+2026-88710",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "pi-64937": {
 "site": "https://app.sprinta.com.br/e/1-corrida-vibe-run-2027_2239",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"pi-66095": {
-"cartaz": "https://img.uticket.com.br/event/01MGO8I48CMPVW/l",
-"site": "https://uticket.com.br/evento/primeira-corrida-na-lagoa-do-portinho/01MGO8I48CMPVW",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "pi-66109": {
 "cartaz": "https://img.uticket.com.br/event/01MI0EGTWC50RG/l",
@@ -12768,14 +11746,6 @@
 "site": "https://doity.com.br/corruespi",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"pi-66493": {
-"instagram": [
-"https://www.instagram.com/phbcrono/"
-],
-"site": "https://phbcrono.com.br/cda-runners-31-anos/",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "pi-66494": {
 "cartaz": "https://circuitoatleta.com.br/og/evento/corre-caxingo-2026",
@@ -13029,11 +11999,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"pr-60968": {
-"site": "https://app.sprinta.com.br/e/primeira-trail-run-cascavel_212b",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "pr-62459": {
 "cartaz": "https://www.quedasadventure.com.br/PUBLIC/img/thumb.jpg",
 "encerradas": true,
@@ -13049,34 +12014,12 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"pr-63011": {
-"cartaz": "https://aorbr.s3.sa-east-1.amazonaws.com/etapas/_circuitodasestacoes_verao2026/anexos/A5D6E2AA9575B2CBA902F32394BE3ACC-pzy6.jpeg_20261203T100303.jpeg",
-"encerradas": true,
-"endereco": "[R. Mariana Marques, 1 - Centro], Castro, PR",
-"instagram": [
-"https://www.instagram.com/agendaoffroad/",
-"https://www.instagram.com/ajmeventosesportivos/"
-],
-"preco_max": 50.0,
-"preco_min": 50.0,
-"site": "https://agendaoffroad.com.br/_circuitodasestacoes_verao2026",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "pr-63273": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/P77EAW3Y3GM3GKGHDJPIQBEIZFWTEBNAPP7AFYSA6SSRPAK6Q6.png",
 "endereco": "Aterro do Lago Igapó : R. Prof. Joaquim de Matos Barreto - Lima Azevedo, 1146, Londrina, PR, Brasil",
 "site": "https://www.ticketsports.com.br/e/CATS+RUN+PR+2027++-88341",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"pr-63624": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/QV88M3DDXVDAPOJ41Q1PZ98ZUTT9VDSRSOL22GCU3ARMVKJ6GQ.png",
-"encerradas": true,
-"endereco": "Estádio Municipal Ervino Metzger, no Bairro Estação Nova de Rio Negro - PR, Rio Negro, PR, Brasil",
-"site": "https://www.ticketsports.com.br/e/7%C2%AA+ROTARY+RUN-88472",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "pr-63978": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/31JRJN8X68414RUJC1M08SGLJ3XIYGBIK7J9C11BWFZQI1RT0Q.png",
@@ -13104,14 +12047,6 @@
 "encerradas": true,
 "endereco": "Praia Central: Av. Atlântica, 888-1034, Guaratuba, PR, Brasil",
 "site": "https://www.ticketsports.com.br/e/CORRIDA+DA+VIRADA+2026+-+GUARATUBA-88661",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"pr-64423": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/A1Q1XU26HRA9YI27N8JIBQ27EAT1SMZ7RW1AHK8AOUSAUCF6NV.png",
-"encerradas": true,
-"endereco": "Buraco do Padre: Buraco do Padre, Ponta Grossa, PR, Brasil",
-"site": "https://www.ticketsports.com.br/e/TRAIL+RUN+-+BURACO+DO+PADRE+-88704",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -13434,23 +12369,6 @@
 "versao": 7,
 "visto": "2026-12-14"
 },
-"pr-66838": {
-"cartaz": "https://esporteconecta.com.br/uploads/eventos/20/2102106112026195156.jpeg",
-"encerradas": true,
-"inscricoes_ate": "2026-12-15",
-"instagram": [
-"https://www.instagram.com/web5.digital/",
-"https://www.instagram.com/esporteconecta/"
-],
-"kit": [
-"Camiseta"
-],
-"preco_max": 69.9,
-"preco_min": 69.9,
-"site": "https://esporteconecta.com.br/5-edicao-corrida-porto-a-porto",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "pr-66840": {
 "cartaz": "https://esporteconecta.com.br/uploads/eventos/27/83030112026163424.jpeg",
 "inscricoes_ate": "2027-02-14",
@@ -13549,20 +12467,6 @@
 "preco_max": 49.9,
 "preco_min": 39.9,
 "site": "https://esporteconecta.com.br/6-edicao-dezember-fest-run",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"pr-66846": {
-"cartaz": "https://esporteconecta.com.br/uploads/eventos/26/3734924112026161307.jpeg",
-"encerradas": true,
-"inscricoes_ate": "2026-12-15",
-"instagram": [
-"https://www.instagram.com/web5.digital/",
-"https://www.instagram.com/esporteconecta/"
-],
-"preco_max": 50.0,
-"preco_min": 50.0,
-"site": "https://esporteconecta.com.br/corrida-cfp-26-27-11-batalhao-policia-militar-do-parana",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -14231,33 +13135,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"rj-61676": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/3BY6BOJL5YKKK4DZ24UYLY7PF0EJ05L4S10LVVQULDL0IDRVVA.png",
-"encerradas": true,
-"endereco": "Aterro do Flamengo: Avenida Infante Dom Henrique, Altura do Monumento aos Pracinhas, 75, Rio de Janeiro, RJ, Brasil",
-"site": "https://www.ticketsports.com.br/e/CIRCUITO+RJ+2026+-+3%C2%AA+ETAPA-87928",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"rj-61728": {
-"encerradas": true,
-"instagram": [
-"https://www.instagram.com/esportecorrida/"
-],
-"kit": [
-"Medalha",
-"Número de peito",
-"Chip",
-"Boné/viseira"
-],
-"kit_foto": "https://esportecorrida.com.br/upload_diversos/04_08_2026_10_34_00.jpeg",
-"medalha_foto": "https://esportecorrida.com.br/upload_diversos/04_08_2026_10_34_15.jpeg",
-"preco_max": 269.98,
-"preco_min": 84.99,
-"site": "https://esportecorrida.com.br/v3/evento.php?evt=2683",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "rj-62504": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/thumb/0GELBQPT2J5E1ODYJAEML67IANB589XXZGDPSBOXKFUXPE5WL3.png",
 "encerradas": true,
@@ -14281,32 +13158,11 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"rj-63079": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/Q8MKFTHN2ONTN46LT933M41AM4LTWY99BIX09DJ5FNICAIIZWX.png",
-"encerradas": true,
-"endereco": "Praça do Novo Portinho - Cabo Frio/RJ:  R. Jaboticaba, 28 - Portinho, Cabo Frio - RJ, 28915-640, 28 , Cabo Frio, RJ, Brasil",
-"site": "https://www.ticketsports.com.br/e/FLUIR+RUN-88274",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "rj-63125": {
 "instagram": [
 "https://www.instagram.com/esportecorrida/"
 ],
 "site": "https://esportecorrida.com.br/v3/evento.php?evt=2748",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"rj-63248": {
-"cartaz": "https://images.sympla.com.br/6a88e8f7c8c3e-lg.png",
-"encerradas": true,
-"endereco": "Ferro Velho do Manoel, Rua Safira 133, Jardim catarina, São Gonçalo - RJ",
-"kit": [
-"Medalha"
-],
-"local_lat": -22.80139,
-"local_lon": -42.9965,
-"site": "https://www.sympla.com.br/evento/16-corrida-rustica-no-jardim-catarina/3550301",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -14337,39 +13193,6 @@
 "site": "https://www.cronovr.com.br/corrida/282/royal-night-run-tres-rios",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"rj-63883": {
-"cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/24FEA69D-4580-4985-9BBC-070D266681B9.jpg",
-"encerradas": true,
-"inscricoes_ate": "2026-12-05",
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip",
-"Hidratação",
-"Frutas/lanche"
-],
-"site": "https://minhasinscricoes.com.br/Evento/CORRIDADENATAL-RESENDE-RJ",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"rj-63934": {
-"instagram": [
-"https://www.instagram.com/startcronometragem/"
-],
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip",
-"Hidratação"
-],
-"preco_max": 55.0,
-"preco_min": 55.0,
-"site": "https://www.startcronometragem.com.br/evento/1a-corrida-do-tomate-2026/",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "rj-63977": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/495C95ZCPZXPHPGCHCXOBLLO8VMLSRTPNKO1A45HONO8LSD84Y.png",
@@ -14457,11 +13280,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"rj-64677": {
-"site": "https://www.022runners.com.br/evento/forca-total-trail-run",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "rj-64745": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/OTV2HUEXLOXKZC62WRIMTRJGG1HM6N5ONBHXRBD7RE7VFQDUBV.png",
 "endereco": "av marechal fontenelle, 2000, Rio de Janeiro, RJ, Brasil",
@@ -14497,23 +13315,6 @@
 "https://www.instagram.com/esportecorrida/"
 ],
 "site": "https://esportecorrida.com.br/v3/evento.php?evt=2872",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"rj-65072": {
-"cartaz": "https://images.sympla.com.br/6ae5e0b94a624-lg.jpg",
-"encerradas": true,
-"endereco": "Praça de São Pedro, Rua Agenor da Silva Pinto Coelho, Centro, Magé - RJ",
-"kit": [
-"Medalha",
-"Número de peito",
-"Hidratação"
-],
-"local_lat": -22.65945,
-"local_lon": -43.03869,
-"preco_max": 60.0,
-"preco_min": 60.0,
-"site": "https://www.sympla.com.br/evento/correu-bebeu-3-edicao/3639296",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -14617,28 +13418,6 @@
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/516RQQRP9KMMNHA69XJW6PXP765OJWJL852PYD9BALQGLYBAJU.png",
 "endereco": "Parque Rita Lee - Rio de Janeiro/RJ: Av. Embaixador Abelardo Bueno - Barra Olímpica, Rio de Janeiro - RJ, 22775-039, Arena carioca, Rio de Janeiro, RJ, Brasil",
 "site": "https://www.ticketsports.com.br/e/LD+RUN-88994",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"rj-65591": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/47GYDPJ7H19B4NEQ6VGV058R3PL7A5P27ESHI74FTHUXWIRGNA.png",
-"encerradas": true,
-"endereco": "PRAIA DO ABRICÓ: sn, Rio das Ostras, RJ, Brasil",
-"site": "https://www.ticketsports.com.br/e/Legacy+Run+-+o+ano+termina.+o+legado+continua-89016",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"rj-65626": {
-"instagram": [
-"https://www.instagram.com/startcronometragem/"
-],
-"kit": [
-"Medalha",
-"Chip"
-],
-"preco_max": 80.0,
-"preco_min": 80.0,
-"site": "https://www.startcronometragem.com.br/evento/10a-corrida-ba-saude-e-movimento/",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -15682,33 +14461,10 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"rn-55443": {
-"site": "https://www.circuitodasestacoes.com.br/natal/verao",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "rn-62988": {
 "site": "https://www.084sports.com.br/evento/3-corrida-jovem-pan-news-natal",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"rn-63385": {
-"bloqueado": true,
-"site": "https://sporttimer.com.br/site/eventosel.php?ev=2670",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"rn-63452": {
-"cartaz": "https://cronoar-documentos.s3.amazonaws.com/provas/b19b932f-b30a-4750-94c3-7fa5075deb13.jpg",
-"encerradas": true,
-"endereco": "Praça da Fé, Serrinha, RN",
-"instagram": [
-"https://www.instagram.com/cronoar/",
-"https://www.instagram.com/pilar.tec/"
-],
-"site": "https://cronoar.com.br/eventos/6-corrida-amigos-runners",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "rn-63576": {
 "erro": "HTTP Error 404: Not Found",
@@ -15762,18 +14518,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"rn-64903": {
-"encerradas": true,
-"inscricoes_ate": "2026-11-05",
-"instagram": [
-"https://www.instagram.com/championslagoinhapdf/"
-],
-"preco_max": 60.0,
-"preco_min": 25.0,
-"site": "https://tiquet.com.br/evento/2026-13-3a-corrida-lagoinha-2026/",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "rn-64904": {
 "encerradas": true,
 "inscricoes_ate": "2026-10-25",
@@ -15782,15 +14526,6 @@
 "site": "https://tiquet.com.br/evento/2027-13-1a-corrida-sal-sol/",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"rn-64950": {
-"cartaz": "https://cdn.oticketplay.com.br/assets/oticketplay.png",
-"instagram": [
-"https://www.instagram.com/oticketplay/"
-],
-"site": "https://oticketplay.com.br/event/maranata-beach-run",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "rn-65211": {
 "cartaz": "https://img.atletis.com.br/800x800,fit/eventos/2cf/990/a00/AB0IEU7DQCG-X1M6.jpg",
@@ -15806,18 +14541,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"rn-65222": {
-"encerradas": true,
-"inscricoes_ate": "2026-11-08",
-"instagram": [
-"https://www.instagram.com/utlra_sport84/"
-],
-"preco_max": 84.9,
-"preco_min": 24.95,
-"site": "https://tiquet.com.br/evento/2026-13-lopes-run-edicao-passa-e-fica/",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "rn-65223": {
 "encerradas": true,
 "inscricoes_ate": "2026-11-08",
@@ -15829,15 +14552,6 @@
 "site": "https://tiquet.com.br/evento/2027-13-corrida-de-verao-vibe-runners/",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"rn-65317": {
-"cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
-"instagram": [
-"https://www.instagram.com/tfsportsoficial/"
-],
-"site": "https://www.tfsports.com.br/eventos/d1b0bea7-51be-45bf-b14c-b9ceafafe56c",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "rn-65382": {
 "cartaz": "https://static.wixstatic.com/media/ae6cb7_992d2b532a3242219e6ecf5ad8f1df83~mv2.jpeg/v1/fill/w_1199,h_1312,al_c,q_85/ae6cb7_992d2b532a3242219e6ecf5ad8f1df83~mv2.jpeg",
@@ -15942,14 +14656,6 @@
 "site": "https://natalcorridas.com.br/treinodoevida",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"rn-65907": {
-"instagram": [
-"https://www.instagram.com/natal_corridas/"
-],
-"site": "https://natalcorridas.com.br/circuito-do-servidor-mossoro",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "rn-66106": {
 "cartaz": "https://img.uticket.com.br/event/01MC0SPI2G2UI7/l",
@@ -16365,24 +15071,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"ro-65892": {
-"cartaz": "https://images.sympla.com.br/6afb6656da1b9-lg.jpg",
-"encerradas": true,
-"endereco": "Sicoob Credip - Pimenta Bueno (centro), Avenida Presidente Kennedy 775, Centro, Pimenta Bueno - RO",
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip"
-],
-"local_lat": -11.67385,
-"local_lon": -61.18887,
-"preco_max": 80.0,
-"preco_min": 40.0,
-"site": "https://www.sympla.com.br/evento/1-corrida-e-caminhada-30-anos-sicoob-credip/3651531",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "ro-66338": {
 "cartaz": "https://images.sympla.com.br/6b0dd99ea30a6-lg.jpg",
 "endereco": "linha 176 sul , km 15, Estrada Linha 176, Rolim de Moura - RO",
@@ -16580,22 +15268,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"rs-63133": {
-"cartaz": "https://img.atletis.com.br/800x800,fit/eventos/fa7/0cd/e5f/25SZPUNRK8X-9W02.jpg",
-"encerradas": true,
-"endereco": "Rua Marquês do Herval, Santo Ângelo, Rio Grande do Sul",
-"inscricoes_ate": "2026-12-14",
-"kit": [
-"Medalha"
-],
-"local_lat": -28.305438641844724,
-"local_lon": -54.261152741885205,
-"preco_max": 45.0,
-"preco_min": 45.0,
-"site": "https://www.atletis.com.br/evento/rustica-natalina-m1running-256",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "rs-63306": {
 "site": "https://app.sprinta.com.br/e/9-tapes-night-run---2027_21e8",
 "versao": 7,
@@ -16605,19 +15277,6 @@
 "site": "https://nexteventosbrasil.com/evento/circuito-das-hortencias",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"rs-63705": {
-"site": "https://www.trichip.com.br/evento/21-rustica-moacir-favero-2026",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"rs-64125": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/FP239QEHU0EIBNKSPYVDY48NTI6GWNWL80VPQLCLNUPMMUE8LU.png",
-"encerradas": true,
-"endereco": "Nova Petrópolis: Rua  Coberta,  Av. 15 de Novembro,  Centro, Nova Petrópolis., Nova Petrópolis, RS, Brasil",
-"site": "https://www.ticketsports.com.br/e/CORRIDA+E+CAMINHADA+DA+MAGIA+DO+NATAL+2026+-88533",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "rs-64246": {
 "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1797258717081x561741395297983000/night%20site.jpg",
@@ -16707,18 +15366,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"rs-65412": {
-"encerradas": true,
-"inscricoes_ate": "2026-11-15",
-"kit": [
-"Camiseta"
-],
-"preco_max": 95.0,
-"preco_min": 20.0,
-"site": "https://www.youmovin.com.br/new/eventos/detalhes/8228",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "rs-65427": {
 "kit": [
 "Medalha"
@@ -16747,15 +15394,6 @@
 "site": "https://www.ticketsports.com.br/e/1%C2%BA+RUN+FAST+POA-89006",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"rs-65957": {
-"encerradas": true,
-"kit": [
-"Medalha"
-],
-"site": "https://cronometraeventos.com.br/evento.php?id=341\\",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "rs-66002": {
 "cartaz": "https://windfit.simpleimg.io/@1a6d77b98065/6b032e13275c1590dc5e854888c82852.3.png",
@@ -16820,19 +15458,6 @@
 "site": "https://www.atletis.com.br/evento/night-run-go-training-1900",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"rs-66191": {
-"kit": [
-"Medalha",
-"Número de peito",
-"Chip",
-"Hidratação"
-],
-"preco_max": 50.0,
-"preco_min": 10.0,
-"site": "https://www.chip5.com.br/desafio5km/",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "rs-66192": {
 "cartaz": "https://lh3.googleusercontent.com/hTRmba21zrrwdYIDsJtkH0VR6ztqOrK-Xc4VS-TJoKlJT2uGx3VEbrlsuMnVCVKf2sK3AYTZT4z8ydc=w1200-h630-p",
@@ -16976,11 +15601,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"rs-66545": {
-"site": "https://nexteventosbrasil.com/evento/mamonas-assassinas-run-etapa-montenegro",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "rs-66546": {
 "site": "https://nexteventosbrasil.com/evento/liquida-poa-run",
 "versao": 7,
@@ -17035,26 +15655,10 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"rs-66755": {
-"encerradas": true,
-"inscricoes_ate": "2026-12-09",
-"kit": [
-"Medalha"
-],
-"site": "https://www.cronometraeventos.com.br/evento.php?id=345",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "rs-66771": {
 "site": "https://nexteventosbrasil.com/evento/day-run-tramandai",
 "versao": 7,
 "visto": "2026-12-15"
-},
-"rs-66863": {
-"erro": "conteúdo application/pdf ignorado",
-"site": "https://www.sesc-rs.com.br/wp-content/uploads/2019/03/REGULAMENTO-1%C2%BA-trail-run-sesc-Palmeira-das-Miss%C3%B5es-2026-PRONTO-Att.pdf",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "rs-66864": {
 "erro": "conteúdo application/pdf ignorado",
@@ -17837,24 +16441,6 @@
 "versao": 7,
 "visto": "2026-12-14"
 },
-"rs-xbd27c57f": {
-"cartaz": "https://img.atletis.com.br/800x800,fit/eventos/c2d/a01/aa3/HTMDIG5CUEY-IN7A.jpg",
-"endereco": "Rua Doutor Osvaldo Teixeira, Tucunduva, Rio Grande do Sul",
-"instagram": [
-"https://www.instagram.com/corridasm1running/"
-],
-"kit": [
-"Camiseta",
-"Medalha"
-],
-"local_lat": -27.652085821598213,
-"local_lon": -54.431333529027356,
-"preco_max": 35.0,
-"preco_min": 35.0,
-"site": "https://eventos.m1running.com.br/evento/corrida-natalina-de-tucunduva-9591",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "rs-xbe6fd411": {
 "kit": [
 "Camiseta",
@@ -17993,16 +16579,6 @@
 "versao": 7,
 "visto": "2026-12-18"
 },
-"sc-52910": {
-"site": "https://www.circuitodasestacoes.com.br/florianopolis/verao",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"sc-55871": {
-"site": "https://www.pfeventos.com.br/evento/2026/corrida-rustica/15-corrida-rustica-prefeito-valdecir-angelo-zampieri",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sc-59698": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/J3QXYWJ5DJORJ3OEKH9VQGINRSTQZQ13I52OJRTIKRCGR4LX7O.png",
 "endereco": "Rua Nicolau Cavon (Frente Valesan), 50, Videira, SC, Brasil",
@@ -18027,11 +16603,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"sc-62232": {
-"site": "https://www.korremais.com/evento/5048/1-corrida-ab-run",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sc-62289": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/QPYZ0Z8JDINNGJXQL51CSEQ7YCSO2AJZNWVHSZX9J3M7BJLKUU.png",
 "endereco": "Centro da Praia da Pinheira - Palhoça-sc, Palhoça, SC, Brasil",
@@ -18045,14 +16616,6 @@
 "site": "https://www.ticketsports.com.br/e/CORRIDA+DO+JEC+2027+JOINVILLE++-+SC+-87984",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"sc-62490": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/3BF8BQY4ROEFSZ7W4M0GED0AANLN27GL8RCAGURJMUZGOI8WHU.png",
-"encerradas": true,
-"endereco": "Avenida Quintino Bocaiúva, nº 12, Apiúna, SC, Brasil",
-"site": "https://www.ticketsports.com.br/e/4%C2%AA+CORRIDA+DE+NATAL+DE+API%C3%9ANA-88216",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "sc-62716": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/XLEB0MQ2WZAKZOQ57SKDPKNTNMHZCL1LFNE3PFQLRFMJ87YP3I.png",
@@ -18262,24 +16825,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"sc-65614": {
-"cartaz": "https://img.atletis.com.br/800x800,fit/eventos/ca2/d88/63d/J1O20QPYCXA-TKC8.jpg",
-"encerradas": true,
-"endereco": "Avenida do Santuário, Içara, Santa Catarina",
-"inscricoes_ate": "2026-12-15",
-"kit": [
-"Medalha",
-"Número de peito",
-"Frutas/lanche"
-],
-"local_lat": -28.730725150429244,
-"local_lon": -49.328194856643684,
-"preco_max": 35.0,
-"preco_min": 15.0,
-"site": "https://www.atletis.com.br/evento/4-corrida-solidaria-de-natal-7909",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sc-65615": {
 "cartaz": "https://img.atletis.com.br/800x800,fit/eventos/3d6/c2b/f11/ZCLW5MSPAKI-ZK91.jpg",
 "endereco": "Criciúma, Santa Catarina",
@@ -18405,11 +16950,6 @@
 "site": "https://vemcorrer.com/evento/403-3o-corrida-dos-bombeiros-voluntArios-de-navegantes-sc",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"sc-66418": {
-"site": "https://www.maissport.com.br/evento/corrida-laranja-cresol-imbituba-2026",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "sc-66566": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/4BJQRHC77SKXF26P235BCVJAXKL8TONYZGNG0CJJXZFN1NX1MP.png",
@@ -19517,12 +18057,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"se-65363": {
-"bloqueado": true,
-"site": "https://www.meubilhete.com.br/corre-fofo-aracaju",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "se-65713": {
 "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
 "instagram": [
@@ -19680,27 +18214,6 @@
 "versao": 7,
 "visto": "2026-12-15"
 },
-"sp-52898": {
-"site": "https://www.circuitodasestacoes.com.br/sao-paulo/verao/",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"sp-52954": {
-"site": "https://www.circuitodasestacoes.com.br/sao-jose-dos-campos/verao",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"sp-55259": {
-"cartaz": "https://streetracebrasil.com.br/uploads/eventos/522/1653723112026085050.jpeg",
-"encerradas": true,
-"inscricoes_ate": "2026-12-10",
-"instagram": [
-"https://www.instagram.com/streetracebrasil1/"
-],
-"site": "https://streetracebrasil.com.br/desafio-2026-bora-corrida-4-etapa-conquista",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sp-55497": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/90V87RV17G2DKTXP7740I19CQA2FEA1U4PGGUC5RDJS855HZS8.png",
 "endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil",
@@ -19726,21 +18239,6 @@
 "site": "https://www.ticketsports.com.br/e/maratona-oficial-de-ribeirao-preto-2027-86058",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"sp-56839": {
-"cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/80645EB5-9F10-4EBA-A9DC-5FB95A236753.jpg",
-"encerradas": true,
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito"
-],
-"kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/2493/118887/-GndB31.png",
-"preco_max": 195.0,
-"preco_min": 30.0,
-"site": "https://minhasinscricoes.com.br/Evento/NashvilleRockNRun2026",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "sp-57956": {
 "cartaz": "https://static.wixstatic.com/media/6d12a5_7e53c4518a0a42f895e940f77d4ce1eb~mv2.png/v1/fill/w_2793,h_2075,al_c/6d12a5_7e53c4518a0a42f895e940f77d4ce1eb~mv2.png",
@@ -19801,36 +18299,12 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"sp-61375": {
-"instagram": [
-"https://www.instagram.com/tvcomrunning/"
-],
-"site": "https://tvcomrunning.com.br/bastos-best-run-etapa-natal-solidario",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sp-61807": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/BB771Y9NHUDYRX3SMMD36GRD7JZMGCEUB4UOPK8ZZV05G64D0Y.png",
 "endereco": "GINÁSIO POLIESPORTIVO ADIB MOYSÉS DIB: Avenida Kennedy, 1155, São Bernardo do Campo, SP, Brasil",
 "site": "https://www.ticketsports.com.br/e/NIGHT+MUSIC+RUN+-+ETAPA+SBC-88013",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"sp-61809": {
-"cartaz": "https://runff-imagens.s3.us-east-2.amazonaws.com/organizador/assets/uploads/54055dbaf2c6b53b1de0b2eb815c6fe7.webp",
-"encerradas": true,
-"instagram": [
-"https://www.instagram.com/runffoficial/"
-],
-"kit": [
-"Medalha",
-"Chip"
-],
-"preco_max": 34.99,
-"preco_min": 34.99,
-"site": "https://runff.com.br/evento/430",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "sp-61826": {
 "site": "https://www.tbfsports.com.br/evento/2026/corrida-de-rua/2-corrida-rveillon-run-2026",
@@ -19879,23 +18353,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"sp-62536": {
-"cartaz": "https://www.corridaderuasuperacao.com.br/eventos/845-158133.jpeg",
-"encerradas": true,
-"instagram": [
-"https://www.instagram.com/eventos_superacao/"
-],
-"kit": [
-"Camiseta",
-"Medalha",
-"Seguro"
-],
-"preco_max": 79.9,
-"preco_min": 39.9,
-"site": "https://www.corridaderuasuperacao.com.br/evento/circuito-jornada-do-heroi-o-renascimento/845",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sp-62568": {
 "encerradas": true,
 "kit_foto": "https://www.runnerbrasil.com.br/Calendario/Imagens/261231Bertioga.jpg",
@@ -19925,30 +18382,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"sp-63103": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/TG68XM305SW08D67UUPVYTFNZI2NYPRV9FLNY57C3HICJFK0B7.png",
-"encerradas": true,
-"endereco": "Parque Villa Lobos: Av. Prof. Fonseca Rodrigues, Alto de  Pinheiros,  2001, São Paulo, SP, Brasil",
-"site": "https://www.ticketsports.com.br/e/CORRIDA+DO+NARUTO+-+S%C3%83O+PAULO-88258",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"sp-63132": {
-"encerradas": true,
-"instagram": [
-"https://www.instagram.com/esportecorrida/"
-],
-"site": "https://esportecorrida.com.br/v3/evento.php?evt=2738",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"sp-63186": {
-"encerradas": true,
-"kit_foto": "https://www.runnerbrasil.com.br/Calendario/Imagens/261220Tatui.jpg",
-"site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9973",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sp-63224": {
 "cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/1796646251365MeiaMaratonaSorvetesJundi2027appimage.jpeg",
 "instagram": [
@@ -19974,36 +18407,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"sp-63390": {
-"cartaz": "https://images.sympla.com.br/6aa06ce9ba493-lg.jpg",
-"encerradas": true,
-"endereco": "CICLOVIA - JACUI, Rua João Lopes Maciel, Jardim Helena, São Paulo - SP",
-"kit": [
-"Medalha",
-"Número de peito"
-],
-"local_lat": -23.48067,
-"local_lon": -46.43302,
-"site": "https://www.sympla.com.br/evento/corre-das-manas-3-km-1-edicao/3570915",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"sp-63424": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/GFZ2C9HG07BNSDCJWSWF8EY9IDSCQ1ZYD17B5WOBZ1GP6ZBZRG.png",
-"encerradas": true,
-"endereco": "R. Canuto Abreu, s/n - Jardim Anália Franco, São Paulo, São Paulo, SP, Brasil",
-"site": "https://www.ticketsports.com.br/e/CORRIDA+DE+NATAL+2026-88368",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"sp-63505": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/P7XLB0ICR3UEY74RNL5MWW0KLJZMEXFZO55QJHJYIROHLU75WS.png",
-"encerradas": true,
-"endereco": "Av. Dr. Dib Sauaia Neto: Avenida Doutor Dib Sauaia Neto, 5180, Barueri, SP, Brasil: Avenida Doutor Dib Sauaia Neto, 5180, Barueri, SP, Brasil",
-"site": "https://www.ticketsports.com.br/e/2-CIRCUITO-ALPHA-BARUERI-88069",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sp-63508": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/32CUPNS6RLLFFALFYA3XKF70LGJ3VCZXA6BCSXO4CAKBOFI3O5.png",
 "endereco": "Rua Padre Oswaldo Vieira de Andrade - Jardim Terramérica, Americana, SP, Brasil",
@@ -20026,44 +18429,12 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"sp-63591": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/69CE8TUP559GMSZD8S1TYOUIMCF4696YL9IG8U284M4BF3TRHH.png",
-"encerradas": true,
-"endereco": "PARQUE BRUNO COVAS, (Ao lado da Ponte João Dias, em Santo Amaro): Av. Guido Caloi - Jardim São Luiz, 75, São Paulo, SP, Brasil",
-"site": "https://www.ticketsports.com.br/e/5%C2%BA+JESUS+LIVE+RUN+-+CORRIDA+DE+RUA+E+CAMINHADA-88474",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sp-63608": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/UZIUDIIB3JPAA8YRS7PIUXCN5741Y1TR5UPYQFC6NE57OGBGGZ.png",
 "endereco": "Bloemen Park: Sitio Laguna - Estrada Municipal HBR-155 Cx Postal 180 - Alegre, Holambra - SP, 13825-000, Holambra, SP, Brasil",
 "site": "https://www.ticketsports.com.br/e/GARDEN+RUN+-+CORRIDA+CAMPOS+DE+FLORES-88377",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"sp-63626": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/QTLFEAVUYULIGV1ZV2N5PIPJXKA185B3CGEIYMIT6SM3TT0Q5D.png",
-"encerradas": true,
-"endereco": "Ginásio Poliesportivo Cidade de São Bernardo Adib Moysés Dib: Av. Kennedy, 1155 - Parque Anchieta, São Bernardo do Campo - SP, São Bernardo do Campo, SP, Brasil",
-"site": "https://www.ticketsports.com.br/e/VAMO+CORRER+JUNTO+-+2%C2%B0+EDI%C3%87%C3%83O-88461",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"sp-63937": {
-"cartaz": "https://aorbr.s3.sa-east-1.amazonaws.com/etapas/4etapa_fazendocampeoes2026/anexos/A569270BB95F0176FD38E51E20DBE9C4-ssxu.jpeg_20261057T101857.jpeg",
-"endereco": "Jacupiranga, SP",
-"instagram": [
-"https://www.instagram.com/agendaoffroad/"
-],
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito"
-],
-"kit_foto": "https://aorbr.s3.sa-east-1.amazonaws.com/etapas/4etapa_fazendocampeoes2026/anexos/A5E5EBD9C92D11A43DBC972D510AE297-eaoh.jpeg_20261015T101915.jpeg",
-"site": "https://agendaoffroad.com.br/4etapa_fazendocampeoes2026",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "sp-63959": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/PDX6AEQNLYSN9Q2AYGMV9L5PBE65QAID46U1YDN6WWY2I2G8S4.png",
@@ -20078,40 +18449,6 @@
 "site": "https://www.ticketsports.com.br/e/CORRIDA+ADC+ZF+CLUBE-88536",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"sp-64047": {
-"encerradas": true,
-"inscricoes_ate": "2026-12-16",
-"instagram": [
-"https://www.instagram.com/mov_now/"
-],
-"kit": [
-"Camiseta",
-"Medalha",
-"Frutas/lanche"
-],
-"preco_max": 109.9,
-"preco_min": 39.9,
-"site": "https://www.movnow.com.br/eventos/428-corrida-de-natal",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"sp-64123": {
-"cartaz": "https://cdn.oticketplay.com.br/assets/oticketplay.png",
-"instagram": [
-"https://www.instagram.com/oticketplay/"
-],
-"site": "https://oticketplay.com.br/event/corrida-dos-mirantes-5k-guaruja-2026",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"sp-64292": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/AH7VYEEW6XJTN85ZWRRQREL7HYSLJ7LE7G8KNFMZFBVN9Z75QM.png",
-"encerradas": true,
-"endereco": "Ao lado do Corpo de Bombeiros: Av. Hércules Florence, 320 - Portal dos Bandeirantes, 320, Porto Feliz, SP, Brasil",
-"site": "https://www.ticketsports.com.br/e/CORRE+PORTO+FELIZ+2026-88595",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "sp-64354": {
 "cartaz": "https://aorbr.s3.sa-east-1.amazonaws.com/etapas/2corridasuperacao/anexos/1307916848049070-cc9S.jpeg_20261054T163054.jpeg",
@@ -20180,22 +18517,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"sp-64746": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/61STN99FU77YDFU9EXBQ5MVWQWENREN7E1904FSIVBE5XXXW8K.png",
-"encerradas": true,
-"endereco": "Praça Padre Patella, 42 - Centro, Santa Lúcia - SP, 42, Santa Lúcia, SP, Brasil",
-"site": "https://www.ticketsports.com.br/e/CORRE+SANTA+L%C3%9ACIA-88565",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"sp-64749": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/JR789M9KCPLIINYG496Y0SBOFNGQ3HFC2ZOR9JSTZY0ECD92WV.png",
-"encerradas": true,
-"endereco": "Praça Biquinha de Anchieta: Praça Biquinha de Anchieta , S/N, São Vicente, SP, Brasil",
-"site": "https://www.ticketsports.com.br/e/DESAFIO+DE+NATAL+2026-88574",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sp-64833": {
 "cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/1793198031162SAMPARUN5KMappimage.jpeg",
 "instagram": [
@@ -20226,27 +18547,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"sp-64887": {
-"cartaz": "https://img.atletis.com.br/800x800,fit/eventos/359/fdc/d24/DJ63RAMO0PU-KAZR.jpg",
-"encerradas": true,
-"endereco": "Estrada velha do Baruel, Suzano, São Paulo",
-"inscricoes_ate": "2026-11-22",
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Sacola/mochila",
-"Hidratação",
-"Frutas/lanche"
-],
-"local_lat": -23.618693233679668,
-"local_lon": -46.316878795623786,
-"preco_max": 125.0,
-"preco_min": 100.0,
-"site": "https://www.atletis.com.br/evento/etapa-pedra-do-estudante-2026-204",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sp-64941": {
 "inscricoes_ate": "2027-01-04",
 "kit": [
@@ -20261,22 +18561,6 @@
 "site": "https://www.onsport.com.br/events/272-ignicao-360-run-2027",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"sp-64945": {
-"encerradas": true,
-"inscricoes_ate": "2026-12-14",
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip",
-"Hidratação"
-],
-"preco_max": 60.0,
-"preco_min": 60.0,
-"site": "https://www.onsport.com.br/events/275-2-corrida-de-natal-de-taquarivai-sp",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "sp-64946": {
 "kit": [
@@ -20298,15 +18582,6 @@
 "https://www.instagram.com/oticketplay/"
 ],
 "site": "https://oticketplay.com.br/event/corrida-de-natal-run-5km",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"sp-64993": {
-"cartaz": "https://cdn.cemporcentosports.com/banners/2026-12-20-sao-paulo-og.jpg",
-"endereco": "Parque Ibirapuera, Av. Pedro Álvares Cabral, s/n, Portão 10, São Paulo, SP",
-"preco_max": 529.0,
-"preco_min": 164.5,
-"site": "https://cemporcentosports.com/2026-12-20-corrida-100-voce-sao-paulo",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -20333,25 +18608,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"sp-65051": {
-"cartaz": "https://tvcomrunning.com.br/uploads/eventos/614/2365722102026164639.jpeg",
-"encerradas": true,
-"inscricoes_ate": "2026-12-16",
-"instagram": [
-"https://www.instagram.com/tvcomrunning/"
-],
-"kit": [
-"Camiseta",
-"Medalha",
-"Boné/viseira"
-],
-"kit_foto": "https://tvcomrunning.com.br/uploads/eventos/614/1677711122026175845.jpeg",
-"preco_max": 54.9,
-"preco_min": 54.9,
-"site": "https://tvcomrunning.com.br/5-corrida-historica-de-guararapes-rumo-ao-centenario",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sp-65100": {
 "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/A967BE37-ED6B-459B-A7E7-4EDBC06D231C.jpg",
 "kit": [
@@ -20366,14 +18622,6 @@
 "site": "https://minhasinscricoes.com.br/Evento/CorridaNightSA-EtapaVerao",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"sp-65109": {
-"cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/EB1B5A0F-3E3F-4FDE-A729-7C592FEF2981.jpg",
-"preco_max": 65.0,
-"preco_min": 65.0,
-"site": "https://minhasinscricoes.com.br/Evento/CorridaeCaminhadadaFamilia2026",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "sp-65134": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/KA5XGS29E5CR9FZ4O4GICM4JCKC305J2U8C3QWSTR0BWC1WHTN.png",
@@ -20436,15 +18684,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"sp-65257": {
-"cartaz": "https://cdn.oticketplay.com.br/assets/oticketplay.png",
-"instagram": [
-"https://www.instagram.com/oticketplay/"
-],
-"site": "https://oticketplay.com.br/event/corrida-natal-solidario",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sp-65292": {
 "cartaz": "https://tvcomrunning.com.br/uploads/eventos/609/3431507102026155737.png",
 "inscricoes_ate": "2027-01-20",
@@ -20478,23 +18717,6 @@
 "site": "https://tvcomrunning.com.br/connecta-run-dracena-sp-2027",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"sp-65298": {
-"cartaz": "https://tvcomrunning.com.br/uploads/eventos/620/3060904112026170551.jpeg",
-"encerradas": true,
-"inscricoes_ate": "2026-12-15",
-"instagram": [
-"https://www.instagram.com/tvcomrunning/"
-],
-"kit": [
-"Camiseta",
-"Medalha"
-],
-"preco_max": 64.9,
-"preco_min": 64.9,
-"site": "https://tvcomrunning.com.br/1-corrida-da-esperanca-igreja-adventista-promissao-sp",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "sp-65299": {
 "cartaz": "https://tvcomrunning.com.br/uploads/eventos/622/5706905112026092420.jpeg",
@@ -20717,12 +18939,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"sp-65794": {
-"erro": "HTTP Error 404: Not Found",
-"site": "https://www.sympla.com.br/evento/taboao-saude-em-foco-run-6km/3659307",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sp-65802": {
 "cartaz": "https://images.sympla.com.br/6b22af6f4ae45-lg.jpg",
 "endereco": "Parque Cidade de Toronto, Avenida Cardeal Motta 84, City América, São Paulo - SP",
@@ -20843,11 +19059,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"sp-66000": {
-"site": "https://app.tccrono.com.br/events/23",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sp-66007": {
 "cartaz": "https://static.wixstatic.com/media/d66c57_2c1ae64c19ca43e684881574c6f71632~mv2.jpg/v1/fill/w_1286,h_882,al_c,q_85/d66c57_2c1ae64c19ca43e684881574c6f71632~mv2.jpg",
 "encerradas": true,
@@ -20863,17 +19074,6 @@
 "site": "https://www.corpuseventos.com/events/corrida-de-sao-sebastiao-1",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"sp-66033": {
-"cartaz": "https://dmeventosesportivos.com.br/wp-content/uploads/2026/10/e1-feed-dmeventos-templo.png",
-"instagram": [
-"https://www.instagram.com/dmeventosesportivos/"
-],
-"preco_max": 100.0,
-"preco_min": 60.0,
-"site": "https://dmeventosesportivos.com.br/produto/38-corrida-do-templo-6-e-16k-regulamento-oficial/",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "sp-66039": {
 "cartaz": "https://corridasdemontanha.com.br/eventos/campos-do-jordao-2027/compartilhamento?v=d8c87a336c51b1b367399bda1717e30572af4c11423c13685eae21e66ea287de",
@@ -20892,12 +19092,6 @@
 "site": "https://www.corridasdemontanha.com.br/eventos/12",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"sp-66040": {
-"cartaz": "https://www.speedcrono.com.br/wp-content/uploads/2026/09/baner-1024x404.jpg",
-"site": "https://www.speedcrono.com.br/eventos/12a-corrida-solidaria-de-natal/",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "sp-66045": {
 "cartaz": "https://www.corridaderuasuperacao.com.br/eventos/908-964592.jpg",
@@ -20948,24 +19142,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"sp-66066": {
-"cartaz": "https://myrnning.com.br/img/running-brand.png",
-"encerradas": true,
-"instagram": [
-"https://www.instagram.com/running.lhgs/"
-],
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip"
-],
-"preco_max": 80.0,
-"preco_min": 80.0,
-"site": "https://myrunning.com.br/Corridas/DetalheEvento?nomeEvento=2%C2%AA-Corrida-e-Caminhada-Solid%C3%A1ria-Instituto-Paola-2026",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sp-66158": {
 "cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/1796138483795TRAVESSIABONFIMRIBEIRO2027appimage.png",
 "instagram": [
@@ -20986,13 +19162,6 @@
 "site": "https://giroingressos.com.br/e/projeto-verao-fitness-2027/regulamento",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"sp-66248": {
-"encerradas": true,
-"kit_foto": "https://www.runnerbrasil.com.br/Calendario/Imagens/261220Aracariguama.jpg",
-"site": "https://www.runnerbrasil.com.br/Views/Runner/Runner_CalendarioDetalhe.aspx?idEvento=9998",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "sp-66255": {
 "kit_foto": "https://www.runnerbrasil.com.br/Calendario/Imagens/270124PortoFerreira.jpg",
@@ -21028,37 +19197,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"sp-66324": {
-"cartaz": "https://images.sympla.com.br/6b1ad9a8d52b0-lg.png",
-"encerradas": true,
-"endereco": "Praia Bar, Rua Soldado Adão Wojcik 42, Guarulhos - SP",
-"kit": [
-"Hidratação"
-],
-"local_lat": -23.45397,
-"local_lon": -46.53368,
-"preco_max": 60.0,
-"preco_min": 20.0,
-"site": "https://www.sympla.com.br/evento/o-ultimo-corre-da-hyp-bar-praia/3667665",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"sp-66348": {
-"cartaz": "https://images.sympla.com.br/6b0e0920bccec-lg.jpg",
-"encerradas": true,
-"endereco": "Arena ZN, Avenida Engenheiro Caetano Álvares 5380, São Paulo - SP",
-"kit": [
-"Medalha",
-"Frutas/lanche"
-],
-"local_lat": -23.48464,
-"local_lon": -46.6371,
-"preco_max": 50.0,
-"preco_min": 50.0,
-"site": "https://www.sympla.com.br/evento/maruoka-suplementos-corrida-experiencia-fitness/3671335",
-"versao": 7,
-"visto": "2026-12-20"
-},
 "sp-66357": {
 "cartaz": "https://www.corridaderuasuperacao.com.br/eventos/913-28693.jpeg",
 "instagram": [
@@ -21090,24 +19228,6 @@
 "site": "https://www.corridaderuasuperacao.com.br/evento/2a-corrida-cf-farma/914",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"sp-66378": {
-"cartaz": "https://tvcomrunning.com.br/uploads/eventos/627/7051927112026163614.jpeg",
-"encerradas": true,
-"inscricoes_ate": "2026-12-16",
-"instagram": [
-"https://www.instagram.com/tvcomrunning/"
-],
-"kit": [
-"Camiseta",
-"Número de peito"
-],
-"kit_foto": "https://tvcomrunning.com.br/uploads/eventos/627/4242902122026091148.jpeg",
-"preco_max": 49.9,
-"preco_min": 49.9,
-"site": "https://tvcomrunning.com.br/3-corrida-pedestre-de-ibirarema-sp",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "sp-66386": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/GUSXAWIBVDBLXTXLTNJ032RAZ4B40OUWAC3QLIS3S710PTXRGI.png",
@@ -21155,21 +19275,6 @@
 "preco_max": 214.99,
 "preco_min": 45.0,
 "site": "https://topinscricoes.com.br/produto/1a-corrida-x-treme-run-natal-fantasy-2026-potim-sp/",
-"versao": 7,
-"visto": "2026-12-20"
-},
-"sp-66517": {
-"instagram": [
-"https://www.instagram.com/topinscricoes/"
-],
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito"
-],
-"preco_max": 130.0,
-"preco_min": 80.0,
-"site": "https://topinscricoes.com.br/produto/circuito-lagoinhense-de-eco-corridas-2026-3-etapa-aldeia-outro-mundo/",
 "versao": 7,
 "visto": "2026-12-20"
 },
@@ -21233,16 +19338,6 @@
 "site": "https://www.tbfsports.com.br/evento/3-summer-run-2027-circuito-tbf-etapa-autodromo-de-interlagos-2026",
 "versao": 7,
 "visto": "2026-12-14"
-},
-"sp-66714": {
-"cartaz": "https://grcmlesydpcd.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/OQwcvnO-c63O08Gc2Kv4OTbJttj5ik60dguiDIyyQ0wuo5SWn-jHOLW9wNbylNqI/n/grcmlesydpcd/b/dtysppobjmntbkp01/o/media/doity/eventos/evento-308396-banner.jpeg",
-"endereco": "MASP - Museu de Arte de São Paulo, Avenida Paulista 1578, São Paulo, SP",
-"instagram": [
-"https://www.instagram.com/doitybrasil/"
-],
-"site": "https://doity.com.br/silvestrecheck-corre-2-2026dez",
-"versao": 7,
-"visto": "2026-12-20"
 },
 "sp-66731": {
 "cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/1796238957722MICARETARUNappimage.jpeg",
