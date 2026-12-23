@@ -1,23 +1,23 @@
 {
- "coletado_em": "2026-12-22T05:26:14+00:00",
+ "coletado_em": "2026-12-23T03:18:42+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
  },
- "total": 3253,
- "dos_sites_de_inscricao": 1501,
+ "total": 3254,
+ "dos_sites_de_inscricao": 1502,
  "com_aviso": {
-  "realizadas": 869,
+  "realizadas": 873,
   "canceladas": 5,
   "inscricoes_encerradas": 195
  },
  "cobertura": {
   "com_link_inscricao": 3248,
-  "com_valor": 1743,
-  "com_kit": 1882,
+  "com_valor": 1742,
+  "com_kit": 1881,
   "com_foto_medalha": 411,
   "com_foto_kit": 311,
-  "com_cartaz": 1584,
+  "com_cartaz": 1583,
   "com_instagram": 1368
  },
  "estados_com_erro": [],
@@ -25464,7 +25464,8 @@
    "instagram": [
     "https://www.instagram.com/kmaisclube/"
    ],
-   "endereco": "Praça Central — Caarapó, Caarapó, MS"
+   "endereco": "Praça Central — Caarapó, Caarapó, MS",
+   "realizada": true
   },
   {
    "id": "pb-x92dfb689",
@@ -25485,7 +25486,8 @@
    "lat": -7.2476,
    "lon": -35.2016,
    "cartaz": "https://www.ingresso84.com.br/static/uploads/eventos/859/2026-11-21%20073746-9d6a946d.jpg",
-   "endereco": "SÃO MIGUEL DE TAIPU - PB"
+   "endereco": "SÃO MIGUEL DE TAIPU - PB",
+   "realizada": true
   },
   {
    "id": "pi-66165",
@@ -25519,7 +25521,8 @@
     "Seguro"
    ],
    "preco_max": 59.9,
-   "preco_min": 19.9
+   "preco_min": 19.9,
+   "realizada": true
   },
   {
    "id": "rn-xb811b040",
@@ -25539,7 +25542,8 @@
    "lon": -35.8729,
    "encerradas": true,
    "cartaz": "https://images.even3.com/q1Sw372c3R1RIuxDKetsB_oBYow=/1100x440/smart/https://static.even3.com/banner/1181905.5da3ebc9ed2e4bfc8c30.jpg",
-   "endereco": "Lagoa de Velhos, Rio Grande do Norte"
+   "endereco": "Lagoa de Velhos, Rio Grande do Norte",
+   "realizada": true
   },
   {
    "id": "al-66304",
@@ -26296,6 +26300,23 @@
    ],
    "preco_max": 225.0,
    "preco_min": 50.0
+  },
+  {
+   "id": "sc-67062",
+   "nome": "26ª Corrida de São Silvelho",
+   "data": "2026-12-26",
+   "cidade": "Laguna",
+   "uf": "SC",
+   "distancias": "4,6km",
+   "km": [
+    4.6
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=67062",
+   "lat": -28.4843,
+   "lon": -48.7772
   },
   {
    "id": "se-x1915476b",
@@ -27972,7 +27993,8 @@
     "https://www.instagram.com/pacetimecronometragem/"
    ],
    "preco_max": 109.9,
-   "preco_min": 109.9
+   "preco_min": 109.9,
+   "encerradas": true
   },
   {
    "id": "pe-66592",
@@ -30464,7 +30486,8 @@
     "Medalha",
     "Número de peito",
     "Chip"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "rj-59876",
@@ -43824,40 +43847,27 @@
    "endereco": "São José, Linhares, Espírito Santo"
   },
   {
-   "id": "es-61044",
-   "nome": "Corrida Corre e Confia",
+   "id": "es-x6b657924",
+   "nome": "Corrida Corre e Confia - Vila Velha",
    "data": "2027-01-24",
-   "cidade": "Vila Velha",
    "uf": "ES",
-   "distancias": "10/5km",
+   "cidade": "Vila Velha",
+   "distancias": "10/5,8/5/4km",
    "km": [
     10.0,
-    5.0
+    5.8,
+    5.0,
+    4.0
    ],
    "faixas": [
     "5K",
     "10K"
    ],
-   "link": "https://www.corridasbr.com.br/ES/mostracorrida.asp?escolha=61044",
+   "link": "https://running.life/pt/event/corrida-corre-e-confia-vila-velha",
+   "site": "https://www.ticketsports.com.br/e/87693",
+   "origem": "site",
    "lat": -20.3417,
-   "lon": -40.2875,
-   "largada": "Praça Duque de Caxias",
-   "organizador": "DZ7 Promo Sports",
-   "site": "https://www.ticketsports.com.br/e/corrida-corre-e-confia-87693",
-   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/UQAGTQ81JVVYYD3MAS2TGUBSSXX6C81ZJX7XFVA6E54G2Q0WXJ.png",
-   "endereco": "Praça Duque de Caxias, Centro, Vila Velha, ES.  , Vila Velha, ES, Brasil",
-   "encerradas": true,
-   "inscricoes_ate": "2026-12-20",
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Boné/viseira",
-    "Hidratação"
-   ],
-   "preco_max": 169.9,
-   "preco_min": 129.9
+   "lon": -40.2875
   },
   {
    "id": "go-59136",
@@ -57153,7 +57163,8 @@
     "Chip",
     "Hidratação",
     "Frutas/lanche"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "mg-66656",
@@ -60125,7 +60136,8 @@
    ],
    "instagram": [
     "https://www.instagram.com/assessocor/"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "pr-66978",
