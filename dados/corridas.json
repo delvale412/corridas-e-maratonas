@@ -1,24 +1,24 @@
 {
- "coletado_em": "2026-12-24T03:12:37+00:00",
+ "coletado_em": "2026-12-24T03:33:28+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
  },
- "total": 3296,
- "dos_sites_de_inscricao": 1538,
+ "total": 3316,
+ "dos_sites_de_inscricao": 1558,
  "com_aviso": {
   "realizadas": 878,
   "canceladas": 5,
-  "inscricoes_encerradas": 197
+  "inscricoes_encerradas": 209
  },
  "cobertura": {
-  "com_link_inscricao": 3284,
-  "com_valor": 1741,
-  "com_kit": 1887,
-  "com_foto_medalha": 419,
-  "com_foto_kit": 310,
-  "com_cartaz": 1586,
-  "com_instagram": 1367
+  "com_link_inscricao": 3311,
+  "com_valor": 1759,
+  "com_kit": 1906,
+  "com_foto_medalha": 420,
+  "com_foto_kit": 313,
+  "com_cartaz": 1615,
+  "com_instagram": 1382
  },
  "estados_com_erro": [],
  "provas": [
@@ -25803,6 +25803,7 @@
    "largada": "Parque Bruno Covas",
    "organizador": "Saúde Sports",
    "site": "https://www.ticketsports.com.br/e/1%C2%AA+NATAL+RUN-89245",
+   "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/YFOUZIJYAJ82PUMW8FFEBH9KSMI46WJOP0X4CDGQ8MRL4GT1RA.png",
    "endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil",
    "inscricoes_ate": "2026-12-23",
@@ -25812,8 +25813,7 @@
     2.637,
     1.227,
     0.0
-   ],
-   "encerradas": true
+   ]
   },
   {
    "id": "sp-64951",
@@ -25870,6 +25870,31 @@
     "https://www.instagram.com/justacoffeebr/",
     "https://www.instagram.com/sporticketsbr/"
    ]
+  },
+  {
+   "id": "mg-xab0ab3c2",
+   "nome": "Corrida Natalina",
+   "data": "2026-12-25",
+   "uf": "MG",
+   "cidade": "Belo Horizonte",
+   "distancias": "",
+   "km": [],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.sympla.com.br/evento/corrida-natalina/3689223",
+   "site": "https://www.sympla.com.br/evento/corrida-natalina/3689223",
+   "origem": "site",
+   "lat": -19.9102,
+   "lon": -43.9266,
+   "gratuita": true,
+   "kit": [
+    "Hidratação"
+   ],
+   "cartaz": "https://images.sympla.com.br/6b2bc43ab374a-lg.jpg",
+   "endereco": "Studio For Life, Rua Juvenal de Melo Senra 385, Belo Horizonte - MG",
+   "local_lat": -19.97396,
+   "local_lon": -43.94185
   },
   {
    "id": "rs-x0ac0659d",
@@ -26109,7 +26134,14 @@
    "lon": -41.8955,
    "largada": "Praça Central",
    "organizador": "Prefeitura Municipal",
-   "site": "https://circuitoatleta.com.br/eventos/corre-caxingo-2026"
+   "site": "https://circuitoatleta.com.br/eventos/corre-caxingo-2026",
+   "kit": [
+    "Medalha"
+   ],
+   "cartaz": "https://circuitoatleta.com.br/og/evento/corre-caxingo-2026",
+   "endereco": "PRAÇA, Antônio Joaquim - SN, Centro, CAXINGÓ, PI",
+   "local_lat": -3.421119,
+   "local_lon": -41.892688
   },
   {
    "id": "pi-x3b8ac404",
@@ -26152,7 +26184,7 @@
    "inscricoes_ate": "2026-12-05",
    "kit": [
     "Camiseta",
-    "Medalha"
+    "Boné/viseira"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/626/4476317112026174844.jpeg",
    "instagram": [
@@ -26418,7 +26450,7 @@
    "largada": "Praça Francisco de Assis Galvão",
    "site": "https://topinscricoes.com.br/produto/1a-corrida-x-treme-run-natal-fantasy-2026-potim-sp/",
    "preco_min": 45.0,
-   "preco_max": 105.0,
+   "preco_max": 159.0,
    "kit": [
     "Camiseta",
     "Medalha",
@@ -26870,6 +26902,7 @@
    "site": "https://www.mccrono.com.br/event-details/1-corrida-princesinha-do-pajeu",
    "preco_min": 65.69,
    "preco_max": 87.63,
+   "encerradas": true,
    "cartaz": "https://static.wixstatic.com/media/ae6cb7_97fcfb3c0e9b4bcdb42c72ccbb753a55~mv2.jpg/v1/fill/w_1080,h_1072,al_c,q_85/ae6cb7_97fcfb3c0e9b4bcdb42c72ccbb753a55~mv2.jpg",
    "instagram": [
     "https://www.instagram.com/wix/"
@@ -26928,7 +26961,13 @@
    "lon": -38.8812,
    "largada": "Praça Santa Luzia",
    "organizador": "Academia Vital Fítness",
-   "site": "https://tempuscrono.com.br/eventos/9a-maratona-internacional-da-virada/"
+   "site": "https://tempuscrono.com.br/eventos/9a-maratona-internacional-da-virada/",
+   "encerradas": true,
+   "cartaz": "https://tempuscrono.com.br/wp-content/uploads/2026/07/BANDEIRA-9-CORRIDA_page-0001.jpg",
+   "instagram": [
+    "https://www.instagram.com/tempuscrono/"
+   ],
+   "endereco": "Praça Santa Luzia, R. Quinze de Novembro, 411-507 - Centro, Baturité - CE, 62760-000"
   },
   {
    "id": "ce-x58f0dc94",
@@ -27190,7 +27229,16 @@
    "lon": -41.6697,
    "largada": "Praça Prefeito Pimpa",
    "organizador": "Prefeitura Municipal",
-   "site": "https://extremecorridas.net.br/evento/7a-corrida-do-aniversario-de-itaipe-mg-64-anos/"
+   "site": "https://extremecorridas.net.br/evento/7a-corrida-do-aniversario-de-itaipe-mg-64-anos/",
+   "preco_min": 60.0,
+   "preco_max": 60.0,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ]
   },
   {
    "id": "mg-66663",
@@ -27236,7 +27284,14 @@
    "lat": -16.6522,
    "lon": -41.0229,
    "largada": "Terminal Rodoviário",
-   "site": "https://extremecorridas.net.br/evento/corrida-rustica-de-joaima-mg-2026/"
+   "site": "https://extremecorridas.net.br/evento/corrida-rustica-de-joaima-mg-2026/",
+   "preco_min": 60.0,
+   "preco_max": 60.0,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Chip"
+   ]
   },
   {
    "id": "mg-x6fe0d8ad",
@@ -27412,7 +27467,8 @@
    "site": "https://i9cronometragem.com.br/events/e0cdd419-5072-4d2d-a05a-acc9b199121e",
    "origem": "site",
    "lat": -15.286,
-   "lon": -59.0683
+   "lon": -59.0683,
+   "cartaz": "https://i9cronometragem.com.br/og/events/e0cdd419-5072-4d2d-a05a-acc9b199121e.jpg?v=1797865953629"
   },
   {
    "id": "pa-xa17c4d15",
@@ -27550,7 +27606,19 @@
    "lon": -47.9422,
    "largada": "Em frente ao Sicredi",
    "organizador": "Lucas Holanda da Silva",
-   "site": "https://viaesporte.com/evento/1-corrida-supra-max"
+   "site": "https://viaesporte.com/evento/1-corrida-supra-max",
+   "preco_min": 50.0,
+   "preco_max": 69.9,
+   "encerradas": true,
+   "inscricoes_ate": "2026-12-24",
+   "kit": [
+    "Medalha",
+    "Número de peito"
+   ],
+   "cartaz": "https://viaesporte.com/assets/upload/evento/0c209dc7e99943da4018dbd5600e9d07.webp",
+   "instagram": [
+    "https://www.instagram.com/viaesporteoficial/"
+   ]
   },
   {
    "id": "pa-xab1392a7",
@@ -27669,6 +27737,13 @@
    "origem": "site",
    "lat": -6.7515,
    "lon": -38.2311,
+   "preco_min": 27.5,
+   "preco_max": 95.0,
+   "encerradas": true,
+   "inscricoes_ate": "2026-11-30",
+   "instagram": [
+    "https://www.instagram.com/21kdavirada/"
+   ],
    "medalha_foto": "https://tiquet.com.br/visualizar/imagem/954/",
    "medalha_origem": "reconhecida",
    "medalha_recorte": [
@@ -27848,7 +27923,12 @@
    ],
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=67077",
    "lat": -8.0102,
-   "lon": -34.8545
+   "lon": -34.8545,
+   "largada": "Clínica Laços Vivos",
+   "organizador": "Rota Atletas",
+   "site": "https://www.ticketsports.com.br/e/SUA+VIRADA+COME%C3%87A+COM+SUPERA%C3%87%C3%83O!+Corrida+La%C3%A7os+Vivos+%7C+Run+-+Corpo%2C+Alma+e+Mente.-88404",
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/ID5X1B5TSVBFMFV54NX7B5TQFDZEYEY5DJNVWWHGIR1G44KDZJ.png",
+   "endereco": "Clínica Laços Vivo: Rua Carlos Pessoa Monteiro, 17 - Casa Caiada, Olinda - PE, 17, Olinda, PE, Brasil"
   },
   {
    "id": "pe-66538",
@@ -27962,7 +28042,7 @@
    "largada": "Terminal Marítimo do Recife",
    "organizador": "FEPE",
    "site": "https://www.movnow.com.br/eventos/331-1-a-virada-run-recife",
-   "preco_min": 121.0,
+   "preco_min": 130.68,
    "preco_max": 296.0,
    "encerradas": true,
    "kit": [
@@ -28102,7 +28182,15 @@
    "site": "https://piauicronno.com.br/e/3a-edicao-corrida-volta-da-liberdade",
    "origem": "site",
    "lat": -3.9333,
-   "lon": -41.7088
+   "lon": -41.7088,
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "instagram": [
+    "https://www.instagram.com/piauicrono/"
+   ]
   },
   {
    "id": "pi-x0274fe64",
@@ -28122,7 +28210,10 @@
    "site": "https://piauicronno.com.br/e/2a-edicao-corre-stm",
    "origem": "site",
    "lat": -5.0919,
-   "lon": -42.8034
+   "lon": -42.8034,
+   "instagram": [
+    "https://www.instagram.com/piauicrono/"
+   ]
   },
   {
    "id": "pr-66845",
@@ -28250,7 +28341,8 @@
    "site": "https://www.ticketsports.com.br/e/turbo-kids-run-87912",
    "origem": "site",
    "lat": -22.8832,
-   "lon": -43.1034
+   "lon": -43.1034,
+   "endereco": "Praia de Icaraí - Niterói - RJ, S/N, Niterói, RJ, Brasil"
   },
   {
    "id": "rj-65645",
@@ -28271,6 +28363,7 @@
    "largada": "Maracanã",
    "organizador": "Fernando Guimarães",
    "site": "https://esportecorrida.com.br/v3/evento.php?evt=2905",
+   "encerradas": true,
    "instagram": [
     "https://www.instagram.com/esportecorrida/"
    ]
@@ -28451,7 +28544,14 @@
    "lat": -5.1079,
    "lon": -36.6318,
    "largada": "Igreja Matriz de Nossa Senhora da Conceição",
-   "site": "https://tiquet.com.br/evento/2026-13-1a-corrida-e-caminhada-da-conceicao/"
+   "site": "https://tiquet.com.br/evento/2026-13-1a-corrida-e-caminhada-da-conceicao/",
+   "preco_min": 45.0,
+   "preco_max": 100.0,
+   "encerradas": true,
+   "inscricoes_ate": "2026-11-19",
+   "instagram": [
+    "https://www.instagram.com/corridadaconceicaomacau/"
+   ]
   },
   {
    "id": "rn-x4e3b25fa",
@@ -29120,7 +29220,7 @@
    "origem": "site",
    "lat": -20.8113,
    "lon": -49.3758,
-   "cartaz": "https://sportpulse.pro/uploads/eventos/0a7892dfc554ef890bc905b7204b4d01.png",
+   "cartaz": "https://sportpulse.pro/uploads/og/e0a4f66af6ce164770ec88cd41ec81b8.jpg",
    "encerradas": true,
    "endereco": "Engenheiro Schmitt, SP",
    "inscricoes_ate": "2026-12-21",
@@ -29384,7 +29484,16 @@
    "lon": -48.3558,
    "largada": "Chácara Aventuras & Cia.",
    "organizador": "Corre Team Sports",
-   "site": "https://viaesporte.com/evento/ultima-trilha-do-ano"
+   "site": "https://viaesporte.com/evento/ultima-trilha-do-ano",
+   "encerradas": true,
+   "inscricoes_ate": "2026-12-11",
+   "kit": [
+    "Medalha"
+   ],
+   "cartaz": "https://viaesporte.com/assets/upload/evento/54a5ec6ef9f84c6ae4cf8b526cb9ba61.webp",
+   "instagram": [
+    "https://www.instagram.com/viaesporteoficial/"
+   ]
   },
   {
    "id": "ce-65674",
@@ -29459,7 +29568,7 @@
    "origem": "site",
    "lat": -3.9784,
    "lon": -38.6183,
-   "cartaz": "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/55673a58-37d1-458f-a32c-8a48e134ea66/id-preview-d7d3de33--53fb6785-1139-47d7-aa9e-873a96f0e454.lovable.app-1773605270716.png",
+   "cartaz": "https://irfispynwmvgiqfmvaog.supabase.co/storage/v1/object/public/event-files/79836f76-9c4e-4783-b104-7309a4b0c2d9/banners/1797009244019-banner.jpg",
    "kit": [
     "Camiseta",
     "Medalha",
@@ -29646,11 +29755,12 @@
    "lat": -26.7639,
    "lon": -48.6717,
    "preco_min": 89.9,
-   "preco_max": 299.7,
+   "preco_max": 329.67,
    "inscricoes_ate": "2026-12-25",
    "kit": [
     "Camiseta"
    ],
+   "kit_foto": "https://cdn.movnow.com.br/events/kits/c89c04ff-d3cd-4539-b33b-56accb126470.jpg",
    "instagram": [
     "https://www.instagram.com/mov_now/"
    ]
@@ -29706,7 +29816,22 @@
    "site": "https://viaesporte.com/evento/via-esporte/",
    "origem": "site",
    "lat": -23.9888,
-   "lon": -46.258
+   "lon": -46.258,
+   "preco_min": 1.0,
+   "preco_max": 3.0,
+   "encerradas": true,
+   "inscricoes_ate": "2026-06-16",
+   "kit": [
+    "Camiseta",
+    "Número de peito",
+    "Squeeze/garrafa",
+    "Frutas/lanche"
+   ],
+   "kit_foto": "https://viaesporte.com/assets/upload/evento/c2b3ecedd86d7bdfdaa2f5c16a07f468.webp",
+   "cartaz": "https://viaesporte.com/assets/upload/evento/7914480d60144b741e341370926d10d4.webp",
+   "instagram": [
+    "https://www.instagram.com/viaesporteoficial/"
+   ]
   },
   {
    "id": "sp-66706",
@@ -30088,7 +30213,7 @@
    "origem": "site",
    "lat": -2.5387,
    "lon": -44.2825,
-   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1797359969972x146366723307941000/banner%20site.png"
+   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1798033288436x664115062577393400/1000662076.png"
   },
   {
    "id": "mg-x9956e067",
@@ -30257,6 +30382,22 @@
    "largada": "Av. Doutor Raul Claudio Prates",
    "organizador": "Nilcimar Sousa Lima",
    "site": "https://viaesporte.com/evento/1-corrida-da-virada-do-projeto-santana-bora-correr",
+   "preco_min": 59.0,
+   "preco_max": 59.0,
+   "inscricoes_ate": "2026-12-29",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Sacola/mochila",
+    "Boné/viseira",
+    "Hidratação"
+   ],
+   "kit_foto": "https://viaesporte.com/assets/upload/evento/f4da62fb431f5d12c08ab473fc03ce57.webp",
+   "cartaz": "https://viaesporte.com/assets/upload/evento/3bf32d8edd23b74781aaf187fd1977d8.webp",
+   "instagram": [
+    "https://www.instagram.com/viaesporteoficial/"
+   ],
    "medalha_foto": "https://viaesporte.com/assets/upload/evento/7fc887891ab62297ac687bc7ac116318.webp",
    "medalha_origem": "reconhecida",
    "medalha_recorte": [
@@ -30863,6 +31004,7 @@
    "largada": "Praça Scalamandré Sobrinho",
    "organizador": "Prefeitura Municipal",
    "site": "https://www.ticketsports.com.br/e/CORRIDA+DE+SANTO+ONOFRE+-89252",
+   "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/GUSXAWIBVDBLXTXLTNJ032RAZ4B40OUWAC3QLIS3S710PTXRGI.png",
    "endereco": "Praça Scalamandré Sobrinho :  Rua Mauro Pinheiro, 75-511, Vila Ferroviária, em Araraquara - SP, 75-511, Araraquara, SP, Brasil",
    "inscricoes_ate": "2026-12-27",
@@ -30897,8 +31039,7 @@
    "inscricoes_ate": "2026-12-30",
    "kit": [
     "Camiseta",
-    "Medalha",
-    "Boné/viseira"
+    "Medalha"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/637/1198121122026142550.jpeg",
    "instagram": [
@@ -30923,7 +31064,18 @@
    "lon": -48.9251,
    "largada": "Concha Acústica",
    "organizador": "Prefeitura Municipal",
-   "site": "https://myrunning.com.br/Corridas/DetalheEvento?nomeEvento=80%C2%AA-Corrida-e-Caminhada-Elias-de-Almeida-Ward"
+   "site": "https://myrunning.com.br/Corridas/DetalheEvento?nomeEvento=80%C2%AA-Corrida-e-Caminhada-Elias-de-Almeida-Ward",
+   "preco_min": 64.5,
+   "preco_max": 64.5,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Chip"
+   ],
+   "cartaz": "https://myrnning.com.br/img/running-brand.png",
+   "instagram": [
+    "https://www.instagram.com/running.lhgs/"
+   ]
   },
   {
    "id": "sp-62568",
@@ -31725,7 +31877,21 @@
    "lon": -39.6293,
    "largada": "Igreja Nossa Senhora das Dores",
    "organizador": "Lanilson Soares Santos",
-   "site": "https://viaesporte.com/evento/lagoinha-run"
+   "site": "https://viaesporte.com/evento/lagoinha-run",
+   "preco_min": 45.0,
+   "preco_max": 60.0,
+   "encerradas": true,
+   "inscricoes_ate": "2026-12-20",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Frutas/lanche"
+   ],
+   "cartaz": "https://viaesporte.com/assets/upload/evento/e4ae172048df82c88381ee1bcf24d3b6.webp",
+   "instagram": [
+    "https://www.instagram.com/viaesporteoficial/"
+   ]
   },
   {
    "id": "ce-62392",
@@ -32080,6 +32246,22 @@
    "largada": "Praia da Graciosa",
    "organizador": "Liga de Esporte de Araguaina",
    "site": "https://viaesporte.com/evento/25-meia-maratona-do-tocantins",
+   "preco_min": 40.0,
+   "preco_max": 40.0,
+   "encerradas": true,
+   "inscricoes_ate": "2026-12-28",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ],
+   "kit_foto": "https://viaesporte.com/assets/upload/evento/c0fdc75855493d229d76deb01549aa38.webp",
+   "cartaz": "https://viaesporte.com/assets/upload/evento/f20757e3a1fd8fe7165f2b856cf9d68a.webp",
+   "instagram": [
+    "https://www.instagram.com/viaesporteoficial/"
+   ],
    "medalha_foto": "https://viaesporte.com/assets/upload/evento/c0fdc75855493d229d76deb01549aa38.webp",
    "medalha_origem": "reconhecida",
    "medalha_recorte": [
@@ -36664,6 +36846,36 @@
    "endereco": "Rua Beira Mar, Prainha, Aquiraz, CE"
   },
   {
+   "id": "ce-x3601e4d3",
+   "nome": "Downwind Run - 16/01/27SÁBADO",
+   "data": "2027-01-16",
+   "uf": "CE",
+   "cidade": "Caucaia",
+   "distancias": "14/10/6/3km",
+   "km": [
+    14.0,
+    10.0,
+    6.0,
+    3.0
+   ],
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://www.sympla.com.br/evento/downwind-run-16-01-27sabado/3689208",
+   "site": "https://www.sympla.com.br/evento/downwind-run-16-01-27sabado/3689208",
+   "origem": "site",
+   "lat": -3.728,
+   "lon": -38.6619,
+   "kit": [
+    "Frutas/lanche"
+   ],
+   "cartaz": "https://images.sympla.com.br/69d5477c79eaf-lg.jpg",
+   "endereco": "DURO BEACH, Rua Beatriz Corréa 64, Cumbuco, Caucaia - CE",
+   "local_lat": -3.62632,
+   "local_lon": -38.7265
+  },
+  {
    "id": "ce-66997",
    "nome": "Niva Run",
    "data": "2027-01-16",
@@ -36690,6 +36902,34 @@
    ],
    "cartaz": "https://sites.google.com/sitesv-images-rt/APXyLQeZqyMac4NkqjtVzjzppelBknm1xAm8b6aT6acE__EhFVoA1J2bI3zi074exQO888cz50Te1noUgGrIY6kzdphT6NLGnc62SEKlOsMfNTZy64UF78hlllpOqQajhM6pIHVfUcTO3m-uyTVc7pTVbZQA6fmON4h8H5kLLqYS6ZRh_1j9tExn0xCAlD0jBObOoXf7NQqW8uHwg8aa2lbdbECcyYZsqmF9uLPCe0Q7=w1280",
    "foto_no_site": true
+  },
+  {
+   "id": "ce-xbbd06b59",
+   "nome": "Bloquinho Cerveja Run Clube 2027",
+   "data": "2027-01-16",
+   "uf": "CE",
+   "cidade": "Russas",
+   "distancias": "3km",
+   "km": [
+    3.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.sympla.com.br/evento/bloquinho-cerveja-run-clube-2027/3689175",
+   "site": "https://www.sympla.com.br/evento/bloquinho-cerveja-run-clube-2027/3689175",
+   "origem": "site",
+   "lat": -4.9267,
+   "lon": -37.9721,
+   "preco_min": 30.0,
+   "preco_max": 30.0,
+   "kit": [
+    "Camiseta"
+   ],
+   "cartaz": "https://images.sympla.com.br/6b2bbf8475eb7-lg.png",
+   "endereco": "Lagoa da Caiçara, Rua Maria Alice Biana Brito, Russas - CE",
+   "local_lat": -4.93888,
+   "local_lon": -37.97833
   },
   {
    "id": "df-65875",
@@ -40129,8 +40369,8 @@
    "origem": "site",
    "lat": -8.358,
    "lon": -36.6978,
-   "preco_min": 36.0,
-   "preco_max": 36.0,
+   "preco_min": 44.0,
+   "preco_max": 44.0,
    "kit": [
     "Medalha",
     "Hidratação",
@@ -41604,6 +41844,28 @@
    "preco_min": 70.0
   },
   {
+   "id": "rs-x473e1f90",
+   "nome": "Corrida Casa do Celular",
+   "data": "2027-01-20",
+   "uf": "RS",
+   "cidade": "São Leopoldo",
+   "distancias": "",
+   "km": [],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.even3.com.br/corrida-casa-do-celular-813137/",
+   "site": "https://www.even3.com.br/corrida-casa-do-celular-813137/",
+   "origem": "site",
+   "lat": -29.7545,
+   "lon": -51.1498,
+   "preco_min": 65.99,
+   "preco_max": 87.99,
+   "encerradas": true,
+   "cartaz": "https://static.even3.com/ogimage/813137.png",
+   "endereco": "Rua Independência, São Leopoldo, Rio Grande do Sul"
+  },
+  {
    "id": "al-64290",
    "nome": "2º Circuito da Lua",
    "data": "2027-01-22",
@@ -42352,7 +42614,7 @@
    "organizador": "CBMPR",
    "site": "https://esporteconecta.com.br/1-corrida-do-fogo-de-paranavai",
    "preco_min": 19.9,
-   "preco_max": 69.9,
+   "preco_max": 79.9,
    "inscricoes_ate": "2027-01-17",
    "kit": [
     "Camiseta",
@@ -43148,7 +43410,7 @@
     "Chip",
     "Hidratação"
    ],
-   "cartaz": "https://www.races.com.br/upload/bannerq/fundo-bannerq.jpg",
+   "cartaz": "https://www.races.com.br/upload/bannerq/915_e2f509f9a6aeca0d685707424d33e9da.jpg",
    "endereco": "CONDEUBA - BA, CAMPO DA BEIRA DO RIO, CONDEUBA, BA"
   },
   {
@@ -46519,6 +46781,23 @@
    "local_lon": -49.41137552261353
   },
   {
+   "id": "sc-x40d135a7",
+   "nome": "22ª Rústica São Sebastião",
+   "data": "2027-01-24",
+   "uf": "SC",
+   "cidade": "Balneário Gaivota",
+   "distancias": "",
+   "km": [],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.lmdeventosesportivos.com.br/evento/22-rustica-sao-sebastiao-2026",
+   "site": "https://www.lmdeventosesportivos.com.br/evento/22-rustica-sao-sebastiao-2026",
+   "origem": "site",
+   "lat": -29.1527,
+   "lon": -49.5841
+  },
+  {
    "id": "sc-64956",
    "nome": "Corrida do Fogo",
    "data": "2027-01-24",
@@ -46666,7 +46945,12 @@
    ],
    "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=67073",
    "lat": -26.9101,
-   "lon": -48.6705
+   "lon": -48.6705,
+   "largada": "Praça Genésio Miranda Lins",
+   "organizador": "DTO Sports",
+   "site": "https://www.ticketsports.com.br/e/CORRIDA+MAIX+QUIRIDA-89432",
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/KLF3U75KA0PVOIO0J6SZXBVHS49NU9SX6T2H13K8QM0QEGK5WN.png",
+   "endereco": "Praça Genésio Miranda Lins, Itajaí, SC, Brasil"
   },
   {
    "id": "sc-62291",
@@ -47404,7 +47688,12 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=67092",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Bruno Covas",
+   "organizador": "Saúde Sports",
+   "site": "https://www.ticketsports.com.br/e/6%C2%AA+MARGINAL+PINHEIROS+RUN-89423",
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/GUASV7EHODU96HHDHW6Y5G7SPGTBPUBFM6JU35V1VY840Z4ZJ5.png",
+   "endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil"
   },
   {
    "id": "sp-65490",
@@ -49107,7 +49396,12 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=67091",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Bruno Covas",
+   "organizador": "Saúde Sports",
+   "site": "https://www.ticketsports.com.br/e/2%C2%AA+CORRIDA+ECO+RUN+DO+VERDE-89424",
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/3JO2M9H7BVGX6TZIZZEEAGSHYMQD2PZ8HGHH2HZSVRWQQPL3SX.png",
+   "endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil"
   },
   {
    "id": "sp-67090",
@@ -49124,7 +49418,12 @@
    ],
    "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=67090",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "largada": "Parque Bruno Covas Pomar",
+   "organizador": "Saúde Sports",
+   "site": "https://www.ticketsports.com.br/e/3%C2%AA+NIGHT+RUN+ROTA+NOTURNA-89426",
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/OMSGC8G3BKPJVU9DRSX4W0LJAHU727KX57MH2JODUXRESXDCY5.png",
+   "endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil"
   },
   {
    "id": "sp-66933",
@@ -51475,6 +51774,25 @@
    "local_lon": -43.5659179
   },
   {
+   "id": "rj-x8966be77",
+   "nome": "Xrun Edição Especial Folia X Pré Carnaval",
+   "data": "2027-01-31",
+   "uf": "RJ",
+   "cidade": "Rio das Ostras",
+   "distancias": "",
+   "km": [],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.ticketsports.com.br/e/xrun-edicao-especial-folia-x-pre-carnaval-89455",
+   "site": "https://www.ticketsports.com.br/e/xrun-edicao-especial-folia-x-pre-carnaval-89455",
+   "origem": "site",
+   "lat": -22.5174,
+   "lon": -41.9475,
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/UEHONX34M1CSILG0OEOXWY6UU7SY5NM5X3YN5DHC0GJICJMBCW.png",
+   "endereco": "Rio das Ostras/RJ, Rio das Ostras, RJ, Brasil"
+  },
+  {
    "id": "rj-65355",
    "nome": "7ª Gratidão Run",
    "data": "2027-01-31",
@@ -52203,6 +52521,25 @@
    ]
   },
   {
+   "id": "sp-xef5f193a",
+   "nome": "1º Corrida de Startrun",
+   "data": "2027-01-31",
+   "uf": "SP",
+   "cidade": "Carapicuíba",
+   "distancias": "",
+   "km": [],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.ticketsports.com.br/e/1o-corrida-de-startrun-89430",
+   "site": "https://www.ticketsports.com.br/e/1o-corrida-de-startrun-89430",
+   "origem": "site",
+   "lat": -23.5235,
+   "lon": -46.8407,
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/3CHD3TSSK95AXZWJL3Y7AAUJ0TCVRVJPLCXE9HXEDW4DJYA0ZV.png",
+   "endereco": "Avenida Desembargador Doutor Eduardo Cunha de Abreu s/n, Carapicuíba, SP, Brasil"
+  },
+  {
    "id": "sp-65578",
    "nome": "Corrida de Verão 2027",
    "data": "2027-01-31",
@@ -52654,6 +52991,34 @@
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
+  },
+  {
+   "id": "sp-xb526dadd",
+   "nome": "Aura Run Social Club",
+   "data": "2027-01-31",
+   "uf": "SP",
+   "cidade": "São Paulo",
+   "distancias": "3km",
+   "km": [
+    3.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.sympla.com.br/evento/aura-run-social-club/3688935",
+   "site": "https://www.sympla.com.br/evento/aura-run-social-club/3688935",
+   "origem": "site",
+   "lat": -23.5329,
+   "lon": -46.6395,
+   "preco_min": 99.9,
+   "preco_max": 99.9,
+   "kit": [
+    "Camiseta"
+   ],
+   "cartaz": "https://images.sympla.com.br/6b2bf616892f6-lg.png",
+   "endereco": "R. Bela Cintra, 1032, Rua Bela Cintra 1032, Paulista, São Paulo - SP",
+   "local_lat": -23.55586,
+   "local_lon": -46.66166
   },
   {
    "id": "sp-62030",
@@ -53274,7 +53639,17 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=67064",
    "lat": -7.386,
-   "lon": -38.7708
+   "lon": -38.7708,
+   "largada": "Arena Beach Show",
+   "site": "https://fpcorridas.com//corrida.php?codigo=37",
+   "preco_min": 80.0,
+   "preco_max": 80.0,
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Hidratação"
+   ],
+   "cartaz": "https://fpcorridas.com/upload/2026_12_14_07_12_06SaveClip.App_953508695_18663212815017016_787731588133812218_n.jpg"
   },
   {
    "id": "go-x8e80656f",
@@ -53438,6 +53813,24 @@
     "Hidratação",
     "Seguro"
    ]
+  },
+  {
+   "id": "pe-x3460221b",
+   "nome": "1° corrida beneficente de floresta",
+   "data": "2027-02-07",
+   "uf": "PE",
+   "cidade": "Floresta",
+   "distancias": "",
+   "km": [],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://ticketrunning.com.br/evento/94/1-corrida-beneficente-de-floresta",
+   "site": "https://ticketrunning.com.br/evento/94/1-corrida-beneficente-de-floresta",
+   "origem": "site",
+   "lat": -8.6031,
+   "lon": -38.5687,
+   "endereco": "Ieudes Souza, Floresta, PE"
   },
   {
    "id": "pe-66099",
@@ -53858,7 +54251,7 @@
    "lon": -38.5423,
    "preco_min": 39.9,
    "preco_max": 39.9,
-   "cartaz": "https://runlife-events-banners.s3.sa-east-1.amazonaws.com/uploads/production/banners/4cc32f21-38c3-4dc1-9c51-f44f209811e2_banner2_thumbnail.webp",
+   "cartaz": "https://runlife-events-banners.s3.sa-east-1.amazonaws.com/uploads/production/banners/4bbc55e7-089a-4695-9f65-2f413e6160e9_1001501949_thumbnail.webp",
    "endereco": "Lagoa do Modumbim, Fortaleza, CE",
    "instagram": [
     "https://www.instagram.com/runlife_inscricoes/"
@@ -56068,6 +56461,25 @@
    "preco_min": 85.0
   },
   {
+   "id": "ba-xf7adf9dc",
+   "nome": "Corre Fofo - Ribeira do Pombal",
+   "data": "2027-02-20",
+   "uf": "BA",
+   "cidade": "Ribeira do Pombal",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://running.life/pt/event/corre-fofo-ribeira-do-pombal",
+   "site": "https://www.meubilhete.com.br/corre-fofo-ribeira-do-pombal",
+   "origem": "site",
+   "lat": -10.8373,
+   "lon": -38.5382
+  },
+  {
    "id": "ce-66377",
    "nome": "1ª Corrida Boulevard Guaramiranga",
    "data": "2027-02-20",
@@ -56281,7 +56693,18 @@
    "site": "https://gpravelli.com.br/",
    "origem": "site",
    "lat": -21.7218,
-   "lon": -44.9849
+   "lon": -44.9849,
+   "preco_min": 480.0,
+   "preco_max": 680.0,
+   "kit": [
+    "Medalha",
+    "Squeeze/garrafa",
+    "Hidratação"
+   ],
+   "cartaz": "https://gpravelli.com.br/assets/hero.webp?v=3",
+   "instagram": [
+    "https://www.instagram.com/gpravelli/"
+   ]
   },
   {
    "id": "mt-56856",
@@ -57039,6 +57462,25 @@
    "endereco": "Brumado - BA, Praça da matriz, Brumado, BA"
   },
   {
+   "id": "ba-x5e1cbb17",
+   "nome": "Corre Fofo - Paulo Afonso",
+   "data": "2027-02-21",
+   "uf": "BA",
+   "cidade": "Paulo Afonso",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://running.life/pt/event/corre-fofo-paulo-afonso",
+   "site": "https://www.meubilhete.com.br/corre-fofo-paulo-afonso",
+   "origem": "site",
+   "lat": -9.3983,
+   "lon": -38.2216
+  },
+  {
    "id": "ba-x623e7425",
    "nome": "Meia Maratona Sustentável Tubo Forte",
    "data": "2027-02-21",
@@ -57588,19 +58030,7 @@
    "lon": -45.2622,
    "largada": "7º BPM - Rua Coronel Fulgêncio",
    "organizador": "GREC 7",
-   "site": "https://www.inscricaodecorrida.com.br/evento/corrida-rustica-95-anos-do-7bpm",
-   "preco_min": 95.0,
-   "preco_max": 120.0,
-   "inscricoes_ate": "2026-12-22",
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Hidratação",
-    "Frutas/lanche"
-   ],
-   "encerradas": true
+   "site": "https://www.inscricaodecorrida.com.br/evento/corrida-rustica-95-anos-do-7bpm"
   },
   {
    "id": "mg-66656",
@@ -58492,7 +58922,7 @@
    "lat": -24.9573,
    "lon": -53.459,
    "preco_min": 89.9,
-   "preco_max": 250.0,
+   "preco_max": 260.0,
    "inscricoes_ate": "2027-01-04",
    "kit": [
     "Camiseta",
@@ -58505,6 +58935,25 @@
    "instagram": [
     "https://www.instagram.com/foureventosesportivos/"
    ]
+  },
+  {
+   "id": "pr-x65c2d648",
+   "nome": "Hipercorrida 2027",
+   "data": "2027-02-21",
+   "uf": "PR",
+   "cidade": "Curitiba",
+   "distancias": "",
+   "km": [],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.ticketsports.com.br/e/hipercorrida-2027-89444",
+   "site": "https://www.ticketsports.com.br/e/hipercorrida-2027-89444",
+   "origem": "site",
+   "lat": -25.4195,
+   "lon": -49.2646,
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/24OMNBLTA14BKSJDFRXPU05SUKYBGP4NBYKA1EFWCB09J2SMAI.png",
+   "endereco": "Universidade Positivo: Rua Prof. Pedro Viriato Parigot de Souza, 5300, Curitiba, PR, Brasil"
   },
   {
    "id": "pr-67047",
@@ -61342,7 +61791,18 @@
    ],
    "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=67063",
    "lat": -7.2153,
-   "lon": -39.4103
+   "lon": -39.4103,
+   "largada": "Policlínica Aderson Tavares Bezerra",
+   "site": "https://fpcorridas.com//corrida.php?codigo=26",
+   "preco_min": 15.0,
+   "preco_max": 70.0,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Hidratação"
+   ],
+   "cartaz": "https://fpcorridas.com/upload/2026_12_23_05_12_34IMG-20261223-WA0028.jpg"
   },
   {
    "id": "ce-xeb705e83",
@@ -61636,6 +62096,25 @@
    "endereco": "Parque Municipal Juscelino Kubitschek, Avenida dos Bandeirantes 240, Sion, Belo Horizonte - MG",
    "local_lat": -19.95811,
    "local_lon": -43.93027
+  },
+  {
+   "id": "mg-xc52c0acb",
+   "nome": "Deux Move",
+   "data": "2027-02-28",
+   "uf": "MG",
+   "cidade": "Carangola",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://running.life/pt/event/deux-move",
+   "site": "https://www.atleta.app/evento/deux-move",
+   "origem": "site",
+   "lat": -20.7343,
+   "lon": -42.0313
   },
   {
    "id": "mg-66684",
@@ -65470,19 +65949,7 @@
    "site": "https://meiadecurita.com.br/",
    "origem": "site",
    "lat": -25.4195,
-   "lon": -49.2646,
-   "preco_min": 50.0,
-   "preco_max": 50.0,
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Boné/viseira"
-   ],
-   "kit_foto": "https://meiadecurita.com.br/wp-content/uploads/2026/11/TS_Kit-Smart-300x300-1.webp",
-   "cartaz": "https://meiadecurita.com.br/wp-content/uploads/2026/11/MeiadeCurita_SocialPreview_1260x628.webp",
-   "endereco": "Praça Nossa Senhora de Salete, Centro Cívico, Curitiba, PR"
+   "lon": -49.2646
   },
   {
    "id": "pr-x913bb1f6",
@@ -65565,6 +66032,25 @@
    "endereco": "Palácio de Cristal, Rua Alfredo Pachá s/n, Centro, Petrópolis - RJ",
    "local_lat": -22.50578,
    "local_lon": -43.18398
+  },
+  {
+   "id": "rj-xed5b9291",
+   "nome": "Corrida Rústica em Homenagem ao Dia Internacional da Mulher - Porciúncula",
+   "data": "2027-03-07",
+   "uf": "RJ",
+   "cidade": "Porciúncula",
+   "distancias": "7km",
+   "km": [
+    7.0
+   ],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://running.life/pt/event/corrida-rustica-em-homenagem-ao-dia-internacional-da-mulher-porciuncula",
+   "site": "https://www.atleta.app/evento/8-corrida-rustica-em-homenagem-a-mulher-porciuncula-rj",
+   "origem": "site",
+   "lat": -20.9632,
+   "lon": -42.0465
   },
   {
    "id": "rj-x3d7bbe0d",
@@ -66831,7 +67317,7 @@
    "lat": -24.9573,
    "lon": -53.459,
    "preco_min": 29.9,
-   "preco_max": 170.0,
+   "preco_max": 190.0,
    "inscricoes_ate": "2027-03-07",
    "kit": [
     "Camiseta",
@@ -67004,8 +67490,8 @@
    "origem": "site",
    "lat": -22.4897,
    "lon": -44.5675,
-   "preco_min": 89.0,
-   "preco_max": 119.0,
+   "preco_min": 97.9,
+   "preco_max": 163.9,
    "inscricoes_ate": "2027-03-12",
    "kit": [
     "Medalha"
@@ -68088,6 +68574,42 @@
     "https://www.instagram.com/portaldascorridas/"
    ],
    "endereco": "Santa Rita do Sapucaí, MG"
+  },
+  {
+   "id": "ms-x2fad2d7f",
+   "nome": "1ª Corrida Juntos Contra a Pólio",
+   "data": "2027-03-14",
+   "uf": "MS",
+   "cidade": "Nova Andradina",
+   "distancias": "5/3/1,5km",
+   "km": [
+    5.0,
+    3.0,
+    1.5
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.kmaisclube.com.br/eventos/1-corrida-juntos-contra-a-polio/UcMXaOOKAdgG1EVPhGfE",
+   "site": "https://www.kmaisclube.com.br/eventos/1-corrida-juntos-contra-a-polio/UcMXaOOKAdgG1EVPhGfE",
+   "origem": "site",
+   "lat": -22.238,
+   "lon": -53.3437,
+   "preco_min": 5.0,
+   "preco_max": 130.0,
+   "inscricoes_ate": "2027-01-15",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ],
+   "cartaz": "https://firebasestorage.googleapis.com/v0/b/kmais-app.appspot.com/o/images%2F1798053702562_image.webp?alt=media&token=29e4fd62-4607-41ac-aad5-ea9e7b70f885",
+   "instagram": [
+    "https://www.instagram.com/kmaisclube/"
+   ],
+   "endereco": "Em frente ao Ginásio de Esportes Irmão Brás Sinigaglia, na Av. Eurico Soares Andrade – Centro, Nova Andradina, MS"
   },
   {
    "id": "mt-x9cab94c7",
@@ -72512,10 +73034,16 @@
    "data": "2027-03-27",
    "uf": "BA",
    "cidade": "Morro do Chapéu",
-   "distancias": "",
-   "km": [],
+   "distancias": "10/5/3/1km",
+   "km": [
+    10.0,
+    5.0,
+    3.0,
+    1.0
+   ],
    "faixas": [
-    "outras"
+    "5K",
+    "10K"
    ],
    "link": "https://running.life/pt/event/corrida-mdc-runners",
    "site": "https://074eventosesportivos.com.br/evento/mdc-runners-10-01-2027/",
@@ -74935,6 +75463,37 @@
    "lon": -47.2101
   },
   {
+   "id": "sp-xb955b15a",
+   "nome": "Mirante Run Corrida e Caminhada de Mirante do Paranapanema SP",
+   "data": "2027-04-04",
+   "uf": "SP",
+   "cidade": "Mirante do Paranapanema",
+   "distancias": "5/3km",
+   "km": [
+    5.0,
+    3.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://tvcomrunning.com.br/mirante-run-corrida-e-caminhada-de-mirante-do-paranapanema-sp",
+   "site": "https://tvcomrunning.com.br/mirante-run-corrida-e-caminhada-de-mirante-do-paranapanema-sp",
+   "origem": "site",
+   "lat": -22.2904,
+   "lon": -51.9084,
+   "preco_min": 59.9,
+   "preco_max": 89.9,
+   "inscricoes_ate": "2027-04-01",
+   "kit": [
+    "Camiseta",
+    "Medalha"
+   ],
+   "cartaz": "https://tvcomrunning.com.br/uploads/eventos/639/1811823122026114845.jpeg",
+   "instagram": [
+    "https://www.instagram.com/tvcomrunning/"
+   ]
+  },
+  {
    "id": "sp-xc86056ca",
    "nome": "Track&Field Run Series - RibeirãoShopping",
    "data": "2027-04-04",
@@ -76164,7 +76723,7 @@
    "inscricoes_ate": "2027-04-07",
    "kit": [
     "Camiseta",
-    "Medalha"
+    "Boné/viseira"
    ],
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/543/887927052026151226.jpeg",
    "instagram": [
@@ -77166,7 +77725,7 @@
    "lat": -17.8926,
    "lon": -39.3743,
    "preco_min": 40.5,
-   "preco_max": 81.0,
+   "preco_max": 63.0,
    "encerradas": true,
    "kit": [
     "Camiseta",
@@ -77608,6 +78167,25 @@
    "instagram": [
     "https://www.instagram.com/esportecorrida/"
    ]
+  },
+  {
+   "id": "pe-x50300cdd",
+   "nome": "Corre Fofo - Recife",
+   "data": "2027-04-18",
+   "uf": "PE",
+   "cidade": "Recife",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://running.life/pt/event/corre-fofo-recife",
+   "site": "https://www.meubilhete.com.br/corre-fofo-recife",
+   "origem": "site",
+   "lat": -8.0467,
+   "lon": -34.8771
   },
   {
    "id": "pr-xfc006176",
@@ -80151,6 +80729,38 @@
    "local_lon": -50.813953
   },
   {
+   "id": "ba-x77159202",
+   "nome": "Corrida Ayrton Senna 5K",
+   "data": "2027-05-01",
+   "uf": "BA",
+   "cidade": "Vitória da Conquista",
+   "distancias": "5/2,5km",
+   "km": [
+    5.0,
+    2.5
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.races.com.br/corrida-ayrton-senna-5k",
+   "site": "https://www.races.com.br/corrida-ayrton-senna-5k",
+   "origem": "site",
+   "lat": -14.8615,
+   "lon": -40.8442,
+   "preco_min": 99.0,
+   "preco_max": 99.0,
+   "inscricoes_ate": "2027-04-02",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "cartaz": "https://www.races.com.br/upload/bannerq/923_6d1d1872360a1677557aeed3d3d28a29.jpg",
+   "endereco": "Vitória da Conquista - BA, A DEFINIR, Vitória da Conquista, BA"
+  },
+  {
    "id": "ma-x5e57a620",
    "nome": "Corrida Nacional do SESI - Açailândia",
    "data": "2027-05-01",
@@ -80270,7 +80880,7 @@
    "lat": -22.7528,
    "lon": -41.8846,
    "preco_min": 360.0,
-   "preco_max": 2000.0,
+   "preco_max": 1485.0,
    "inscricoes_ate": "2026-12-31",
    "kit": [
     "Camiseta",
@@ -81707,8 +82317,8 @@
    "endereco": "Atibaia/SP, Atibaia, SP"
   },
   {
-   "id": "es-x36d7b8ff",
-   "nome": "Corrida da FAP Domingos Martins",
+   "id": "es-xf1e17e30",
+   "nome": "Corrida da FAP - Domingos Martins",
    "data": "2027-05-15",
    "uf": "ES",
    "cidade": "Domingos Martins",
@@ -81719,21 +82329,11 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://ticketez.com.br/events/corrida-da-fap-domingos-martins",
+   "link": "https://running.life/pt/event/corrida-da-fap-domingos-martins",
    "site": "https://ticketez.com.br/events/corrida-da-fap-domingos-martins",
    "origem": "site",
    "lat": -20.3603,
-   "lon": -40.6594,
-   "endereco": "China Park Eco Resort, Domingos Martins, ES",
-   "inscricoes_ate": "2027-01-31",
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Chip",
-    "Seguro"
-   ],
-   "preco_max": 129.0,
-   "preco_min": 64.5
+   "lon": -40.6594
   },
   {
    "id": "es-x1d93bf6e",
@@ -81823,10 +82423,26 @@
    "origem": "site",
    "lat": -25.5427,
    "lon": -54.5827,
-   "cartaz": "https://meiamaratona.cataratasdoiguacu.com.br/wp-content/themes/meia-cataratas-2027/assets/img/og-share-1200x630.jpg",
+   "preco_min": 199.0,
+   "preco_max": 629.0,
+   "encerradas": true,
+   "inscricoes_ate": "2027-04-30",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação",
+    "Frutas/lanche",
+    "Seguro"
+   ],
+   "medalha_foto": "https://meiamaratona.cataratasdoiguacu.com.br/wp-content/uploads/2026/12/medalhas4-pedra-1142.webp",
+   "cartaz": "https://meiamaratona.cataratasdoiguacu.com.br/wp-content/uploads/2026/12/og-cataratas.jpg",
    "instagram": [
     "https://www.instagram.com/meiadascataratas/"
-   ]
+   ],
+   "endereco": "Parque Nacional do Iguaçu, Foz do Iguaçu, PR"
   },
   {
    "id": "rn-x641e5254",
@@ -84993,6 +85609,7 @@
    "lat": -25.3673,
    "lon": -49.0763,
    "kit": [
+    "Número de peito",
     "Hidratação",
     "Frutas/lanche"
    ],
@@ -85298,6 +85915,25 @@
    "instagram": [
     "https://www.instagram.com/tfsportsoficial/"
    ]
+  },
+  {
+   "id": "mg-x09dedbaf",
+   "nome": "Lendária Carangola Running",
+   "data": "2027-06-20",
+   "uf": "MG",
+   "cidade": "Carangola",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://running.life/pt/event/lendaria-carangola-running",
+   "site": "https://www.atleta.app/evento/3-edicao-da-lendaria-corrida-de-rua-carangola-running-5km",
+   "origem": "site",
+   "lat": -20.7343,
+   "lon": -42.0313
   },
   {
    "id": "mg-x30f6cb0c",
@@ -85748,10 +86384,14 @@
    "data": "2027-06-27",
    "uf": "GO",
    "cidade": "Alto Paraíso de Goiás",
-   "distancias": "",
-   "km": [],
+   "distancias": "21/14/7km",
+   "km": [
+    21.0,
+    14.0,
+    7.0
+   ],
    "faixas": [
-    "outras"
+    "21K"
    ],
    "link": "https://running.life/pt/event/mountain-do-chapada-dos-veadeiros",
    "site": "https://mountaindo.com.br/raizes/chapadadosveadeiros/",
@@ -87067,14 +87707,10 @@
    "data": "2027-07-10",
    "uf": "SC",
    "cidade": "Florianópolis",
-   "distancias": "42/5km",
-   "km": [
-    42.0,
-    5.0
-   ],
+   "distancias": "",
+   "km": [],
    "faixas": [
-    "5K",
-    "42K"
+    "outras"
    ],
    "link": "https://running.life/pt/event/mountain-do-costao-do-santinho",
    "site": "https://mountaindo.com.br/raizes/costao-do-santinho/",
@@ -90008,8 +90644,8 @@
    "origem": "site",
    "lat": -8.0467,
    "lon": -34.8771,
-   "preco_min": 150.0,
-   "preco_max": 440.0,
+   "preco_min": 162.0,
+   "preco_max": 475.2,
    "inscricoes_ate": "2027-09-02",
    "kit": [
     "Medalha",
@@ -90512,6 +91148,25 @@
    ],
    "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/89438/e15ec3633c8248f38344e35cfda3a2cc639335507557873973.jpeg",
    "medalha_origem": "reconhecida"
+  },
+  {
+   "id": "sp-xdf16e6bb",
+   "nome": "3ª Maratona de São José 2027",
+   "data": "2027-09-12",
+   "uf": "SP",
+   "cidade": "São José dos Campos",
+   "distancias": "",
+   "km": [],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.ticketsports.com.br/e/3a-maratona-de-sao-jose-2027-89403",
+   "site": "https://www.ticketsports.com.br/e/3a-maratona-de-sao-jose-2027-89403",
+   "origem": "site",
+   "lat": -23.1896,
+   "lon": -45.8841,
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/VHG92Z9YVIWBFOXN93M08XQCPDTYM9RNM8M1XAMQC1N009IIEM.png",
+   "endereco": "Paço Municipal de São José dos Campos: Av. Teotônio Vilela, São José dos Campos, SP, Brasil"
   },
   {
    "id": "rs-x7bca3e69",
