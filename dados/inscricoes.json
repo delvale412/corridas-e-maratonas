@@ -260,14 +260,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"al-66304": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/thumb/1ZHS0NOKA2JWO5JEOK4QCWR6D4PYGSVAF41GVAO61F66TJQPDH.png",
-"encerradas": true,
-"endereco": "Localidade Aparecida : Aparecida (localidade do Gancho) , Desterro, PB, Brasil",
-"site": "https://www.ticketsports.com.br/e/1%C2%BA+CORRE+S%C3%83O+SEBASTI%C3%83O-89199",
-"versao": 7,
-"visto": "2026-12-23"
-},
 "al-66584": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/RKIFHZXWXXLEY91H3ZJC1TW6CBT91ZNJC0D0LNBVUW6K68TMXS.png",
 "encerradas": true,
@@ -3481,19 +3473,6 @@
 "site": "https://runlife.com.br/evento/corrida-tend-tudo",
 "versao": 7,
 "visto": "2026-12-22"
-},
-"ce-xa7083f13": {
-"cartaz": "https://fpcorridas.com/upload/2026_12_14_07_12_06SaveClip.App_953508695_18663212815017016_787731588133812218_n.jpg",
-"kit": [
-"Medalha",
-"Número de peito",
-"Hidratação"
-],
-"preco_max": 80.0,
-"preco_min": 80.0,
-"site": "https://fpcorridas.com/corrida.php?codigo=37",
-"versao": 7,
-"visto": "2026-12-18"
 },
 "ce-xa9bf7b26": {
 "site": "https://cronoscariri.com.br/event/xxvii-corrida-sao-jose",
@@ -6925,12 +6904,6 @@
 "site": "https://ticketrunning.com.br/evento/78/marchao-delas",
 "versao": 7,
 "visto": "2026-12-17"
-},
-"mg-66848": {
-"bloqueado": true,
-"site": "https://www.atleta.app/evento/1-aniversario-orizania-runners",
-"versao": 7,
-"visto": "2026-12-23"
 },
 "mg-66850": {
 "bloqueado": true,
@@ -11581,11 +11554,6 @@
 "versao": 7,
 "visto": "2026-12-22"
 },
-"pe-x3a7635ac": {
-"site": "https://cronossertao.runlink.com.br/event/33-corrida-raimundo-de-sa",
-"versao": 7,
-"visto": "2026-12-23"
-},
 "pe-x3a973d82": {
 "site": "https://projetopenapista.com.br/corrida/corrida-siri-queijo",
 "versao": 7,
@@ -13604,14 +13572,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"rj-63061": {
-"kit": [
-"Frutas/lanche"
-],
-"site": "https://giroingressos.com.br/e/corrida-turbo-kids",
-"versao": 7,
-"visto": "2026-12-23"
-},
 "rj-63125": {
 "instagram": [
 "https://www.instagram.com/esportecorrida/"
@@ -14812,12 +14772,6 @@
 "site": "https://giroingressos.com.br/e/treinao-de-verao-do-bora",
 "versao": 7,
 "visto": "2026-12-22"
-},
-"rj-xce4f9c8b": {
-"bloqueado": true,
-"site": "https://viaesporte.com/evento/corre-de-natal/",
-"versao": 7,
-"visto": "2026-12-23"
 },
 "rj-xd3202274": {
 "instagram": [
@@ -16126,11 +16080,6 @@
 "site": "https://boracompetir.com.br/pages/evento.php?slug=11-edicao-da-a-meia-do-interior-2027",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"rs-66539": {
-"site": "https://www.ucrsm.com.br/2rusticadeitacurubi/",
-"versao": 7,
-"visto": "2026-12-23"
 },
 "rs-66546": {
 "site": "https://nexteventosbrasil.com/evento/liquida-poa-run",
@@ -20935,13 +20884,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"sp-x491fdf8a": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/OMSGC8G3BKPJVU9DRSX4W0LJAHU727KX57MH2JODUXRESXDCY5.png",
-"endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil",
-"site": "https://www.ticketsports.com.br/e/3a-night-run-rota-noturna-89426",
-"versao": 7,
-"visto": "2026-12-23"
-},
 "sp-x4a2cd21f": {
 "cartaz": "https://assets-prod.tfsports.com.br/content/11618-_cri_-home-principal-site-tfsports_hero-banner_m17ab3af46-11a1-400c-a55b-85c3c52d6cea.webp",
 "instagram": [
@@ -21709,13 +21651,6 @@
 "versao": 7,
 "visto": "2026-12-20"
 },
-"sp-x7fb6662b": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/3JO2M9H7BVGX6TZIZZEEAGSHYMQD2PZ8HGHH2HZSVRWQQPL3SX.png",
-"endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil",
-"site": "https://www.ticketsports.com.br/e/2a-corrida-eco-run-do-verde-89424",
-"versao": 7,
-"visto": "2026-12-23"
-},
 "sp-x7fbf3fcc": {
 "site": "https://app.sprinta.com.br/event/34386869c4ae923060d",
 "versao": 7,
@@ -22166,19 +22101,6 @@
 "site": "https://runff.com.br/evento/473",
 "versao": 7,
 "visto": "2026-12-22"
-},
-"sp-xa975cf70": {
-"cartaz": "https://images.sympla.com.br/6b267f7141fb0-lg.jpg",
-"endereco": "Parque Francisco Rizzo, Rua Alberto Giosa,  320, Quinhaú, Embu das Artes – SP., Embu das Artes - SP",
-"gratuita": true,
-"kit": [
-"Camiseta"
-],
-"local_lat": -23.65687,
-"local_lon": -46.85628,
-"site": "https://www.sympla.com.br/evento/treinao-semanal-mov-running/3685155",
-"versao": 7,
-"visto": "2026-12-23"
 },
 "sp-xa987c433": {
 "cancelada": true,

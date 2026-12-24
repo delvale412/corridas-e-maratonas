@@ -1,23 +1,23 @@
 {
- "coletado_em": "2026-12-23T03:47:37+00:00",
+ "coletado_em": "2026-12-24T03:12:37+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
  },
- "total": 3292,
- "dos_sites_de_inscricao": 1540,
+ "total": 3296,
+ "dos_sites_de_inscricao": 1538,
  "com_aviso": {
-  "realizadas": 872,
+  "realizadas": 878,
   "canceladas": 5,
   "inscricoes_encerradas": 197
  },
  "cobertura": {
-  "com_link_inscricao": 3287,
-  "com_valor": 1742,
-  "com_kit": 1891,
-  "com_foto_medalha": 420,
+  "com_link_inscricao": 3284,
+  "com_valor": 1741,
+  "com_kit": 1887,
+  "com_foto_medalha": 419,
   "com_foto_kit": 310,
-  "com_cartaz": 1589,
+  "com_cartaz": 1586,
   "com_instagram": 1367
  },
  "estados_com_erro": [],
@@ -25549,7 +25549,8 @@
     "Frutas/lanche"
    ],
    "preco_max": 70.0,
-   "preco_min": 50.0
+   "preco_min": 50.0,
+   "realizada": true
   },
   {
    "id": "mg-66848",
@@ -25569,7 +25570,8 @@
    "lon": -42.1991,
    "largada": "Praça Dimas Martins Viana",
    "organizador": "Thais Bahiense",
-   "site": "https://www.atleta.app/evento/1-aniversario-orizania-runners"
+   "site": "https://www.atleta.app/evento/1-aniversario-orizania-runners",
+   "realizada": true
   },
   {
    "id": "pe-x3a7635ac",
@@ -25595,7 +25597,8 @@
     "Camiseta",
     "Medalha",
     "Hidratação"
-   ]
+   ],
+   "realizada": true
   },
   {
    "id": "rj-xce4f9c8b",
@@ -25614,7 +25617,8 @@
    "site": "https://viaesporte.com/evento/corre-de-natal/",
    "origem": "site",
    "lat": -22.2932,
-   "lon": -42.5377
+   "lon": -42.5377,
+   "realizada": true
   },
   {
    "id": "rs-66539",
@@ -25635,7 +25639,8 @@
    "lon": -55.2447,
    "largada": "Praça Central",
    "organizador": "Prefeitura Municipal",
-   "site": "https://www.ucrsm.com.br/2rusticadeitacurubi/"
+   "site": "https://www.ucrsm.com.br/2rusticadeitacurubi/",
+   "realizada": true
   },
   {
    "id": "sp-xa975cf70",
@@ -25662,7 +25667,8 @@
    "cartaz": "https://images.sympla.com.br/6b267f7141fb0-lg.jpg",
    "endereco": "Parque Francisco Rizzo, Rua Alberto Giosa,  320, Quinhaú, Embu das Artes – SP., Embu das Artes - SP",
    "local_lat": -23.65687,
-   "local_lon": -46.85628
+   "local_lon": -46.85628,
+   "realizada": true
   },
   {
    "id": "mg-66903",
@@ -25806,7 +25812,8 @@
     2.637,
     1.227,
     0.0
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "sp-64951",
@@ -27690,7 +27697,7 @@
    "site": "https://eventosesportes.com.br/282/Ultimo-Corre-do-Ano"
   },
   {
-   "id": "pe-67025",
+   "id": "pe-67026",
    "nome": "Noronha Trail - 42k Reveza",
    "data": "2026-12-27",
    "cidade": "Fernando de Noronha",
@@ -27702,7 +27709,7 @@
    "faixas": [
     "42K"
    ],
-   "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=67025",
+   "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=67026",
    "lat": -3.8396,
    "lon": -32.4107,
    "largada": "Estacionamento do Porto Santo Antônio",
@@ -27722,7 +27729,7 @@
    "cartaz": "https://sportix.com.vc/static/uploads/eventos/eaf78b4377f24f818632b14c33fa122e.png"
   },
   {
-   "id": "pe-67026",
+   "id": "pe-67025",
    "nome": "Noronha Trail - 42k Reveza",
    "data": "2026-12-27",
    "cidade": "Fernando de Noronha",
@@ -27734,7 +27741,7 @@
    "faixas": [
     "42K"
    ],
-   "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=67026",
+   "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=67025",
    "lat": -3.8396,
    "lon": -32.4107,
    "largada": "Estacionamento do Porto Santo Antônio",
@@ -27823,6 +27830,25 @@
     0.852
    ],
    "encerradas": true
+  },
+  {
+   "id": "pe-67077",
+   "nome": "Corrida Clínica Laços Vivos",
+   "data": "2026-12-27",
+   "cidade": "Olinda",
+   "uf": "PE",
+   "distancias": "12/6km",
+   "km": [
+    12.0,
+    6.0
+   ],
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=67077",
+   "lat": -8.0102,
+   "lon": -34.8545
   },
   {
    "id": "pe-66538",
@@ -28210,24 +28236,21 @@
    ]
   },
   {
-   "id": "rj-63061",
-   "nome": "Corrida Turbo Kids",
+   "id": "rj-xa81106df",
+   "nome": "Turbo Kids Run",
    "data": "2026-12-27",
-   "cidade": "Niterói",
    "uf": "RJ",
+   "cidade": "Niterói",
    "distancias": "",
    "km": [],
    "faixas": [
     "outras"
    ],
-   "link": "https://www.corridasbr.com.br/RJ/mostracorrida.asp?escolha=63061",
+   "link": "https://www.ticketsports.com.br/e/turbo-kids-run-87912",
+   "site": "https://www.ticketsports.com.br/e/turbo-kids-run-87912",
+   "origem": "site",
    "lat": -22.8832,
-   "lon": -43.1034,
-   "largada": "Praia de Icaraí",
-   "site": "https://giroingressos.com.br/e/corrida-turbo-kids",
-   "kit": [
-    "Frutas/lanche"
-   ]
+   "lon": -43.1034
   },
   {
    "id": "rj-65645",
@@ -30754,39 +30777,6 @@
    "preco_min": 40.0
   },
   {
-   "id": "sc-59887",
-   "nome": "Corrida da Virada",
-   "data": "2026-12-31",
-   "cidade": "Florianópolis",
-   "uf": "SC",
-   "distancias": "5km",
-   "km": [
-    5.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=59887",
-   "lat": -27.5945,
-   "lon": -48.5477,
-   "largada": "Beira Mar Continental",
-   "organizador": "MK Eventos e Corridas",
-   "site": "https://www.maissport.com.br/evento/corrida-da-virada-2026",
-   "inscricoes_ate": "2026-12-25",
-   "instagram": [
-    "https://www.instagram.com/mais_esporte_eventosesportivos/"
-   ],
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Sacola/mochila"
-   ],
-   "preco_max": 139.0,
-   "preco_min": 59.0
-  },
-  {
    "id": "sc-65988",
    "nome": "Corrida da Virada de São José 2026",
    "data": "2026-12-31",
@@ -30817,6 +30807,39 @@
     "Sacola/mochila",
     "Hidratação",
     "Frutas/lanche"
+   ],
+   "preco_max": 139.0,
+   "preco_min": 59.0
+  },
+  {
+   "id": "sc-59887",
+   "nome": "Corrida da Virada de São José 2026",
+   "data": "2026-12-31",
+   "cidade": "São José",
+   "uf": "SC",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=59887",
+   "lat": -27.6136,
+   "lon": -48.6366,
+   "largada": "Beira Mar Continental",
+   "organizador": "MK Eventos e Corridas",
+   "site": "https://www.maissport.com.br/evento/corrida-da-virada-2026",
+   "inscricoes_ate": "2026-12-25",
+   "instagram": [
+    "https://www.instagram.com/mais_esporte_eventosesportivos/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila"
    ],
    "preco_max": 139.0,
    "preco_min": 59.0
@@ -43754,7 +43777,8 @@
     "Hidratação"
    ],
    "preco_max": 115.5,
-   "preco_min": 95.5
+   "preco_min": 95.5,
+   "encerradas": true
   },
   {
    "id": "ce-66787",
@@ -46626,6 +46650,25 @@
    ]
   },
   {
+   "id": "sc-67073",
+   "nome": "Corrida Maix Quirida",
+   "data": "2027-01-24",
+   "cidade": "Itajaí",
+   "uf": "SC",
+   "distancias": "10/5km",
+   "km": [
+    10.0,
+    5.0
+   ],
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://www.corridasbr.com.br/SC/mostracorrida.asp?escolha=67073",
+   "lat": -26.9101,
+   "lon": -48.6705
+  },
+  {
    "id": "sc-62291",
    "nome": "Corrida do JEC 2027",
    "data": "2027-01-24",
@@ -47345,6 +47388,23 @@
    "instagram": [
     "https://www.instagram.com/numec_oficial/"
    ]
+  },
+  {
+   "id": "sp-67092",
+   "nome": "6ª Marginal Pinheiros Run",
+   "data": "2027-01-24",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=67092",
+   "lat": -23.5329,
+   "lon": -46.6395
   },
   {
    "id": "sp-65490",
@@ -49033,11 +49093,11 @@
    "preco_min": 89.9
   },
   {
-   "id": "sp-x7fb6662b",
+   "id": "sp-67091",
    "nome": "2ª Corrida Eco Run do Verde",
    "data": "2027-01-30",
-   "uf": "SP",
    "cidade": "São Paulo",
+   "uf": "SP",
    "distancias": "5km",
    "km": [
     5.0
@@ -49045,26 +49105,16 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://www.ticketsports.com.br/e/2a-corrida-eco-run-do-verde-89424",
-   "site": "https://www.ticketsports.com.br/e/2a-corrida-eco-run-do-verde-89424",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=67091",
    "lat": -23.5329,
-   "lon": -46.6395,
-   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/3JO2M9H7BVGX6TZIZZEEAGSHYMQD2PZ8HGHH2HZSVRWQQPL3SX.png",
-   "endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil",
-   "inscricoes_ate": "2027-01-29",
-   "kit": [
-    "Medalha"
-   ],
-   "medalha_foto": "https://cdn.ticketsports.com.br/ticketagora/images/3JO2M9H7BVGX6TZIZZEEAGSHYMQD2PZ8HGHH2HZSVRWQQPL3SX.png",
-   "medalha_origem": "reconhecida"
+   "lon": -46.6395
   },
   {
-   "id": "sp-x491fdf8a",
+   "id": "sp-67090",
    "nome": "3ª Night Run Rota Noturna",
    "data": "2027-01-30",
-   "uf": "SP",
    "cidade": "São Paulo",
+   "uf": "SP",
    "distancias": "5km",
    "km": [
     5.0
@@ -49072,17 +49122,9 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://www.ticketsports.com.br/e/3a-night-run-rota-noturna-89426",
-   "site": "https://www.ticketsports.com.br/e/3a-night-run-rota-noturna-89426",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/SP/mostracorrida.asp?escolha=67090",
    "lat": -23.5329,
-   "lon": -46.6395,
-   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/OMSGC8G3BKPJVU9DRSX4W0LJAHU727KX57MH2JODUXRESXDCY5.png",
-   "endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil",
-   "inscricoes_ate": "2027-01-29",
-   "kit": [
-    "Medalha"
-   ]
+   "lon": -46.6395
   },
   {
    "id": "sp-66933",
@@ -53216,29 +53258,23 @@
    "lon": -46.7526
   },
   {
-   "id": "ce-xa7083f13",
+   "id": "ce-67064",
    "nome": "Triaction Fest Corrida",
    "data": "2027-02-07",
-   "uf": "CE",
    "cidade": "Mauriti",
-   "distancias": "",
-   "km": [],
+   "uf": "CE",
+   "distancias": "10/5km",
+   "km": [
+    10.0,
+    5.0
+   ],
    "faixas": [
-    "outras"
+    "5K",
+    "10K"
    ],
-   "link": "https://running.life/pt/event/triaction-fest-corrida",
-   "site": "https://fpcorridas.com/corrida.php?codigo=37",
-   "origem": "site",
+   "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=67064",
    "lat": -7.386,
-   "lon": -38.7708,
-   "preco_min": 80.0,
-   "preco_max": 80.0,
-   "kit": [
-    "Medalha",
-    "Número de peito",
-    "Hidratação"
-   ],
-   "cartaz": "https://fpcorridas.com/upload/2026_12_14_07_12_06SaveClip.App_953508695_18663212815017016_787731588133812218_n.jpg"
+   "lon": -38.7708
   },
   {
    "id": "go-x8e80656f",
@@ -61290,6 +61326,23 @@
    "instagram": [
     "https://www.instagram.com/runlife_inscricoes/"
    ]
+  },
+  {
+   "id": "ce-67063",
+   "nome": "Corrida e Caminhada da V Semana de Radiologia",
+   "data": "2027-02-28",
+   "cidade": "Crato",
+   "uf": "CE",
+   "distancias": "6km",
+   "km": [
+    6.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/CE/mostracorrida.asp?escolha=67063",
+   "lat": -7.2153,
+   "lon": -39.4103
   },
   {
    "id": "ce-xeb705e83",
