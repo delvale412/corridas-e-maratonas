@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-24T03:33:28+00:00",
+ "coletado_em": "2026-12-24T03:40:58+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -9,16 +9,16 @@
  "com_aviso": {
   "realizadas": 878,
   "canceladas": 5,
-  "inscricoes_encerradas": 209
+  "inscricoes_encerradas": 208
  },
  "cobertura": {
   "com_link_inscricao": 3311,
-  "com_valor": 1759,
-  "com_kit": 1906,
-  "com_foto_medalha": 420,
-  "com_foto_kit": 313,
+  "com_valor": 1767,
+  "com_kit": 1917,
+  "com_foto_medalha": 426,
+  "com_foto_kit": 314,
   "com_cartaz": 1615,
-  "com_instagram": 1382
+  "com_instagram": 1383
  },
  "estados_com_erro": [],
  "provas": [
@@ -27928,7 +27928,17 @@
    "organizador": "Rota Atletas",
    "site": "https://www.ticketsports.com.br/e/SUA+VIRADA+COME%C3%87A+COM+SUPERA%C3%87%C3%83O!+Corrida+La%C3%A7os+Vivos+%7C+Run+-+Corpo%2C+Alma+e+Mente.-88404",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/ID5X1B5TSVBFMFV54NX7B5TQFDZEYEY5DJNVWWHGIR1G44KDZJ.png",
-   "endereco": "Clínica Laços Vivo: Rua Carlos Pessoa Monteiro, 17 - Casa Caiada, Olinda - PE, 17, Olinda, PE, Brasil"
+   "endereco": "Clínica Laços Vivo: Rua Carlos Pessoa Monteiro, 17 - Casa Caiada, Olinda - PE, 17, Olinda, PE, Brasil",
+   "inscricoes_ate": "2026-12-26",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ],
+   "kit_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/88404/8710f9e67f874bd5b6fdaccff55c883d639333611986817579.jpeg",
+   "preco_max": 90.0,
+   "preco_min": 90.0
   },
   {
    "id": "pe-66538",
@@ -28342,7 +28352,13 @@
    "origem": "site",
    "lat": -22.8832,
    "lon": -43.1034,
-   "endereco": "Praia de Icaraí - Niterói - RJ, S/N, Niterói, RJ, Brasil"
+   "endereco": "Praia de Icaraí - Niterói - RJ, S/N, Niterói, RJ, Brasil",
+   "instagram": [
+    "https://www.instagram.com/lesporte_levado_a_serio_/"
+   ],
+   "kit": [
+    "Medalha"
+   ]
   },
   {
    "id": "rj-65645",
@@ -45582,13 +45598,12 @@
    "lat": -8.8824,
    "lon": -36.4966,
    "instagram": [
-    "https://www.instagram.com/bingocorrida/",
     "https://www.instagram.com/_u/"
    ],
    "kit": [
     "Medalha",
     "Número de peito",
-    "Hidratação"
+    "Frutas/lanche"
    ],
    "preco_max": 59.9,
    "preco_min": 59.9
@@ -46795,7 +46810,11 @@
    "site": "https://www.lmdeventosesportivos.com.br/evento/22-rustica-sao-sebastiao-2026",
    "origem": "site",
    "lat": -29.1527,
-   "lon": -49.5841
+   "lon": -49.5841,
+   "inscricoes_ate": "2027-01-18",
+   "instagram": [
+    "https://www.instagram.com/lmdeventosesportivos/"
+   ]
   },
   {
    "id": "sc-64956",
@@ -46950,7 +46969,16 @@
    "organizador": "DTO Sports",
    "site": "https://www.ticketsports.com.br/e/CORRIDA+MAIX+QUIRIDA-89432",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/KLF3U75KA0PVOIO0J6SZXBVHS49NU9SX6T2H13K8QM0QEGK5WN.png",
-   "endereco": "Praça Genésio Miranda Lins, Itajaí, SC, Brasil"
+   "endereco": "Praça Genésio Miranda Lins, Itajaí, SC, Brasil",
+   "inscricoes_ate": "2027-01-21",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 149.0,
+   "preco_min": 49.0
   },
   {
    "id": "sc-62291",
@@ -47693,7 +47721,19 @@
    "organizador": "Saúde Sports",
    "site": "https://www.ticketsports.com.br/e/6%C2%AA+MARGINAL+PINHEIROS+RUN-89423",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/GUASV7EHODU96HHDHW6Y5G7SPGTBPUBFM6JU35V1VY840Z4ZJ5.png",
-   "endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil"
+   "endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil",
+   "inscricoes_ate": "2027-01-23",
+   "kit": [
+    "Medalha",
+    "Frutas/lanche"
+   ],
+   "medalha_foto": "https://www.ticketsports.com.br/_next/image?url=https%3A%2F%2Fcdn.ticketsports.com.br%2Fticketagora%2Fimages%2FGUASV7EHODU96HHDHW6Y5G7SPGTBPUBFM6JU35V1VY840Z4ZJ5.png&w=1920&q=75",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    2.857,
+    1.857,
+    0.376
+   ]
   },
   {
    "id": "sp-65490",
@@ -49401,7 +49441,13 @@
    "organizador": "Saúde Sports",
    "site": "https://www.ticketsports.com.br/e/2%C2%AA+CORRIDA+ECO+RUN+DO+VERDE-89424",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/3JO2M9H7BVGX6TZIZZEEAGSHYMQD2PZ8HGHH2HZSVRWQQPL3SX.png",
-   "endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil"
+   "endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil",
+   "inscricoes_ate": "2027-01-29",
+   "kit": [
+    "Medalha"
+   ],
+   "medalha_foto": "https://cdn.ticketsports.com.br/ticketagora/images/3JO2M9H7BVGX6TZIZZEEAGSHYMQD2PZ8HGHH2HZSVRWQQPL3SX.png",
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "sp-67090",
@@ -49423,7 +49469,11 @@
    "organizador": "Saúde Sports",
    "site": "https://www.ticketsports.com.br/e/3%C2%AA+NIGHT+RUN+ROTA+NOTURNA-89426",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/OMSGC8G3BKPJVU9DRSX4W0LJAHU727KX57MH2JODUXRESXDCY5.png",
-   "endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil"
+   "endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil",
+   "inscricoes_ate": "2027-01-29",
+   "kit": [
+    "Medalha"
+   ]
   },
   {
    "id": "sp-66933",
@@ -51790,7 +51840,22 @@
    "lat": -22.5174,
    "lon": -41.9475,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/UEHONX34M1CSILG0OEOXWY6UU7SY5NM5X3YN5DHC0GJICJMBCW.png",
-   "endereco": "Rio das Ostras/RJ, Rio das Ostras, RJ, Brasil"
+   "endereco": "Rio das Ostras/RJ, Rio das Ostras, RJ, Brasil",
+   "inscricoes_ate": "2027-01-29",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 159.9,
+   "preco_min": 69.9,
+   "medalha_foto": "https://cdn.ticketsports.com.br/ticketagora/images/UEHONX34M1CSILG0OEOXWY6UU7SY5NM5X3YN5DHC0GJICJMBCW.png",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    5.042,
+    2.945,
+    0.852
+   ]
   },
   {
    "id": "rj-65355",
@@ -52537,7 +52602,23 @@
    "lat": -23.5235,
    "lon": -46.8407,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/3CHD3TSSK95AXZWJL3Y7AAUJ0TCVRVJPLCXE9HXEDW4DJYA0ZV.png",
-   "endereco": "Avenida Desembargador Doutor Eduardo Cunha de Abreu s/n, Carapicuíba, SP, Brasil"
+   "endereco": "Avenida Desembargador Doutor Eduardo Cunha de Abreu s/n, Carapicuíba, SP, Brasil",
+   "inscricoes_ate": "2027-01-25",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 90.0,
+   "preco_min": 50.0,
+   "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/89430/5818a8b0f18b472e858239d1356cfda3639336380286888523.png",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.431,
+    0.431,
+    0.0
+   ]
   },
   {
    "id": "sp-65578",
@@ -54253,8 +54334,12 @@
    "preco_max": 39.9,
    "cartaz": "https://runlife-events-banners.s3.sa-east-1.amazonaws.com/uploads/production/banners/4bbc55e7-089a-4695-9f65-2f413e6160e9_1001501949_thumbnail.webp",
    "endereco": "Lagoa do Modumbim, Fortaleza, CE",
-   "instagram": [
-    "https://www.instagram.com/runlife_inscricoes/"
+   "medalha_foto": "https://runlife-events-banners.s3.sa-east-1.amazonaws.com/uploads/production/banners/4bbc55e7-089a-4695-9f65-2f413e6160e9_1001501949_thumbnail.webp",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    2.546,
+    0.465,
+    0.377
    ]
   },
   {
@@ -55254,7 +55339,7 @@
    "lon": -54.7551,
    "inscricoes_ate": "2027-02-12",
    "preco_max": 100.0,
-   "preco_min": 100.0
+   "preco_min": 55.5
   },
   {
    "id": "ms-63820",
@@ -58900,8 +58985,8 @@
     "Medalha",
     "Hidratação"
    ],
-   "preco_max": 75.9,
-   "preco_min": 75.9
+   "preco_max": 80.0,
+   "preco_min": 80.0
   },
   {
    "id": "pr-xac2f266c",
@@ -58953,7 +59038,25 @@
    "lat": -25.4195,
    "lon": -49.2646,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/24OMNBLTA14BKSJDFRXPU05SUKYBGP4NBYKA1EFWCB09J2SMAI.png",
-   "endereco": "Universidade Positivo: Rua Prof. Pedro Viriato Parigot de Souza, 5300, Curitiba, PR, Brasil"
+   "endereco": "Universidade Positivo: Rua Prof. Pedro Viriato Parigot de Souza, 5300, Curitiba, PR, Brasil",
+   "inscricoes_ate": "2027-02-15",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Boné/viseira",
+    "Hidratação"
+   ],
+   "preco_max": 119.8,
+   "preco_min": 25.0,
+   "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/89444/989b443862224d119a55b0b82c4acea0639336188546460289.png",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.0,
+    0.0,
+    0.0
+   ]
   },
   {
    "id": "pr-67047",
@@ -66381,14 +66484,15 @@
    "lat": -30.0318,
    "lon": -51.2065,
    "cartaz": "https://brrtpldbzjmlmsstiruf.supabase.co/storage/v1/object/public/event-banners/1797435557813-uq4d7r69ft.png",
-   "encerradas": true,
    "instagram": [
     "https://www.instagram.com/nexteventos.oficial/"
    ],
    "kit": [
     "Camiseta",
     "Medalha"
-   ]
+   ],
+   "preco_max": 119.0,
+   "preco_min": 29.5
   },
   {
    "id": "rs-x5d32f3bf",
@@ -82333,7 +82437,17 @@
    "site": "https://ticketez.com.br/events/corrida-da-fap-domingos-martins",
    "origem": "site",
    "lat": -20.3603,
-   "lon": -40.6594
+   "lon": -40.6594,
+   "endereco": "China Park Eco Resort, Domingos Martins, ES",
+   "inscricoes_ate": "2027-01-31",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Chip",
+    "Seguro"
+   ],
+   "preco_max": 129.0,
+   "preco_min": 64.5
   },
   {
    "id": "es-x1d93bf6e",
@@ -82437,12 +82551,13 @@
     "Frutas/lanche",
     "Seguro"
    ],
-   "medalha_foto": "https://meiamaratona.cataratasdoiguacu.com.br/wp-content/uploads/2026/12/medalhas4-pedra-1142.webp",
+   "medalha_foto": "https://meiamaratona.cataratasdoiguacu.com.br/wp-content/uploads/2026/12/medalha-10k-1120.webp",
    "cartaz": "https://meiamaratona.cataratasdoiguacu.com.br/wp-content/uploads/2026/12/og-cataratas.jpg",
    "instagram": [
     "https://www.instagram.com/meiadascataratas/"
    ],
-   "endereco": "Parque Nacional do Iguaçu, Foz do Iguaçu, PR"
+   "endereco": "Parque Nacional do Iguaçu, Foz do Iguaçu, PR",
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "rn-x641e5254",
@@ -91166,7 +91281,18 @@
    "lat": -23.1896,
    "lon": -45.8841,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/VHG92Z9YVIWBFOXN93M08XQCPDTYM9RNM8M1XAMQC1N009IIEM.png",
-   "endereco": "Paço Municipal de São José dos Campos: Av. Teotônio Vilela, São José dos Campos, SP, Brasil"
+   "endereco": "Paço Municipal de São José dos Campos: Av. Teotônio Vilela, São José dos Campos, SP, Brasil",
+   "inscricoes_ate": "2027-09-07",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "preco_max": 285.0,
+   "preco_min": 97.5
   },
   {
    "id": "rs-x7bca3e69",
