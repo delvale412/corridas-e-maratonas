@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-25T03:28:53+00:00",
+ "coletado_em": "2026-12-25T03:35:09+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -9,16 +9,16 @@
  "com_aviso": {
   "realizadas": 884,
   "canceladas": 5,
-  "inscricoes_encerradas": 216
+  "inscricoes_encerradas": 217
  },
  "cobertura": {
   "com_link_inscricao": 3334,
-  "com_valor": 1774,
-  "com_kit": 1920,
-  "com_foto_medalha": 425,
-  "com_foto_kit": 312,
-  "com_cartaz": 1633,
-  "com_instagram": 1393
+  "com_valor": 1780,
+  "com_kit": 1928,
+  "com_foto_medalha": 429,
+  "com_foto_kit": 313,
+  "com_cartaz": 1634,
+  "com_instagram": 1398
  },
  "estados_com_erro": [],
  "provas": [
@@ -27505,7 +27505,8 @@
    "origem": "site",
    "lat": -15.286,
    "lon": -59.0683,
-   "cartaz": "https://i9cronometragem.com.br/og/events/e0cdd419-5072-4d2d-a05a-acc9b199121e.jpg?v=1797865953629"
+   "cartaz": "https://i9cronometragem.com.br/og/events/e0cdd419-5072-4d2d-a05a-acc9b199121e.jpg?v=1797865953629",
+   "encerradas": true
   },
   {
    "id": "pa-xa17c4d15",
@@ -30244,7 +30245,8 @@
    "origem": "site",
    "lat": -2.5387,
    "lon": -44.2825,
-   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1798033288436x664115062577393400/1000662076.png"
+   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1798033288436x664115062577393400/1000662076.png",
+   "encerradas": true
   },
   {
    "id": "mg-x9956e067",
@@ -32128,7 +32130,10 @@
    "lon": -36.4966,
    "largada": "Relógio das Flores",
    "organizador": "Corredores GUS",
-   "site": "https://eventosesportes.com.br/290/Longao-Raiz"
+   "site": "https://eventosesportes.com.br/290/Longao-Raiz",
+   "instagram": [
+    "https://www.instagram.com/_u/"
+   ]
   },
   {
    "id": "pi-xbded53ad",
@@ -32441,7 +32446,6 @@
    "site": "https://www.ticketsports.com.br/e/CORRIDA+DE+SANTO+AMARO+2027-89287",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/RKIFHZXWXXLEY91H3ZJC1TW6CBT91ZNJC0D0LNBVUW6K68TMXS.png",
    "endereco": "TOTEM EU AMO PARIPUEIRA: RUA PROFESSOR JAIR MENDONÇA 1, S/N, Paripueira, AL, Brasil",
-   "encerradas": true,
    "inscricoes_ate": "2027-01-04"
   },
   {
@@ -39641,6 +39645,13 @@
    "cartaz": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1747_752926820261223_leve.jpg?v=1798028110",
    "instagram": [
     "https://www.instagram.com/corridaobr/"
+   ],
+   "medalha_foto": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1747_752926820261223_leve.jpg?v=1798028110",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.02,
+    0.0,
+    0.531
    ]
   },
   {
@@ -56333,7 +56344,13 @@
    "cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/og/corrida-de-natal-1790347887699.webp",
    "endereco": "Emdurbi, Marília, SP",
    "local_lat": -22.2207608993373,
-   "local_lon": -49.9394191560993
+   "local_lon": -49.9394191560993,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Hidratação",
+    "Frutas/lanche"
+   ]
   },
   {
    "id": "sp-x1f4d1ba3",
@@ -58215,7 +58232,12 @@
    "cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/cover/1-treinao-de-corrida-da-academia-leo-fitness-1797534156510.avif",
    "endereco": "Av. Antônio Perto Siqueira (Av. Nova), em frente à quadra da Várzea, Citrolândia, Betim/MG, Betim, MG",
    "local_lat": -20.0261718,
-   "local_lon": -44.2276589
+   "local_lon": -44.2276589,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito"
+   ]
   },
   {
    "id": "mg-66907",
@@ -59287,7 +59309,13 @@
    "lat": -21.7622,
    "lon": -41.3181,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/93VOVNMNO9O9HNA5DYS1SM63JCIXGOVJ2GVRBBM84L0ZG9YDYI.png",
-   "endereco": "Lagoa de Cima: Estrada São Benedito, 17, Campos dos Goytacazes, RJ, Brasil"
+   "endereco": "Lagoa de Cima: Estrada São Benedito, 17, Campos dos Goytacazes, RJ, Brasil",
+   "inscricoes_ate": "2027-02-17",
+   "kit": [
+    "Medalha"
+   ],
+   "preco_max": 119.9,
+   "preco_min": 99.9
   },
   {
    "id": "rj-66830",
@@ -62971,7 +62999,11 @@
    "cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/og/corre-ele-corre-ela-1797638171547.webp",
    "endereco": "Praça em Frente ao Supermarketing, Belford Roxo, RJ",
    "local_lat": -22.7443965,
-   "local_lon": -43.387124
+   "local_lon": -43.387124,
+   "kit": [
+    "Medalha",
+    "Hidratação"
+   ]
   },
   {
    "id": "rj-66092",
@@ -64607,7 +64639,13 @@
    "lat": -20.5531,
    "lon": -48.5698,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/EXXESRYZL2V9MVV1R3ZCHDLGCQ9BJ9YTJOHYXTJH3Z45BZGP36.png",
-   "endereco": "PARQUE DO PEAO DE BARRETOS:  ROD BRIGADEIRO FARIA LIMA, KM 428, Barretos, SP, Brasil"
+   "endereco": "PARQUE DO PEAO DE BARRETOS:  ROD BRIGADEIRO FARIA LIMA, KM 428, Barretos, SP, Brasil",
+   "inscricoes_ate": "2027-03-02",
+   "kit": [
+    "Camiseta",
+    "Número de peito",
+    "Chip"
+   ]
   },
   {
    "id": "sp-x0198ab2f",
@@ -64714,6 +64752,13 @@
    "cartaz": "https://sportingcrono.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-11.59.21.jpeg",
    "instagram": [
     "https://www.instagram.com/sporting.crono/"
+   ],
+   "medalha_foto": "https://sportingcrono.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-22-at-11.59.21.jpeg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.987,
+    0.494,
+    1.014
    ]
   },
   {
@@ -66633,7 +66678,11 @@
    "site": "https://uticket.com.br/event/2-corrida-vale-do-maquine/01MIT2BU04YIFS",
    "origem": "site",
    "lat": -29.6798,
-   "lon": -50.2079
+   "lon": -50.2079,
+   "cartaz": "https://img.uticket.com.br/event/01MIT2BU04YIFS/",
+   "endereco": "Balneário Municipal de Maquiné, RS, 484, 2076, Maquiné",
+   "preco_max": 95.0,
+   "preco_min": 95.0
   },
   {
    "id": "rs-x2ae3fdf0",
@@ -68204,7 +68253,13 @@
    "site": "https://www.braziltiming.com.br/evento/corre-alto-santo-2027",
    "origem": "site",
    "lat": -5.5089,
-   "lon": -38.2743
+   "lon": -38.2743,
+   "inscricoes_ate": "2027-03-08",
+   "instagram": [
+    "https://www.instagram.com/wanbrazil48/"
+   ],
+   "preco_max": 89.9,
+   "preco_min": 44.95
   },
   {
    "id": "ce-x4005657e",
@@ -71786,7 +71841,19 @@
    "site": "https://www.racems.com.br/evento/858/3-corrida-de-sao-jose-padroeiro-de-ponta-pora",
    "origem": "site",
    "lat": -22.5296,
-   "lon": -55.7203
+   "lon": -55.7203,
+   "inscricoes_ate": "2027-03-14",
+   "instagram": [
+    "https://www.instagram.com/racems_crono/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 218.0,
+   "preco_min": 79.0
   },
   {
    "id": "mt-x87f34050",
@@ -79260,7 +79327,26 @@
    "site": "https://jrticket.store/eventos/1-corrida-do-xiko-arraia-run-klc6",
    "origem": "site",
    "lat": -1.298,
-   "lon": -47.9167
+   "lon": -47.9167,
+   "instagram": [
+    "https://www.instagram.com/forrodoxiko/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "kit_foto": "https://c--5d53518b-40cf-4dc6-a8cb-284012fdc68c-prod.lovable.cloud/storage/v1/object/sign/events/7b73e82b-5639-4580-a6a2-6ab6730eb8b1/1797425701878-12casv.png?token=eyJraWQiOiI2N2JiOTZkYi01MGM0LTRkMDYtOTUxMi01ODUxZjZhMWI1MDEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJldmVudHMvN2I3M2U4MmItNTYzOS00NTgwLWE2YTItNmFiNjczMGViOGIxLzE3OTc0MjU3MDE4NzgtMTJjYXN2LnBuZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTc0MjU3MDUsImV4cCI6MjExMjc4NTcwNX0.G_usjLsXu2r4SZi66CutxnNFqfm_gUMozR6Z8M5cfIk",
+   "preco_max": 100.0,
+   "preco_min": 40.0,
+   "medalha_foto": "https://c--5d53518b-40cf-4dc6-a8cb-284012fdc68c-prod.lovable.cloud/storage/v1/object/sign/events/7b73e82b-5639-4580-a6a2-6ab6730eb8b1/1797425701878-12casv.png?token=eyJraWQiOiI2N2JiOTZkYi01MGM0LTRkMDYtOTUxMi01ODUxZjZhMWI1MDEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJldmVudHMvN2I3M2U4MmItNTYzOS00NTgwLWE2YTItNmFiNjczMGViOGIxLzE3OTc0MjU3MDE4NzgtMTJjYXN2LnBuZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTc0MjU3MDUsImV4cCI6MjExMjc4NTcwNX0.G_usjLsXu2r4SZi66CutxnNFqfm_gUMozR6Z8M5cfIk",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.429,
+    0.333,
+    0.138
+   ]
   },
   {
    "id": "pb-67041",
@@ -84372,7 +84458,16 @@
    "lat": -25.4525,
    "lon": -49.529,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/2496NXEFZS2CCYT2RS003K9LQGLH751TLQQ98PZRPMN5I87BD6.png",
-   "endereco": "Antônio Lacerda Braga - Vila Olímpica: Rua Centenário, 2024, Campo Largo, PR, Brasil"
+   "endereco": "Antônio Lacerda Braga - Vila Olímpica: Rua Centenário, 2024, Campo Largo, PR, Brasil",
+   "inscricoes_ate": "2027-05-15",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 129.9,
+   "preco_min": 49.9
   },
   {
    "id": "pr-x145f74d6",
@@ -88149,7 +88244,14 @@
    "instagram": [
     "https://www.instagram.com/aaspsorocaba/"
    ],
-   "endereco": "Sorocaba e Região, Sorocaba, SP"
+   "endereco": "Sorocaba e Região, Sorocaba, SP",
+   "medalha_foto": "https://spsrun.com.br/storage/corridas/1797803309_base-81-site.jpeg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    3.318,
+    2.318,
+    0.859
+   ]
   },
   {
    "id": "sp-x78eec421",
@@ -91921,7 +92023,11 @@
    "site": "https://www.race83.com.br/evento/3-corrida-de-rua-sem-limites-night-run-2026",
    "origem": "site",
    "lat": -7.3317,
-   "lon": -35.3317
+   "lon": -35.3317,
+   "inscricoes_ate": "2027-09-17",
+   "instagram": [
+    "https://www.instagram.com/83race/"
+   ]
   },
   {
    "id": "ba-x49453311",
