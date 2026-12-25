@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-24T03:40:58+00:00",
+ "coletado_em": "2026-12-25T03:01:55+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -7,9 +7,9 @@
  "total": 3316,
  "dos_sites_de_inscricao": 1558,
  "com_aviso": {
-  "realizadas": 878,
+  "realizadas": 884,
   "canceladas": 5,
-  "inscricoes_encerradas": 208
+  "inscricoes_encerradas": 209
  },
  "cobertura": {
   "com_link_inscricao": 3311,
@@ -25698,7 +25698,8 @@
    "cartaz": "https://images.sympla.com.br/6b2308fe6fbac-lg.png",
    "endereco": "R. Prof. Moacir Gomes de Freitas, 688, Rua Professor Moacir Gomes de Freitas 688, São Luiz, Belo Horizonte - MG",
    "local_lat": -19.87241,
-   "local_lon": -43.97387
+   "local_lon": -43.97387,
+   "realizada": true
   },
   {
    "id": "mg-65210",
@@ -25735,7 +25736,8 @@
    ],
    "endereco": "Rua Princesa Diana, Nova Lima, Minas Gerais",
    "local_lat": -20.162704232834514,
-   "local_lon": -43.95347177982331
+   "local_lon": -43.95347177982331,
+   "realizada": true
   },
   {
    "id": "pr-xc8ffe317",
@@ -25755,7 +25757,8 @@
    "lon": -51.1691,
    "instagram": [
     "https://www.instagram.com/disposicao/"
-   ]
+   ],
+   "realizada": true
   },
   {
    "id": "sp-65788",
@@ -25782,7 +25785,8 @@
    "cartaz": "https://images.sympla.com.br/6afb2fdaa3a44-lg.png",
    "endereco": "Praia Grande  / Canto do Forte / areia, Avenida Presidente Castelo Branco 11700, Canto do forte, Praia Grande - SP",
    "local_lat": -24.0441,
-   "local_lon": -46.51057
+   "local_lon": -46.51057,
+   "realizada": true
   },
   {
    "id": "sp-66313",
@@ -25813,7 +25817,8 @@
     2.637,
     1.227,
     0.0
-   ]
+   ],
+   "realizada": true
   },
   {
    "id": "sp-64951",
@@ -25837,7 +25842,8 @@
    "cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/1793131174185CORRIDADENATALRUN5KMappimage.jpeg",
    "instagram": [
     "https://www.instagram.com/oticketplay/"
-   ]
+   ],
+   "realizada": true
   },
   {
    "id": "df-66022",
@@ -29184,7 +29190,8 @@
     "Medalha"
    ],
    "preco_max": 109.0,
-   "preco_min": 109.0
+   "preco_min": 109.0,
+   "encerradas": true
   },
   {
    "id": "sp-66049",
@@ -30000,7 +30007,8 @@
    "inscricoes_ate": "2026-12-24",
    "kit": [
     "Medalha"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "ap-65646",

@@ -6248,25 +6248,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"mg-65210": {
-"cartaz": "https://img.atletis.com.br/800x800,fit/eventos/223/297/4d8/HSZGJ17TFK3-8L67.jpg",
-"endereco": "Rua Princesa Diana, Nova Lima, Minas Gerais",
-"instagram": [
-"https://www.instagram.com/desafio_solidario_alphaville/"
-],
-"kit": [
-"Camiseta",
-"Medalha",
-"Hidratação"
-],
-"local_lat": -20.162704232834514,
-"local_lon": -43.95347177982331,
-"preco_max": 145.0,
-"preco_min": 100.0,
-"site": "https://www.atletis.com.br/evento/desafio-solidario-alphaville-2026-9817",
-"versao": 7,
-"visto": "2026-12-24"
-},
 "mg-65241": {
 "cartaz": "https://static.wixstatic.com/media/72b0e3_e735917acd56442cb5d4d9753a3e970c~mv2.jpeg/v1/fill/w_1024,h_1024,al_c,q_85/72b0e3_e735917acd56442cb5d4d9753a3e970c~mv2.jpeg",
 "endereco": "Santa Rita do Sapucaí",
@@ -7049,21 +7030,6 @@
 "mg-66857": {
 "bloqueado": true,
 "site": "https://www.atleta.app/evento/2-trail-running-circuito-na-lama",
-"versao": 7,
-"visto": "2026-12-24"
-},
-"mg-66903": {
-"cartaz": "https://images.sympla.com.br/6b2308fe6fbac-lg.png",
-"endereco": "R. Prof. Moacir Gomes de Freitas, 688, Rua Professor Moacir Gomes de Freitas 688, São Luiz, Belo Horizonte - MG",
-"gratuita": true,
-"kit": [
-"Sacola/mochila",
-"Hidratação",
-"Frutas/lanche"
-],
-"local_lat": -19.87241,
-"local_lon": -43.97387,
-"site": "https://www.sympla.com.br/evento/minas-trail-treinao-de-natal/3672598",
 "versao": 7,
 "visto": "2026-12-24"
 },
@@ -13686,11 +13652,6 @@
 "versao": 7,
 "visto": "2026-12-24"
 },
-"pr-xc8ffe317": {
-"site": "https://disposicao.com.br/jesus-run-2026",
-"versao": 7,
-"visto": "2026-12-24"
-},
 "pr-xd60bba0a": {
 "cartaz": "https://desafiobraves.com.br/wp-content/uploads/2026/05/Img-Social.jpg",
 "kit": [
@@ -19478,15 +19439,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"sp-64951": {
-"cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/1793131174185CORRIDADENATALRUN5KMappimage.jpeg",
-"instagram": [
-"https://www.instagram.com/oticketplay/"
-],
-"site": "https://oticketplay.com.br/event/corrida-de-natal-run-5km",
-"versao": 7,
-"visto": "2026-12-24"
-},
 "sp-65005": {
 "site": "https://www.incentivoesporte.com.br/#/evento/th--sbt-ferreira-run",
 "versao": 7,
@@ -19827,18 +19779,6 @@
 "versao": 7,
 "visto": "2026-12-19"
 },
-"sp-65788": {
-"cartaz": "https://images.sympla.com.br/6afb2fdaa3a44-lg.png",
-"endereco": "Praia Grande  / Canto do Forte / areia, Avenida Presidente Castelo Branco 11700, Canto do forte, Praia Grande - SP",
-"kit": [
-"Frutas/lanche"
-],
-"local_lat": -24.0441,
-"local_lon": -46.51057,
-"site": "https://www.sympla.com.br/evento/o-ultimo-treinao-desafio-natal-5k/3656694",
-"versao": 7,
-"visto": "2026-12-24"
-},
 "sp-65802": {
 "cartaz": "https://images.sympla.com.br/6b22af6f4ae45-lg.jpg",
 "endereco": "Parque Cidade de Toronto, Avenida Cardeal Motta 84, City América, São Paulo - SP",
@@ -20089,14 +20029,6 @@
 "site": "https://www.ticketsports.com.br/e/PROJETO+RECICLANDO+ESPERAN%C3%87A-89208",
 "versao": 7,
 "visto": "2026-12-19"
-},
-"sp-66313": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/YFOUZIJYAJ82PUMW8FFEBH9KSMI46WJOP0X4CDGQ8MRL4GT1RA.png",
-"encerradas": true,
-"endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil",
-"site": "https://www.ticketsports.com.br/e/1%C2%AA+NATAL+RUN-89245",
-"versao": 7,
-"visto": "2026-12-24"
 },
 "sp-66357": {
 "cartaz": "https://www.corridaderuasuperacao.com.br/eventos/913-28693.jpeg",
