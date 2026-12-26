@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-25T03:35:09+00:00",
+ "coletado_em": "2026-12-26T02:56:50+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -7,9 +7,9 @@
  "total": 3339,
  "dos_sites_de_inscricao": 1581,
  "com_aviso": {
-  "realizadas": 884,
-  "canceladas": 5,
-  "inscricoes_encerradas": 217
+  "realizadas": 888,
+  "canceladas": 4,
+  "inscricoes_encerradas": 215
  },
  "cobertura": {
   "com_link_inscricao": 3334,
@@ -25875,7 +25875,8 @@
    "instagram": [
     "https://www.instagram.com/justacoffeebr/",
     "https://www.instagram.com/sporticketsbr/"
-   ]
+   ],
+   "realizada": true
   },
   {
    "id": "mg-xab0ab3c2",
@@ -25900,7 +25901,8 @@
    "cartaz": "https://images.sympla.com.br/6b2bc43ab374a-lg.jpg",
    "endereco": "Studio For Life, Rua Juvenal de Melo Senra 385, Belo Horizonte - MG",
    "local_lat": -19.97396,
-   "local_lon": -43.94185
+   "local_lon": -43.94185,
+   "realizada": true
   },
   {
    "id": "rs-x0ac0659d",
@@ -25930,7 +25932,8 @@
    "cartaz": "https://cdn.prod.website-files.com/6565f5488290853d5c932b76/66b667db85e9168bef773003_thumb-mea.webp",
    "instagram": [
     "https://www.instagram.com/memorialdaevolucaoagricola/"
-   ]
+   ],
+   "realizada": true
   },
   {
    "id": "rs-x14f1f049",
@@ -25953,7 +25956,8 @@
    "cartaz": "https://images.sympla.com.br/6b0deca508b4a-lg.jpg",
    "endereco": "Bar 1, Avenida Central 2060, XANGRI-LÁ, Xangri-lá - RS",
    "local_lat": -29.77418,
-   "local_lon": -50.04266
+   "local_lon": -50.04266,
+   "realizada": true
   },
   {
    "id": "ce-63460",
