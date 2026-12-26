@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-26T03:20:36+00:00",
+ "coletado_em": "2026-12-26T03:29:37+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -8,17 +8,17 @@
  "dos_sites_de_inscricao": 1591,
  "com_aviso": {
   "realizadas": 887,
-  "canceladas": 5,
-  "inscricoes_encerradas": 233
+  "canceladas": 6,
+  "inscricoes_encerradas": 235
  },
  "cobertura": {
   "com_link_inscricao": 3344,
-  "com_valor": 1791,
-  "com_kit": 1936,
-  "com_foto_medalha": 429,
+  "com_valor": 1795,
+  "com_kit": 1947,
+  "com_foto_medalha": 432,
   "com_foto_kit": 315,
-  "com_cartaz": 1651,
-  "com_instagram": 1407
+  "com_cartaz": 1652,
+  "com_instagram": 1414
  },
  "estados_com_erro": [],
  "provas": [
@@ -26065,13 +26065,13 @@
    "lon": -49.5735,
    "largada": "Orla De Breu Branco",
    "site": "https://www.chipbreubranco.com.br/evento/8261/circuito-dos-chips-night-run-edicao-corra-com-a-monica",
+   "encerradas": true,
    "inscricoes_ate": "2026-12-25",
    "kit": [
     "Chip"
    ],
    "preco_max": 85.0,
-   "preco_min": 60.0,
-   "encerradas": true
+   "preco_min": 60.0
   },
   {
    "id": "pe-62756",
@@ -26087,7 +26087,19 @@
    "link": "https://www.corridasbr.com.br/PE/mostracorrida.asp?escolha=62756",
    "lat": -8.4152,
    "lon": -37.0577,
-   "site": "https://eventosesportes.com.br/241/2-Edicao-Corrida-da-Virada"
+   "site": "https://eventosesportes.com.br/241/2-Edicao-Corrida-da-Virada",
+   "encerradas": true,
+   "instagram": [
+    "https://www.instagram.com/_u/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Frutas/lanche"
+   ]
   },
   {
    "id": "pi-66494",
@@ -26298,11 +26310,10 @@
     "Camiseta",
     "Medalha",
     "Número de peito",
-    "Chip",
-    "Hidratação"
+    "Chip"
    ],
    "preco_max": 225.0,
-   "preco_min": 50.0
+   "preco_min": 65.0
   },
   {
    "id": "sc-67062",
@@ -27066,7 +27077,8 @@
    "origem": "site",
    "lat": -7.5226,
    "lon": -39.114,
-   "inscricoes_ate": "2026-12-26",
+   "encerradas": true,
+   "inscricoes_ate": "2026-12-25",
    "kit": [
     "Camiseta",
     "Medalha",
@@ -27139,6 +27151,7 @@
    "organizador": "Silvert Atletismo",
    "site": "https://centraldacorrida.com.br/evento/corrida-juscelinense-2026",
    "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1794916584026x414979311278640400/WhatsApp%20Image%202026-11-17%20at%2008.37.51.jpeg",
+   "encerradas": true,
    "kit": [
     "Número de peito"
    ]
@@ -27715,6 +27728,7 @@
    "largada": "Praça do Tucunaré",
    "organizador": "Prefeitura Municipal",
    "site": "https://www.superachipcrono.com.br/evento/4125/1-corrida-aniversario-da-cidade-de-tucurui",
+   "encerradas": true,
    "inscricoes_ate": "2026-12-26",
    "instagram": [
     "https://www.instagram.com/superarunningcameta/"
@@ -27779,7 +27793,15 @@
    "lat": -8.8843,
    "lon": -36.2902,
    "largada": "Espaço de Estética Izabel Barreto",
-   "site": "https://eventosesportes.com.br/282/Ultimo-Corre-do-Ano"
+   "site": "https://eventosesportes.com.br/282/Ultimo-Corre-do-Ano",
+   "encerradas": true,
+   "instagram": [
+    "https://www.instagram.com/_u/"
+   ],
+   "kit": [
+    "Medalha",
+    "Frutas/lanche"
+   ]
   },
   {
    "id": "pe-67026",
@@ -29165,7 +29187,7 @@
    "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/AV6H6M9HZYV5QMET14RISNUCMOP2VAS5G1Q991DYEOEB4ROGFG.png",
    "endereco": "AV MAURILIO BIAGI: AV MAURILIO BIAGI, S/N, Ribeirão Preto, SP, Brasil",
-   "inscricoes_ate": "2026-12-24",
+   "inscricoes_ate": "2026-12-25",
    "kit": [
     "Camiseta",
     "Medalha"
@@ -30549,7 +30571,7 @@
    "largada": "Av. Brasil",
    "site": "https://www.paguecorridas.com.br/evento/1775/run-da-virada-2026-2027",
    "encerradas": true,
-   "inscricoes_ate": "2026-12-28",
+   "inscricoes_ate": "2026-12-22",
    "instagram": [
     "https://www.instagram.com/paguecorridas/"
    ],
@@ -30715,7 +30737,7 @@
     "Chip",
     "Hidratação"
    ],
-   "preco_max": 189.99,
+   "preco_max": 169.99,
    "preco_min": 10.0
   },
   {
@@ -30970,7 +30992,7 @@
    "site": "https://www.ticketsports.com.br/e/CORRIDA+DA+VIRADA+DE+S%C3%83O+JOS%C3%89-89163",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/XEZ5KLP7AI2B57U2NPTHX4YYDELOB35V87WTO386WNQK60JK8S.png",
    "endereco": "Beira-Mar de São José, São José, SC, Brasil",
-   "inscricoes_ate": "2026-12-25",
+   "inscricoes_ate": "2026-12-29",
    "kit": [
     "Camiseta",
     "Medalha",
@@ -30981,8 +31003,7 @@
     "Frutas/lanche"
    ],
    "preco_max": 139.0,
-   "preco_min": 59.0,
-   "encerradas": true
+   "preco_min": 59.0
   },
   {
    "id": "sc-59887",
@@ -31003,7 +31024,7 @@
    "largada": "Beira Mar Continental",
    "organizador": "MK Eventos e Corridas",
    "site": "https://www.maissport.com.br/evento/corrida-da-virada-2026",
-   "inscricoes_ate": "2026-12-25",
+   "inscricoes_ate": "2026-12-26",
    "instagram": [
     "https://www.instagram.com/mais_esporte_eventosesportivos/"
    ],
@@ -31015,8 +31036,7 @@
     "Sacola/mochila"
    ],
    "preco_max": 139.0,
-   "preco_min": 59.0,
-   "encerradas": true
+   "preco_min": 59.0
   },
   {
    "id": "sp-66386",
@@ -31707,7 +31727,11 @@
    "site": "https://uticket.com.br/event/corre-sunset/01MI0U9QJJKL1O",
    "origem": "site",
    "lat": -7.934,
-   "lon": -34.8684
+   "lon": -34.8684,
+   "cartaz": "https://img.uticket.com.br/event/01MI0U9QJJKL1O/",
+   "endereco": "Veneza Water Park, Avenida Doutor Cláudio José Gueiros Leite, 10050, Paulista, PE",
+   "preco_max": 139.0,
+   "preco_min": 109.0
   },
   {
    "id": "pr-66528",
@@ -35250,7 +35274,24 @@
    "lat": -8.4152,
    "lon": -37.0577,
    "largada": "Rua Neto Cavalcanti",
-   "site": "https://eventosesportes.com.br/291/Corrida-Olimpiadas-Jovens"
+   "site": "https://eventosesportes.com.br/291/Corrida-Olimpiadas-Jovens",
+   "instagram": [
+    "https://www.instagram.com/_u/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito"
+   ],
+   "preco_max": 65.0,
+   "preco_min": 65.0,
+   "medalha_foto": "https://api.eventosesportes.com.br/eb-api/v1/downloads/img-detalhe/760",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.984,
+    0.984,
+    1.373
+   ]
   },
   {
    "id": "pe-66123",
@@ -35269,7 +35310,10 @@
    "lat": -8.2328,
    "lon": -35.796,
    "largada": "Praça São Sebastião",
-   "site": "https://eventosesportes.com.br/292/IV-Corrida-e-Caminhada-de-Sao-Sebastiao-Bezerros-PE"
+   "site": "https://eventosesportes.com.br/292/IV-Corrida-e-Caminhada-de-Sao-Sebastiao-Bezerros-PE",
+   "instagram": [
+    "https://www.instagram.com/_u/"
+   ]
   },
   {
    "id": "pe-65027",
@@ -35349,7 +35393,19 @@
    "lat": -8.8824,
    "lon": -36.4966,
    "largada": "Japa Eventos",
-   "site": "https://eventosesportes.com.br/271/Corrida-Vale-Das-Colinas"
+   "site": "https://eventosesportes.com.br/271/Corrida-Vale-Das-Colinas",
+   "instagram": [
+    "https://www.instagram.com/_u/"
+   ],
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Frutas/lanche"
+   ],
+   "preco_max": 139.9,
+   "preco_min": 139.9
   },
   {
    "id": "pe-66633",
@@ -35368,7 +35424,16 @@
    "lat": -8.6579,
    "lon": -36.3293,
    "largada": "Paróquia Santa Mãe de Deus",
-   "site": "https://eventosesportes.com.br/297/1-CORRIDA-E-CAMINHADA-DA-SANTA-MAE-DE-DEUS"
+   "site": "https://eventosesportes.com.br/297/1-CORRIDA-E-CAMINHADA-DA-SANTA-MAE-DE-DEUS",
+   "instagram": [
+    "https://www.instagram.com/_u/"
+   ],
+   "kit": [
+    "Medalha",
+    "Número de peito"
+   ],
+   "preco_max": 50.0,
+   "preco_min": 50.0
   },
   {
    "id": "pe-64210",
@@ -35430,7 +35495,10 @@
    "cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/og/corrida-lacos-de-esperanca--2-1790962895547.webp",
    "endereco": "Igreja Adventista de Jardim Paulista   (Praça Anibal Fernandes, Jardim Paulista Baixo), Paulista, PE",
    "local_lat": -7.9508616,
-   "local_lon": -34.8964411
+   "local_lon": -34.8964411,
+   "kit": [
+    "Medalha"
+   ]
   },
   {
    "id": "pe-64301",
@@ -35486,20 +35554,13 @@
    "lon": -35.7481,
    "largada": "Pátio Da Usina",
    "site": "https://www.timecrono.com.br/evento/9538/2-corrida-de-sao-sebastiao",
-   "encerradas": true,
-   "inscricoes_ate": "2026-12-14",
    "instagram": [
     "https://www.instagram.com/timecronope/"
    ],
    "kit": [
-    "Medalha",
     "Número de peito",
-    "Chip",
-    "Hidratação",
-    "Frutas/lanche"
-   ],
-   "preco_max": 70.0,
-   "preco_min": 70.0
+    "Chip"
+   ]
   },
   {
    "id": "pe-64163",
@@ -35927,11 +35988,12 @@
    "lon": -44.0996,
    "largada": "Academia ProQuality",
    "site": "https://www.cronovr.com.br/corrida/312/pro-run",
+   "cancelada": true,
+   "encerradas": true,
+   "inscricoes_ate": "2026-12-31",
    "instagram": [
     "https://www.instagram.com/cronovr/"
-   ],
-   "preco_max": 89.9,
-   "preco_min": 89.9
+   ]
   },
   {
    "id": "rn-64904",
@@ -40632,7 +40694,10 @@
    "cartaz": "https://giroingressos.com.br/api/og-rules/87f8dc64-5c9f-4e43-94a9-1e5e6828ab96?v=q8q6s0-2.0.1",
    "endereco": "Avenida Nunes Sampaio, 631, Belford Roxo, RJ",
    "local_lat": -22.7504923,
-   "local_lon": -43.4216665
+   "local_lon": -43.4216665,
+   "kit": [
+    "Medalha"
+   ]
   },
   {
    "id": "rj-65343",
@@ -43658,7 +43723,7 @@
     "Squeeze/garrafa",
     "Hidratação"
    ],
-   "kit_foto": "https://grq09ypzhk2c.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/8ttIrx1MivcdOV1YVXzZgweT0TSuIgJ_NJojPzoVHjodWRW4Qo906EuCTujSpTyh/n/grq09ypzhk2c/b/quantoskm/o/evento-kit-capa/9ef82e76-7a29-4c99-9f6b-b586f7f1933c.jpg",
+   "kit_foto": "https://grq09ypzhk2c.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/8ttIrx1MivcdOV1YVXzZgweT0TSuIgJ_NJojPzoVHjodWRW4Qo906EuCTujSpTyh/n/grq09ypzhk2c/b/quantoskm/o/evento-kit-capa/f73d1a91-1097-4751-9afa-820f9cd57104.jpg",
    "preco_max": 149.0,
    "preco_min": 99.0
   },
@@ -46622,7 +46687,15 @@
    "lon": -35.5792,
    "instagram": [
     "https://www.instagram.com/natal_corridas/"
-   ]
+   ],
+   "inscricoes_ate": "2027-01-22",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 59.0,
+   "preco_min": 25.0
   },
   {
    "id": "rn-65223",
@@ -56640,7 +56713,14 @@
     "Medalha"
    ],
    "cartaz": "https://eventiabr.com.br/api/img?src=%2Fuploads%2Fevents%2F251%2Fbanner-1797006053104.webp&w=1200&f=jpeg",
-   "endereco": "Av. Senador Teotônio Vilela, 261 – Interlagos – São Paulo/SP – 04801-010, São Paulo, SP"
+   "endereco": "Av. Senador Teotônio Vilela, 261 – Interlagos – São Paulo/SP – 04801-010, São Paulo, SP",
+   "medalha_foto": "https://eventiabr.com.br/api/img?src=%2Fuploads%2Fevents%2F251%2Fbanner-1797006053104.webp&w=1200&f=jpeg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    2.546,
+    1.546,
+    0.377
+   ]
   },
   {
    "id": "sp-x96f5bc87",
@@ -57674,6 +57754,13 @@
    "instagram": [
     "https://www.instagram.com/web5.digital/",
     "https://www.instagram.com/crono.ms/"
+   ],
+   "medalha_foto": "https://cronoms.esp.br/uploads/eventos/25/5808324122026092908.jpeg?v=2026-12-25",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.431,
+    0.335,
+    0.706
    ]
   },
   {
@@ -58415,7 +58502,14 @@
    "cartaz": "https://giroingressos.com.br/api/og-rules/f1838e69-cc7b-4cbd-9b10-a2e4a6a31d56?v=1oysjie-2.0.1",
    "endereco": "Av. Antônio Perto Siqueira (Av. Nova), em frente à quadra da Várzea, Citrolândia, Betim/MG, Betim, MG",
    "local_lat": -20.0261718,
-   "local_lon": -44.2276589
+   "local_lon": -44.2276589,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Hidratação",
+    "Frutas/lanche"
+   ]
   },
   {
    "id": "mg-66907",
@@ -60757,7 +60851,7 @@
     "Número de peito",
     "Chip"
    ],
-   "preco_max": 85.0,
+   "preco_max": 95.0,
    "preco_min": 45.0
   },
   {
@@ -82082,7 +82176,11 @@
    "preco_min": 30.0,
    "preco_max": 75.0,
    "cartaz": "https://giroingressos.com.br/api/og-rules/66e81e7a-e816-4242-b256-c0cdcbd8bc58?v=29ql9a-2.0.1",
-   "endereco": "Arena Bola de Ouro, Patos de Minas, MG"
+   "endereco": "Arena Bola de Ouro, Patos de Minas, MG",
+   "kit": [
+    "Camiseta",
+    "Medalha"
+   ]
   },
   {
    "id": "mg-x6dfb620c",
@@ -84770,7 +84868,18 @@
    "site": "https://www.cronovr.com.br/corrida/324/2-corrida-de-santa-rita",
    "origem": "site",
    "lat": -22.5202,
-   "lon": -44.0996
+   "lon": -44.0996,
+   "instagram": [
+    "https://www.instagram.com/cronovr/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 89.9,
+   "preco_min": 89.9
   },
   {
    "id": "sc-x94486997",
