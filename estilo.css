@@ -236,7 +236,6 @@ h1 { margin-bottom: 18px; font-size: clamp(1.875rem, 1.2rem + 2.4vw, 3rem); font
 .fatos dd { padding-left: 26px; font-weight: 600; overflow-wrap: anywhere; }
 .fatos small { display: block; color: var(--suave); font-size: .875rem; font-weight: 400; }
 .secao h3 { margin-bottom: 12px; font-size: 1.0625rem; font-weight: 750; }
-.secao .acao + .busca-fotos { margin-top: 10px; }
 .kit { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px 16px; }
 .kit li { display: flex; align-items: center; gap: 10px; font-weight: 550; }
 .kit .ic { width: 22px; height: 22px; }
@@ -278,19 +277,9 @@ dialog::backdrop { background: rgb(12 13 16 / .55); }
 .mini .recorte { border-radius: 6px; }
 #foto-quadro.recorte { width: min(100%, 66dvh); margin: 0 auto; }
 
-/* ---------- quadro de busca do Google (só Instagram) ---------- */
+/* ---------- quadro oficial do Instagram ---------- */
 .instagram-post { display: block; width: min(100%, 420px); height: 560px; margin: 0 auto; border: 0; border-radius: 12px; background: #fff; }
-.busca-fotos-resultado { min-height: 120px; padding: 10px; overflow: hidden; border: 1px solid var(--linha); border-radius: 12px; background: #fff; color-scheme: light; }
-.busca-fotos-resultado + .nota { margin-top: 8px; }
-.busca-fotos-resultado .gsc-control-cse { padding: 0; border: 0; background: transparent; font-family: var(--fonte); }
-/* o Google abre os resultados numa janela por cima; aqui ficam encaixados */
-.busca-fotos-resultado .gsc-results-wrapper-overlay { position: static !important; width: auto !important; height: auto !important; max-height: 520px; margin: 0 !important; padding: 0 !important; box-shadow: none !important; overflow-y: auto !important; }
-.busca-fotos-resultado .gsc-results-close-btn, .busca-fotos-resultado .gsc-modal-background-image { display: none !important; }
-body.gsc-overflow-hidden { overflow: visible !important; } /* esse modo do Google trava a rolagem da página */
-.busca-fotos-resultado .sem-previa .gs-imagePreview { display: none !important; }
-.busca-fotos-resultado a.sem-previa::before { content: "Ver no Instagram"; display: inline-block; margin: 56px 16px 24px; padding: 12px 20px; border-radius: 10px; background: #15161a; color: #fff; font: 650 1rem var(--fonte); }
-.busca-fotos-resultado .gsc-result-info-container { display: none; }
-.busca-fotos-resultado a.sem-previa ~ .gs-previewDescription, .busca-fotos-resultado a.sem-previa ~ .gs-previewSnippet { display: none !important; }
+.instagram-post.perfil { height: 412px; }
 
 .rodape { padding: 32px 0 calc(48px + var(--pe)); border-top: 1px solid var(--linha); color: var(--suave); font-size: .875rem; }
 .rodape p { max-width: 75ch; }

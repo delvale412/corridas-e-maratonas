@@ -97,7 +97,6 @@ const TEMPO_CODIGOS = [
 const POR_PAGINA = 40;
 // ID do mecanismo de busca do Google (Programmable Search Engine) que procura só no
 // Instagram. É público (não é senha). Vazio = a busca de fotos fica escondida.
-const GOOGLE_CX = "f2f287ea21d7c4f69";
 const reais = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
 const inteiro = new Intl.NumberFormat("pt-BR");
 const ordemAlfabetica = new Intl.Collator("pt-BR").compare; // criado uma vez só (rápido)
@@ -444,129 +443,43 @@ function abrirFoto(p, tipo, foto) {
   $("foto-quadro").hidden = false;
   $("foto-post").replaceChildren();
   $("foto-titulo").textContent = `${TIPO_FOTO[tipo]} · ${p.nome}`;
-  $("foto-nota").textContent = tipo === "medalha" && p.medalha_origem === "busca"
-    ? `Foto encontrada na internet${p.medalha_fonte ? " (" + p.medalha_fonte + ")" : ""}; pode ser de outra edição.`
-    : tipo === "medalha" && p.medalha_origem === "manual" ? "" : "Foto: site do organizador";
+  $("foto-nota").textContent = tipo === "medalha" && p.medalha_origem === "manual" ? "" : "Foto: site do organizador";
   abrirJanela(el.foto);
 }
 
-// A publicação do Instagram abre grande aqui dentro, no quadro oficial (público, sem login)
-function abrirPost(p, post, medalha) {
-  const quadro = document.createElement("iframe");
-  quadro.className = "instagram-post";
-  quadro.title = `Publicação no Instagram – ${p.nome}`;
-  quadro.src = post + "embed/";
-  $("foto-post").replaceChildren(quadro);
-  $("foto-quadro").hidden = true;
-  $("foto-miniaturas").replaceChildren();
-  $("foto-titulo").textContent = p.nome;
-  $("foto-nota").replaceChildren(medalha ? "Pode ser de outra edição. " : "", linkExterno(post, "", "Ver no Instagram"));
-  abrirJanela(el.foto);
-}
 el.foto.addEventListener("close", () => $("foto-post").replaceChildren());
 
-// Busca do Google (só Instagram). O Google entrega os resultados ao site antes de mostrar
-// (searchCallbacks); aqui só passam as publicações que falam mesmo da prova.
-let googlePronto = null, entregar = null;
-function carregarGoogle() {
-  if (!googlePronto) {
-    googlePronto = new Promise((ok, erro) => {
-      const pronto = (nome, frase, promo, achados) => { if (entregar) entregar(achados || []); return true; };
-      window.__gcse = { parsetags: "explicit", callback: ok, searchCallbacks: { image: { ready: pronto }, web: { ready: pronto } } };
-      const sc = document.createElement("script");
-      sc.src = `https://cse.google.com/cse.js?cx=${encodeURIComponent(GOOGLE_CX)}`;
-      sc.async = true;
-      sc.onerror = () => { googlePronto = null; sc.remove(); erro(new Error("sem conexão com o Google")); };
-      document.head.appendChild(sc);
-    }).then(() => {
-      const alvo = criar("div");
-      alvo.id = "google-busca";
-      alvo.hidden = true;
-      document.body.appendChild(alvo);
-      window.google.search.cse.element.render({
-        div: alvo.id, tag: "searchresults-only", gname: alvo.id,
-        attributes: { enableImageSearch: true, defaultToImageSearch: true, disableWebSearch: true, safeSearch: "active" },
-      });
-    });
+// Instagram: só o perfil da própria corrida. O endereço do perfil precisa ser o nome da prova;
+// perfil de atleta, patrocinador, cronometragem ou de quem fez o site fica de fora.
+const PERFIL_COMUM = "corrida corridas corre run runs runner runners running race maratona marathon meia half circuito trail ultra night noturna kids rua etapa edicao desafio festival treino treinao caminhada oficial brasil brazil br esporte esportes sport sports eventos evento de da do das dos".split(" ");
+const PERFIL_FORA = /academia|prefeitura|crono|ticket|newbalance/; // empresas e serviços, não a corrida
+function perfilDaProva(p) {
+  const pal = (t) => semAcento(t || "").split(/[^a-z0-9]+/).filter((w) => w.length > 1);
+  const nome = pal(p.nome), lugar = new Set([...pal(p.cidade), p.uf.toLowerCase()]);
+  const fortes = nome.filter((w) => w.length > 2 && !/^\d+$/.test(w) && !PERFIL_COMUM.includes(w) && !lugar.has(w));
+  for (const u of [].concat(p.instagram || [])) {
+    const m = /^https:\/\/www\.instagram\.com\/([\w.]{4,30})\/$/.exec(u);
+    if (!m) continue;
+    const h = m[1].toLowerCase().replace(/[._]/g, "");
+    const cobre = (lista) => { // quanto do endereço é explicado por essas palavras
+      const c = [...h].map((x) => /\d/.test(x));
+      for (const w of lista) for (let i = h.indexOf(w); i >= 0; i = h.indexOf(w, i + 1)) c.fill(true, i, i + w.length);
+      return c.filter(Boolean).length / h.length;
+    };
+    if (PERFIL_FORA.test(h)) continue;
+    const doNome = fortes.some((w) => h.includes(w)) && cobre([...nome, ...lugar, ...PERFIL_COMUM]) >= 0.8;
+    const igual = h.length > 4 && cobre([...nome, "oficial"]) === 1; // o endereço é o próprio nome da prova
+    if (doNome || igual) return m[1];
   }
-  return googlePronto;
+  return "";
 }
-let filaGoogle = Promise.resolve();
-function perguntar(frase) { // uma pergunta de cada vez
-  const vez = filaGoogle.then(carregarGoogle).then(() => new Promise((ok) => {
-    const t = setTimeout(() => ok([]), 6000);
-    entregar = (r) => { clearTimeout(t); entregar = null; ok(r); };
-    window.google.search.cse.element.getElement("google-busca").execute(frase);
-  }));
-  filaGoogle = vez.catch(() => {});
-  return vez;
-}
-const nomeLimpo = (p) => p.nome.replace(/\d+\s*[ªºa°]?\s*(edi[çc][ãa]o|etapa)/gi, " ").replace(/^\s*\d+\s*[ªº°]\s*/, "")
-  .replace(/["\-–—|()]/g, " ").replace(/\b20\d\d\b/g, " ").replace(/\s+/g, " ").trim();
-let conferir = null;
-const publicacoes = new Map(); // o que já foi achado nesta visita
-function acharPublicacoes(p) {
-  if (publicacoes.has(p.id)) return publicacoes.get(p.id);
-  conferir = conferir || Busca.criarConferencia(estado.provas);
-  const boas = new Map(), nome = nomeLimpo(p);
-  const juntar = (lista) => {
-    for (const r of lista) {
-      const post = /^https:\/\/www\.instagram\.com\/(?:[\w.]+\/)?(p|reel)\/([\w-]+)/.exec(r.contextUrl || ""), foto = linkSeguro(r.thumbnailImage && r.thumbnailImage.url, true);
-      const texto = `${r.titleNoFormatting || ""} ${r.contentNoFormatting || ""}`;
-      if (!post || !foto || boas.has(post[2]) || !conferir(p, texto)) continue;
-      boas.set(post[2], { post: `https://www.instagram.com/${post[1]}/${post[2]}/`, foto, medalha: /medalh/i.test(texto) });
-    }
-  };
-  const busca = (async () => {
-    juntar(await perguntar(`"medalha" ${nome} ${p.cidade}`));
-    if (boas.size < 3) juntar(await perguntar(`"${nome}" ${p.data.slice(0, 4)}`));
-    const l = [...boas.values()].sort((a, b) => b.medalha - a.medalha);
-    return l.slice(0, l.length >= 6 ? 6 : Math.min(3, l.length)); // 1 grande + 2, ou 1 grande + 5: sempre fecha o quadro
-  })();
-  publicacoes.set(p.id, busca);
-  busca.catch(() => publicacoes.delete(p.id));
-  return busca;
-}
-function buscaFotos(p, sozinha) { // a seção inteira: o título depende do que foi achado
-  const s = criar("section", "secao fotos-achadas"), titulo = criar("h3", "", p.medalha_foto ? "Mais fotos" : "Medalha");
-  const abrir = async () => {
-    const espera = criar("div", "galeria");
-    espera.append(...[0, 1, 2].map(() => criar("span", "foto-achada carregando")));
-    s.replaceChildren(titulo, espera);
-    s.setAttribute("aria-busy", "true");
-    let achadas;
-    try { achadas = await acharPublicacoes(p); } catch (e) {
-      s.replaceChildren(titulo, botaoAcao("busca", "Tentar de novo", abrir));
-      return;
-    } finally { s.removeAttribute("aria-busy"); }
-    if (!achadas.length) {
-      if (p.medalha_foto) { s.remove(); return; }
-      const v = criar("div", "sem-medalha"), perfil = linkSeguro(p.instagram, true);
-      v.append(icone("medalha"), criar("p", "", "Ainda sem foto da medalha"));
-      if (perfil) v.append(linkExterno(perfil, "", "Ver no Instagram"));
-      s.replaceChildren(titulo, v);
-      return;
-    }
-    const tem = achadas.some((x) => x.medalha), g = criar("div", "galeria");
-    if (!tem && !p.medalha_foto) titulo.textContent = "Fotos da prova";
-    g.append(...achadas.map((x) => {
-      const b = criar("button", "foto-achada");
-      b.type = "button";
-      b.setAttribute("aria-label", x.medalha ? "Ampliar publicação da medalha" : "Ampliar publicação da prova");
-      const im = novaImagem(x.foto, "");
-      im.addEventListener("error", () => b.remove());
-      b.append(im);
-      b.addEventListener("click", () => abrirPost(p, x.post, x.medalha));
-      return b;
-    }));
-    const pe = criar("div", "galeria-pe"), marca = document.querySelector("#google-busca .gcsc-branding-img-noclear");
-    pe.append(criar("p", "nota", "Do Instagram. Pode ser de outra edição."));
-    if (marca) { const im = marca.cloneNode(); im.removeAttribute("srcset"); im.alt = "Pesquisa do Google"; pe.append(im); }
-    s.replaceChildren(titulo, g, pe);
-  };
-  // sem foto oficial da medalha, a busca já abre sozinha junto com a prova
-  if (!p.medalha_foto && !sozinha) abrir(); else s.append(botaoAcao("fotos", "Ver mais fotos", abrir));
-  return s;
+function quadroInstagram(titulo, caminho, classe) { // quadro oficial, público, sem login
+  const q = document.createElement("iframe");
+  q.className = "instagram-post" + (classe ? " " + classe : "");
+  q.title = titulo;
+  q.loading = "lazy";
+  q.src = `https://www.instagram.com/${caminho}/embed/`;
+  return q;
 }
 
 // ---------- a prova por inteiro (tudo dentro da página) ----------
@@ -725,20 +638,18 @@ function abrirFicha(p, km, sozinha) {
   }
   const partes = [faixaFotos(p), cabeca, etiquetas(p), acoes, tempo, oQueVem(p), fatos(p, km)];
 
-  // medalha: publicação do Instagram, fotos no site da prova ou busca
+  // medalha: só da página da prova ou do Instagram da própria corrida
   const post = linkSeguro(p.medalha_instagram, true);
   const site = linkSeguro(p.site);
-  if (post && /^https:\/\/www\.instagram\.com\/(p|reel)\/[\w-]+\/$/.test(post)) {
-    const quadro = document.createElement("iframe"); // quadro oficial, público, sem login
-    quadro.className = "instagram-post";
-    quadro.title = `Medalha no Instagram – ${p.nome}`;
-    quadro.loading = "lazy";
-    quadro.src = post + "embed/";
-    partes.push(secao("Medalha no Instagram", quadro));
-  } else {
-    if (GOOGLE_CX) partes.push(buscaFotos(p, sozinha));
-    if (p.foto_no_site && site && !p.medalha_foto) partes.push(linkExterno(site, "acao", "Fotos no site da prova"));
+  const perfil = perfilDaProva(p);
+  if (!p.medalha_foto && !post && !perfil) {
+    const v = criar("div", "sem-medalha");
+    v.append(icone("medalha"), criar("p", "", "Ainda sem foto da medalha"));
+    partes.push(secao("Medalha", v));
   }
+  if (post && /^https:\/\/www\.instagram\.com\/(p|reel)\/[\w-]+\/$/.test(post)) partes.push(secao("Medalha no Instagram", quadroInstagram(`Medalha no Instagram – ${p.nome}`, post.slice(26, -1))));
+  if (perfil) partes.push(secao("Instagram da corrida", quadroInstagram(`Instagram da corrida – ${p.nome}`, perfil, "perfil")));
+  if (p.foto_no_site && site && !p.medalha_foto) partes.push(linkExterno(site, "acao", "Fotos no site da prova"));
 
   const onde = enderecoLimpo(p) || (p.largada ? `${p.largada}, ${p.cidade} - ${p.uf}` : `${p.cidade} - ${p.uf}`);
   const mapa = document.createElement("iframe");

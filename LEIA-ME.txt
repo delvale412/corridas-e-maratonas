@@ -34,7 +34,7 @@ Página que lista corridas de rua e maratonas do Brasil.
   do mesmo site com "kit", "medalha" ou "premiação" no link.
   Sympla e Ticket Sports só publicam abertamente o cartaz da prova (e a
   Ticket Sports bloqueia o resto no robots.txt); nesses casos aparece o
-  cartaz, o Instagram e o botão "Fotos da medalha" (busca no Google).
+  cartaz e o Instagram da corrida.
 - Instagram: o Instagram proíbe coleta automática (robots.txt) e exige
   login, então o site não copia fotos de lá; mostra o link do perfil da
   prova quando a página de inscrição o informa.
@@ -106,8 +106,9 @@ Como o coletor se comporta
 - Valor e kit são lidos automaticamente do texto da página de inscrição e
   podem estar incompletos ou errados (ex.: lote mudou). Muitas plataformas
   carregam o preço só por JavaScript; nesses casos o valor fica em branco.
-- Fotos do Instagram (busca do Google): só aparecem as que citam o nome da
-  prova; as outras são descartadas. Ainda pode escapar alguma errada.
+- Fotos e vídeos: só da página da prova ou do Instagram da própria corrida.
+  O perfil só aparece se o endereço dele for o nome da prova; atleta,
+  patrocinador, cronometragem e resultado de busca ficam de fora.
 - Cartaz ou kit com "adiado" ou "cancelado" no nome do arquivo marca a prova
   como cancelada ou adiada.
 - Coordenadas das cidades: dados públicos do IBGE (repositório
@@ -129,25 +130,8 @@ FOTOS DE MEDALHA: DE ONDE VÊM
 1. Lista manual (fotos-medalhas.txt): você escreve "parte do nome | link da
    foto". Tem prioridade sobre tudo.
 2. Página de inscrição do organizador (quando a foto está lá).
-3. (DESLIGADA, opcional) Busca de imagens (Brave Search API). Só liga se
-   alguém criar o segredo BRAVE_API_KEY; sem ele não há custo nenhum. Procura
-   "nome da prova medalha" e aceita a foto só se o título bater com o nome
-   (60% das palavras) e não citar outro ano. Na página aparece como "foto
-   encontrada na internet; pode ser de outra edição".
 O Instagram e a Ticket Sports proíbem coleta automática (robots.txt), por
 isso não são lidos diretamente.
-
-COMO LIGAR A BUSCA DE MEDALHAS (opcional; hoje está desligada porque pede cartão)
-1. Crie uma conta em https://api-dashboard.search.brave.com e escolha o
-   plano "Search". Ele dá US$ 5 de crédito grátis por mês (1.000 buscas) e
-   é pré-pago: só cobra se você comprar crédito a mais. Pede cartão.
-2. Em "API Keys", crie uma chave e copie.
-3. No GitHub: repositório corridas-e-maratonas > Settings > Secrets and
-   variables > Actions > New repository secret. Nome: BRAVE_API_KEY.
-   Valor: a chave. Salve.
-4. Pronto. O robô faz até 30 buscas por dia (cabe no crédito grátis),
-   começando pelas provas mais próximas. Para mudar o limite: na mesma tela,
-   aba "Variables", crie BRAVE_MAX_POR_DIA com o número desejado.
 
 CRAWLER DE MEDALHAS (crawler.py, grátis)
 Roda todo dia depois da coleta, no próprio GitHub:
@@ -181,14 +165,6 @@ PUBLICAÇÃO DO INSTAGRAM COM A MEDALHA
 Em fotos-medalhas.txt, cole o link da publicação (no app: ... > Copiar
 link). Ela aparece no painel da prova no quadro oficial do Instagram.
 
-FOTOS DA MEDALHA NO INSTAGRAM (grátis, pela busca do Google)
-O painel da prova pode mostrar um quadro oficial de busca do Google que
-procura "nome da prova medalha" só em publicações públicas do Instagram.
-Para ligar, crie um mecanismo de busca (grátis, só com conta Google):
-1. Abra https://programmablesearchengine.google.com e clique em "Adicionar".
-2. Nome: Medalhas. Em "O que pesquisar": "Pesquisar sites específicos" e
-   coloque  instagram.com/*  e  www.instagram.com/*
-3. Ligue "Pesquisa de imagens" e "SafeSearch". Clique em Criar.
-4. Copie o "ID do mecanismo de pesquisa" e coloque em app.js, na linha
-   const GOOGLE_CX = "";  (entre as aspas). O ID é público, não é senha.
-   JÁ FEITO em 12/12/2026: a busca está ligada. Para desligar, deixe as aspas vazias.
+INSTAGRAM DA CORRIDA
+A ficha mostra o quadro oficial do perfil da própria corrida, quando a página
+de inscrição informa o perfil. Não há busca de fotos de outras pessoas.

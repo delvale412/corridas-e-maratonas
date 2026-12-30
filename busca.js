@@ -194,36 +194,6 @@
     return Object.entries(UFS).filter(([s, nome]) => s === q || nome.startsWith(q)).map(([s]) => s.toUpperCase());
   }
 
-  // Confere se uma publicação fala mesmo da prova (o Google devolve muita coisa parecida).
-  const LIGA = new Set("a o as os e de da do das dos em no na nos nas com para por ao".split(" "));
-  const COMUM = new Set("corrida corridas maratona meia circuito night run running race etapa edicao caminhada rustica pedestre noturna trail kids desafio prova treinao natal sao santo santa series shopping cross country volta festival internacional municipal cidade anos rua solidaria km 5k 10k 21k 42k".split(" "));
-  function criarConferencia(provas) {
-    const limpo = (s) => norm(s || "").replace(/&/g, " ").replace(/[^a-z0-9]+/g, " ").trim();
-    const base = (nome) => limpo(String(nome).replace(/\d+\s*[ªºa°]?\s*(edi[çc][ãa]o|etapa)/gi, " ").replace(/^\s*\d+\s*[ªº°]\s*/, "")).split(" ").filter((w) => w && !/^20\d\d$/.test(w));
-    const raiz = (w) => (w.length > 4 ? w.replace(/s$/, "") : w);
-    const freq = new Map(), nomes = provas.map((q) => {
-      const b = base(q.nome);
-      for (const w of new Set(b.map(raiz))) freq.set(w, (freq.get(w) || 0) + 1);
-      return [b.join(""), q.cidade];
-    });
-    return (p, texto) => {
-      const t = limpo(texto), junto = t.replace(/ /g, ""), tem = new Set(t.split(" ").map(raiz)), b = base(p.nome), frase = b.join("");
-      const cidade = limpo(p.cidade).replace(/ /g, ""), naCidade = junto.includes(cidade);
-      const fortes = [...new Set(b.filter((w) => !LIGA.has(w) && !COMUM.has(w) && w.length > 3).map(raiz))];
-      const soCidade = fortes.every((w) => cidade.includes(w)); // "Corrida de Itaguara": o nome não ajuda além da cidade
-      // nome igual (ou contido) em prova de outra cidade: só vale se a publicação citar a cidade
-      const repetido = !fortes.length || nomes.some(([n, c]) => c !== p.cidade && n.includes(frase));
-      if (frase.length > 5 && junto.includes(frase)) return !repetido || naCidade;
-      const nucleo = b.filter((w) => !LIGA.has(w)).join("");
-      if (nucleo.length > 7 && fortes.length && t.split(" ").filter((w) => !LIGA.has(w)).join("").includes(nucleo)) return !repetido || naCidade;
-      if (!fortes.length || soCidade) return false;
-      const achadas = fortes.filter((w) => tem.has(w));
-      const rara = fortes.reduce((a, w) => ((freq.get(w) || 0) < (freq.get(a) || 0) ? w : a));
-      if (fortes.length === 1) return rara.length > 5 && tem.has(rara) && naCidade;
-      return tem.has(rara) && achadas.length / fortes.length >= 0.66 && (!repetido || naCidade);
-    };
-  }
-
-  const api = { norm, palavras, indice, interpretar, partes, bate, termosDe, corrigir, cidadesCom, estadosCom, faixaDe, criarConferencia };
+  const api = { norm, palavras, indice, interpretar, partes, bate, termosDe, corrigir, cidadesCom, estadosCom, faixaDe };
   if (typeof module !== "undefined") module.exports = api; else raiz.Busca = api;
 })(this);

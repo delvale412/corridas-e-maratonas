@@ -87,7 +87,7 @@ body { line-height: 1.45; }
 .lado { position: absolute; z-index: 3; top: 20px; right: 20px; bottom: 20px; width: min(420px, calc(100% - 40px)); height: auto; margin: 0; border: 0; border-radius: 24px; background: var(--caixa); box-shadow: 0 20px 60px var(--sombra-mapa); overflow: hidden; }
 .lado [data-fechar] { display: grid; }
 .lado .folha-topo { padding: 14px 14px 10px 22px; }
-.quadro, .mapa, .busca-fotos-resultado { border-radius: 16px; }
+.quadro, .mapa { border-radius: 16px; }
 .etiquetas .placa, .placa { background: var(--folha-fundo); color: var(--folha-texto); border-radius: 16px; font-weight: 650; }
 .rodape { margin-top: 40px; }
 .rodape .conteudo { padding: 0; }
@@ -186,14 +186,6 @@ body { line-height: 1.45; }
 .kit .ic { width: 26px; height: 26px; color: var(--mag); }
 
 /* fotos do Instagram, já conferidas */
-.galeria { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
-.foto-achada { display: block; padding: 0; border: 0; border-radius: 12px; aspect-ratio: 1; overflow: hidden; background: var(--suave-fundo); cursor: zoom-in; }
-.foto-achada img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.foto-achada:first-child:nth-last-child(1), .foto-achada:first-child:nth-last-child(3), .foto-achada:first-child:nth-last-child(6) { grid-column: span 2; grid-row: span 2; }
-.galeria:has(> :nth-child(2):last-child) { grid-template-columns: 1fr 1fr; }
-.galeria-pe { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; }
-.galeria-pe img { flex: none; width: auto; height: 15px; }
-[data-tema="escuro"] .galeria-pe img { padding: 3px 6px; height: 21px; border-radius: 6px; background: #fff; }
 .sem-medalha { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 16px; border-radius: 14px; background: var(--suave-fundo); }
 .sem-medalha p { flex: 1; }
 .sem-medalha .ic { width: 26px; height: 26px; color: var(--suave); }
@@ -212,7 +204,6 @@ body { line-height: 1.45; }
 .pe-valor strong { font-size: 1.25rem; font-weight: 650; letter-spacing: -.025em; }
 @media (hover: hover) { .perto-daqui a:hover { background: var(--passar); } .medalha:hover b { color: var(--mag); } }
 @media (prefers-reduced-motion: no-preference) {
-  .foto-achada img { animation: chega .3s var(--sai); }
   @keyframes chega { from { opacity: 0; } }
   .carregando { animation: pulsa 1.4s ease-in-out infinite alternate; }
   @keyframes pulsa { to { opacity: .45; } }
