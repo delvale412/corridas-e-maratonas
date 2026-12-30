@@ -463,3 +463,17 @@ body:not([data-modo="inicio"]) .chamada { grid-template-rows: 0fr; opacity: 0; }
 @media (min-width: 1100px) and (max-width: 1239px) {
   body:has(.lado:not([hidden])) .mapa-botoes > .botao, body:has(.lado:not([hidden])) .ver-brasil { display: none; }
 }
+/* ---------- cliques: nome da cidade escolhida, cartão, foto ampliada ---------- */
+.lugar .nome { display: block; width: auto; min-width: 0; flex: 1 1 auto; overflow: hidden; padding: 0 0 0 14px; color: inherit; font-weight: 600; text-align: left; white-space: nowrap; text-overflow: ellipsis; }
+.chip:disabled { opacity: .45; cursor: default; }
+#foto-quadro:not(.clara) { background: var(--suave-fundo); }
+#foto-quadro { touch-action: pan-y pinch-zoom; }
+#foto-quadro img { max-height: calc(94dvh - 220px); }
+#foto-quadro.recorte { width: min(100%, calc(94dvh - 220px)); }
+.so-celular { flex: none; justify-content: center; width: 44px; padding: 0; }
+.so-celular[aria-pressed="true"] .ic { fill: currentColor; }
+@media (min-width: 1100px) {
+  .so-celular { display: none; }
+  /* a ficha aberta esconde o cartão da cidade, que tapava o ponto; ao fechar, ele volta */
+  body:has(.lado:not([hidden])) .cartao { display: none; }
+}

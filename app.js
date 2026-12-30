@@ -425,6 +425,7 @@ document.querySelectorAll("dialog").forEach((d) => {
   alca.addEventListener("pointercancel", soltar);
 });
 
+let passarFoto = () => {};
 function abrirFoto(p, tipo, foto) {
   // miniaturas para trocar entre medalha, kit e cartaz
   const todas = fotosDa(p);
@@ -437,6 +438,8 @@ function abrirFoto(p, tipo, foto) {
   const img = $("foto-img"), r = recorteDe(p, tipo);
   img.referrerPolicy = "no-referrer";
   $("foto-quadro").classList.toggle("recorte", !!r);
+  $("foto-quadro").classList.toggle("clara", tipo === "medalha");
+  passarFoto = (passo) => { const k = todas.findIndex(([t]) => t === tipo) + passo; if (todas[k]) abrirFoto(p, ...todas[k]); };
   posicionar(img, r);
   img.src = foto;
   img.alt = `${TIPO_FOTO[tipo]} – ${p.nome}`;
@@ -447,6 +450,17 @@ function abrirFoto(p, tipo, foto) {
   abrirJanela(el.foto);
 }
 
+el.foto.addEventListener("keydown", (ev) => { const passo = { ArrowRight: 1, ArrowLeft: -1 }[ev.key]; if (passo) { ev.preventDefault(); passarFoto(passo); } });
+{ // no celular, arrastar para o lado passa a foto
+  let ini = null;
+  $("foto-quadro").addEventListener("touchstart", (ev) => { ini = ev.touches.length === 1 ? [ev.touches[0].clientX, ev.touches[0].clientY] : null; }, { passive: true });
+  $("foto-quadro").addEventListener("touchend", (ev) => {
+    if (!ini) return;
+    const dx = ev.changedTouches[0].clientX - ini[0], dy = ev.changedTouches[0].clientY - ini[1];
+    ini = null;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.4) passarFoto(dx < 0 ? 1 : -1);
+  }, { passive: true });
+}
 el.foto.addEventListener("close", () => $("foto-post").replaceChildren());
 
 // Instagram: só o perfil da própria corrida. O endereço do perfil precisa ser o nome da prova;
@@ -693,7 +707,7 @@ function abrirFicha(p, km, sozinha) {
 }
 // no computador, fechar a ficha que fica ao lado
 el.lado.addEventListener("click", (ev) => { if (ev.target.closest("[data-fechar]")) fecharLado(); });
-document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && Modelo.fichaSobDemanda && !el.lado.hidden && !document.querySelector("dialog[open]") && !ev.defaultPrevented) fecharLado(); });
+document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && Modelo.fichaSobDemanda && !el.lado.hidden && !document.querySelector("dialog[open]") && !ev.defaultPrevented) { ev.preventDefault(); fecharLado(); } });
 function fecharLado() {
   el.lado.hidden = true;
   el.corpo.classList.remove("com-prova");
@@ -737,9 +751,15 @@ el.ficha.addEventListener("close", () => {
   if (!telaLarga.matches) $("ficha-corpo").replaceChildren(); // desliga mapa e busca
   if (history.state && history.state.prova) history.back();
 });
-window.addEventListener("popstate", () => {
-  if (el.foto.open) el.foto.close();
+window.addEventListener("popstate", () => { // um passo por vez: foto, prova, lista, mapa
+  if (el.foto.open) {
+    el.foto.close();
+    const p = el.ficha.open && estado.provas.find((x) => x.id === estado.escolhida);
+    if (p) { history.pushState({ prova: p.id }, "", enderecoDa(p)); return; }
+  }
   if (el.ficha.open) el.ficha.close();
+  else if (Modelo.atual === "lista" && !telaLarga.matches && !(history.state && history.state.lista)) Modelo.modo("mapa");
+  gravarEndereco();
 });
 function abrirPeloLink(ev, p, km) {
   if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.button) return; // nova aba continua funcionando
@@ -785,10 +805,10 @@ function criarTeste(menos = {}, troca = {}) {
   const max = e.valor === "" || menos.valor ? null : Number(e.valor);
   const soFav = e.so.has("favoritas");
   return (p) => {
-    if (soFav) return estado.favoritas.has(p.id) && p._aba !== "";
-    if (menos.aba ? !p._aba : p._aba !== e.aba) return false;
+    if (soFav && !estado.favoritas.has(p.id)) return false;
+    if (menos.aba || soFav ? !p._aba : p._aba !== e.aba) return false;
     if (!menos.faixas && e.faixas.size && !p.faixas.some((f) => e.faixas.has(f))) return false;
-    if (e.tipos.size && !tiposDa(p).some((t) => (!menos.trail || t !== "trail") && e.tipos.has(t)) && !(menos.trail && e.tipos.size === 1 && e.tipos.has("trail"))) return false;
+    if (!menos.tipos && e.tipos.size && !tiposDa(p).some((t) => (!menos.trail || t !== "trail") && e.tipos.has(t)) && !(menos.trail && e.tipos.size === 1 && e.tipos.has("trail"))) return false;
     if (!menos.quando && e.mes && !per && p.data.slice(0, 7) !== e.mes) return false;
     if (per && (p.data < per[0] || p.data > per[1])) return false;
     if (termos && !Busca.bate(p._busca, termos)) return false;
@@ -841,8 +861,22 @@ function escolhas() { // [texto, como tirar]
   for (const t of estado.tipos) r.push([rotuloTipo[t] || t, () => estado.tipos.delete(t)]);
   if (textoQuando()) r.push([textoQuando(), () => { estado.mes = ""; estado.quando = ""; }]);
   if (estado.valor !== "") r.push([estado.valor === "0" ? "Grátis" : `Até R$ ${estado.valor}`, () => { estado.valor = ""; }]);
-  for (const s of estado.so) r.push([NOME_SO[s] || s, () => estado.so.delete(s)]);
+  for (const s of estado.so) r.push([NOME_SO[s] || s, () => (s === "favoritas" ? verFavoritas(false) : estado.so.delete(s))]);
   return r;
+}
+let buscaAntes = null;
+function verFavoritas(sim) { // abre as favoritas do Brasil todo e, ao sair, devolve a busca que estava na tela
+  if (sim === estado.so.has("favoritas")) return;
+  if (sim) {
+    const { lugar, mes, quando, texto, valor, aba, ordem } = estado;
+    buscaAntes = { lugar, mes, quando, texto, valor, aba, ordem, faixas: new Set(estado.faixas), tipos: new Set(estado.tipos), so: new Set(estado.so) };
+    limparTudo();
+    estado.so.add("favoritas");
+  } else {
+    estado.so.delete("favoritas");
+    if (buscaAntes) Object.assign(estado, buscaAntes);
+    buscaAntes = null;
+  }
 }
 function limparTudo() {
   tirarLugar();
@@ -893,7 +927,7 @@ function gravarEndereco() {
   if (estado.ordem === "preco") q.set("ordem", "preco");
   if (estado.vista === "fotos") q.set("vista", "fotos");
   const novo = location.pathname + (q.toString() ? "?" + q : "");
-  if (novo !== location.pathname + location.search) history.replaceState(null, "", novo);
+  if (novo !== location.pathname + location.search) history.replaceState(history.state, "", novo);
 }
 
 // ---------- campo de busca com sugestões ----------
@@ -927,13 +961,14 @@ function trocaDe(r) { // como o estado fica depois de aceitar a frase escrita
 }
 function contarCom(troca) { // conta como ficaria, sem mudar a tela
   const antes = { ...estado };
-  Object.assign(estado, troca);
+  Object.assign(estado, { so: new Set([...estado.so].filter((x) => x !== "favoritas")) }, troca);
   const n = contar();
   Object.assign(estado, antes);
   return n;
 }
 function aplicar(troca) {
   estado.so.delete("favoritas");
+  buscaAntes = null;
   Object.assign(estado, troca);
   el.busca.value = "";
   el.msg.textContent = "";
@@ -953,7 +988,7 @@ function sugerir() {
       const [cidade, uf] = k.split("|"), c = estado.indice.lista.find((x) => x.nome === cidade && x.uf === uf);
       const l = { tipo: "cidade", cidade, uf, lat: c ? c.lat : null, lon: c ? c.lon : null };
       return opcaoLugar(l, "", contarCom({ lugar: l, texto: "" }));
-    })]);
+    }).sort((a, b) => b.n - a.n)]);
   } else {
     const hoje = hojeISO();
     let r = Busca.interpretar(texto, estado.indice, hoje), corrigido = "";
@@ -1071,10 +1106,14 @@ function mostrarLugar() {
     b.setAttribute("aria-label", `Tirar ${nomeLugar()}`);
     b.appendChild(icone("fechar"));
     b.addEventListener("click", () => { tirarLugar(); mudou(); el.busca.focus(); });
-    el.lugar.replaceChildren(criar("span", "", nomeLugar()), b);
+    const nome = criar("button", "nome", nomeLugar());
+    nome.type = "button";
+    nome.setAttribute("aria-label", `Trocar ${nomeLugar()}`);
+    nome.addEventListener("click", () => { el.busca.focus(); sugerir(); });
+    el.lugar.replaceChildren(nome, b);
   }
   el.perto.hidden = !!l;
-  el.busca.placeholder = l ? "Nome da prova" : "Cidade ou nome da prova";
+  el.busca.placeholder = l ? "Cidade ou prova" : "Cidade ou nome da prova";
   el.raioRotulo.hidden = !l || l.tipo === "uf" || l.lat == null;
   el.raio.value = String(estado.raio);
   el.raio.options[0].hidden = !!l && l.tipo === "perto";
@@ -1124,7 +1163,8 @@ function mostrarQuando() {
   for (const p of estado.provas) if (t(p)) { porDia[p.data] = (porDia[p.data] || 0) + 1; const m = p.data.slice(0, 7); porMes[m] = (porMes[m] || 0) + 1; }
   const doFds = (s) => (porDia[s] || 0) + (porDia[somarDias(s, 1)] || 0);
   const filhos = [], rolado = el.quando.scrollLeft;
-  const todos = new Set(estado.provas.filter((p) => p._aba === estado.aba).map((p) => p.data.slice(0, 7)));
+  const fav = estado.so.has("favoritas");
+  const todos = new Set(estado.provas.filter((p) => (fav ? p._aba && estado.favoritas.has(p.id) : p._aba === estado.aba)).map((p) => p.data.slice(0, 7)));
   if (estado.aba !== "realizadas") {
     const [sab, dom] = fimDeSemana(), prox = somarDias(dom, 6);
     const nEste = sab === dom ? porDia[sab] || 0 : doFds(sab);
@@ -1162,7 +1202,7 @@ function mostrarQuando() {
   el.semanas.replaceChildren(criar("span", "", "Fim de semana"), ...semanas);
 }
 function mostrarEscolhas() {
-  const itens = escolhas().slice(estado.lugar ? 1 : 0); // o lugar já aparece no campo de busca
+  const itens = escolhas().slice(estado.lugar ? 1 : 0).filter(([t]) => t !== NOME_SO.favoritas); // o lugar já aparece no campo de busca, e as favoritas têm botão próprio
   el.ativos.hidden = !itens.length;
   el.ativos.replaceChildren(...itens.map(([texto, tirar]) => {
     const b = criar("button", "ativo");
@@ -1186,6 +1226,14 @@ function mostrarEscolhas() {
     const { so, tipo, valor } = b.dataset;
     b.setAttribute("aria-pressed", String(so ? estado.so.has(so) : tipo ? estado.tipos.has(tipo) : estado.valor === valor));
   });
+  // em "Mais filtros", quantas provas de cada tipo há na busca de agora
+  const deTipo = criarTeste({ tipos: true }), nt = {};
+  for (const p of estado.provas) if (deTipo(p)) for (const x of tiposDa(p)) nt[x] = (nt[x] || 0) + 1;
+  el.tipo.querySelectorAll("[data-tipo]").forEach((b) => {
+    const q = nt[b.dataset.tipo] || 0;
+    b.querySelector("small").textContent = inteiro.format(q);
+    b.disabled = !q && !estado.tipos.has(b.dataset.tipo);
+  });
   const extras = (estado.valor !== "" ? 1 : 0) + ["valor", "kit"].filter((x) => estado.so.has(x)).length + [...estado.tipos].filter((x) => x !== "trail").length;
   $("btn-filtros").querySelector("span").textContent = extras ? `Mais filtros (${extras})` : "Mais filtros";
   $("btn-filtros").setAttribute("aria-pressed", String(extras > 0));
@@ -1196,6 +1244,7 @@ function mostrarEscolhas() {
 function contarFavoritas() {
   const n = estado.provas.filter((p) => estado.favoritas.has(p.id) && p._aba).length;
   $("n-favoritas").textContent = n ? String(n) : "";
+  return n;
 }
 function criarTipos() {
   const n = {};
@@ -1334,9 +1383,14 @@ function desenharPorDia(itens) {
 // nada encontrado: conta o que apareceria afrouxando cada escolha e mostra as mais perto
 function semResultado() {
   const v = criar("div", "vazio");
+  if (estado.so.has("favoritas") && contarFavoritas()) {
+    v.append(criar("h3", "", "Nenhuma favorita com esse filtro"), botaoAcao("", "Ver todas as favoritas", () => { limparTudo(); estado.so.add("favoritas"); mudou(); }, "botao"));
+    v.lastChild.style.marginTop = "18px";
+    return v;
+  }
   if (estado.so.has("favoritas")) {
     v.append(criar("h3", "", "Nenhuma favorita ainda"), criar("p", "", "Toque na estrela de uma prova para guardar aqui."),
-      botaoAcao("", "Ver todas as provas", () => { estado.so.delete("favoritas"); mudou(); }, "botao"));
+      botaoAcao("", "Ver todas as provas", () => { verFavoritas(false); mudou(); }, "botao"));
     v.lastChild.style.marginTop = "18px";
     return v;
   }
@@ -1413,7 +1467,12 @@ function desenhar() {
     else marcarEscolhida();
   }
 }
-function mudou() { estado.mostrando = POR_PAGINA; desenhar(); }
+function mudou() {
+  estado.mostrando = POR_PAGINA;
+  desenhar();
+  const cx = $("rolagem"), d = $("resto").getBoundingClientRect().top - cx.getBoundingClientRect().top;
+  if (d < 0) cx.scrollTop += d; // busca nova começa do alto da lista
+}
 function irParaLista() { Modelo.modo("lista"); }
 
 // ---------- eventos ----------
@@ -1424,8 +1483,8 @@ document.addEventListener("click", (ev) => {
   const { faixa, so, tipo, quando, mes, valor, aba } = b.dataset;
   if (aba) { estado.aba = aba; estado.mes = ""; estado.quando = ""; }
   else {
-    if (!so) estado.so.delete("favoritas");
-    if (faixa) alterna(estado.faixas, faixa);
+    if (so === "favoritas") verFavoritas(!estado.so.has(so));
+    else if (faixa) alterna(estado.faixas, faixa);
     else if (so) alterna(estado.so, so);
     else if (tipo) alterna(estado.tipos, tipo);
     else if (valor !== undefined) estado.valor = estado.valor === valor ? "" : valor;
@@ -1440,9 +1499,9 @@ el.raio.addEventListener("change", () => { estado.raio = Number(el.raio.value); 
 el.ordem.addEventListener("change", () => { estado.ordem = el.ordem.value; mudou(); });
 $("btn-vista").addEventListener("click", () => { estado.vista = estado.vista === "fotos" ? "lista" : "fotos"; mudou(); });
 $("btn-filtros").addEventListener("click", () => abrirJanela(el.folha));
-$("limpar-mais").addEventListener("click", () => { estado.valor = ""; estado.so.clear(); estado.tipos.clear(); mudou(); });
+$("limpar-mais").addEventListener("click", () => { estado.valor = ""; for (const s of ["medalha", "valor", "kit"]) estado.so.delete(s); estado.tipos.clear(); mudou(); });
 $("favoritas").addEventListener("click", () => {
-  if (estado.so.has("favoritas")) estado.so.delete("favoritas"); else estado.so.add("favoritas");
+  verFavoritas(!estado.so.has("favoritas"));
   mudou();
   if (estado.so.has("favoritas")) irParaLista();
 });

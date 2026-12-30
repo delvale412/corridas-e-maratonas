@@ -93,7 +93,11 @@ Modelo.semFoto = (p) => {
     botao.firstElementChild.textContent = lista ? "Ver mapa" : "Ver lista";
     if (!lista && !telaLarga.matches) rolagem.scrollTop = 0;
     if (Modelo.aoMudarModo) Modelo.aoMudarModo(m);
+    if (telaLarga.matches) return; // no celular, o botão "voltar" sai da lista para o mapa, não do site
+    const naLista = !!(history.state && history.state.lista);
+    if (lista && !naLista) history.pushState({ lista: 1 }, "", location.href); else if (!lista && naLista) history.back();
   };
+  if (history.state && history.state.lista) history.replaceState(null, "", location.href);
   const acomodar = () => { resto.inert = !telaLarga.matches && Modelo.atual !== "lista"; };
   acomodar();
   telaLarga.addEventListener("change", acomodar);
@@ -308,6 +312,7 @@ Modelo.semFoto = (p) => {
   Modelo.aoAbrir = (p) => {
     aberta = estreito() ? null : porChave.get(p.cidade + "|" + p.uf) || null; // no celular a ficha cobre o mapa
     if (!aberta) return;
+    if (tocada && tocada !== aberta) fecharCartao();
     ondas.push({ o: aberta, t: performance.now() });
     const f = folgas(), z = Math.max(cam.z, 150); // a câmera vai até a cidade da prova
     voar({ z, x: aberta.x + (f.d - f.e) / 2 / z, y: aberta.y + (f.b - f.t) / 2 / z });
@@ -422,7 +427,7 @@ Modelo.semFoto = (p) => {
       c.beginPath(); c.arc(x, y, q.o.r + e * 46, 0, 7);
       c.strokeStyle = T.prova; c.globalAlpha = 0.7 * (1 - k); c.lineWidth = 2.5; c.stroke(); c.globalAlpha = 1;
     }
-    const foco = cabeca(linhaSobre || sobre || tocada || aberta);
+    const foco = cabeca(linhaSobre || sobre || aberta || tocada);
     if (foco) { const [x, y] = naTela(foco); c.beginPath(); c.arc(x, y, Math.max(5, foco.r) + 4, 0, 7); c.strokeStyle = T.rotulo; c.lineWidth = 2; c.stroke(); }
     rotulos(foco);
     if (tocada && !estreito()) porCartao();
@@ -432,6 +437,7 @@ Modelo.semFoto = (p) => {
     const tam = W < 700 ? 13 : 15;
     c.textBaseline = "middle"; c.lineJoin = "round";
     const aVista = (o) => { const [x, y] = ondeEsta(o); return x > -20 && y > -20 && x < W + 20 && y < H + 20; };
+    for (const o of cidades) o.nomeEm = null;
     const lista = cidades.filter((o) => (o.r > 0.6 || o === foco) && aVista(o)).sort((a, b) => (b === foco) - (a === foco) || b.soma - a.soma).slice(0, 260);
     const bolas = lista.map((o) => { const [x, y] = ondeEsta(o), q = o.r + 1; return { o, a: x - q, b: y - q, c: x + q, d: y + q }; });
     const bate = (k, cx) => k.a < cx.c && k.c > cx.a && k.b < cx.d && k.d > cx.b;
@@ -451,6 +457,7 @@ Modelo.semFoto = (p) => {
       if (!lugar || lugar[1] < teto || lugar[1] > H - 14) continue;
       const [x0, y0] = lugar, cx = { a: x0 - 3, b: y0 - 10, c: x0 + w + 3, d: y0 + 10 };
       postos.push(cx);
+      o.nomeEm = cx;
       c.globalAlpha = o === foco ? 1 : Math.min(1, o.r / 4);
       c.lineWidth = 4; c.strokeStyle = T.terra; c.strokeText(o.nome, x0, y0);
       c.fillStyle = T.rotulo; c.fillText(o.nome, x0, y0);
@@ -616,7 +623,8 @@ Modelo.semFoto = (p) => {
   const debaixo = (x, y, mouse) => {
     let melhor = null, dist = mouse ? 10 : 22;
     for (const o of cidades) { if (!o.soma && (o.n || !(estado.lugar && o.fora))) continue; const [a, b] = naTela(o), d = Math.hypot(a - x, b - y) - o.r + (o.n ? 0 : 4); if (d < dist) { dist = d; melhor = o; } }
-    return melhor;
+    const folga = mouse ? 2 : 8; // o nome da cidade vale como o ponto
+    return melhor || cidades.find((o) => o.nomeEm && x > o.nomeEm.a - folga && x < o.nomeEm.c + folga && y > o.nomeEm.b - folga && y < o.nomeEm.d + folga) || null;
   };
   function aproximar(fator, x = null, y = null, dura = 260) {
     const f = folgas();
@@ -698,11 +706,12 @@ Modelo.semFoto = (p) => {
   volta.addEventListener("click", () => {
     if (!el.lado.hidden) fecharLado();
     fecharCartao();
+    if (estado.lugar) { tirarLugar(); mudou(); clearTimeout(Modelo.subida); } // só o lugar sai; distância, mês e valor continuam
     livre = false; caixa = null;
-    if (escolhas().length) { limparTudo(); Modelo.modo("inicio"); mudou(); } else { Modelo.modo("inicio"); enquadrar(false); contarArea(); }
+    Modelo.modo("inicio"); enquadrar(false); contarArea();
     volta.hidden = true;
   });
-  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && tocada && !document.querySelector("dialog[open]") && el.lado.hidden) fecharCartao(); });
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && !ev.defaultPrevented && tocada && !document.querySelector("dialog[open]") && el.lado.hidden) fecharCartao(); });
   el.lista.addEventListener("pointerover", (ev) => {
     const li = ev.pointerType === "mouse" && ev.target.closest("[data-prova]"), p = li && estado.provas.find((x) => x.id === li.dataset.prova);
     const o = p ? porChave.get(p.cidade + "|" + p.uf) : null;
