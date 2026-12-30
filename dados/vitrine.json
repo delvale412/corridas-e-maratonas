@@ -13,6 +13,18 @@
 ]
 },
 {
+"id": "sp-63508",
+"foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/88399/adfa29e4381947768a3a5923aefac1d0639340698337168742.jpg",
+"caixa": [
+0.21,
+0.0,
+0.79,
+0.9,
+1.0,
+1
+]
+},
+{
 "id": "sp-x1f4d1ba3",
 "foto": "https://grq09ypzhk2c.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/8ttIrx1MivcdOV1YVXzZgweT0TSuIgJ_NJojPzoVHjodWRW4Qo906EuCTujSpTyh/n/grq09ypzhk2c/b/quantoskm/o/evento-kit-capa/74c996ab-662b-49b1-9d1f-c1eaa42f15a1.jpg",
 "caixa": [
@@ -25,27 +37,15 @@
 ]
 },
 {
-"id": "mg-67098",
-"foto": "https://beta.runningland.com.br/web/image/product.product/5144/image_1024/512x0?unique=1cd6f0f",
+"id": "rs-66193",
+"foto": "https://windfit.simpleimg.io/@08c41385742c/cc4ec9fc328aab376146275ae8cf26c9.1.png",
 "caixa": [
-0.115,
+0.0078,
 0.0,
-1.0,
-0.9,
-1.0,
-0
-]
-},
-{
-"id": "mg-66792",
-"foto": "https://luziasquecorrem.com.br/wp-content/uploads/2026/11/lqc3-medalha.webp",
-"caixa": [
-0.0369,
-0.0,
-0.9899,
-0.9725,
-0.745,
-0
+0.9922,
+0.875,
+0.6375,
+1
 ]
 },
 {
@@ -61,19 +61,20 @@
 ]
 },
 {
-"id": "pr-65820",
-"foto": "https://maratonadolitoral.com.br/wp-content/uploads/MLP_Medalha_42K_Mockup-1.png",
+"id": "se-67094",
+"foto": "https://www.circuitodasestacoes.com.br/_media/etapa/combo/medalha.webp?v=09a0c57f60",
 "caixa": [
-0.0259,
 0.0,
-0.9741,
-0.9625,
-0.58,
+0.0,
+1.0,
+1.0,
+0.805,
 0
 ]
 }
 ],
 "vistas": {
+"ac36ce13ab": null,
 "0715bc1a87": null,
 "820742aee5": [
 0.0792,
@@ -83,19 +84,31 @@
 0.915,
 1
 ],
+"a72c399c15": null,
 "f85cae1daf": null,
+"313f706e17": null,
 "c323e6faf9": null,
 "bd9ca39406": null,
 "108024400b": null,
 "18e572cdff": null,
+"343b279fa6": [
+0.21,
+0.0,
+0.79,
+0.9,
+1.0,
+1
+],
 "aaaa6258a0": null,
 "644aeea167": null,
 "11f1449c00": null,
+"cd6491b689": null,
 "647ae5ca7e": null,
 "29c447574a": null,
 "2e710038bb": null,
 "08e38ac19f": null,
 "aa604f3484": null,
+"ada0bfbd5b": null,
 "97738ef182": [
 0.0233,
 0.0,
@@ -106,10 +119,56 @@
 ],
 "ce0d6e2706": null,
 "caa4fed44b": null,
-"a72c399c15": null,
 "0625669ab7": null,
+"eebc8489fb": [
+0.0078,
+0.0,
+0.9922,
+0.875,
+0.6375,
+1
+],
+"8e3495ff58": null,
+"cb6453faa7": null,
+"9ac68a0f67": null,
+"558017c6e2": [
+0.0,
+0.0,
+1.0,
+1.0,
+0.805,
+0
+],
+"bb783a4ed3": null,
+"fcfa90eb83": null,
 "c095767be7": null,
+"4659937f8b": null,
+"10e195b3aa": null,
+"510215f5ef": null,
+"ae669ccd7a": null,
+"6af6553360": [
+0.0,
+0.0,
+1.0,
+0.9975,
+0.66,
+0
+],
 "e98f614ece": null,
-"2df27ca75b": null
+"ba063b2972": null,
+"05242300fc": null,
+"1c16588d2d": null,
+"2ca7ecd191": null,
+"e8d44f4b0a": null,
+"f1232d1aeb": null,
+"b7d4d1567d": null,
+"20338f9579": null,
+"2df27ca75b": null,
+"291dcea9e7": null,
+"6c4c94e410": null,
+"2389d4ec70": null,
+"18cb93526b": null,
+"9ae445d9db": null,
+"10a25467e9": null
 }
 }

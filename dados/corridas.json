@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-30T16:41:23+00:00",
+ "coletado_em": "2026-12-30T18:04:36+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -8,17 +8,17 @@
  "dos_sites_de_inscricao": 1251,
  "com_aviso": {
   "realizadas": 1023,
-  "canceladas": 8,
-  "inscricoes_encerradas": 231
+  "canceladas": 9,
+  "inscricoes_encerradas": 250
  },
  "cobertura": {
   "com_link_inscricao": 3236,
-  "com_valor": 1735,
-  "com_kit": 1885,
-  "com_foto_medalha": 456,
-  "com_foto_kit": 360,
-  "com_cartaz": 1830,
-  "com_instagram": 1395
+  "com_valor": 1981,
+  "com_kit": 2065,
+  "com_foto_medalha": 484,
+  "com_foto_kit": 382,
+  "com_cartaz": 1858,
+  "com_instagram": 1474
  },
  "estados_com_erro": [],
  "provas": [
@@ -21121,7 +21121,13 @@
    "instagram": [
     "https://www.instagram.com/morro_mt/"
    ],
-   "endereco": "Cuiabá - MT, Cuiabá, MT"
+   "endereco": "Cuiabá - MT, Cuiabá, MT",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.063,
+    0.0,
+    0.0
+   ]
   },
   {
    "id": "pa-65285",
@@ -21265,12 +21271,12 @@
     "Seguro"
    ],
    "kit_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/89061/6ab9bd76db9c46d4847914f27df7aa33639317973811374344.png",
-   "medalha_foto": "https://www.ticketsports.com.br/_next/image?url=https%3A%2F%2Fcdn.ticketsports.com.br%2Fticketagora%2Fimages%2FX40L75DPNMEH02E6MMQ18J77WCK602SL5V1LIWDZM4LL5GLA9O.png&w=1920&q=75",
+   "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/89061/6ab9bd76db9c46d4847914f27df7aa33639317973811374344.png",
    "medalha_origem": "reconhecida",
    "medalha_recorte": [
-    1.817,
+    1.429,
     0.0,
-    0.022
+    0.0
    ]
   },
   {
@@ -21501,7 +21507,19 @@
    "lat": -22.9129,
    "lon": -43.2003,
    "organizador": "TTK Marketing",
-   "site": "https://www.corridadeveracruz.com.br/rio-de-janeiro/unica/"
+   "site": "https://www.corridadeveracruz.com.br/rio-de-janeiro/unica/",
+   "instagram": [
+    "https://www.instagram.com/o2correbrasil/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ],
+   "preco_max": 169.99,
+   "preco_min": 10.0
   },
   {
    "id": "rj-63125",
@@ -22147,7 +22165,9 @@
    "cartaz": "https://images.sympla.com.br/6b27f49e36f32-lg.jpg",
    "endereco": "Largo da Basílica – Centro Histórico, Praça da Basílica, CENTRO, Iguape - SP",
    "local_lat": -24.70955,
-   "local_lon": -47.55551
+   "local_lon": -47.55551,
+   "encerradas": true,
+   "inscricoes_ate": "2026-12-29"
   },
   {
    "id": "sp-x76da2509",
@@ -22310,12 +22330,13 @@
     "Camiseta",
     "Medalha"
    ],
-   "medalha_foto": "https://correrbrasil.com.br/wp-content/uploads/2026/11/medalha-da-101a-Sao-Silvestre.webp",
+   "medalha_foto": "https://correrbrasil.com.br/wp-content/uploads/2026/11/Sao-Silvestre-revela-medalha-e-camiseta-da-101a-edicao-que-estreia-novo-visual-1170x780.jpg",
    "cartaz": "https://correrbrasil.com.br/wp-content/uploads/2026/09/Sao-Silvestre-2026.jpg",
    "instagram": [
     "https://www.instagram.com/correr.brasil/"
    ],
-   "endereco": "Avenida Paulista, próximo ao nº 2084, São Paulo - SP"
+   "endereco": "Avenida Paulista, próximo ao nº 2084, São Paulo - SP",
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "sp-65802",
@@ -22555,7 +22576,11 @@
    "origem": "site",
    "site": "https://uticket.com.br/event/corre-sunset/01MI0U9QJJKL1O",
    "lat": -7.934,
-   "lon": -34.8684
+   "lon": -34.8684,
+   "cartaz": "https://img.uticket.com.br/event/01MI0U9QJJKL1O/",
+   "endereco": "Veneza Water Park, Avenida Doutor Cláudio José Gueiros Leite, 10050, Paulista, PE",
+   "preco_max": 139.0,
+   "preco_min": 109.0
   },
   {
    "id": "pr-66528",
@@ -22671,7 +22696,10 @@
    "cartaz": "https://images.sympla.com.br/6b33eec1ac849-lg.png",
    "endereco": "LifeGuard Café - Pizza - Bar, Rua Nicolau João de Abreu 134, Florianópolis - SC",
    "local_lat": -27.66475,
-   "local_lon": -48.47925
+   "local_lon": -48.47925,
+   "inscricoes_ate": "2027-01-02",
+   "preco_max": 44.0,
+   "preco_min": 5.29
   },
   {
    "id": "sp-65206",
@@ -22753,7 +22781,10 @@
    "cartaz": "https://images.sympla.com.br/6b19df00ec747-lg.jpg",
    "endereco": "Bixiga Comedy Club, Rua Rui Barbosa 574, Bela Vista, São Paulo - SP",
    "local_lat": -23.56063,
-   "local_lon": -46.64527
+   "local_lon": -46.64527,
+   "inscricoes_ate": "2027-01-02",
+   "preco_max": 70.0,
+   "preco_min": 5.29
   },
   {
    "id": "al-xe2e4b67c",
@@ -22805,7 +22836,19 @@
    "lon": -43.0126,
    "largada": "Em frente ao Instituto Érica Boson",
    "organizador": "Alesson Oliveira Souza",
-   "site": "https://app.sprinta.com.br/e/1-corrida-beneficente-do-instituto-erica-boson_2245"
+   "site": "https://app.sprinta.com.br/e/1-corrida-beneficente-do-instituto-erica-boson_2245",
+   "encerradas": true,
+   "inscricoes_ate": "2026-12-15",
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Hidratação"
+   ],
+   "preco_max": 60.0,
+   "preco_min": 60.0
   },
   {
    "id": "ba-x94591b11",
@@ -22891,7 +22934,10 @@
    "cartaz": "https://images.sympla.com.br/6af37de6bd57e-lg.png",
    "endereco": "Adrianópolis, Centro 180, Adrianópolis, Granja - CE",
    "local_lat": -3.35231,
-   "local_lon": -41.0097
+   "local_lon": -41.0097,
+   "inscricoes_ate": "2027-01-03",
+   "preco_max": 79.9,
+   "preco_min": 5.16
   },
   {
    "id": "ce-66073",
@@ -23122,7 +23168,19 @@
    "origem": "site",
    "site": "https://app.sprinta.com.br/event/3997696aeb632705270",
    "lat": -9.1856,
-   "lon": -43.0494
+   "lon": -43.0494,
+   "encerradas": true,
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Hidratação"
+   ],
+   "preco_max": 50.0,
+   "preco_min": 50.0
   },
   {
    "id": "rj-67238",
@@ -23248,7 +23306,7 @@
    "site": "https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+DO+VERDE+-88959",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/38C10LJ4K4NIOXAK834YM6SZSW9SQO0V06Q2TJRUY6KGGKKN12.png",
    "endereco": "Av. Guido Caloi, 252: Avenida Guido Caloi, 252, São Paulo, SP, Brasil: Parque Bruno Covas Pomar, 252, São Paulo, SP, Brasil",
-   "inscricoes_ate": "2027-01-01",
+   "inscricoes_ate": "2027-01-02",
    "kit": [
     "Medalha"
    ]
@@ -23406,7 +23464,8 @@
    "cartaz": "https://images.sympla.com.br/6b29261441a4c-lg.jpg",
    "endereco": "PRAÇA SÃO BENEDITO - CENTRO HISTORICO, Praça São Benedito, Iguape - SP",
    "local_lat": -24.70707,
-   "local_lon": -47.55649
+   "local_lon": -47.55649,
+   "inscricoes_ate": "2027-01-04"
   },
   {
    "id": "ce-x3a5f0c6a",
@@ -23771,7 +23830,10 @@
    "cartaz": "https://images.sympla.com.br/6037cc8ae009c-lg.png",
    "endereco": "Santuário do Caraça, Estrada do Caraça km 9, Catas Altas - MG",
    "local_lat": -20.0743,
-   "local_lon": -43.40801
+   "local_lon": -43.40801,
+   "inscricoes_ate": "2027-01-09",
+   "preco_max": 2505.0,
+   "preco_min": 598.33
   },
   {
    "id": "mg-66688",
@@ -23793,7 +23855,11 @@
    "cartaz": "https://images.sympla.com.br/6b1c27542252a-lg.png",
    "endereco": "Parque Ipanema, Av. Roberto Burle Marx s/n, Veneza, Ipatinga - MG",
    "local_lat": -19.47005,
-   "local_lon": -42.5418
+   "local_lon": -42.5418,
+   "encerradas": true,
+   "inscricoes_ate": "2027-01-05",
+   "preco_max": 39.9,
+   "preco_min": 5.27
   },
   {
    "id": "pa-65331",
@@ -23912,7 +23978,10 @@
    "cartaz": "https://images.sympla.com.br/6aca88df1ac1e-lg.png",
    "endereco": "Avenida José Pedro Vasconcelos, Avenida José Pedro Vasconcelos, Centro, Bom Jardim - MA",
    "local_lat": -3.53029,
-   "local_lon": -45.62334
+   "local_lon": -45.62334,
+   "inscricoes_ate": "2027-01-08",
+   "preco_max": 80.0,
+   "preco_min": 9.1
   },
   {
    "id": "pe-64002",
@@ -23989,13 +24058,6 @@
    "lon": -41.5546,
    "instagram": [
     "https://www.instagram.com/phbcrono/"
-   ],
-   "medalha_foto": "https://phbcrono.com.br/wp-content/uploads/2026/12/Imagem-do-evento.jpeg",
-   "medalha_origem": "reconhecida",
-   "medalha_recorte": [
-    1.985,
-    0.985,
-    0.709
    ]
   },
   {
@@ -24360,7 +24422,10 @@
    "cartaz": "https://images.sympla.com.br/6b2316607dc42-lg.jpg",
    "endereco": "MAHANNA CLUB, Rua Independência 515, Passo Fundo - RS",
    "local_lat": -28.26243,
-   "local_lon": -52.40503
+   "local_lon": -52.40503,
+   "inscricoes_ate": "2027-01-09",
+   "preco_max": 65.0,
+   "preco_min": 5.69
   },
   {
    "id": "rs-66194",
@@ -24608,7 +24673,9 @@
     "https://www.instagram.com/fmxsportsoficial/",
     "https://www.instagram.com/doitybrasil/"
    ],
-   "endereco": "CONDOMÍNIO CAYMAN - BARRA DE SÃO MIGUEL ALAGOAS, ALTO DE SÃO MARCOS, Barra de São Miguel, AL"
+   "endereco": "CONDOMÍNIO CAYMAN - BARRA DE SÃO MIGUEL ALAGOAS, ALTO DE SÃO MARCOS, Barra de São Miguel, AL",
+   "preco_max": 100.0,
+   "preco_min": 100.0
   },
   {
    "id": "al-x980b6e2c",
@@ -24877,7 +24944,9 @@
    "lon": -41.3297,
    "largada": "Praça dos Garimpeiros",
    "site": "https://ingressosmais.com.br/events/sim-bora-correr-andarai#/checkout",
-   "cartaz": "https://ingressosmais.com.br/storage/events/December2026/1798635635QsOlsd0qSb.webp"
+   "cartaz": "https://ingressosmais.com.br/storage/events/December2026/1798635635QsOlsd0qSb.webp",
+   "preco_max": 50.0,
+   "preco_min": 50.0
   },
   {
    "id": "ba-67345",
@@ -25140,7 +25209,21 @@
    "site": "https://eventhub.fullstacksistemas.com/lp/1-corrida-elev-suplementos/primeira-corrida-elev-suplementos",
    "lat": -3.3602,
    "lon": -39.8288,
-   "cartaz": "https://fullstack-s3-event-hub.s3.us-east-1.amazonaws.com/eventos/imagens/cmw1957ip034kqs01xpcl7m01-1793747906507-929015c1-8835-4de6-90eb-1400853df242.jpg"
+   "cartaz": "https://fullstack-s3-event-hub.s3.us-east-1.amazonaws.com/eventos/imagens/cmw1957ip034kqs01xpcl7m01-1793747906507-929015c1-8835-4de6-90eb-1400853df242.jpg",
+   "instagram": [
+    "https://www.instagram.com/eventhub.ingressos/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "kit_foto": "https://eventhub.fullstacksistemas.com/api/uploads/img?key=landing-pages%2Fimagens%2Fcb8de6c8-0622-4b11-8251-4c87e8680112-1793747000842-uniforme%205k%20sp.png",
+   "preco_max": 100.0,
+   "preco_min": 90.0,
+   "medalha_foto": "https://eventhub.fullstacksistemas.com/api/uploads/img?key=landing-pages%2Fimagens%2Fcb8de6c8-0622-4b11-8251-4c87e8680112-1793747000842-uniforme%205k%20sp.png",
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "ce-66050",
@@ -25168,7 +25251,7 @@
     "https://www.instagram.com/tempuscrono/"
    ],
    "endereco": "Centro - Capistrano",
-   "medalha_foto": "https://tempuscrono.com.br/wp-content/uploads/2026/11/2o-Corre-Capistrano.jpg",
+   "medalha_foto": "https://tempuscrono.com.br/wp-content/uploads/2026/11/2o-Corre-Capistrano.webp",
    "medalha_origem": "reconhecida",
    "medalha_recorte": [
     1.986,
@@ -25578,7 +25661,10 @@
    "cartaz": "https://images.sympla.com.br/6a3d14cfc3afc-lg.jpg",
    "endereco": "Cine Brasília, SHCS EQS 106/107, Brasília - DF",
    "local_lat": -15.81313,
-   "local_lon": -47.89605
+   "local_lon": -47.89605,
+   "inscricoes_ate": "2027-01-09",
+   "preco_max": 33.99,
+   "preco_min": 6.38
   },
   {
    "id": "df-58887",
@@ -25639,7 +25725,9 @@
    "cartaz": "https://images.sympla.com.br/6b304e3b8b6ba-lg.jpg",
    "endereco": "Praia de Meaípe, Guarapari, Avenida Manoel Santana, Meaípe, Guarapari - ES",
    "local_lat": -20.73802,
-   "local_lon": -40.54042
+   "local_lon": -40.54042,
+   "preco_max": 63.72,
+   "preco_min": 6.59
   },
   {
    "id": "es-65577",
@@ -25728,7 +25816,9 @@
     "https://www.instagram.com/atpstudiotraining/",
     "https://www.instagram.com/doitybrasil/"
    ],
-   "endereco": "CAMPO DE ELDORADO, Avenida Martin Pescador, Serra, ES"
+   "endereco": "CAMPO DE ELDORADO, Avenida Martin Pescador, Serra, ES",
+   "preco_max": 110.0,
+   "preco_min": 10.0
   },
   {
    "id": "es-64183",
@@ -25784,7 +25874,15 @@
    "instagram": [
     "https://www.instagram.com/doitybrasil/"
    ],
-   "endereco": "Avenida Alfredo Nascer, Avenida Alfredo Nasser, Aparecida de Goiânia, GO"
+   "endereco": "Avenida Alfredo Nascer, Avenida Alfredo Nasser, Aparecida de Goiânia, GO",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Hidratação"
+   ],
+   "preco_max": 59.9,
+   "preco_min": 5.99
   },
   {
    "id": "go-xb49fe172",
@@ -25929,7 +26027,9 @@
    "cartaz": "https://images.sympla.com.br/6b1723f7a4676-lg.jpg",
    "endereco": "Lagoa da Pampulha, Lagoa da Pampulha, Belo Horizonte, Belo Horizonte - MG",
    "local_lat": -19.85136,
-   "local_lon": -43.97792
+   "local_lon": -43.97792,
+   "encerradas": true,
+   "inscricoes_ate": "2026-12-09"
   },
   {
    "id": "mg-x6a3bf265",
@@ -26152,7 +26252,10 @@
     "Sacola/mochila"
    ],
    "cartaz": "https://storage.googleapis.com/amamoscorrer-3ad88.firebasestorage.app/events/9ea14d9e-4304-410b-8927-c52a0d10135f/home-banner/251f187047b24529b36a0fee7e59cc53.png",
-   "endereco": "Pitangui, MG"
+   "endereco": "Pitangui, MG",
+   "inscricoes_ate": "2027-01-09",
+   "preco_max": 70.0,
+   "preco_min": 40.0
   },
   {
    "id": "mg-62980",
@@ -26238,7 +26341,11 @@
    "kit": [
     "Camiseta"
    ],
-   "cartaz": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/c594de7a-9f1a-47b3-9455-9fa147457951/capa.jpg?v=1792031819202"
+   "cartaz": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/c594de7a-9f1a-47b3-9455-9fa147457951/capa.jpg?v=1792031819202",
+   "encerradas": true,
+   "kit_foto": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/c594de7a-9f1a-47b3-9455-9fa147457951/kit-8a1c1026-93fe-4e0c-afb3-17cb8ad17a22.jpg?v=1793576008847",
+   "preco_max": 120.0,
+   "preco_min": 120.0
   },
   {
    "id": "mg-x10f1fd1e",
@@ -26357,7 +26464,10 @@
    "cartaz": "https://images.sympla.com.br/6a8c6307d8bc8-lg.jpg",
    "endereco": "POSTO LITORAL SUL, Avenida Escritor Ramalho Leite, João Pessoa - PB",
    "local_lat": -7.22241,
-   "local_lon": -34.82667
+   "local_lon": -34.82667,
+   "inscricoes_ate": "2027-01-07",
+   "preco_max": 110.0,
+   "preco_min": 7.96
   },
   {
    "id": "pb-66613",
@@ -26436,7 +26546,10 @@
    "cartaz": "https://images.sympla.com.br/6b2140761005a-lg.jpg",
    "endereco": "Pátio da Balsa de Costinha, Rua Desportista João Araújo Dantas, Costinha, Lucena - PB",
    "local_lat": -6.96781,
-   "local_lon": -34.85626
+   "local_lon": -34.85626,
+   "inscricoes_ate": "2027-01-10",
+   "preco_max": 21.99,
+   "preco_min": 5.99
   },
   {
    "id": "pb-65553",
@@ -26930,7 +27043,10 @@
    "cartaz": "https://images.sympla.com.br/6b1add979fc2a-lg.png",
    "endereco": "Armazém do Coco - Steak House, Avenida Augusto Blitzkow 208, Matinhos - PR",
    "local_lat": -25.84585,
-   "local_lon": -48.5383
+   "local_lon": -48.5383,
+   "inscricoes_ate": "2027-01-09",
+   "preco_max": 163.9,
+   "preco_min": 16.95
   },
   {
    "id": "pr-66527",
@@ -27821,7 +27937,19 @@
    "cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/1793198031162SAMPARUN5KMappimage.jpeg",
    "instagram": [
     "https://www.instagram.com/oticketplay/"
-   ]
+   ],
+   "endereco": "São Paulo, SP",
+   "inscricoes_ate": "2027-01-01",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Boné/viseira",
+    "Squeeze/garrafa"
+   ],
+   "preco_max": 189.99,
+   "preco_min": 69.99
   },
   {
    "id": "sp-65681",
@@ -28126,7 +28254,9 @@
    "largada": "Igreja da Conceição da Praia",
    "organizador": "Convida",
    "site": "https://ingressosmais.com.br/events/corrida-sagrada-2027#/checkout",
-   "cartaz": "https://ingressosmais.com.br/storage/events/November2026/1794051743KC1Je4y2ZP.webp"
+   "cartaz": "https://ingressosmais.com.br/storage/events/November2026/1794051743KC1Je4y2ZP.webp",
+   "preco_max": 160.0,
+   "preco_min": 160.0
   },
   {
    "id": "ba-66164",
@@ -28918,13 +29048,6 @@
    "site": "https://www.race83.com.br/new/evento/613/2027/trail-run/ecorun-2027",
    "instagram": [
     "https://www.instagram.com/83race/"
-   ],
-   "medalha_foto": "https://www.race83.com.br/painel/upload/img/inscricao/thumb/img-007-19c015c68fb2247f15604866efe644eb.jpg",
-   "medalha_origem": "reconhecida",
-   "medalha_recorte": [
-    1.434,
-    0.434,
-    0.85
    ]
   },
   {
@@ -30094,7 +30217,18 @@
    "origem": "site",
    "site": "https://www.augbcorridas.com.br/evento/37-corrida-rustica-de-itiuba-2026",
    "lat": -10.6948,
-   "lon": -39.8446
+   "lon": -39.8446,
+   "inscricoes_ate": "2027-01-13",
+   "instagram": [
+    "https://www.instagram.com/atletismo_augb/"
+   ],
+   "kit": [
+    "Medalha",
+    "Chip",
+    "Frutas/lanche"
+   ],
+   "preco_max": 100.0,
+   "preco_min": 60.0
   },
   {
    "id": "ba-65630",
@@ -31749,7 +31883,22 @@
    "lat": -1.298,
    "lon": -47.9167,
    "largada": "Praça do Cristo",
-   "site": "https://app.sprinta.com.br/e/2-corrida-de-todos_20d0"
+   "site": "https://app.sprinta.com.br/e/2-corrida-de-todos_20d0",
+   "cartaz": "https://serv.sprinta.com.br/cdn/i/aHR0cHM6Ly9zcHJpbnRhLm55YzMuZGlnaXRhbG9jZWFuc3BhY2VzLmNvbS9lMWFhYTJjZTJlZTdkNTAzMzBhM2Q0NmE5YWVhNDE2NC5waHBwdGdxamE2azhmamFhYU5VYVNR/",
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Copo",
+    "Hidratação"
+   ],
+   "preco_max": 100.0,
+   "preco_min": 40.0
   },
   {
    "id": "pa-66728",
@@ -32362,7 +32511,10 @@
    "origem": "site",
    "site": "https://disposicao.com.br/night-run-delas-2027",
    "lat": -25.0067,
-   "lon": -50.857
+   "lon": -50.857,
+   "instagram": [
+    "https://www.instagram.com/disposicao/"
+   ]
   },
   {
    "id": "pr-65152",
@@ -32456,7 +32608,10 @@
    "origem": "site",
    "site": "https://disposicao.com.br/1-corrida-de-sao-judas",
    "lat": -23.9833,
-   "lon": -51.8215
+   "lon": -51.8215,
+   "instagram": [
+    "https://www.instagram.com/disposicao/"
+   ]
   },
   {
    "id": "rj-67286",
@@ -33007,7 +33162,17 @@
    "lat": -30.0875,
    "lon": -51.7275,
    "organizador": "Pablo Santos",
-   "site": "https://app.sprinta.com.br/e/2-corrida-de-aniversario---academia-vida-e-forma_228d"
+   "site": "https://app.sprinta.com.br/e/2-corrida-de-aniversario---academia-vida-e-forma_228d",
+   "cartaz": "https://serv.sprinta.com.br/cdn/i/aHR0cHM6Ly9zcHJpbnRhLm55YzMuZGlnaXRhbG9jZWFuc3BhY2VzLmNvbS8zNGY0MzcyZjc0MDRlNGFlMDU0Yjk1ZjA2ZWIzNGMxZS5wbmc/",
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Hidratação"
+   ],
+   "preco_max": 45.0,
+   "preco_min": 45.0
   },
   {
    "id": "rs-67259",
@@ -33599,7 +33764,11 @@
    "instagram": [
     "https://www.instagram.com/oticketplay/",
     "https://www.instagram.com/jbx.sports/"
-   ]
+   ],
+   "endereco": "Ribeirão Preto, SP",
+   "inscricoes_ate": "2027-01-17",
+   "preco_max": 119.9,
+   "preco_min": 119.9
   },
   {
    "id": "sp-66834",
@@ -33649,7 +33818,18 @@
    "lat": -21.9707,
    "lon": -46.7944,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/A798Q5O25WNZ18DC14I1Y0A7OF0BG4JAY4L3KANHTGJ25SVBII.png",
-   "endereco": "Bem Te Vi: Av. Dr. Durval Nicolau, 1705 , São João da Boa Vista, SP, Brasil"
+   "endereco": "Bem Te Vi: Av. Dr. Durval Nicolau, 1705 , São João da Boa Vista, SP, Brasil",
+   "inscricoes_ate": "2027-01-10",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação"
+   ],
+   "preco_max": 130.0,
+   "preco_min": 130.0
   },
   {
    "id": "sp-66713",
@@ -33811,7 +33991,7 @@
    "site": "https://www.ticketsports.com.br/e/STORM+RUN+SUMMER+EDITION+2027-88713",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/IEGUHRJ0YTC47TGAAKAGVS3ZDTK14HYYO4J7B5FEGOP524FJL0.png",
    "endereco": "Praça Heróis da Força Expedicionária Brasileira : São Paulo, SP, Brasil",
-   "inscricoes_ate": "2027-01-08",
+   "inscricoes_ate": "2027-01-12",
    "kit": [
     "Camiseta",
     "Medalha",
@@ -34254,7 +34434,18 @@
    "cartaz": "https://fullstack-s3-event-hub.s3.us-east-1.amazonaws.com/eventos/imagens/cmwl7tsvb0124o801vqwvaabv-1795004721604-watermarked_img_6459586750007821848.jpg",
    "instagram": [
     "https://www.instagram.com/trilhao_do_bebel/"
-   ]
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "kit_foto": "https://eventhub.fullstacksistemas.com/api/uploads/img?key=landing-pages%2Fimagens%2F429eec23-6b82-42de-b910-d7c8b23bd6c1-1794953141490-watermarked_img_3387107754239693540.jpg",
+   "medalha_foto": "https://eventhub.fullstacksistemas.com/api/uploads/img?key=landing-pages%2Fimagens%2F88b9ff0b-1cf0-4ddd-9862-8d10073d1eb7-1794953565712-watermarked_img_4895618033734680164.jpg",
+   "preco_max": 90.0,
+   "preco_min": 90.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "es-66678",
@@ -34336,7 +34527,19 @@
    "origem": "site",
    "site": "https://app.sprinta.com.br/event/4071116b2a7daa1bf93",
    "lat": -16.8198,
-   "lon": -49.2469
+   "lon": -49.2469,
+   "inscricoes_ate": "2027-01-13",
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "preco_max": 49.9,
+   "preco_min": 49.9
   },
   {
    "id": "go-xfba4a3fd",
@@ -34767,7 +34970,16 @@
    "lon": -42.5496,
    "largada": "Queimada da Roça",
    "organizador": "Angela Marta da Luz Ribeiro",
-   "site": "https://app.sprinta.com.br/e/1-corrida-vibe-run-2027_2239"
+   "site": "https://app.sprinta.com.br/e/1-corrida-vibe-run-2027_2239",
+   "cartaz": "https://serv.sprinta.com.br/cdn/i/aHR0cHM6Ly9zcHJpbnRhLm55YzMuZGlnaXRhbG9jZWFuc3BhY2VzLmNvbS84MGEwM2M4MzhiNzI4YWRhZjVlZWZhMzdkMzUwNWIyZC5waHBhNTcxZGZma3ZpcHM1MDZTekRo/",
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta"
+   ],
+   "preco_max": 35.0,
+   "preco_min": 30.0
   },
   {
    "id": "pi-x370ab951",
@@ -35164,7 +35376,17 @@
    "lon": -51.3991,
    "largada": "Praça Central Rui Carlos Barbosa",
    "organizador": "Japur Sport e CMN Produtora",
-   "site": "https://app.sprinta.com.br/e/9-tapes-night-run---2027_21e8"
+   "site": "https://app.sprinta.com.br/e/9-tapes-night-run---2027_21e8",
+   "cartaz": "https://serv.sprinta.com.br/cdn/i/aHR0cHM6Ly9zcHJpbnRhLm55YzMuZGlnaXRhbG9jZWFuc3BhY2VzLmNvbS9jZjY5NzYyOWRjZjI2MGI3NzAwNGUxY2I0ZTYxNmQyYy5waHBRZDJxQXQ/",
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Hidratação"
+   ],
+   "preco_max": 99.9,
+   "preco_min": 45.0
   },
   {
    "id": "rs-x524f34e6",
@@ -35684,7 +35906,17 @@
    "origem": "site",
    "site": "https://www.nortecorrida.com.br/inscription?event_id=evt_corrida_farmaceutico_amapa_2027",
    "lat": 0.0349,
-   "lon": -51.0694
+   "lon": -51.0694,
+   "inscricoes_ate": "2027-01-21",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila"
+   ],
+   "preco_max": 500.0,
+   "preco_min": 11.0
   },
   {
    "id": "ba-x6c9cb4aa",
@@ -35965,7 +36197,9 @@
    "instagram": [
     "https://www.instagram.com/doitybrasil/"
    ],
-   "endereco": "Ginásio de Esportes de Lauro de Freitas, Lauro de Freitas, BA"
+   "endereco": "Ginásio de Esportes de Lauro de Freitas, Lauro de Freitas, BA",
+   "preco_max": 50.0,
+   "preco_min": 5.0
   },
   {
    "id": "ba-66081",
@@ -36379,7 +36613,20 @@
    "cartaz": "https://fullstack-s3-event-hub.s3.us-east-1.amazonaws.com/eventos/imagens/cmw3o3coq00iorp016eaep3v4-1793890788766-1bc8e49d-8c92-4108-b974-a26c8c3cb2d6.jpg",
    "instagram": [
     "https://www.instagram.com/ratinhodamadrugada/"
-   ]
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Boné/viseira"
+   ],
+   "kit_foto": "https://eventhub.fullstacksistemas.com/api/uploads/img?key=landing-pages%2Fimagens%2F31284940-7c13-4405-aaf4-ec79e15e98f9-1793989118780-CAMISA-OFICIAL-01.png",
+   "medalha_foto": "https://eventhub.fullstacksistemas.com/api/uploads/img?key=landing-pages%2Fimagens%2F88906dea-ba1f-43c8-afe9-fc43e1375aa9-1793994687749-MEDALHA-01.png",
+   "preco_max": 99.9,
+   "preco_min": 59.9,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "ce-66995",
@@ -36663,7 +36910,18 @@
    "lon": -40.2875,
    "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/UQAGTQ81JVVYYD3MAS2TGUBSSXX6C81ZJX7XFVA6E54G2Q0WXJ.png",
-   "endereco": "Praça Duque de Caxias, Centro, Vila Velha, ES.  , Vila Velha, ES, Brasil"
+   "endereco": "Praça Duque de Caxias, Centro, Vila Velha, ES.  , Vila Velha, ES, Brasil",
+   "inscricoes_ate": "2026-12-20",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Boné/viseira",
+    "Hidratação"
+   ],
+   "preco_max": 169.9,
+   "preco_min": 129.9
   },
   {
    "id": "go-59136",
@@ -37324,7 +37582,9 @@
     "Chip"
    ],
    "cartaz": "https://storage.googleapis.com/amamoscorrer-3ad88.firebasestorage.app/events/de0d04a0-0a96-48d3-ad74-2fde1bc8032a/banner/3bbbeeeedd794bc0994ec866be50c0b1.png",
-   "endereco": "Avenida Argentina, Parque do Bariri, Pará de Minas, MG"
+   "endereco": "Avenida Argentina, Parque do Bariri, Pará de Minas, MG",
+   "preco_max": 90.0,
+   "preco_min": 50.0
   },
   {
    "id": "mg-65544",
@@ -39192,7 +39452,9 @@
    "instagram": [
     "https://www.instagram.com/doitybrasil/"
    ],
-   "endereco": "PRAIA DO FORTE, Avenida Presidente Café Filho, Natal, RN"
+   "endereco": "PRAIA DO FORTE, Avenida Presidente Café Filho, Natal, RN",
+   "preco_max": 140.0,
+   "preco_min": 6.25
   },
   {
    "id": "rn-x876403d6",
@@ -39331,7 +39593,22 @@
    "lon": -51.6289,
    "largada": "Em frente à Paróquia",
    "organizador": "ZOOEI! Eventos Esportivos",
-   "site": "https://app.sprinta.com.br/e/2-rustica-de-nossa-senhora-dos-navegantes_225b"
+   "site": "https://app.sprinta.com.br/e/2-rustica-de-nossa-senhora-dos-navegantes_225b",
+   "cartaz": "https://serv.sprinta.com.br/cdn/i/aHR0cHM6Ly9zcHJpbnRhLm55YzMuZGlnaXRhbG9jZWFuc3BhY2VzLmNvbS8yZjc1ZWM2MmYwMTJmMDU2YmQ4ZTdmMjQxYThiZjVjZC5waHAxNGdxMGYzY2ExdXA0YXduVTNU/",
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Frutas/lanche",
+    "Seguro"
+   ],
+   "preco_max": 90.0,
+   "preco_min": 90.0
   },
   {
    "id": "rs-66203",
@@ -39502,7 +39779,6 @@
    "site": "https://www.lmdeventosesportivos.com.br/evento/22-rustica-sao-sebastiao-2026",
    "lat": -29.1527,
    "lon": -49.5841,
-   "inscricoes_ate": "2027-01-18",
    "instagram": [
     "https://www.instagram.com/lmdeventosesportivos/"
    ]
@@ -40664,7 +40940,10 @@
    "origem": "site",
    "site": "https://ticketez.com.br/events/20-meia-maratona-internacional-de-sp",
    "lat": -23.5329,
-   "lon": -46.6395
+   "lon": -46.6395,
+   "endereco": "Estacionamento do Shopping Metrô Itaquera, São Paulo, SP",
+   "preco_max": 450.0,
+   "preco_min": 52.5
   },
   {
    "id": "sp-x7bf58c41",
@@ -42328,7 +42607,15 @@
    "origem": "site",
    "site": "https://gominhasinscricoes.com.br/evento/1-corrida-da-folia-de-atibaia-2027",
    "lat": -23.1171,
-   "lon": -46.5563
+   "lon": -46.5563,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Copo"
+   ],
+   "preco_max": 100.0,
+   "preco_min": 60.0
   },
   {
    "id": "sp-67329",
@@ -42420,7 +42707,11 @@
    "instagram": [
     "https://www.instagram.com/oticketplay/",
     "https://www.instagram.com/droptrainingbrasil/"
-   ]
+   ],
+   "endereco": "Orlândia, SP",
+   "inscricoes_ate": "2027-01-30",
+   "preco_max": 58.0,
+   "preco_min": 33.75
   },
   {
    "id": "sp-xb5bc5083",
@@ -43176,7 +43467,18 @@
    "cartaz": "https://fullstack-s3-event-hub.s3.us-east-1.amazonaws.com/eventos/imagens/new-1793838265747-5a197e87-efcf-4a0d-b799-6e3d8049217b.jpg",
    "instagram": [
     "https://www.instagram.com/onnefitrun/"
-   ]
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "kit_foto": "https://eventhub.fullstacksistemas.com/api/uploads/img?key=landing-pages%2Fimagens%2Fa25a44fd-b4f2-4e81-8a31-738559ab03e6-1793839677992-Captura%20de%20tela%202026-11-04%20212627.png",
+   "medalha_foto": "https://eventhub.fullstacksistemas.com/api/uploads/img?key=landing-pages%2Fimagens%2F6916a574-151d-4e38-8705-5fd4603ef0de-1793839725980-ebade29b-ef21-4986-a82f-cfce86c1a180.jpg",
+   "preco_max": 99.9,
+   "preco_min": 99.9,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "ce-65264",
@@ -43916,7 +44218,9 @@
     "Frutas/lanche"
    ],
    "cartaz": "https://storage.googleapis.com/amamoscorrer-3ad88.firebasestorage.app/events/294c9a4c-95a4-49fb-83d2-7ac7a632c168/banner/7a1fb20a74114b67b0f0e4f32cc6e15e.png",
-   "endereco": "Avenida Pará 1464, Nova Serrana, MG"
+   "endereco": "Avenida Pará 1464, Nova Serrana, MG",
+   "preco_max": 50.0,
+   "preco_min": 50.0
   },
   {
    "id": "mg-66231",
@@ -44602,7 +44906,10 @@
    "lon": -35.9518,
    "largada": "PE-123 - Pista de Cross Imbirúçu",
    "site": "https://uticket.com.br/evento/1-corrida-obstaculo/01MLFXPN054RWQ",
-   "cartaz": "https://img.uticket.com.br/event/01MLFXPN054RWQ/l"
+   "cartaz": "https://img.uticket.com.br/event/01MLFXPN054RWQ/l",
+   "endereco": "PE-123, PE, 123, PISTA DE CROSS IMBIRÚÇU, Cupira",
+   "preco_max": 79.99,
+   "preco_min": 79.99
   },
   {
    "id": "pe-x72e021ad",
@@ -44827,7 +45134,15 @@
    "origem": "site",
    "site": "https://app.sprinta.com.br/event/4039956b0cda01af7e2",
    "lat": -9.0124,
-   "lon": -42.6987
+   "lon": -42.6987,
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Hidratação"
+   ]
   },
   {
    "id": "pi-66554",
@@ -45922,7 +46237,10 @@
    "origem": "site",
    "site": "https://www.onsportsoficial.com.br/evento/9573/cresol-2027-realizao-rotary-jaguaruna",
    "lat": -28.6146,
-   "lon": -49.0296
+   "lon": -49.0296,
+   "instagram": [
+    "https://www.instagram.com/onsportsoficial/"
+   ]
   },
   {
    "id": "sc-65262",
@@ -46445,7 +46763,18 @@
    "instagram": [
     "https://www.instagram.com/sorvetesjundia/",
     "https://www.instagram.com/oticketplay/"
-   ]
+   ],
+   "endereco": "Jundiaí, SP",
+   "inscricoes_ate": "2027-01-25",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ],
+   "preco_max": 179.0,
+   "preco_min": 79.0
   },
   {
    "id": "sp-64411",
@@ -46620,7 +46949,10 @@
    "origem": "site",
    "site": "https://incentivoesporte.com.br/#/evento/5-pereira-barreto-running",
    "lat": -20.6368,
-   "lon": -51.1123
+   "lon": -51.1123,
+   "instagram": [
+    "https://www.instagram.com/joelmellojr/"
+   ]
   },
   {
    "id": "sp-67033",
@@ -48642,7 +48974,19 @@
    "origem": "site",
    "site": "https://app.sprinta.com.br/e/10922469c3dbe3dd002",
    "lat": -29.3334,
-   "lon": -49.7333
+   "lon": -49.7333,
+   "cartaz": "https://serv.sprinta.com.br/cdn/i/aHR0cHM6Ly9zcHJpbnRhLm55YzMuZGlnaXRhbG9jZWFuc3BhY2VzLmNvbS85ZTljODU1ZDg3MDg5MWQwN2EzZGE3NTgxZDNmMzU3Ni5waHB2ME13MW8/",
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Hidratação"
+   ],
+   "preco_max": 50.0,
+   "preco_min": 50.0
   },
   {
    "id": "sc-66965",
@@ -49016,7 +49360,9 @@
    "kit": [
     "Camiseta"
    ],
-   "cartaz": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/rascunhos/28d0b281-3fa6-478c-a360-751f8a699869/capa.jpg?v=1794363244926"
+   "cartaz": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/rascunhos/28d0b281-3fa6-478c-a360-751f8a699869/capa.jpg?v=1794363244926",
+   "preco_max": 100.0,
+   "preco_min": 60.0
   },
   {
    "id": "go-66410",
@@ -49409,7 +49755,9 @@
    "kit": [
     "Camiseta"
    ],
-   "cartaz": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/rascunhos/b4ab8772-2591-45ce-b59c-297be93a0439/capa.png?v=1796837690573"
+   "cartaz": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/rascunhos/b4ab8772-2591-45ce-b59c-297be93a0439/capa.png?v=1796837690573",
+   "preco_max": 89.9,
+   "preco_min": 69.9
   },
   {
    "id": "ms-67220",
@@ -49515,7 +49863,10 @@
    "site": "https://i9cronometragem.com.br/events/7b82347b-797c-4cb5-bec2-19a0bdcff7bb",
    "lat": -15.6759,
    "lon": -58.0951,
-   "cartaz": "https://i9cronometragem.com.br/og/events/7b82347b-797c-4cb5-bec2-19a0bdcff7bb.jpg?v=1792602186669"
+   "cartaz": "https://i9cronometragem.com.br/og/events/7b82347b-797c-4cb5-bec2-19a0bdcff7bb.jpg?v=1792602186669",
+   "inscricoes_ate": "2027-01-01",
+   "preco_max": 110.0,
+   "preco_min": 100.0
   },
   {
    "id": "pa-x82c16c01",
@@ -49883,7 +50234,17 @@
    "lat": -24.9573,
    "lon": -53.459,
    "kit_foto": "https://event-xp-backend-production.up.railway.app/files/events/c56c1620-e936-445d-88a5-8b8ca2c9d0f5/1793974024228-arte-kit-descricao.png?exp=1828403266",
-   "cartaz": "https://inscricoes.velhooesteeventos.com/api/events/c56c1620-e936-445d-88a5-8b8ca2c9d0f5/image/1793971979509-capa.png"
+   "cartaz": "https://inscricoes.velhooesteeventos.com/api/events/c56c1620-e936-445d-88a5-8b8ca2c9d0f5/image/1793971979509-capa.png",
+   "inscricoes_ate": "2027-02-07",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila"
+   ],
+   "preco_max": 355.0,
+   "preco_min": 30.0
   },
   {
    "id": "pr-65705",
@@ -50072,7 +50433,10 @@
    "origem": "site",
    "site": "https://disposicao.com.br/1-atualtek-run-2026",
    "lat": -23.9833,
-   "lon": -51.8215
+   "lon": -51.8215,
+   "instagram": [
+    "https://www.instagram.com/disposicao/"
+   ]
   },
   {
    "id": "ro-66338",
@@ -50432,7 +50796,8 @@
    "cartaz": "https://gptriathlon.com.br/api/uploads/1793811753472_1---GP-2027---Penha---SC---Site-SB5-2600x400px4.jpg",
    "instagram": [
     "https://www.instagram.com/gptriathlonbr/"
-   ]
+   ],
+   "endereco": "14/Fev/2027 GP Triathlon Penha/SC, AV. Itapocorói 1875, Penha, SC"
   },
   {
    "id": "sp-66317",
@@ -51449,7 +51814,18 @@
    "site": "https://inscricoes.velhooesteeventos.com/desafiodamadrugadacross2027",
    "lat": -24.9573,
    "lon": -53.459,
-   "cartaz": "https://inscricoes.velhooesteeventos.com/api/events/4166cc95-df45-4500-852c-31a69ffa96ea/image/1793987254766-upload.png"
+   "cartaz": "https://inscricoes.velhooesteeventos.com/api/events/4166cc95-df45-4500-852c-31a69ffa96ea/image/1793987254766-upload.png",
+   "inscricoes_ate": "2027-02-10",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Seguro"
+   ],
+   "preco_max": 94.9,
+   "preco_min": 50.0
   },
   {
    "id": "pr-66935",
@@ -51711,7 +52087,20 @@
    "lat": -29.722,
    "lon": -52.4343,
    "organizador": "DS Eventos",
-   "site": "https://app.sprinta.com.br/e/night-run-lago-dourado_21e7"
+   "site": "https://app.sprinta.com.br/e/night-run-lago-dourado_21e7",
+   "cartaz": "https://serv.sprinta.com.br/cdn/i/aHR0cHM6Ly9zcHJpbnRhLm55YzMuZGlnaXRhbG9jZWFuc3BhY2VzLmNvbS9iNjI5Yzg0YTI0MzhiNDlhMDdjN2JlOTg0NDNjNzExYi5waHBobTU3aHVpZDBoODNmNGNqQW1C/",
+   "instagram": [
+    "https://www.instagram.com/nightrunlagodourado/",
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Chip",
+    "Hidratação",
+    "Seguro"
+   ],
+   "preco_max": 128.0,
+   "preco_min": 118.0
   },
   {
    "id": "sc-66566",
@@ -51803,6 +52192,17 @@
     "https://www.instagram.com/coraltrail_analandia/",
     "https://www.instagram.com/oticketplay/"
    ],
+   "endereco": "Analândia, SP",
+   "inscricoes_ate": "2027-02-10",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Copo",
+    "Hidratação"
+   ],
+   "preco_max": 199.0,
+   "preco_min": 99.0,
    "medalha_foto": "https://img.oticketplay.com.br/unsafe/fit-in/3840x3840/filters:format(webp):quality(90)/event/17960809133991TrailCoralOpendeChoppFestivalappimage.jpeg",
    "medalha_origem": "reconhecida"
   },
@@ -52351,7 +52751,13 @@
    "site": "https://centraldacorrida.com.br/evento/rota61-aquathlon-bras%C3%ADlia-2027---1-etapa",
    "lat": -15.7795,
    "lon": -47.9297,
-   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1796141285806x599545904894250400/IMG_2985.png"
+   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1796141285806x599545904894250400/IMG_2985.png",
+   "kit": [
+    "Camiseta",
+    "Medalha"
+   ],
+   "preco_max": 339.9,
+   "preco_min": 249.9
   },
   {
    "id": "es-62152",
@@ -52576,6 +52982,8 @@
    ],
    "cartaz": "https://storage.googleapis.com/amamoscorrer-3ad88.firebasestorage.app/events/c4284b66-787a-496a-bc39-b820c27d5634/home-banner/c210bfb5ef114730932ca8dba430d654.png",
    "endereco": "Av. João Vaz Sobrinho Trecho I, 1180 - Trajano Faria II, Arcos, MG",
+   "preco_max": 80.0,
+   "preco_min": 32.5,
    "medalha_foto": "https://storage.googleapis.com/amamoscorrer-3ad88.firebasestorage.app/events/c4284b66-787a-496a-bc39-b820c27d5634/home-banner/c210bfb5ef114730932ca8dba430d654.png",
    "medalha_origem": "reconhecida",
    "medalha_recorte": [
@@ -53030,7 +53438,9 @@
    "lat": -19.2257,
    "lon": -45.0141,
    "cartaz": "https://storage.googleapis.com/amamoscorrer-3ad88.firebasestorage.app/events/eaebd8fc-ecc0-4457-b823-73751167dd9e/banner/f11bfd68860a43b481c5077a00e4192e.png",
-   "endereco": "Poliesportivo municipal, Pompéu, MG"
+   "endereco": "Poliesportivo municipal, Pompéu, MG",
+   "preco_max": 150.0,
+   "preco_min": 80.0
   },
   {
    "id": "mg-66260",
@@ -53468,7 +53878,9 @@
    "origem": "site",
    "site": "https://acessorun.com/eventos/AxionRun",
    "lat": -8.3769,
-   "lon": -35.4501
+   "lon": -35.4501,
+   "preco_max": 90.0,
+   "preco_min": 65.0
   },
   {
    "id": "pe-x62d50e67",
@@ -53945,7 +54357,14 @@
    "origem": "site",
    "site": "https://www.ticketsports.com.br/e/areia-branca-updown-15-e-07-kms-86823",
    "lat": -22.3768,
-   "lon": -41.7848
+   "lon": -41.7848,
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/C3BAXBRNKAPA71SUFTK0LEBYS2IWISMV9PCTNBKL4LRJMWECD5.png",
+   "encerradas": true,
+   "endereco": "Areia Branca - Macaé RJ : RJ 162 , 00, Macaé, RJ, Brasil",
+   "inscricoes_ate": "2027-02-18",
+   "kit": [
+    "Medalha"
+   ]
   },
   {
    "id": "rj-66394",
@@ -54271,7 +54690,11 @@
    "instagram": [
     "https://www.instagram.com/oticketplay/",
     "https://www.instagram.com/jogandosports/"
-   ]
+   ],
+   "endereco": "Mossoró, RN",
+   "inscricoes_ate": "2027-02-02",
+   "preco_max": 149.9,
+   "preco_min": 79.9
   },
   {
    "id": "rn-x77fde0b8",
@@ -54425,7 +54848,10 @@
    "lat": -29.3734,
    "lon": -50.8762,
    "largada": "Avenida Borges de Medeiros",
-   "site": "https://nexteventosbrasil.com/evento/circuito-das-hortencias"
+   "site": "https://nexteventosbrasil.com/evento/circuito-das-hortencias",
+   "instagram": [
+    "https://www.instagram.com/nexteventos.oficial/"
+   ]
   },
   {
    "id": "rs-x0a38ce49",
@@ -55261,7 +55687,18 @@
    "instagram": [
     "https://www.instagram.com/oticketplay/",
     "https://www.instagram.com/jbx.sports/"
-   ]
+   ],
+   "endereco": "Ribeirão Preto, SP",
+   "inscricoes_ate": "2027-02-21",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Frutas/lanche"
+   ],
+   "preco_max": 119.9,
+   "preco_min": 119.9
   },
   {
    "id": "sp-65195",
@@ -55490,7 +55927,17 @@
    "cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/1796394388153ACORRIDADOSMUTANTESappimage.jpeg",
    "instagram": [
     "https://www.instagram.com/oticketplay/"
-   ]
+   ],
+   "endereco": "São Paulo, SP",
+   "inscricoes_ate": "2027-02-10",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 129.98,
+   "preco_min": 49.99
   },
   {
    "id": "sp-63423",
@@ -56766,7 +57213,19 @@
    "lon": -47.9875,
    "largada": "Parque Linear Urbano",
    "organizador": "Renato Linhares",
-   "site": "https://app.sprinta.com.br/e/hota-sunset-run---2027_1fe3"
+   "site": "https://app.sprinta.com.br/e/hota-sunset-run---2027_1fe3",
+   "cartaz": "https://serv.sprinta.com.br/cdn/i/aHR0cHM6Ly9zcHJpbnRhLm55YzMuZGlnaXRhbG9jZWFuc3BhY2VzLmNvbS83NGRlNzRkY2VlMTRmN2EzNmE0YzlhZDBkOGM1ZWM1Ny5waHBSUEVVTTU/",
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ],
+   "preco_max": 125.0,
+   "preco_min": 69.0
   },
   {
    "id": "sp-64918",
@@ -57196,6 +57655,13 @@
    "kit_foto": "https://i0.wp.com/brutusrace.com.br/wp-content/uploads/2026/05/ELITE-KIT-PRIME.jpg?fit=300%2C300&ssl=1",
    "instagram": [
     "https://www.instagram.com/brutus_race/"
+   ],
+   "medalha_foto": "https://i0.wp.com/brutusrace.com.br/wp-content/uploads/2026/05/KIDS-SELVA.png?fit=300%2C300&ssl=1",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.429,
+    0.429,
+    0.429
    ]
   },
   {
@@ -57414,7 +57880,17 @@
    "modalidade": "triatlo",
    "site": "https://correagora.com.br/event/lKfHvrxtx6ApzylYv6Md",
    "lat": -17.7923,
-   "lon": -50.9192
+   "lon": -50.9192,
+   "kit": [
+    "Medalha"
+   ],
+   "medalha_foto": "https://firebasestorage.googleapis.com/v0/b/corre-agora-sports.firebasestorage.app/o/assets%2Fevents%2FlKfHvrxtx6ApzylYv6Md%2F5e91a142-9f81-4855-ad38-bc36734614f7.jpg?alt=media&token=ddc17ec3-66cf-40e5-b7e7-1dc3334c84a5",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.817,
+    0.817,
+    0.022
+   ]
   },
   {
    "id": "ma-x230bf676",
@@ -57543,7 +58019,11 @@
    "lon": -43.9266,
    "largada": "Praça Nova (Pampulha)",
    "organizador": "TBH Esportes",
-   "site": "https://www.ticketez.com.br/events/mamonas-assassinas-run-2027"
+   "site": "https://www.ticketez.com.br/events/mamonas-assassinas-run-2027",
+   "endereco": "Praça Nova (Pampulha), Belo Horizonte, MG",
+   "inscricoes_ate": "2027-01-21",
+   "preco_max": 145.0,
+   "preco_min": 125.0
   },
   {
    "id": "mg-xc52c0acb",
@@ -57727,7 +58207,12 @@
    "site": "https://keepsporting.com/cr/6b100fe23619925b087328da/chiva-experience-duatlo/",
    "lat": -20.4762,
    "lon": -45.9589,
-   "cartaz": "https://comp-01.keepsporting.com/images/big/526f6294-54bc-4ef4-94ff-e4318409ecd9.PNG"
+   "cartaz": "https://comp-01.keepsporting.com/images/big/526f6294-54bc-4ef4-94ff-e4318409ecd9.PNG",
+   "instagram": [
+    "https://www.instagram.com/keepsporting/"
+   ],
+   "preco_max": 179.0,
+   "preco_min": 179.0
   },
   {
    "id": "mg-66521",
@@ -57895,7 +58380,17 @@
    "modalidade": "triatlo",
    "site": "https://www.timeupmarcacoes.com.br/evento/campeonato-multisports-zefiro-2027-duathlon",
    "lat": -2.4385,
-   "lon": -54.6996
+   "lon": -54.6996,
+   "inscricoes_ate": "2027-02-26",
+   "instagram": [
+    "https://www.instagram.com/timeupmarcacoes_/"
+   ],
+   "kit": [
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 892.5,
+   "preco_min": 220.0
   },
   {
    "id": "pb-65545",
@@ -58187,7 +58682,8 @@
     "https://www.instagram.com/agendaoffroad/",
     "https://www.instagram.com/velhooeste_oficial/"
    ],
-   "endereco": "[Estr. P Assis Chateaubriand, 850 - Canadá], Cascavel, PR"
+   "endereco": "[Estr. P Assis Chateaubriand, 850 - Canadá], Cascavel, PR",
+   "foto_no_site": true
   },
   {
    "id": "pr-64772",
@@ -58992,7 +59488,22 @@
    "site": "https://leveyourun.com/evt/meia-maratona-do-bom-jardim-2027-FzK",
    "lat": -10.9136,
    "lon": -37.6689,
-   "cartaz": "https://storage.googleapis.com/tickets-85322.firebasestorage.app/public%2Fmeia-maratona-do-bom-jardim-2027-FzK%2Fimage_Aj01a1d1c17d13c973875c01113d49445f"
+   "cartaz": "https://storage.googleapis.com/tickets-85322.firebasestorage.app/public%2Fmeia-maratona-do-bom-jardim-2027-FzK%2Fimage_Aj01a1d1c17d13c973875c01113d49445f",
+   "endereco": "Lagarto, SE",
+   "instagram": [
+    "https://www.instagram.com/rc_producoes_eventos/"
+   ],
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "kit_foto": "https://storage.googleapis.com/tickets-85322.firebasestorage.app/public%2Fmeia-maratona-do-bom-jardim-2027-FzK%2Fkit_Aj01a1d2269f065654A30852C977D803d6",
+   "preco_max": 99.9,
+   "preco_min": 49.9
   },
   {
    "id": "sp-64395",
@@ -59448,7 +59959,12 @@
    "modalidade": "triatlo",
    "site": "https://bluesports.com.br/events/48",
    "lat": -23.2638,
-   "lon": -45.5422
+   "lon": -45.5422,
+   "instagram": [
+    "https://www.instagram.com/evolutionsports/"
+   ],
+   "preco_max": 89.9,
+   "preco_min": 89.9
   },
   {
    "id": "sp-65200",
@@ -59885,7 +60401,8 @@
    "cartaz": "https://gptriathlon.com.br/api/uploads/1793822600317_2---GP-2027---Sao-Carlos-SP---Site-SB5-2600x400px.jpg",
    "instagram": [
     "https://www.instagram.com/gptriathlonbr/"
-   ]
+   ],
+   "endereco": "01/Mar/2027 - GP Triathlon São Carlos/SP, Parque Eco Esportivo Damha, São Carlos, SP"
   },
   {
    "id": "rs-xdfa61e55",
@@ -59903,7 +60420,12 @@
    "site": "https://www.ticketsports.com.br/e/race-across-south-america-edicao-piloto-86944",
    "lat": -29.1629,
    "lon": -51.1792,
-   "endereco": "Em frente a rodoviária: Rua Ernesto Alves , 1332, Caxias do Sul, RS, Brasil"
+   "endereco": "Em frente a rodoviária: Rua Ernesto Alves , 1332, Caxias do Sul, RS, Brasil",
+   "inscricoes_ate": "2026-12-30",
+   "kit": [
+    "Medalha",
+    "Hidratação"
+   ]
   },
   {
    "id": "mg-xc3eab5af",
@@ -61390,7 +61912,16 @@
     "https://www.instagram.com/cascatrailtrailrun/",
     "https://www.instagram.com/useflopass/"
    ],
-   "endereco": "Cascavel, CE, BR"
+   "endereco": "Cascavel, CE, BR",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ],
+   "preco_max": 125.0,
+   "preco_min": 85.0
   },
   {
    "id": "ce-xa8840fca",
@@ -61410,7 +61941,18 @@
    "origem": "site",
    "site": "https://cronoscariri.com.br/event/2-corrida-mulher-maravilha-cariri-2027",
    "lat": -7.2153,
-   "lon": -39.4103
+   "lon": -39.4103,
+   "inscricoes_ate": "2027-02-16",
+   "instagram": [
+    "https://www.instagram.com/corridamulhermaravilhacariri/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ]
   },
   {
    "id": "ce-66785",
@@ -61558,7 +62100,18 @@
    "lon": -47.9297,
    "largada": "Em Frente à Catedral Metropolitana",
    "organizador": "Bruno Atleta Eventos",
-   "site": "https://brasilcorrida.com.br/#/evento/bsb-half-marathon---dia-internacional-da-mulher"
+   "site": "https://brasilcorrida.com.br/#/evento/bsb-half-marathon---dia-internacional-da-mulher",
+   "inscricoes_ate": "2027-03-06",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Sacola/mochila",
+    "Toalha",
+    "Frutas/lanche"
+   ],
+   "preco_max": 130.0,
+   "preco_min": 47.0
   },
   {
    "id": "df-64740",
@@ -62544,7 +63097,24 @@
    "origem": "site",
    "site": "https://jrticket.store/eventos/trilha-refugio-extreme-7qtp",
    "lat": -1.1254,
-   "lon": -47.626
+   "lon": -47.626,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação"
+   ],
+   "preco_max": 100.0,
+   "preco_min": 69.9,
+   "medalha_foto": "https://c--5d53518b-40cf-4dc6-a8cb-284012fdc68c-prod.lovable.cloud/storage/v1/object/sign/events/7b73e82b-5639-4580-a6a2-6ab6730eb8b1/1797967680637-worvhn.jpg?token=eyJraWQiOiI2N2JiOTZkYi01MGM0LTRkMDYtOTUxMi01ODUxZjZhMWI1MDEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJldmVudHMvN2I3M2U4MmItNTYzOS00NTgwLWE2YTItNmFiNjczMGViOGIxLzE3OTc5Njc2ODA2Mzctd29ydmhuLmpwZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTc5Njc2ODQsImV4cCI6MjExMzMyNzY4NH0.eAVyWMvlWXtN93AmDJ6-VALYTlGwxAJDCCCJQ1G_mhU",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.986,
+    0.809,
+    0.534
+   ]
   },
   {
    "id": "pa-xb2956bc9",
@@ -62841,7 +63411,17 @@
    "lat": -8.0467,
    "lon": -34.8771,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/37SZY7QU9I4UXN2VY78BXJM72UT3KHCC3QUPI6J9BKUUML7ORP.png",
-   "endereco": "Cais da Alfândega: Av. Cais da Alfândega, s/n, Recife, PE, Brasil"
+   "endereco": "Cais da Alfândega: Av. Cais da Alfândega, s/n, Recife, PE, Brasil",
+   "inscricoes_ate": "2027-03-06",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila"
+   ],
+   "preco_max": 100.0,
+   "preco_min": 20.0
   },
   {
    "id": "pe-67276",
@@ -62905,7 +63485,9 @@
    "cartaz": "https://grcmlesydpcd.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/OQwcvnO-c63O08Gc2Kv4OTbJttj5ik60dguiDIyyQ0wuo5SWn-jHOLW9wNbylNqI/n/grcmlesydpcd/b/dtysppobjmntbkp01/o/media/doity/eventos/evento-308002-banner.jpeg",
    "instagram": [
     "https://www.instagram.com/doitybrasil/"
-   ]
+   ],
+   "preco_max": 59.99,
+   "preco_min": 6.0
   },
   {
    "id": "pr-x1b616216",
@@ -63475,7 +64057,10 @@
    "instagram": [
     "https://www.instagram.com/largaai/"
    ],
-   "endereco": "Pesque e Pague Green Valley, Linha 8 – Itapirema, Ji-Paraná/RO, Ji-Paraná, RO"
+   "endereco": "Pesque e Pague Green Valley, Linha 8 – Itapirema, Ji-Paraná/RO, Ji-Paraná, RO",
+   "inscricoes_ate": "2027-02-05",
+   "preco_max": 100.0,
+   "preco_min": 100.0
   },
   {
    "id": "rs-x806caa6e",
@@ -63574,7 +64159,10 @@
    "largada": "Balneário Municipal de Maquiné",
    "organizador": "Angelo Rech",
    "site": "https://uticket.com.br/evento/2-corrida-vale-do-maquine/01MIT2BU04YIFS",
-   "cartaz": "https://img.uticket.com.br/event/01MIT2BU04YIFS/l"
+   "cartaz": "https://img.uticket.com.br/event/01MIT2BU04YIFS/l",
+   "endereco": "Balneário Municipal de Maquiné, RS, 484, 2076, Maquiné",
+   "preco_max": 95.0,
+   "preco_min": 95.0
   },
   {
    "id": "rs-66207",
@@ -64475,7 +65063,18 @@
    "instagram": [
     "https://www.instagram.com/vztrailrun/",
     "https://www.instagram.com/oticketplay/"
-   ]
+   ],
+   "encerradas": true,
+   "endereco": "Olímpia, SP",
+   "inscricoes_ate": "2026-12-01",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Hidratação"
+   ],
+   "preco_max": 109.9,
+   "preco_min": 99.9
   },
   {
    "id": "sp-x1f9d10fd",
@@ -64607,6 +65206,13 @@
    "kit_foto": "https://beta.runningland.com.br/web/image/event.type/5/x_studio_foto_do_kit_1/1024x0?unique=3cabf6f",
    "instagram": [
     "https://www.instagram.com/runningland_o2/"
+   ],
+   "medalha_foto": "https://beta.runningland.com.br/web/image/event.type/5/x_studio_foto_do_kit_1/1024x0?unique=3cabf6f",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.365,
+    0.074,
+    0.025
    ]
   },
   {
@@ -65285,7 +65891,19 @@
    "lat": -27.1004,
    "lon": -52.6152,
    "largada": "Autódromo",
-   "site": "https://www.pfeventos.com.br/evento/sunset-run-unicooper"
+   "site": "https://www.pfeventos.com.br/evento/sunset-run-unicooper",
+   "inscricoes_ate": "2027-02-28",
+   "instagram": [
+    "https://www.instagram.com/pfeventos.com.br/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Seguro"
+   ],
+   "preco_max": 130.0,
+   "preco_min": 49.5
   },
   {
    "id": "sc-62491",
@@ -65539,7 +66157,14 @@
    "instagram": [
     "https://www.instagram.com/iborun.oficial/"
    ],
-   "endereco": "Orla de IBÓ, Abaré, BA"
+   "endereco": "Orla de IBÓ, Abaré, BA",
+   "medalha_foto": "https://s3.sa-east-1.amazonaws.com/estatico.inscricoes.com.br/eventos/2637anexos/w5kHEO0liUtRIAUE3numAGOC7hwh5szB8jZ1nlv7.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.118,
+    0.0,
+    0.0
+   ]
   },
   {
    "id": "ba-65383",
@@ -65694,7 +66319,8 @@
    "lat": -3.8925,
    "lon": -38.4559,
    "organizador": "Cronoteam",
-   "site": "https://cronoteam.com.br/evento/4-corrida-flash-run"
+   "site": "https://cronoteam.com.br/evento/4-corrida-flash-run",
+   "cartaz": "https://cronoteam-crono-back.e758qe.easypanel.host/uploads/banners/banner-1797522884110-104027129.png"
   },
   {
    "id": "ce-x673687f2",
@@ -66321,7 +66947,6 @@
    "kit": [
     "Boné/viseira"
    ],
-   "kit_foto": "https://ticketclub-2026.s3.us-east-2.amazonaws.com/ticketclub/events/treinao-de-aniversario-pratique-decamao-2026-11-22/capa/42043-1790110668901_capa-inscricao-kit-pratique.png",
    "medalha_foto": "https://ticketclub-2026.s3.us-east-2.amazonaws.com/ticketclub/events/treinao-de-aniversario-pratique-decamao-2026-11-22/capa/42043-1790110668901_capa-inscricao-kit-pratique.png",
    "medalha_origem": "reconhecida",
    "medalha_recorte": [
@@ -66351,7 +66976,12 @@
    "site": "https://www.tbhesportes.com.br/event/treinao-aniversario-do-galo-119-anos-2027-14032027",
    "instagram": [
     "https://www.instagram.com/tbhesportes/"
-   ]
+   ],
+   "kit": [
+    "Medalha"
+   ],
+   "preco_max": 110.0,
+   "preco_min": 85.0
   },
   {
    "id": "mg-66321",
@@ -67016,7 +67646,16 @@
    "site": "https://leveyourun.com/evt/2-corrida-crown-fitnes-Ioj",
    "lat": -8.6031,
    "lon": -38.5687,
-   "cartaz": "https://storage.googleapis.com/tickets-85322.firebasestorage.app/public%2F2-corrida-crown-fitnes-Ioj%2Fimage_Aj01a2b4dc6f1e6788B6B60bbff85646cf"
+   "cartaz": "https://storage.googleapis.com/tickets-85322.firebasestorage.app/public%2F2-corrida-crown-fitnes-Ioj%2Fimage_Aj01a2b4dc6f1e6788B6B60bbff85646cf",
+   "endereco": "Floresta, PE",
+   "kit": [
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila"
+   ],
+   "kit_foto": "https://storage.googleapis.com/tickets-85322.firebasestorage.app/public%2F2-corrida-crown-fitnes-Ioj%2Fkit_Aj01a2b4df410473eCa792985cFC5e364B",
+   "preco_max": 96.3,
+   "preco_min": 96.3
   },
   {
    "id": "pe-x585ea6a2",
@@ -67465,7 +68104,14 @@
     "Toalha"
    ],
    "kit_foto": "https://yescom.com.br/corridamulhermaravilha/2027/rj/assets/img/kits/kit-mulhermaravilha.png",
-   "cartaz": "https://yescom.com.br/corridamulhermaravilha/2027/rj/assets/img/img06.png"
+   "cartaz": "https://yescom.com.br/corridamulhermaravilha/2027/rj/assets/img/img06.png",
+   "medalha_foto": "https://yescom.com.br/corridamulhermaravilha/2027/rj/assets/img/kits/kit-diana.png",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.224,
+    0.224,
+    0.02
+   ]
   },
   {
    "id": "rj-67168",
@@ -67857,7 +68503,21 @@
    "lon": -49.7333,
    "largada": "Parque da Guarita",
    "organizador": "Malacara Esportes e Aventura",
-   "site": "https://app.sprinta.com.br/e/3-maratona-internacional-de-torres_2059"
+   "site": "https://app.sprinta.com.br/e/3-maratona-internacional-de-torres_2059",
+   "cartaz": "https://serv.sprinta.com.br/cdn/i/aHR0cHM6Ly9zcHJpbnRhLm55YzMuZGlnaXRhbG9jZWFuc3BhY2VzLmNvbS8yY2RlMTBmNTQ2YzBiY2Y4ODY5YWRiMWFmNTVlYTA3OS5waHB1WDRLN0g/",
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Sacola/mochila",
+    "Boné/viseira",
+    "Hidratação"
+   ],
+   "preco_max": 389.9,
+   "preco_min": 29.9
   },
   {
    "id": "rs-65334",
@@ -69065,7 +69725,10 @@
    "largada": "Veneza Water Park",
    "organizador": "SM Produções",
    "site": "https://uticket.com.br/evento/corre-sunset/01MI0U9QJJKL1O",
-   "cartaz": "https://img.uticket.com.br/event/01MI0U9QJJKL1O/l"
+   "cartaz": "https://img.uticket.com.br/event/01MI0U9QJJKL1O/l",
+   "endereco": "Veneza Water Park, Avenida Doutor Cláudio José Gueiros Leite, 10050, Paulista, PE",
+   "preco_max": 139.0,
+   "preco_min": 109.0
   },
   {
    "id": "pr-65639",
@@ -69942,7 +70605,20 @@
    "cartaz": "https://fullstack-s3-event-hub.s3.us-east-1.amazonaws.com/eventos/imagens/new-1796603118186-Captura_de_tela_2026-12-06_212507.png",
    "instagram": [
     "https://www.instagram.com/cdjrunday/"
-   ]
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "kit_foto": "https://eventhub.fullstacksistemas.com/api/uploads/img?key=landing-pages%2Fimagens%2F1fc2e7aa-7b22-4ace-aa5d-3614034d0b12-1796606152484-Captura%20de%20tela%202026-12-06%20221535.png",
+   "medalha_foto": "https://eventhub.fullstacksistemas.com/api/uploads/img?key=landing-pages%2Fimagens%2F354f6a3a-4937-4966-9040-82d7ba7fd0c2-1796606379100-Captura%20de%20tela%202026-12-06%20221749.png",
+   "preco_max": 119.9,
+   "preco_min": 69.9,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "ce-x57ea5f29",
@@ -70336,7 +71012,13 @@
    "cartaz": "https://activesports.com.br/administrativo/eventos/banner_pequeno/17981361601.png",
    "instagram": [
     "https://www.instagram.com/activesports.com.br/"
-   ]
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha"
+   ],
+   "preco_max": 200.0,
+   "preco_min": 120.0
   },
   {
    "id": "mg-x3792f7cf",
@@ -71258,7 +71940,10 @@
    "origem": "site",
    "site": "https://disposicao.com.br/conecta-run-3-edicao-2027",
    "lat": -23.4205,
-   "lon": -51.9333
+   "lon": -51.9333,
+   "instagram": [
+    "https://www.instagram.com/disposicao/"
+   ]
   },
   {
    "id": "pr-x86abc43d",
@@ -71519,7 +72204,9 @@
    ],
    "instagram": [
     "https://www.instagram.com/godream_brasil/"
-   ]
+   ],
+   "cartaz": "https://godream-ticketing-production.s3.amazonaws.com/rj-esgotada-5qoip.webp",
+   "encerradas": true
   },
   {
    "id": "rj-66807",
@@ -71916,7 +72603,29 @@
    "origem": "site",
    "site": "https://gruposnumber.ultranocode.com.br/corrida-publica/corrida-mulheres-na-pista-blumenau-2027-2027",
    "lat": -26.9155,
-   "lon": -49.0709
+   "lon": -49.0709,
+   "cartaz": "https://iqhpnypkggnpwritiqxz.supabase.co/storage/v1/object/public/race-images/7e18d805-2513-43b1-aa16-7657954532fa/cover.jpg?t=1797617501270",
+   "encerradas": true,
+   "endereco": "Neumarkt Shopping Blumenau, Blumenau, SC",
+   "inscricoes_ate": "2027-03-16",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação"
+   ],
+   "kit_foto": "https://iqhpnypkggnpwritiqxz.supabase.co/storage/v1/object/public/race-images/ce17902b-2aa2-4d8b-ae1c-431519833e71/gallery_1797772387241_52pg4862l7e.jpeg",
+   "preco_max": 129.9,
+   "preco_min": 49.9,
+   "medalha_foto": "https://iqhpnypkggnpwritiqxz.supabase.co/storage/v1/object/public/race-images/ce17902b-2aa2-4d8b-ae1c-431519833e71/gallery_1797772385462_ppbevoee4k.jpeg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.988,
+    0.175,
+    0.49
+   ]
   },
   {
    "id": "sc-64370",
@@ -72447,7 +73156,10 @@
    ],
    "instagram": [
     "https://www.instagram.com/godream_brasil/"
-   ]
+   ],
+   "cartaz": "https://godream-ticketing-production.s3.amazonaws.com/imagem-de-capa-lkai5.webp",
+   "preco_max": 329.0,
+   "preco_min": 49.5
   },
   {
    "id": "sp-67154",
@@ -72525,7 +73237,14 @@
    "instagram": [
     "https://www.instagram.com/kingsmudrun/"
    ],
-   "endereco": "Camping Valle das Águas, Socorro, SP"
+   "endereco": "Camping Valle das Águas, Socorro, SP",
+   "medalha_foto": "https://www.kingsmudrun.com.br/img/galeria/a01_comemorando_ponte_p.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.0,
+    0.0,
+    0.5
+   ]
   },
   {
    "id": "sp-65202",
@@ -72733,7 +73452,8 @@
     "Chip",
     "Sacola/mochila"
    ],
-   "cartaz": "https://bravusrace.com.br/_media/seo/compartilhar-4.jpg"
+   "cartaz": "https://bravusrace.com.br/_media/seo/compartilhar-4.jpg",
+   "kit_foto": "https://bravusrace.com.br/_media/etapa/speed/kit_produtos.webp?v=ca6d3f7fe4"
   },
   {
    "id": "sp-61160",
@@ -73589,7 +74309,21 @@
    "origem": "site",
    "site": "https://jrticket.store/eventos/3-corrida-da-mulher-benevides-qp50",
    "lat": -1.3618,
-   "lon": -48.2434
+   "lon": -48.2434,
+   "instagram": [
+    "https://www.instagram.com/yaron_starosa/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Boné/viseira",
+    "Hidratação"
+   ],
+   "kit_foto": "https://c--5d53518b-40cf-4dc6-a8cb-284012fdc68c-prod.lovable.cloud/storage/v1/object/sign/events/7b73e82b-5639-4580-a6a2-6ab6730eb8b1/1798617396758-szthqc.png?token=eyJraWQiOiI2N2JiOTZkYi01MGM0LTRkMDYtOTUxMi01ODUxZjZhMWI1MDEiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJldmVudHMvN2I3M2U4MmItNTYzOS00NTgwLWE2YTItNmFiNjczMGViOGIxLzE3OTg2MTczOTY3NTgtc3p0aHFjLnBuZyIsInNjb3BlIjoiZG93bmxvYWQiLCJpYXQiOjE3OTg2MTczOTksImV4cCI6MjExMzk3NzM5OX0.KLTNLlZlljK3k_rQxSiYN-HsCkld633L11h-5Vp9U7s",
+   "preco_max": 300.0,
+   "preco_min": 51.0
   },
   {
    "id": "pa-67010",
@@ -74336,7 +75070,11 @@
    "kit": [
     "Camiseta"
    ],
-   "cartaz": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/b73f3132-f656-40c4-a504-309a4266e27e/capa.jpg?v=1797639199154"
+   "cartaz": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/b73f3132-f656-40c4-a504-309a4266e27e/capa.jpg?v=1797639199154",
+   "inscricoes_ate": "2027-02-01",
+   "kit_foto": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/b73f3132-f656-40c4-a504-309a4266e27e/kit-fd6ca45e-5ca6-4f06-a820-312a0141b3b1.jpg?v=1797871749927",
+   "preco_max": 89.0,
+   "preco_min": 79.0
   },
   {
    "id": "mg-63319",
@@ -74640,7 +75378,17 @@
    "lon": -52.4343,
    "largada": "Parque Lago Dourado",
    "organizador": "DS Eventos",
-   "site": "https://app.sprinta.com.br/e/5-umld---ultramaratona-lago-dourado_20d1"
+   "site": "https://app.sprinta.com.br/e/5-umld---ultramaratona-lago-dourado_20d1",
+   "cartaz": "https://serv.sprinta.com.br/cdn/i/aHR0cHM6Ly9zcHJpbnRhLm55YzMuZGlnaXRhbG9jZWFuc3BhY2VzLmNvbS81ZmUzNzY2NGU5YzUwNGIzMmQwMzRiZTFjYTczYzkzOS5wbmc/",
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Hidratação"
+   ],
+   "preco_max": 815.0,
+   "preco_min": 145.0
   },
   {
    "id": "sc-64007",
@@ -74726,7 +75474,17 @@
    "origem": "site",
    "site": "https://app.sprinta.com.br/event/4029866b04a99d89d29",
    "lat": -27.1684,
-   "lon": -49.535
+   "lon": -49.535,
+   "encerradas": true,
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Hidratação"
+   ],
+   "preco_max": 250.0,
+   "preco_min": 100.0
   },
   {
    "id": "sc-66402",
@@ -74999,7 +75757,9 @@
    "instagram": [
     "https://www.instagram.com/doitybrasil/"
    ],
-   "endereco": "Paulo Afonso - BA, Avenida Antônio Carlos Magalhães, Paulo Afonso, BA"
+   "endereco": "Paulo Afonso - BA, Avenida Antônio Carlos Magalhães, Paulo Afonso, BA",
+   "preco_max": 79.9,
+   "preco_min": 7.99
   },
   {
    "id": "ba-x108a037a",
@@ -75594,7 +76354,13 @@
    "lat": -5.0424,
    "lon": -48.6047,
    "largada": "Praça de Eventos",
-   "site": "https://www.chipcarajas.com.br/evento/2026/trail-run/1-corrida-do-treino-do-bonja"
+   "site": "https://www.chipcarajas.com.br/evento/2026/trail-run/1-corrida-do-treino-do-bonja",
+   "instagram": [
+    "https://www.instagram.com/chipcarajas/"
+   ],
+   "kit": [
+    "Chip"
+   ]
   },
   {
    "id": "pa-64808",
@@ -75714,7 +76480,17 @@
    "modalidade": "triatlo",
    "site": "https://www.timeupmarcacoes.com.br/evento/campeonato-multisports-zefiro-2027-triathlon-sprint",
    "lat": -2.4385,
-   "lon": -54.6996
+   "lon": -54.6996,
+   "inscricoes_ate": "2027-03-30",
+   "instagram": [
+    "https://www.instagram.com/timeupmarcacoes_/"
+   ],
+   "kit": [
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 892.5,
+   "preco_min": 220.0
   },
   {
    "id": "pb-xabf93a53",
@@ -75958,7 +76734,13 @@
    "modalidade": "triatlo",
    "site": "https://www.b22reventos.com.br/evento/2027/6-triathlon-e-duathlon-cidade-dos-lagos",
    "lat": -25.3902,
-   "lon": -51.4623
+   "lon": -51.4623,
+   "inscricoes_ate": "2027-04-03",
+   "instagram": [
+    "https://www.instagram.com/b22r.eventosesportivos/"
+   ],
+   "preco_max": 490.0,
+   "preco_min": 175.0
   },
   {
    "id": "pr-67289",
@@ -76697,7 +77479,8 @@
    "lat": -21.996,
    "lon": -47.4257,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/PY1IWYXQ1N7Y50QMN7XHTESMFVS8BL4ARDT3K3US5G9PVQHPGX.png",
-   "endereco": "Academia da Força Aérea - Estrada de Aguai, S/N, Pirassununga, SP, Brasil"
+   "endereco": "Academia da Força Aérea - Estrada de Aguai, S/N, Pirassununga, SP, Brasil",
+   "inscricoes_ate": "2027-03-31"
   },
   {
    "id": "sp-65732",
@@ -77184,6 +77967,13 @@
    "cartaz": "https://fyvraswgaqxmawerjsql.supabase.co/storage/v1/object/public/uploads/admin/events/banner/1794571121268-vtx11n-ha-um-homem-a-correr-numa-trilha-com-um-.jpg",
    "instagram": [
     "https://www.instagram.com/rockybikermtb/"
+   ],
+   "medalha_foto": "https://fyvraswgaqxmawerjsql.supabase.co/storage/v1/object/public/uploads/admin/events/location/7/1794834242337-q921k6-kit-de-corrida-rockytrail-sebollas--1-.webp",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    2.143,
+    0.429,
+    0.429
    ]
   },
   {
@@ -77998,7 +78788,14 @@
    "cartaz": "https://www.corridaderuasuperacao.com.br/eventos/910-987347.jpeg",
    "instagram": [
     "https://www.instagram.com/eventos_superacao/"
-   ]
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Seguro"
+   ],
+   "preco_max": 89.9,
+   "preco_min": 69.95
   },
   {
    "id": "ms-x3e685d54",
@@ -78372,7 +79169,10 @@
    ],
    "instagram": [
     "https://www.instagram.com/godream_brasil/"
-   ]
+   ],
+   "cartaz": "https://godream-ticketing-production.s3.amazonaws.com/capa-evento-curitiba-3zk3s.webp",
+   "preco_max": 439.0,
+   "preco_min": 339.0
   },
   {
    "id": "pr-66939",
@@ -78821,7 +79621,29 @@
    "origem": "site",
    "site": "https://gruposnumber.ultranocode.com.br/corrida-publica/corrida-mulheres-na-pista-joinville-2027-2027",
    "lat": -26.3045,
-   "lon": -48.8487
+   "lon": -48.8487,
+   "cartaz": "https://iqhpnypkggnpwritiqxz.supabase.co/storage/v1/object/public/race-images/ce17902b-2aa2-4d8b-ae1c-431519833e71/cover.jpg?t=1797623044755",
+   "encerradas": true,
+   "endereco": "Level Garden.  Av. Santos Dumont, 2400, Joinville, SC",
+   "inscricoes_ate": "2027-04-03",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação"
+   ],
+   "kit_foto": "https://iqhpnypkggnpwritiqxz.supabase.co/storage/v1/object/public/race-images/ce17902b-2aa2-4d8b-ae1c-431519833e71/kit_25c40abe-d888-4674-9e59-d306edbf740e_1797774936995.jpeg",
+   "preco_max": 129.9,
+   "preco_min": 49.9,
+   "medalha_foto": "https://iqhpnypkggnpwritiqxz.supabase.co/storage/v1/object/public/race-images/ce17902b-2aa2-4d8b-ae1c-431519833e71/kit_cc7a9235-7d3a-4135-a980-c26783f47599_1797774585356.jpeg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.988,
+    0.175,
+    0.49
+   ]
   },
   {
    "id": "sc-65178",
@@ -79168,7 +79990,18 @@
    "cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/17961385571748COLORSRUNappimage.png",
    "instagram": [
     "https://www.instagram.com/oticketplay/"
-   ]
+   ],
+   "endereco": "Ribeirão Preto, SP",
+   "inscricoes_ate": "2027-04-10",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Frutas/lanche"
+   ],
+   "preco_max": 129.9,
+   "preco_min": 129.9
   },
   {
    "id": "sp-x17f42b77",
@@ -79426,6 +80259,7 @@
     "Medalha",
     "Número de peito",
     "Chip",
+    "Meias",
     "Hidratação",
     "Frutas/lanche",
     "Seguro"
@@ -80015,6 +80849,7 @@
     "Medalha",
     "Número de peito",
     "Chip",
+    "Meias",
     "Hidratação",
     "Frutas/lanche",
     "Seguro"
@@ -80139,9 +80974,13 @@
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/amopacoquita/"
    ],
-   "preco_min": 3400.0,
-   "preco_max": 3400.0,
-   "encerradas": true
+   "medalha_foto": "https://unlimitedsports.com.br/wp-content/uploads/2022/12/imbrasilciclismo-1.png",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.989,
+    0.989,
+    0.779
+   ]
   },
   {
    "id": "go-xbf44ba58",
@@ -80532,7 +81371,9 @@
    "instagram": [
     "https://www.instagram.com/morro_mt/"
    ],
-   "endereco": "Cuiabá - MT, Cuiabá, MT"
+   "endereco": "Cuiabá - MT, Cuiabá, MT",
+   "medalha_foto": "https://morro-br.com/storage/kits/837/6b32db67971e6.jpg",
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "mt-xb22d8ff2",
@@ -80703,7 +81544,14 @@
    "origem": "site",
    "site": "https://www.velhooesteeventos.com/calendario?temporada=2027",
    "lat": -24.42,
-   "lon": -53.8286
+   "lon": -53.8286,
+   "instagram": [
+    "https://www.instagram.com/velhooeste_oficial/"
+   ],
+   "kit": [
+    "Medalha",
+    "Número de peito"
+   ]
   },
   {
    "id": "pr-64831",
@@ -81294,9 +82142,15 @@
     "Frutas/lanche",
     "Seguro"
    ],
-   "medalha_foto": "https://mundoocr.com.br/wp-content/uploads/2026/11/valhalla-medalhas.webp",
+   "medalha_foto": "https://mundoocr.com.br/wp-content/uploads/2026/11/valhalla-kit-medalha-previa-1024x1024.webp",
    "kit_foto": "https://mundoocr.com.br/wp-content/uploads/2026/11/valhalla-kit-camiseta-previa.webp",
-   "cartaz": "https://mundoocr.com.br/wp-content/uploads/2026/11/valhalla-guerreiros-compartilhar.jpg"
+   "cartaz": "https://mundoocr.com.br/wp-content/uploads/2026/11/valhalla-guerreiros-compartilhar.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.429,
+    0.095,
+    0.0
+   ]
   },
   {
    "id": "sp-66259",
@@ -82191,10 +83045,11 @@
     "Sacola/mochila",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://nightrun.com.br/_media/etapa/convite/medalha.webp?v=631078b09c",
    "instagram": [
     "https://www.instagram.com/o2correbrasil/"
-   ]
+   ],
+   "preco_max": 74.9,
+   "preco_min": 67.0
   },
   {
    "id": "rs-61802",
@@ -82281,7 +83136,10 @@
    ],
    "instagram": [
     "https://www.instagram.com/godream_brasil/"
-   ]
+   ],
+   "cartaz": "https://godream-ticketing-production.s3.amazonaws.com/800x540-1-t55xb.webp",
+   "preco_max": 74.5,
+   "preco_min": 74.5
   },
   {
    "id": "sp-x6fed637c",
@@ -84030,7 +84888,14 @@
    "cartaz": "https://www.corridaderuasuperacao.com.br/eventos/909-531420.png",
    "instagram": [
     "https://www.instagram.com/eventos_superacao/"
-   ]
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Seguro"
+   ],
+   "preco_max": 89.9,
+   "preco_min": 69.95
   },
   {
    "id": "sp-67203",
@@ -84266,7 +85131,15 @@
    "lon": -46.9438,
    "largada": "Bocaina Park",
    "organizador": "Bocaina Aventura",
-   "site": "https://www.rnsports.com.br/event-details/bocaina-park-trail-2027-8-edicao"
+   "site": "https://www.rnsports.com.br/event-details/bocaina-park-trail-2027-8-edicao",
+   "cartaz": "https://static.wixstatic.com/media/668663_6dc6bb64d94044ad9a5de8e2f176076d~mv2.jpg/v1/fill/w_980,h_552,al_c,q_85/668663_6dc6bb64d94044ad9a5de8e2f176076d~mv2.jpg",
+   "encerradas": true,
+   "endereco": "Bocaina Park, Araxá - MG, Brasil",
+   "instagram": [
+    "https://www.instagram.com/rnsports.oficial/"
+   ],
+   "preco_max": 759.73,
+   "preco_min": 78.21
   },
   {
    "id": "mg-65773",
@@ -84341,7 +85214,14 @@
    "origem": "site",
    "site": "https://www.velhooesteeventos.com/calendario?temporada=2027",
    "lat": -24.9573,
-   "lon": -53.459
+   "lon": -53.459,
+   "instagram": [
+    "https://www.instagram.com/velhooeste_oficial/"
+   ],
+   "kit": [
+    "Medalha",
+    "Número de peito"
+   ]
   },
   {
    "id": "rj-xdcb7ddcb",
@@ -85430,7 +86310,19 @@
    "origem": "site",
    "site": "https://www.ticketsports.com.br/e/4a-corrida-do-turismo-abavse-2026-87181",
    "lat": -10.9091,
-   "lon": -37.0677
+   "lon": -37.0677,
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/S4RC30S0D35JQM8AB9XKHJL4EXEJ5IF5KLYY5AGZVYLC0N5A4A.png",
+   "endereco": "Coroa do Meio : Praça dos Bancos - em frente ao Farol, s/n, Aracaju, SE, Brasil",
+   "inscricoes_ate": "2027-04-22",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "preco_max": 119.0,
+   "preco_min": 109.0
   },
   {
    "id": "sp-x6eb36d92",
@@ -85831,10 +86723,11 @@
     "Sacola/mochila",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://nightrun.com.br/_media/etapa/convite/medalha.webp?v=631078b09c",
    "instagram": [
     "https://www.instagram.com/o2correbrasil/"
-   ]
+   ],
+   "preco_max": 114.9,
+   "preco_min": 103.0
   },
   {
    "id": "sp-xeeede7e0",
@@ -86611,7 +87504,16 @@
    "organizador": "Urbia Cataratas SA",
    "site": "https://www.ticketsports.com.br/e/18a-meia-maratona-das-cataratas-2027-89259",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/9FIFC8CFU3DI9BK89UEINNJXEBVBRATHPHJ41Y5KK9DR1GJAKX.png",
-   "endereco": "Parque Nacional do Iguaçu, Foz do Iguaçu, PR, Brasil"
+   "endereco": "Parque Nacional do Iguaçu, Foz do Iguaçu, PR, Brasil",
+   "inscricoes_ate": "2027-04-30",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Boné/viseira",
+    "Hidratação",
+    "Seguro"
+   ]
   },
   {
    "id": "rn-63871",
@@ -86635,7 +87537,9 @@
     "https://www.instagram.com/ultramaratona24hcidadedonatal/",
     "https://www.instagram.com/doitybrasil/"
    ],
-   "endereco": "CAIC -  Lagoa Nova - Centro de Atenção Integrada à Criança, Avenida Jerônimo Câmara, Natal, RN"
+   "endereco": "CAIC -  Lagoa Nova - Centro de Atenção Integrada à Criança, Avenida Jerônimo Câmara, Natal, RN",
+   "preco_max": 450.0,
+   "preco_min": 40.0
   },
   {
    "id": "rn-66941",
@@ -86882,7 +87786,18 @@
    "lat": -23.0035,
    "lon": -46.8464,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/ITHLPEBUGS5PZP063Q6Y2SJVMG8TNIYNXFWN0I28ETYCE8UXPN.png",
-   "endereco": "Parque Luiz Latorre (Parque da Juventude) : Av. Pref. Roberto Arantes Lenhoso, 100, Itatiba, SP, Brasil"
+   "endereco": "Parque Luiz Latorre (Parque da Juventude) : Av. Pref. Roberto Arantes Lenhoso, 100, Itatiba, SP, Brasil",
+   "inscricoes_ate": "2027-05-10",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "preco_max": 140.0,
+   "preco_min": 55.0
   },
   {
    "id": "sp-x91fead6a",
@@ -86901,7 +87816,19 @@
    "origem": "site",
    "site": "https://app.sprinta.com.br/event/3438686aba58a99b333",
    "lat": -23.1526,
-   "lon": -47.0593
+   "lon": -47.0593,
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Copo",
+    "Hidratação"
+   ],
+   "preco_max": 290.0,
+   "preco_min": 290.0
   },
   {
    "id": "sp-64031",
@@ -87023,7 +87950,10 @@
    ],
    "instagram": [
     "https://www.instagram.com/godream_brasil/"
-   ]
+   ],
+   "cartaz": "https://godream-ticketing-production.s3.amazonaws.com/capa-evento-salvador-4ubt4.webp",
+   "preco_max": 349.0,
+   "preco_min": 199.0
   },
   {
    "id": "ba-66504",
@@ -87492,7 +88422,14 @@
    "origem": "site",
    "site": "https://www.velhooesteeventos.com/calendario?temporada=2027",
    "lat": -24.9573,
-   "lon": -53.459
+   "lon": -53.459,
+   "instagram": [
+    "https://www.instagram.com/velhooeste_oficial/"
+   ],
+   "kit": [
+    "Medalha",
+    "Número de peito"
+   ]
   },
   {
    "id": "pr-67068",
@@ -88286,10 +89223,11 @@
     "Sacola/mochila",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://nightrun.com.br/_media/etapa/convite/medalha.webp?v=631078b09c",
    "instagram": [
     "https://www.instagram.com/o2correbrasil/"
-   ]
+   ],
+   "preco_max": 114.0,
+   "preco_min": 114.0
   },
   {
    "id": "ro-xc4d7a5da",
@@ -88402,7 +89340,12 @@
    "modalidade": "triatlo",
    "site": "https://hakarace.com.br/evento/26",
    "lat": -24.5847,
-   "lon": -48.5971
+   "lon": -48.5971,
+   "instagram": [
+    "https://www.instagram.com/hakarace/"
+   ],
+   "preco_max": 300.0,
+   "preco_min": 25.0
   },
   {
    "id": "al-x09d66084",
@@ -88551,12 +89494,15 @@
     "Camiseta"
    ],
    "cartaz": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/a088642e-06ae-4697-9a10-247549c755f0/capa.png?v=1794867929228",
-   "medalha_foto": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/a088642e-06ae-4697-9a10-247549c755f0/capa.png?v=1794867929228",
+   "kit_foto": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/a088642e-06ae-4697-9a10-247549c755f0/kit-4a4fb2ff-5a42-464d-b9ed-e8a1132f2ec1.png?v=1795022629367",
+   "preco_max": 499.0,
+   "preco_min": 198.0,
+   "medalha_foto": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/a088642e-06ae-4697-9a10-247549c755f0/kit-4a4fb2ff-5a42-464d-b9ed-e8a1132f2ec1.png?v=1795022629367",
    "medalha_origem": "reconhecida",
    "medalha_recorte": [
-    5.357,
-    4.188,
-    0.213
+    1.988,
+    0.81,
+    1.373
    ]
   },
   {
@@ -88727,7 +89673,10 @@
    "site": "https://i9cronometragem.com.br/events/1f2343e4-ed66-4db5-828f-43f34ce10090",
    "lat": -16.0764,
    "lon": -57.6818,
-   "cartaz": "https://i9cronometragem.com.br/og/events/1f2343e4-ed66-4db5-828f-43f34ce10090.jpg?v=1788439187335"
+   "cartaz": "https://i9cronometragem.com.br/og/events/1f2343e4-ed66-4db5-828f-43f34ce10090.jpg?v=1788439187335",
+   "inscricoes_ate": "2027-02-01",
+   "preco_max": 75.0,
+   "preco_min": 70.0
   },
   {
    "id": "pa-64811",
@@ -88851,7 +89800,10 @@
    "lon": -42.8034,
    "largada": "Em frente à Igreja de São Benedito",
    "site": "https://uticket.com.br/evento/corrida-dos-medicos/01MI0EGTWC50RG",
-   "cartaz": "https://img.uticket.com.br/event/01MI0EGTWC50RG/l"
+   "cartaz": "https://img.uticket.com.br/event/01MI0EGTWC50RG/l",
+   "endereco": "Em frente à Igreja de São Benedito, Teresina, PI",
+   "preco_max": 29.0,
+   "preco_min": 29.0
   },
   {
    "id": "pi-66555",
@@ -88933,7 +89885,8 @@
    "cartaz": "https://www.glpromo.com.br/assets/uploads/evento/",
    "instagram": [
     "https://www.instagram.com/glpromo/"
-   ]
+   ],
+   "foto_no_site": true
   },
   {
    "id": "pr-62501",
@@ -89433,7 +90386,9 @@
     "Chip",
     "Sacola/mochila"
    ],
-   "cartaz": "https://bravusrace.com.br/_media/seo/compartilhar-2.jpg"
+   "cartaz": "https://bravusrace.com.br/_media/seo/compartilhar-2.jpg",
+   "kit_foto": "https://bravusrace.com.br/_media/etapa/fire/kit_produtos.webp?v=6ade272665",
+   "medalha_foto": "https://bravusrace.com.br/_media/etapa/fire/galeria_foto2.webp?v=7ef76c602f"
   },
   {
    "id": "ma-65415",
@@ -89590,7 +90545,21 @@
    "lat": -25.4386,
    "lon": -48.7191,
    "organizador": "Correr e Nadar",
-   "site": "https://www.correrenadar.com.br/evento/ultra-guaraquecaba-126k-80k-52k-42k/"
+   "site": "https://www.correrenadar.com.br/evento/ultra-guaraquecaba-126k-80k-52k-42k/",
+   "cartaz": "https://www.correrenadar.com.br/wp-content/uploads/2025/05/126k-2027-2a.jpg",
+   "instagram": [
+    "https://www.instagram.com/correr_e_nadar/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "preco_max": 600.0,
+   "preco_min": 400.0
   },
   {
    "id": "rn-x921db481",
@@ -89916,7 +90885,16 @@
    "modalidade": "triatlo",
    "site": "https://www.timeupmarcacoes.com.br/evento/campeonato-multisports-zefiro-2027-aquathlon",
    "lat": -2.4385,
-   "lon": -54.6996
+   "lon": -54.6996,
+   "inscricoes_ate": "2027-05-24",
+   "instagram": [
+    "https://www.instagram.com/timeupmarcacoes_/"
+   ],
+   "kit": [
+    "Camiseta"
+   ],
+   "preco_max": 892.5,
+   "preco_min": 180.0
   },
   {
    "id": "pb-xcbbb7ab8",
@@ -90002,7 +90980,9 @@
    "kit_foto": "https://beta.runningland.com.br/web/image/event.type/6/x_studio_foto_do_kit_1/1024x0?unique=4e45867",
    "instagram": [
     "https://www.instagram.com/runningland_o2/"
-   ]
+   ],
+   "medalha_foto": "https://beta.runningland.com.br/web/image/31357/640x0?access_token=80016c9a-3711-4341-9f1b-c4e2fc2bfb9d&unique=96d54d23",
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "sp-63546",
@@ -90166,7 +91146,21 @@
    "lon": -48.9804,
    "largada": "Parque Municipal Vereador Érico Vicentini",
    "organizador": "DTO Sports",
-   "site": "https://app.sprinta.com.br/e/guaba-trail-2027_226e"
+   "site": "https://app.sprinta.com.br/e/guaba-trail-2027_226e",
+   "cartaz": "https://serv.sprinta.com.br/cdn/i/aHR0cHM6Ly9zcHJpbnRhLm55YzMuZGlnaXRhbG9jZWFuc3BhY2VzLmNvbS9mNmZhODA0ODZjZWM5OWI1MmFkNWRlYTIyNGYzMDRkNC5wbmc/",
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Seguro"
+   ],
+   "preco_max": 299.0,
+   "preco_min": 109.0
   },
   {
    "id": "ba-66773",
@@ -90286,7 +91280,10 @@
    ],
    "instagram": [
     "https://www.instagram.com/godream_brasil/"
-   ]
+   ],
+   "cartaz": "https://godream-ticketing-production.s3.amazonaws.com/capa-evento-brasilia-uj24p.webp",
+   "preco_max": 319.0,
+   "preco_min": 269.0
   },
   {
    "id": "df-x42b8c173",
@@ -90419,7 +91416,8 @@
     "Medalha",
     "Número de peito",
     "Chip",
-    "Sacola/mochila"
+    "Sacola/mochila",
+    "Copo"
    ]
   },
   {
@@ -90488,6 +91486,10 @@
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
    ],
+   "encerradas": true,
+   "inscricoes_ate": "2026-11-30",
+   "preco_max": 358.9,
+   "preco_min": 179.0,
    "medalha_origem": "reconhecida"
   },
   {
@@ -90934,7 +91936,14 @@
    "origem": "site",
    "site": "https://www.velhooesteeventos.com/calendario?temporada=2027",
    "lat": -24.9573,
-   "lon": -53.459
+   "lon": -53.459,
+   "instagram": [
+    "https://www.instagram.com/velhooeste_oficial/"
+   ],
+   "kit": [
+    "Medalha",
+    "Número de peito"
+   ]
   },
   {
    "id": "mg-x39238c2a",
@@ -91404,6 +92413,10 @@
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
    ],
+   "encerradas": true,
+   "inscricoes_ate": "2026-11-30",
+   "preco_max": 358.9,
+   "preco_min": 179.0,
    "medalha_origem": "reconhecida"
   },
   {
@@ -91702,8 +92715,7 @@
    "cartaz": "https://static.a12.com/uploads/2026/11/Captura-de-Tela-2026-11-25-as-09.50.12-1024x495.png",
    "instagram": [
     "https://www.instagram.com/portala12/"
-   ],
-   "foto_no_site": true
+   ]
   },
   {
    "id": "mg-64393",
@@ -92089,6 +93101,8 @@
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
    ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
    "medalha_origem": "reconhecida"
   },
   {
@@ -92127,6 +93141,8 @@
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
    ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
    "medalha_origem": "reconhecida"
   },
   {
@@ -92280,7 +93296,18 @@
    "lat": -4.8835,
    "lon": -46.0032,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/BJEKWECHBF9TT1VSYTJJM7DR0TWDBG43MNW15CH9L21ATGP5Y3.png",
-   "endereco": "Praça do povo: Centro, S/N, Arame - MA, Arame, MA, Brasil"
+   "endereco": "Praça do povo: Centro, S/N, Arame - MA, Arame, MA, Brasil",
+   "inscricoes_ate": "2027-06-07",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Squeeze/garrafa",
+    "Frutas/lanche"
+   ],
+   "preco_max": 459.9,
+   "preco_min": 229.9
   },
   {
    "id": "ma-xb3972f0c",
@@ -92837,6 +93864,8 @@
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
    ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
    "medalha_origem": "reconhecida"
   },
   {
@@ -92871,6 +93900,7 @@
     "Número de peito",
     "Boné/viseira",
     "Squeeze/garrafa",
+    "Toalha",
     "Hidratação"
    ],
    "kit_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/88878/85dfcbd5fdbd4531b201d742203bd080639292967099070253.jpeg"
@@ -93030,7 +94060,21 @@
    "lon": -49.9328,
    "largada": "Praça da Igreja",
    "organizador": "Corrida de Sexta Eventos Esportivos",
-   "site": "https://app.sprinta.com.br/event/26376af759db41a91"
+   "site": "https://app.sprinta.com.br/event/26376af759db41a91",
+   "inscricoes_ate": "2026-12-31",
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação"
+   ],
+   "preco_max": 380.0,
+   "preco_min": 112.0
   },
   {
    "id": "sc-x4b3d0f20",
@@ -93191,6 +94235,8 @@
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
    ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
    "medalha_origem": "reconhecida"
   },
   {
@@ -93430,7 +94476,17 @@
    "modalidade": "triatlo",
    "site": "https://www.timeupmarcacoes.com.br/evento/campeonato-multisports-zefiro-2027-triathlon-olimpico",
    "lat": -2.4385,
-   "lon": -54.6996
+   "lon": -54.6996,
+   "inscricoes_ate": "2027-06-20",
+   "instagram": [
+    "https://www.instagram.com/timeupmarcacoes_/"
+   ],
+   "kit": [
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 892.5,
+   "preco_min": 320.0
   },
   {
    "id": "rj-x993f502f",
@@ -93558,6 +94614,8 @@
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
    ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
    "medalha_origem": "reconhecida"
   },
   {
@@ -93678,7 +94736,13 @@
    "organizador": "Avatar Sports",
    "site": "https://www.ticketsports.com.br/e/8%C2%AA+MEIA+MARATONA+DE+SAO+JOS%C3%89+2027-89399",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/299D4SMZLF9334KP2D5HMT4OKNGM66ASZIRJA6HOABNK13NAFJ.png",
-   "endereco": "Paço Municipal: Av. Teotônio Vilela, São José dos Campos, SP, Brasil"
+   "endereco": "Paço Municipal: Av. Teotônio Vilela, São José dos Campos, SP, Brasil",
+   "inscricoes_ate": "2027-06-22",
+   "kit": [
+    "Camiseta"
+   ],
+   "preco_max": 215.0,
+   "preco_min": 97.5
   },
   {
    "id": "mg-x07d0443b",
@@ -93818,7 +94882,19 @@
    "organizador": "Instituto MS Mais Bonito",
    "site": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+DE+CAMPO+GRANDE+2027-88256",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/VNH47ZB3DQGHYFPZNJ3EWE3SWMEGC6KID4F967GMQFG7VD4S7H.png",
-   "endereco": "Arena Maratona: Av Ricardo Brandão, 700, Campo Grande, MS, Brasil"
+   "endereco": "Arena Maratona: Av Ricardo Brandão, 700, Campo Grande, MS, Brasil",
+   "inscricoes_ate": "2027-06-30",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação",
+    "Seguro"
+   ],
+   "preco_max": 599.6,
+   "preco_min": 99.9
   },
   {
    "id": "rj-xc013f87c",
@@ -94011,7 +95087,20 @@
    "lon": -40.6594,
    "largada": "Praça Dr Arthur Gerhardt",
    "organizador": "KM42 Sports",
-   "site": "https://www.ticketsports.com.br/e/UPRISE+BRASIL++MEGA+MARATONA+-89238"
+   "site": "https://www.ticketsports.com.br/e/UPRISE+BRASIL++MEGA+MARATONA+-89238",
+   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/B0DMBKB9G756DZBDSBELWW32WTBB9XGOET6M4YJOE8HNWG98TO.png",
+   "endereco": "PRAÇA DR. ARTHUR GERHARDT - CAMPINHO DOMINGOS MARTINS:  Av. Pres. Vargas, 773 - Centro, 773, Domingos Martins, ES, Brasil,  773, Domingos Martins, ES, Brasil",
+   "inscricoes_ate": "2027-06-29",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Frutas/lanche",
+    "Seguro"
+   ],
+   "preco_max": 189.9,
+   "preco_min": 69.9
   },
   {
    "id": "es-64319",
@@ -94189,7 +95278,20 @@
    "lon": -43.512,
    "largada": "Parque Natural Municipal das Andorinhas",
    "organizador": "Esquece o Pace",
-   "site": "https://ticketclub.com.br/evento/iv-festival-esquece-o-pace-trail-run"
+   "site": "https://ticketclub.com.br/evento/iv-festival-esquece-o-pace-trail-run",
+   "instagram": [
+    "https://www.instagram.com/esqueceopace/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Sacola/mochila",
+    "Boné/viseira",
+    "Hidratação"
+   ],
+   "preco_max": 150.0,
+   "preco_min": 40.0
   },
   {
    "id": "ms-xb71ab1c6",
@@ -94240,7 +95342,19 @@
    "organizador": "Instituto MS Mais Bonito",
    "site": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+DE+CAMPO+GRANDE+2027-88256",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/VNH47ZB3DQGHYFPZNJ3EWE3SWMEGC6KID4F967GMQFG7VD4S7H.png",
-   "endereco": "Arena Maratona: Av Ricardo Brandão, 700, Campo Grande, MS, Brasil"
+   "endereco": "Arena Maratona: Av Ricardo Brandão, 700, Campo Grande, MS, Brasil",
+   "inscricoes_ate": "2027-06-30",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação",
+    "Seguro"
+   ],
+   "preco_max": 599.6,
+   "preco_min": 99.9
   },
   {
    "id": "mt-xbabacf76",
@@ -94302,7 +95416,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "pa-xec0af346",
@@ -94449,7 +95566,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "pe-x72757837",
@@ -94663,7 +95783,14 @@
    "organizador": "Corblu",
    "site": "https://www.ticketsports.com.br/e/+29%C2%AA+MARATONA+INTERNACIONAL+DE+BLUMENAU++-+2027-88478",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/Y3ABROINDJPE4ENUXMGHTC1FRBRT4WHZ3NTR96I7HQGCJZQ53V.png",
-   "endereco": "R. XV de Novembro, 160 - Centro, Blumenau, SC, Brasil"
+   "endereco": "R. XV de Novembro, 160 - Centro, Blumenau, SC, Brasil",
+   "inscricoes_ate": "2027-06-04",
+   "kit": [
+    "Medalha",
+    "Hidratação"
+   ],
+   "preco_max": 180.0,
+   "preco_min": 80.0
   },
   {
    "id": "sc-x5799ff52",
@@ -94797,7 +95924,14 @@
    "instagram": [
     "https://www.instagram.com/aaspsorocaba/"
    ],
-   "endereco": "Sorocaba e Região, Sorocaba, SP"
+   "endereco": "Sorocaba e Região, Sorocaba, SP",
+   "medalha_foto": "https://spsrun.com.br/storage/corridas/1797803309_base-81-site.jpeg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    3.318,
+    2.318,
+    0.859
+   ]
   },
   {
    "id": "sp-67151",
@@ -94835,7 +95969,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "sp-65695",
@@ -95043,7 +96180,18 @@
    "organizador": "Chelso Sports",
    "site": "https://www.ticketsports.com.br/e/CIRCUITO+DE+CORRIDAS+PAGUE+MENOS+-+5%C2%AA+ETAPA+PAUL%C3%8DNIA+2027-88916",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/5JVW8J06KPEWK7HMXRP7M2K3YDS031LXF9IAVJCEXBT1Q2GA4V.png",
-   "endereco": "Av. José Lozano Araújo, 1551 - Parque Brasil 500, Paulínia, SP, Brasil"
+   "endereco": "Av. José Lozano Araújo, 1551 - Parque Brasil 500, Paulínia, SP, Brasil",
+   "inscricoes_ate": "2027-07-06",
+   "kit": [
+    "Camiseta"
+   ],
+   "medalha_foto": "https://www.ticketsports.com.br/_next/image?url=https%3A%2F%2Fcdn.ticketsports.com.br%2Fticketagora%2Fimages%2F5JVW8J06KPEWK7HMXRP7M2K3YDS031LXF9IAVJCEXBT1Q2GA4V.png&w=1920&q=75",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    2.667,
+    1.667,
+    0.0
+   ]
   },
   {
    "id": "ba-x9f966fb7",
@@ -95102,7 +96250,10 @@
    "preco_min": 75.0,
    "preco_max": 75.0,
    "cartaz": "https://runlife-events-banners.s3.sa-east-1.amazonaws.com/uploads/production/banners/771c8fef-103c-41dc-92d0-eeae47b013e7_banner-corrida-das-falesias_thumbnail.webp",
-   "endereco": "Hotel das Falesias, Beberibe, CE"
+   "endereco": "Hotel das Falesias, Beberibe, CE",
+   "instagram": [
+    "https://www.instagram.com/runlife_inscricoes/"
+   ]
   },
   {
    "id": "go-x146c05ee",
@@ -95179,7 +96330,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "mg-65193",
@@ -95203,7 +96357,17 @@
    "organizador": "Estrada Real Eventos",
    "site": "https://www.ticketsports.com.br/e/XI+MEIA+MARATONA+ESTRADA+REAL+2027+-88870",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/7M72AW83DJGFUXMSL4WFRMWANHE819PVQCCY2UOKQBFW2I7DMT.png",
-   "endereco": "Parque Estadual da Serra de Ouro Branco, em Ouro Branco/MG: Praça de Eventos, Ouro Branco - MG, 36420-000, s/n, Ouro Branco, MG, Brasil"
+   "endereco": "Parque Estadual da Serra de Ouro Branco, em Ouro Branco/MG: Praça de Eventos, Ouro Branco - MG, 36420-000, s/n, Ouro Branco, MG, Brasil",
+   "inscricoes_ate": "2027-06-10",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ],
+   "preco_max": 155.0,
+   "preco_min": 115.0
   },
   {
    "id": "mt-65735",
@@ -95253,7 +96417,17 @@
    "organizador": "Vega Sports",
    "site": "https://www.ticketsports.com.br/e/ASICS+GOLDEN+RUN+2027+-+ETAPA+RJ-89065",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/ZPNO7ZRI2NG4F15X5Q3RCS9IUNFZQLT5FVEHW23HGS7HWAAIA9.png",
-   "endereco": "Bosque da Glória: Glória, Rio de Janeiro, RJ, Brasil"
+   "endereco": "Bosque da Glória: Glória, Rio de Janeiro, RJ, Brasil",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação"
+   ],
+   "preco_max": 20.0,
+   "preco_min": 20.0
   },
   {
    "id": "rs-x7229d638",
@@ -95307,7 +96481,18 @@
    "organizador": "MF Eventos",
    "site": "https://www.ticketsports.com.br/e/7%C2%AA+MAR%C3%8DLIA+HALF+MARATHON+-+MEIA+MARATONA-89083",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/JU1JB0NRRXL4I872U8PZ8SXU3K72QAH6Q7QIJMI9D269T5J3M6.png",
-   "endereco": "Stand Menin Mond: Avenida João Procópio da Silva, 600, Marília, SP, Brasil"
+   "endereco": "Stand Menin Mond: Avenida João Procópio da Silva, 600, Marília, SP, Brasil",
+   "inscricoes_ate": "2027-06-30",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "preco_max": 15.0,
+   "preco_min": 15.0
   },
   {
    "id": "sp-x56f0add4",
@@ -95515,7 +96700,19 @@
    "organizador": "LM Pro Evento",
    "site": "https://www.ticketsports.com.br/e/ULTRAMARATONA+DOS+PERDIDOS+2027-88586",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/MW3DTFPZIY2E0WTPA3KN8LSYZX177RGQFGHSNV7X3SQ5OYZGAB.png",
-   "endereco": "Parque Araçá - Tijucas do Sul - PR: Parque Araçá, Estr. Alvino Chicóvis -  Serra do Araçatuba, Tijucas do Sul, PR, Brasil"
+   "endereco": "Parque Araçá - Tijucas do Sul - PR: Parque Araçá, Estr. Alvino Chicóvis -  Serra do Araçatuba, Tijucas do Sul, PR, Brasil",
+   "inscricoes_ate": "2027-06-17",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Frutas/lanche",
+    "Seguro"
+   ],
+   "preco_max": 680.0,
+   "preco_min": 89.0
   },
   {
    "id": "rj-x7e685014",
@@ -95629,7 +96826,16 @@
    "organizador": "FTA Sports",
    "site": "https://www.ticketsports.com.br/e/2%C2%AA+MEIA+MARATONA+DE+BALNE%C3%81RIO+PI%C3%87ARRAS+-+SC-89313",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/MD6L0GIA5CAFHJZK59FIF6WSJIW7UQ1XBW25ZB6O85AW3Y4QNS.png",
-   "endereco": "PARQUE LINEAR ITACOLOMI : Av. José Temistócles de Macedo, Balneário Piçarras, SC, Brasil"
+   "endereco": "PARQUE LINEAR ITACOLOMI : Av. José Temistócles de Macedo, Balneário Piçarras, SC, Brasil",
+   "inscricoes_ate": "2027-07-11",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Sacola/mochila"
+   ],
+   "preco_max": 249.0,
+   "preco_min": 49.0
   },
   {
    "id": "sp-65439",
@@ -95677,7 +96883,13 @@
    "lon": -47.1357,
    "largada": "O Castelo",
    "organizador": "Morro das Pedras Eventos",
-   "site": "https://www.ravelisports.com.br/evento/2027/trail-run/3-edicao-o-castelo-trail-run"
+   "site": "https://www.ravelisports.com.br/evento/2027/trail-run/3-edicao-o-castelo-trail-run",
+   "inscricoes_ate": "2027-07-17",
+   "instagram": [
+    "https://www.instagram.com/raveli_sports/"
+   ],
+   "preco_max": 430.0,
+   "preco_min": 145.0
   },
   {
    "id": "sp-63507",
@@ -95704,7 +96916,19 @@
    "organizador": "Agencia Prata Expediçoes",
    "site": "https://www.ticketsports.com.br/e/7+%C2%AA+ETAPA+GUAR%C3%81+TRAIL+RUN+2027-88389",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/E490CBB8AMNYJQHCD9S81JGRU2PKL2M5MAESMUA66DJVB7H2EN.png",
-   "endereco": "Agência Prata Expedições: Estr. Mun. Hélio Bertolucci, º 10 - Fonte Platina, Águas da Prata - SP, 13893-500, 10 , Águas da Prata, SP, Brasil"
+   "endereco": "Agência Prata Expedições: Estr. Mun. Hélio Bertolucci, º 10 - Fonte Platina, Águas da Prata - SP, 13893-500, 10 , Águas da Prata, SP, Brasil",
+   "inscricoes_ate": "2027-07-05",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Squeeze/garrafa",
+    "Hidratação",
+    "Seguro"
+   ],
+   "preco_max": 420.0,
+   "preco_min": 140.0
   },
   {
    "id": "sp-x46e9cb21",
@@ -95794,7 +97018,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "ba-x39696e17",
@@ -95852,7 +97079,19 @@
    "largada": "Esplanada dos Ministérios",
    "site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+DE+BRAS%C3%8DLIA+-+2027-88312",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/W1WR4LQVRJ5PHMADNV2C8T60CH4TBY5MC2U8ERZ49RVIZYK0W8.png",
-   "endereco": "Esplanada dos Ministérios: Esplanada dos Ministérios, Brasília, DF, Brasil"
+   "endereco": "Esplanada dos Ministérios: Esplanada dos Ministérios, Brasília, DF, Brasil",
+   "inscricoes_ate": "2027-07-17",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação",
+    "Seguro"
+   ],
+   "preco_max": 50.0,
+   "preco_min": 10.0
   },
   {
    "id": "df-x1b51a65d",
@@ -95984,7 +97223,15 @@
    "organizador": "JF Sports",
    "site": "https://www.ticketsports.com.br/e/CORRIDA+DO+CHAVES+2027+-+ETAPA+RJ-89239",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/Q4R0F4GHGZR8EEWWHKHAAQL69QN4MHW0LALCNQGUKQTC87ZIZY.png",
-   "endereco": "São Cristóvão: Avenida Pedro II, S/N, Rio de Janeiro, RJ, Brasil"
+   "endereco": "São Cristóvão: Avenida Pedro II, S/N, Rio de Janeiro, RJ, Brasil",
+   "inscricoes_ate": "2027-06-18",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila"
+   ]
   },
   {
    "id": "rn-66801",
@@ -96008,7 +97255,17 @@
    "organizador": "084 Sports",
    "site": "https://www.ticketsports.com.br/e/CORRIDA+POTIGUAR+2027-89335",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/TZYYSL9SR7QXOJF8CURB6DAR7JEO67PTWT0ILG0OEPM3MMF4B7.png",
-   "endereco": "Via Costeira, Natal/RN, Natal, RN, Brasil"
+   "endereco": "Via Costeira, Natal/RN, Natal, RN, Brasil",
+   "inscricoes_ate": "2027-06-13",
+   "instagram": [
+    "https://www.instagram.com/corridapotiguar/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ]
   },
   {
    "id": "rs-x4da9b914",
@@ -96074,7 +97331,16 @@
    "organizador": "FTA Sports",
    "site": "https://www.ticketsports.com.br/e/2%C2%AA+MEIA+MARATONA+DE+BALNE%C3%81RIO+PI%C3%87ARRAS+-+SC-89313",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/MD6L0GIA5CAFHJZK59FIF6WSJIW7UQ1XBW25ZB6O85AW3Y4QNS.png",
-   "endereco": "PARQUE LINEAR ITACOLOMI : Av. José Temistócles de Macedo, Balneário Piçarras, SC, Brasil"
+   "endereco": "PARQUE LINEAR ITACOLOMI : Av. José Temistócles de Macedo, Balneário Piçarras, SC, Brasil",
+   "inscricoes_ate": "2027-07-11",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Sacola/mochila"
+   ],
+   "preco_max": 249.0,
+   "preco_min": 49.0
   },
   {
    "id": "sc-66315",
@@ -96096,7 +97362,20 @@
    "lon": -49.2354,
    "largada": "Sociedade Esportiva E Recreativa Progresso",
    "organizador": "Vale Europeu Running",
-   "site": "https://www.racetop.com.br/evento/6161/2-encano-run"
+   "site": "https://www.racetop.com.br/evento/6161/2-encano-run",
+   "inscricoes_ate": "2027-06-18",
+   "instagram": [
+    "https://www.instagram.com/racetop_/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Seguro"
+   ],
+   "preco_max": 149.0,
+   "preco_min": 15.0
   },
   {
    "id": "sc-66397",
@@ -96192,7 +97471,8 @@
    "organizador": "Loucos Por Trail",
    "site": "https://www.ticketsports.com.br/e/7%C2%AA+EDI%C3%87%C3%83O+DESAFIO+LPTR+-+MORRO+DO+CAMELO-89427",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/H3IYTP95HBSGA4VSLNUXT8Y6Q6T3JU2KZKP4HVPPQXBEJUSGZZ.png",
-   "endereco": "Estrada Municipal Antônio Viotti Nogueira de Sá, Pindamonhangaba, SP, Brasil"
+   "endereco": "Estrada Municipal Antônio Viotti Nogueira de Sá, Pindamonhangaba, SP, Brasil",
+   "inscricoes_ate": "2027-06-18"
   },
   {
    "id": "sp-x7093995f",
@@ -96255,7 +97535,13 @@
    "organizador": "Jornal Tribuna Ribeirão",
    "site": "https://www.ticketsports.com.br/e/15%C2%AA+MEIA+MARATONA+INTERNACIONAL+DE+RIBEIR%C3%83O+PRETO+%7C+2027+RIBEIR%C3%83O+PRETO-89231",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/5KA1E2KG2PGLD7791CWDS6EP3532RWCUKGCHJXB68ZL50XPTQQ.png",
-   "endereco": "Ribeirão Preto, SP, Brasil"
+   "endereco": "Ribeirão Preto, SP, Brasil",
+   "inscricoes_ate": "2027-07-04",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Chip"
+   ]
   },
   {
    "id": "sp-65689",
@@ -96363,7 +97649,22 @@
    "lon": -48.6192,
    "largada": "Camping Lagoamar",
    "organizador": "Cortuba",
-   "site": "https://www.onsportsoficial.com.br/evento/2646/21k-garopaba-run-adventure-2027-circuito-cortuba"
+   "site": "https://www.onsportsoficial.com.br/evento/2646/21k-garopaba-run-adventure-2027-circuito-cortuba",
+   "inscricoes_ate": "2027-07-19",
+   "instagram": [
+    "https://www.instagram.com/onsportsoficial/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Boné/viseira",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "preco_max": 249.0,
+   "preco_min": 30.0
   },
   {
    "id": "sc-x52099e07",
@@ -96411,7 +97712,27 @@
    "organizador": "AVIS",
    "site": "https://www.ticketsports.com.br/e/CAMPO+BASE+TRAIL+RUN-89278",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/I3ADO2WNV7B08FNEO2JVH0MAWUYPFXLBABI1R6W2VJBXT99SW1.png",
-   "endereco": "Villa René : Estrada Municipal das Cerejeiras , Km 5, Santo Antônio do Pinhal, SP, Brasil"
+   "endereco": "Villa René : Estrada Municipal das Cerejeiras , Km 5, Santo Antônio do Pinhal, SP, Brasil",
+   "inscricoes_ate": "2027-07-17",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Boné/viseira",
+    "Hidratação",
+    "Seguro"
+   ],
+   "preco_max": 568.0,
+   "preco_min": 249.0,
+   "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/89278/84bfec4808c84dccbf9e0eb46e5e97bb639323589310051400.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.992,
+    0.0,
+    0.502
+   ]
   },
   {
    "id": "ba-xdef11554",
@@ -96651,7 +97972,8 @@
    "organizador": "Adrenalina Eventos",
    "site": "https://www.ticketsports.com.br/e/3+MEIA+MARATONA+DO+MARCO+ZERO+-87893",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/T5PFN60IYZCSBD4ORCRUTSHY0W8EKNGCYLKXNTOY7E3UBGONMZ.png",
-   "endereco": "BAIRRO DO RECIFE: RECIFE ANTIGO, Recife, PE, Brasil"
+   "endereco": "BAIRRO DO RECIFE: RECIFE ANTIGO, Recife, PE, Brasil",
+   "inscricoes_ate": "2027-07-18"
   },
   {
    "id": "rj-63061",
@@ -96671,7 +97993,14 @@
    "site": "https://giroingressos.com.br/e/corrida-turbo-kids",
    "kit": [
     "Frutas/lanche"
-   ]
+   ],
+   "cartaz": "https://api.giroingressos.com.br/storage/v1/object/public/event-images/cover/corrida-turbo-kids-1785164112906.avif",
+   "encerradas": true,
+   "endereco": "Praia de Icaraí, Niterói, RJ",
+   "local_lat": -22.9090238,
+   "local_lon": -43.1114367,
+   "preco_max": 60.0,
+   "preco_min": 35.0
   },
   {
    "id": "rj-x77d2b0eb",
@@ -96697,7 +98026,8 @@
     "Chip",
     "Sacola/mochila"
    ],
-   "cartaz": "https://bravusrace.com.br/_media/seo/compartilhar-4.jpg"
+   "cartaz": "https://bravusrace.com.br/_media/seo/compartilhar-4.jpg",
+   "kit_foto": "https://bravusrace.com.br/_media/etapa/speed/kit_produtos.webp?v=ca6d3f7fe4"
   },
   {
    "id": "rn-65847",
@@ -96725,7 +98055,26 @@
    "organizador": "Trilhando Esportes",
    "site": "https://www.ticketsports.com.br/e/MARATONA+NATAL+-+2027-87879",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/9E74TGULEKSGKV737JAR6M162BLSCOGEMOTTG2IW7LR793MYPO.png",
-   "endereco": "Praia do Forte, próximo ao Forte dos Reis Magos, Natal, RN, Brasil"
+   "endereco": "Praia do Forte, próximo ao Forte dos Reis Magos, Natal, RN, Brasil",
+   "inscricoes_ate": "2027-06-15",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "kit_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/87879/aff7055481c249318fde04ea40e66111639205080564781800.png",
+   "preco_max": 339.8,
+   "preco_min": 50.0,
+   "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/87879/c7a61c1980034d3987bc1b9648b30be9639205081155169181.png",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.986,
+    0.809,
+    0.851
+   ]
   },
   {
    "id": "rs-x8b864d29",
@@ -96790,7 +98139,16 @@
    "organizador": "DNTB",
    "site": "https://www.ticketsports.com.br/e/TROPA+BRUTA+TRAIL+RUN+2027-89285",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/JW5PMPN97OURTXLTXUVNE2TXQQOW10KZNYKJJ1ZEUVXB0KK239.png",
-   "endereco": "Sítio do Brema - Gastronomia e Adrenalina: SC-108 - Vila Nova, Joinville - SC, 89237-680, Joinville, SC, Brasil"
+   "endereco": "Sítio do Brema - Gastronomia e Adrenalina: SC-108 - Vila Nova, Joinville - SC, 89237-680, Joinville, SC, Brasil",
+   "inscricoes_ate": "2027-07-10",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Squeeze/garrafa",
+    "Hidratação"
+   ]
   },
   {
    "id": "sp-66411",
@@ -96872,7 +98230,14 @@
     "Medalha"
    ],
    "cartaz": "https://eventiabr.com.br/api/img?src=%2Fuploads%2Fevents%2F234%2Fbanner-1796067067428.webp&w=1200&f=jpeg",
-   "endereco": "R. Guirá-Acangatara, 70 - Engenheiro Goulart, São Paulo - SP, São Paulo, SP"
+   "endereco": "R. Guirá-Acangatara, 70 - Engenheiro Goulart, São Paulo - SP, São Paulo, SP",
+   "medalha_foto": "https://eventiabr.com.br/api/img?src=%2Fuploads%2Fevents%2F234%2Fbanner-1796067067428.webp&w=1200&f=jpeg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    3.547,
+    2.059,
+    0.54
+   ]
   },
   {
    "id": "sp-65141",
@@ -96899,7 +98264,9 @@
    ],
    "instagram": [
     "https://www.instagram.com/iguanasports/"
-   ]
+   ],
+   "medalha_foto": "https://iguanasports.com.br/cdn/shop/files/26072026_SpCity_Corrida_AdamTavares-174.jpg?v=1785358022&width=900",
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "to-x55b02d40",
@@ -96982,7 +98349,17 @@
    "site": "https://www.ticketsports.com.br/e/CIRCUITO+AMERICAN+RUN+2026+-+ETAPA+AR+E+TERRA-74704",
    "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/thumb/SI0FGRE9JIAA4OF8EBKRXYS6WC10B795QLF1Y9010LLQC4AK58.png",
-   "endereco": "Memorial da República : Avenida da Paz, s/n, Maceió, AL, Brasil"
+   "endereco": "Memorial da República : Avenida da Paz, s/n, Maceió, AL, Brasil",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Squeeze/garrafa",
+    "Hidratação"
+   ],
+   "preco_max": 239.0,
+   "preco_min": 119.5
   },
   {
    "id": "go-x1d1bc663",
@@ -97002,7 +98379,15 @@
    "site": "https://centraldacorrida.com.br/evento/maratona-e-meia-da-chapada-dos-veadeiros-",
    "lat": -14.1305,
    "lon": -47.51,
-   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1793989139477x785071488954219900/8.png"
+   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1793989139477x785071488954219900/8.png",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 705.0,
+   "preco_min": 705.0
   },
   {
    "id": "pe-xc1d3a2c7",
@@ -97047,7 +98432,16 @@
    "organizador": "Voa Eventos",
    "site": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+DE+MARING%C3%81+-+2027-89049",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/20FGVEDPFWS50WDC5NH29Q2AY5FZ6TFRMQ9OTKVOMK4LZ10MQR.png",
-   "endereco": "Sociedade Rural de Maringá: Avenida Colombo, 2186, Maringá, PR, Brasil"
+   "endereco": "Sociedade Rural de Maringá: Avenida Colombo, 2186, Maringá, PR, Brasil",
+   "inscricoes_ate": "2027-07-16",
+   "instagram": [
+    "https://www.instagram.com/maratonamaringa/"
+   ],
+   "kit": [
+    "Camiseta"
+   ],
+   "preco_max": 299.9,
+   "preco_min": 6.5
   },
   {
    "id": "pr-65819",
@@ -97071,7 +98465,15 @@
    "organizador": "SportS360 Consultoria e Eventos",
    "site": "https://www.ticketsports.com.br/e/MARATONA+DO+LITORAL-88915",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/1E8SRKE0GMU5N68M9PC696GIKRXSFWLYS1IWHCRJG4VY9O7L4U.png",
-   "endereco": "Praça de Eventos Matinhos: Av. Curitiba esquina com a PR-412 (Balneário Flamingo), Matinhos, PR, Brasil"
+   "endereco": "Praça de Eventos Matinhos: Av. Curitiba esquina com a PR-412 (Balneário Flamingo), Matinhos, PR, Brasil",
+   "inscricoes_ate": "2027-07-23",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Hidratação"
+   ],
+   "kit_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/88915/08256b351193451a969731c4805bc02f639311236321468014.png",
+   "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/88915/45b86f6576754e6d9473e4977cd7607f639300052099886440.png"
   },
   {
    "id": "sc-67244",
@@ -97099,10 +98501,11 @@
     "Sacola/mochila",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://nightrun.com.br/_media/etapa/convite/medalha.webp?v=631078b09c",
    "instagram": [
     "https://www.instagram.com/o2correbrasil/"
-   ]
+   ],
+   "preco_max": 69.0,
+   "preco_min": 69.0
   },
   {
    "id": "sc-65212",
@@ -97184,7 +98587,17 @@
    "site": "https://www.ticketsports.com.br/e/CIRCUITO+AMERICAN+RUN+2026+-+ETAPA+AR+E+TERRA-74704",
    "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/thumb/SI0FGRE9JIAA4OF8EBKRXYS6WC10B795QLF1Y9010LLQC4AK58.png",
-   "endereco": "Memorial da República : Avenida da Paz, s/n, Maceió, AL, Brasil"
+   "endereco": "Memorial da República : Avenida da Paz, s/n, Maceió, AL, Brasil",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Squeeze/garrafa",
+    "Hidratação"
+   ],
+   "preco_max": 239.0,
+   "preco_min": 119.5
   },
   {
    "id": "ba-xdd4e1f2c",
@@ -97358,7 +98771,16 @@
    "organizador": "Voa Eventos",
    "site": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+DE+MARING%C3%81+-+2027-89049",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/20FGVEDPFWS50WDC5NH29Q2AY5FZ6TFRMQ9OTKVOMK4LZ10MQR.png",
-   "endereco": "Sociedade Rural de Maringá: Avenida Colombo, 2186, Maringá, PR, Brasil"
+   "endereco": "Sociedade Rural de Maringá: Avenida Colombo, 2186, Maringá, PR, Brasil",
+   "inscricoes_ate": "2027-07-16",
+   "instagram": [
+    "https://www.instagram.com/maratonamaringa/"
+   ],
+   "kit": [
+    "Camiseta"
+   ],
+   "preco_max": 299.9,
+   "preco_min": 6.5
   },
   {
    "id": "pr-65820",
@@ -97382,7 +98804,15 @@
    "organizador": "SportS360 Consultoria e Eventos",
    "site": "https://www.ticketsports.com.br/e/MARATONA+DO+LITORAL-88915",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/1E8SRKE0GMU5N68M9PC696GIKRXSFWLYS1IWHCRJG4VY9O7L4U.png",
-   "endereco": "Praça de Eventos Matinhos: Av. Curitiba esquina com a PR-412 (Balneário Flamingo), Matinhos, PR, Brasil"
+   "endereco": "Praça de Eventos Matinhos: Av. Curitiba esquina com a PR-412 (Balneário Flamingo), Matinhos, PR, Brasil",
+   "inscricoes_ate": "2027-07-23",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Hidratação"
+   ],
+   "kit_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/88915/08256b351193451a969731c4805bc02f639311236321468014.png",
+   "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/88915/45b86f6576754e6d9473e4977cd7607f639300052099886440.png"
   },
   {
    "id": "rj-61915",
@@ -97541,7 +98971,14 @@
    "organizador": "ABS Sports",
    "site": "https://www.ticketsports.com.br/e/ABS+STREET+RACE+-+CIRCUITO+7+MARAVILHAS+DO+MUNDO+2027-89339",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/Q3CYSM80FY2BRR8R6Y8MQ0LM0H6LAKP0L16J8J9SEUZ16WZ9PY.png",
-   "endereco": "Av. Galileu Bicudo, Itu, SP, Brasil"
+   "endereco": "Av. Galileu Bicudo, Itu, SP, Brasil",
+   "inscricoes_ate": "2027-07-28",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ]
   },
   {
    "id": "sp-65727",
@@ -97635,7 +99072,10 @@
    "origem": "site",
    "site": "https://www.onsportsoficial.com.br/eventos",
    "lat": -30.0318,
-   "lon": -51.2065
+   "lon": -51.2065,
+   "instagram": [
+    "https://www.instagram.com/onsportsoficial/"
+   ]
   },
   {
    "id": "sc-61805",
@@ -97659,7 +99099,24 @@
    "lon": -48.6864,
    "largada": "Parque Municipal De Eventos",
    "organizador": "On Sports",
-   "site": "https://www.onsportsoficial.com.br/evento/6107/paulo-lopes-trail-run-2027"
+   "site": "https://www.onsportsoficial.com.br/evento/6107/paulo-lopes-trail-run-2027",
+   "inscricoes_ate": "2027-08-01",
+   "instagram": [
+    "https://www.instagram.com/onsportsoficial/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Squeeze/garrafa",
+    "Hidratação",
+    "Frutas/lanche",
+    "Seguro"
+   ],
+   "preco_max": 199.0,
+   "preco_min": 25.0
   },
   {
    "id": "sp-66018",
@@ -97859,7 +99316,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "rj-xaa35016f",
@@ -97927,7 +99387,22 @@
    "organizador": "JF Sports",
    "site": "https://www.ticketsports.com.br/e/RUN+DAY+-+OSASCO+-88738",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/08I22TE868YLKHD7BTQ0BE7RCZXKE0BO2V14I9APOUVVTCXVY5.png",
-   "endereco": "PREFEITURA MUNICIPAL DE OSASCO: Avenida Lázaro de Mello Brandão, 300, Osasco, SP, Brasil"
+   "endereco": "PREFEITURA MUNICIPAL DE OSASCO: Avenida Lázaro de Mello Brandão, 300, Osasco, SP, Brasil",
+   "gratuita": true,
+   "inscricoes_ate": "2027-07-08",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "medalha_foto": "https://www.ticketsports.com.br/_next/image?url=https%3A%2F%2Fcdn.ticketsports.com.br%2Fticketagora%2Fimages%2F08I22TE868YLKHD7BTQ0BE7RCZXKE0BO2V14I9APOUVVTCXVY5.png&w=1920&q=75",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    2.597,
+    0.0,
+    0.0
+   ]
   },
   {
    "id": "sp-66406",
@@ -98004,7 +99479,18 @@
    "organizador": "Mahamudra Londrina",
    "site": "https://www.ticketsports.com.br/e/ULTRAMARATONA+100K+NIGHT+RUN+LONDRINA+2027-88149",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/25XTG52EAZC7SCUFOMD9GPAH8T9QF8G1SRA0KPZ02UIMAHMLRB.png",
-   "endereco": "Zerão: Rua Gumercindo Saraiva, 309, Higienópolis,, 309, Londrina, PR, Brasil"
+   "endereco": "Zerão: Rua Gumercindo Saraiva, 309, Higienópolis,, 309, Londrina, PR, Brasil",
+   "inscricoes_ate": "2027-07-31",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Meias",
+    "Hidratação"
+   ],
+   "preco_max": 329.0,
+   "preco_min": 119.0
   },
   {
    "id": "pr-66518",
@@ -98039,7 +99525,13 @@
     "Hidratação"
    ],
    "medalha_foto": "https://www.correrenadar.com.br/wp-content/uploads/2025/04/medalha-ultra-pr-2025-600x450.jpg",
-   "cartaz": "https://www.correrenadar.com.br/wp-content/uploads/2025/04/24hs-2027-1-1.jpg"
+   "cartaz": "https://www.correrenadar.com.br/wp-content/uploads/2025/04/24hs-2027-1-1.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.905,
+    0.0,
+    0.429
+   ]
   },
   {
    "id": "rj-x41469b85",
@@ -98136,7 +99628,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "ba-x7d54b0d1",
@@ -98207,7 +99702,18 @@
    "origem": "site",
    "site": "https://www.canindeaventura.com.br/circuito-dos-sertoes/flor-do-sertao",
    "lat": -4.3516,
-   "lon": -39.3155
+   "lon": -39.3155,
+   "kit": [
+    "Camiseta",
+    "Medalha"
+   ],
+   "medalha_foto": "https://www.canindeaventura.com.br/circuito/etapa-flor-do-sertao.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.431,
+    0.0,
+    0.445
+   ]
   },
   {
    "id": "ce-xe80330c3",
@@ -98379,7 +99885,14 @@
    "origem": "site",
    "site": "https://www.velhooesteeventos.com/calendario?temporada=2027",
    "lat": -24.9573,
-   "lon": -53.459
+   "lon": -53.459,
+   "instagram": [
+    "https://www.instagram.com/velhooeste_oficial/"
+   ],
+   "kit": [
+    "Medalha",
+    "Número de peito"
+   ]
   },
   {
    "id": "rj-64211",
@@ -98440,7 +99953,9 @@
    "kit_foto": "https://www.yescom.com.br/meiadorio/2027/assets/kits/basico_aguarde.png",
    "instagram": [
     "https://www.instagram.com/yescom/"
-   ]
+   ],
+   "medalha_foto": "https://www.yescom.com.br/meiadorio/2027/assets/kits/basico_aguarde.png",
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "ro-xc94d6dcc",
@@ -98634,7 +100149,15 @@
    "organizador": "Chelso Sports",
    "site": "https://www.ticketsports.com.br/e/CIRCUITO+DE+CORRIDAS+PAGUE+MENOS+-+6%C2%AA+ETAPA+PIRACICABA+-+2027-88960",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/PAILPPOMI8O6QKMBZ2LSJ3TFKCE8JAKUOTU2OULC8P6TNY0Y5X.png",
-   "endereco": "(Aquário Municipal): Avenida Doutor Maurice Allain, Piracicaba, SP, Brasil"
+   "endereco": "(Aquário Municipal): Avenida Doutor Maurice Allain, Piracicaba, SP, Brasil",
+   "inscricoes_ate": "2027-08-10",
+   "medalha_foto": "https://cdn.ticketsports.com.br/ticketagora/images/PAILPPOMI8O6QKMBZ2LSJ3TFKCE8JAKUOTU2OULC8P6TNY0Y5X.png",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    2.721,
+    1.577,
+    0.02
+   ]
   },
   {
    "id": "sp-62284",
@@ -98655,7 +100178,16 @@
    "organizador": "Equilíbrio Esportes",
    "site": "https://www.ticketsports.com.br/e/CORRIDA+DO+HC+-+MOVIMENTO+QUE+CUIDA-88129",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/4BPI5L0C1QJ2XMEMT5QUR4QI7EH9Y8CGY23GJDH15KWUZC0YNE.png",
-   "endereco": "Ribeirão Preto - SP, Ribeirão Preto, SP, Brasil"
+   "endereco": "Ribeirão Preto - SP, Ribeirão Preto, SP, Brasil",
+   "inscricoes_ate": "2027-08-12",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Hidratação"
+   ],
+   "preco_max": 139.9,
+   "preco_min": 79.9
   },
   {
    "id": "go-xfc39c8d4",
@@ -98718,10 +100250,11 @@
     "Sacola/mochila",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://nightrun.com.br/_media/etapa/convite/medalha.webp?v=631078b09c",
    "instagram": [
     "https://www.instagram.com/o2correbrasil/"
-   ]
+   ],
+   "preco_max": 74.0,
+   "preco_min": 74.0
   },
   {
    "id": "rr-x2ce32aff",
@@ -98780,7 +100313,9 @@
    "instagram": [
     "https://www.instagram.com/newbalancebrasil/",
     "https://www.instagram.com/newbalance/"
-   ]
+   ],
+   "medalha_foto": "https://assets.decocms.com/image?fit=contain&width=400&src=faststore-newbalance%2F2026%2F11%2Fd7a1e56a-e584-40e8-bd07-6255a09f3ba4-medalha.webp",
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "rs-xdde57f6b",
@@ -99020,7 +100555,11 @@
    "instagram": [
     "https://www.instagram.com/newbalancebrasil/",
     "https://www.instagram.com/newbalance/"
-   ]
+   ],
+   "medalha_foto": "https://assets.decocms.com/image?fit=contain&width=400&src=faststore-newbalance%2F2026%2F11%2Fd7a1e56a-e584-40e8-bd07-6255a09f3ba4-medalha.webp",
+   "preco_max": 999.99,
+   "preco_min": 179.99,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "rs-66880",
@@ -99147,7 +100686,17 @@
    "organizador": "CJR Academia e Eventos",
    "site": "https://www.ticketsports.com.br/e/3%C2%AA+CORRIDA+COM+O+SENHOR+BOM+JESUS-89144",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/XNBT52YH436SER9SG6FEQ18VNVGJX7WUUTIZ7SXASE6R2HOH33.png",
-   "endereco": "Paroquia Senhor Bom Jesus: Rua 28 de Agosto, 1189, Guaramirim, SC, Brasil"
+   "endereco": "Paroquia Senhor Bom Jesus: Rua 28 de Agosto, 1189, Guaramirim, SC, Brasil",
+   "inscricoes_ate": "2027-08-17",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ],
+   "preco_max": 105.0,
+   "preco_min": 30.0
   },
   {
    "id": "sc-66959",
@@ -99170,7 +100719,16 @@
    "organizador": "ON Eventos Esportivos",
    "site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+S%C3%83O+BENTO+DO+SUL-89392",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/CBFSXHYCANYJ2UDLOXI7BPUA24BDCPW0OVP6D7DKZ10B4BLMLP.png",
-   "endereco": "São Bento do Sul, SC, Brasil"
+   "endereco": "São Bento do Sul, SC, Brasil",
+   "inscricoes_ate": "2027-08-16",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 109.0,
+   "preco_min": 32.0
   },
   {
    "id": "sp-67157",
@@ -99209,7 +100767,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "sp-66414",
@@ -99281,7 +100842,8 @@
    "instagram": [
     "https://www.instagram.com/agendaoffroad/"
    ],
-   "endereco": "Rua Máximo Zanella, s/nº – atrás da Rodoviária Municipal, Pariquera-Açu/SP., Pariquera-Açu, SP"
+   "endereco": "Rua Máximo Zanella, s/nº – atrás da Rodoviária Municipal, Pariquera-Açu/SP., Pariquera-Açu, SP",
+   "foto_no_site": true
   },
   {
    "id": "sp-66594",
@@ -99303,7 +100865,15 @@
    "organizador": "Beta Sports",
    "site": "https://www.ticketsports.com.br/e/MARATONA+FILA+2027-89260",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/Y1DEGZEH85F6HYE51843OISFD88CEKQKNXVY4QOQXVECSIDIC2.png",
-   "endereco": "Cidade Universitária (USP): São Paulo, SP, Brasil"
+   "endereco": "Cidade Universitária (USP): São Paulo, SP, Brasil",
+   "inscricoes_ate": "2027-08-15",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 209.9,
+   "preco_min": 139.9
   },
   {
    "id": "sp-65699",
@@ -99387,7 +100957,19 @@
    "organizador": "Pace Eventos",
    "site": "https://www.ticketsports.com.br/e/MARATONA+DE+VIT%C3%93RIA+2027-88251",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/thumb/8CEXPV5B15GQOZMH9C3PKF6X8YMBNA0L2ECSQ45MGTRZNP6JMZ.png",
-   "endereco": "Avenida Nossa Senhora dos Navegantes, Vitória, ES, Brasil"
+   "endereco": "Avenida Nossa Senhora dos Navegantes, Vitória, ES, Brasil",
+   "inscricoes_ate": "2027-08-20",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "preco_max": 610.0,
+   "preco_min": 40.0
   },
   {
    "id": "rs-x19f73f01",
@@ -99452,7 +101034,14 @@
    "organizador": "Grupo STC",
    "site": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+DE+FLORIPA+FIBRA+2027-88278",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/0K7VKXUTLTUOW90SBIMIWPNEKQUCPEA9HM5CCVTKBJHVO7LGV4.png",
-   "endereco": "Praça Sesquicentenário (Bolsão da Casan): Av. Beira-Mar Norte, Florianópolis, SC, Brasil"
+   "endereco": "Praça Sesquicentenário (Bolsão da Casan): Av. Beira-Mar Norte, Florianópolis, SC, Brasil",
+   "inscricoes_ate": "2027-08-20",
+   "kit": [
+    "Camiseta",
+    "Medalha"
+   ],
+   "preco_max": 610.0,
+   "preco_min": 120.0
   },
   {
    "id": "sp-x38e7268e",
@@ -99470,7 +101059,10 @@
    "modalidade": "triatlo",
    "site": "https://hakarace.com.br/evento/27",
    "lat": -22.2795,
-   "lon": -48.1251
+   "lon": -48.1251,
+   "instagram": [
+    "https://www.instagram.com/hakarace/"
+   ]
   },
   {
    "id": "sp-67255",
@@ -99498,10 +101090,11 @@
     "Sacola/mochila",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://nightrun.com.br/_media/etapa/convite/medalha.webp?v=631078b09c",
    "instagram": [
     "https://www.instagram.com/o2correbrasil/"
-   ]
+   ],
+   "preco_max": 74.0,
+   "preco_min": 74.0
   },
   {
    "id": "ba-66795",
@@ -99526,7 +101119,16 @@
    "organizador": "RG+",
    "site": "https://www.ticketsports.com.br/e/DESAFIO+15K+CASA+ESPORTIVA+2027-89003",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/9OSPNE5BZ6YMBJBDYWBA7MC7X8O0UBVVKHWG3I2PFUNO7ZFFG4.png",
-   "endereco": "PRAÇA DO NORDESTINO: Av. Senhor dos passos, Feira de Santana, BA, Brasil"
+   "endereco": "PRAÇA DO NORDESTINO: Av. Senhor dos passos, Feira de Santana, BA, Brasil",
+   "inscricoes_ate": "2027-08-26",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 139.9,
+   "preco_min": 20.0
   },
   {
    "id": "ba-xce3e93fe",
@@ -99602,7 +101204,19 @@
    "organizador": "Pace Eventos",
    "site": "https://www.ticketsports.com.br/e/MARATONA+DE+VIT%C3%93RIA+2027-88251",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/thumb/8CEXPV5B15GQOZMH9C3PKF6X8YMBNA0L2ECSQ45MGTRZNP6JMZ.png",
-   "endereco": "Avenida Nossa Senhora dos Navegantes, Vitória, ES, Brasil"
+   "endereco": "Avenida Nossa Senhora dos Navegantes, Vitória, ES, Brasil",
+   "inscricoes_ate": "2027-08-20",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "preco_max": 610.0,
+   "preco_min": 40.0
   },
   {
    "id": "mg-65040",
@@ -99674,7 +101288,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "pe-66111",
@@ -99751,7 +101368,8 @@
    "cartaz": "https://www.glpromo.com.br/assets/uploads/evento/",
    "instagram": [
     "https://www.instagram.com/glpromo/"
-   ]
+   ],
+   "foto_no_site": true
   },
   {
    "id": "rs-xf816ed88",
@@ -99793,7 +101411,21 @@
    "origem": "site",
    "site": "https://app.sprinta.com.br/event/26376b254179517e2",
    "lat": -29.6349,
-   "lon": -51.0064
+   "lon": -51.0064,
+   "inscricoes_ate": "2027-08-15",
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação"
+   ],
+   "preco_max": 240.0,
+   "preco_min": 128.0
   },
   {
    "id": "sc-62931",
@@ -99817,7 +101449,14 @@
    "organizador": "Grupo STC",
    "site": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+DE+FLORIPA+FIBRA+2027-88278",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/0K7VKXUTLTUOW90SBIMIWPNEKQUCPEA9HM5CCVTKBJHVO7LGV4.png",
-   "endereco": "Praça Sesquicentenário (Bolsão da Casan): Av. Beira-Mar Norte, Florianópolis, SC, Brasil"
+   "endereco": "Praça Sesquicentenário (Bolsão da Casan): Av. Beira-Mar Norte, Florianópolis, SC, Brasil",
+   "inscricoes_ate": "2027-08-20",
+   "kit": [
+    "Camiseta",
+    "Medalha"
+   ],
+   "preco_max": 610.0,
+   "preco_min": 120.0
   },
   {
    "id": "sp-65730",
@@ -99867,7 +101506,17 @@
    "organizador": "Pepper Sports",
    "site": "https://www.ticketsports.com.br/e/Sorocaba+Speed+Series+-+Evolution+Run-89142",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/0FQMTA4US0RI69701NVREDUFPMZ6VFOQLK6ZROXMTZHXE70YFQ.png",
-   "endereco": "Parque das Águas Maria Barbosa Silva: Av. Dom Aguirre, Sorocaba, SP, Brasil"
+   "endereco": "Parque das Águas Maria Barbosa Silva: Av. Dom Aguirre, Sorocaba, SP, Brasil",
+   "inscricoes_ate": "2027-08-22",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila"
+   ],
+   "preco_max": 144.9,
+   "preco_min": 144.9
   },
   {
    "id": "sp-65569",
@@ -99915,7 +101564,16 @@
    "organizador": "Diverse Produções e Eventos",
    "site": "https://www.ticketsports.com.br/e/ATAQUE+AO+PICO+DO+GAVI%C3%83O+2027-89025",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/C9PUE8N8WXKHX37OAPB6VNCGPA62S47G3CM3XME6WUXTJF65Y9.png",
-   "endereco": "Centro de Águas da Prata, Águas da Prata, SP, Brasil"
+   "endereco": "Centro de Águas da Prata, Águas da Prata, SP, Brasil",
+   "inscricoes_ate": "2027-08-08",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Hidratação"
+   ],
+   "preco_max": 280.0,
+   "preco_min": 90.0
   },
   {
    "id": "pe-63147",
@@ -99993,7 +101651,20 @@
    "organizador": "PROEESP",
    "site": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+CARAGUATATUBA-89329",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/2ZPIPYGLB0VOVX6K8TPMHPQUDZ1KAND2ZG0E1WUA9SMH22U3KP.png",
-   "endereco": "SHOPPING SERRAMAR:  Av. José Herculano, 1086, Caraguatatuba, SP, Brasil"
+   "endereco": "SHOPPING SERRAMAR:  Av. José Herculano, 1086, Caraguatatuba, SP, Brasil",
+   "inscricoes_ate": "2027-09-01",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação",
+    "Frutas/lanche",
+    "Seguro"
+   ],
+   "preco_max": 70.0,
+   "preco_min": 50.0
   },
   {
    "id": "ba-67030",
@@ -100016,7 +101687,9 @@
    "largada": "Monumento Luís Eduardo Magalhães",
    "organizador": "convida",
    "site": "https://ingressosmais.com.br/events/6a-corrida-do-profissional-de-educacao-fisica#/checkout",
-   "cartaz": "https://ingressosmais.com.br/storage/events/September2026/17897592700O7DEkkKRR.webp"
+   "cartaz": "https://ingressosmais.com.br/storage/events/September2026/17897592700O7DEkkKRR.webp",
+   "preco_max": 70.0,
+   "preco_min": 70.0
   },
   {
    "id": "ce-x757eec78",
@@ -100097,7 +101770,17 @@
    "organizador": "G2 Esportes",
    "site": "https://www.ticketsports.com.br/e/MARATONA+DE+BONITO-89115",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/B7VMO6Q9YGORPVPVKBFZKRLJ79POJVYUAL9WNZIBVDWYFJBXP9.png",
-   "endereco": "Praça da liberdade : Praça da liberdade , S/N, Bonito, MS, Brasil"
+   "endereco": "Praça da liberdade : Praça da liberdade , S/N, Bonito, MS, Brasil",
+   "inscricoes_ate": "2027-08-20",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ],
+   "preco_max": 160.0,
+   "preco_min": 120.0
   },
   {
    "id": "pe-63148",
@@ -100155,7 +101838,12 @@
    "instagram": [
     "https://www.instagram.com/largaai/"
    ],
-   "endereco": "R. Maringá - Nossa Sra. de Fátima II, Ji-Paraná - RO, 87130-000 (BIANÇÃO), Ji-Paraná, RO"
+   "endereco": "R. Maringá - Nossa Sra. de Fátima II, Ji-Paraná - RO, 87130-000 (BIANÇÃO), Ji-Paraná, RO",
+   "kit": [
+    "Medalha"
+   ],
+   "preco_max": 85.0,
+   "preco_min": 85.0
   },
   {
    "id": "rs-66881",
@@ -100232,7 +101920,16 @@
    "organizador": "AFESC",
    "site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+GUARDA+DO+EMBA%C3%9A+BANLEK+2027-89001",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/6FTS0JV40N7T051B2VXOB09V5Y1FPCL211GIZU7FH35L4S94Q3.png",
-   "endereco": "Rua Candida Maria dos Santos: Rua Candida Maria dos Santos, S/N, Palhoça, SC, Brasil"
+   "endereco": "Rua Candida Maria dos Santos: Rua Candida Maria dos Santos, S/N, Palhoça, SC, Brasil",
+   "inscricoes_ate": "2027-09-02",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Meias"
+   ]
   },
   {
    "id": "sp-67071",
@@ -100258,7 +101955,20 @@
    "organizador": "PROEESP",
    "site": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+CARAGUATATUBA-89329",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/2ZPIPYGLB0VOVX6K8TPMHPQUDZ1KAND2ZG0E1WUA9SMH22U3KP.png",
-   "endereco": "SHOPPING SERRAMAR:  Av. José Herculano, 1086, Caraguatatuba, SP, Brasil"
+   "endereco": "SHOPPING SERRAMAR:  Av. José Herculano, 1086, Caraguatatuba, SP, Brasil",
+   "inscricoes_ate": "2027-09-01",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação",
+    "Frutas/lanche",
+    "Seguro"
+   ],
+   "preco_max": 70.0,
+   "preco_min": 50.0
   },
   {
    "id": "sp-65817",
@@ -100284,7 +101994,16 @@
    "organizador": "Noblu Sports",
    "site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+DE+LIMEIRA+-+2027-89047",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/QP5PPAHP7N3QME0SDTFWYJZ7FWQUQSNKJ3SG1ACP8W9GNDZ4X3.png",
-   "endereco": "Parque Cidade de Limeira: Rua João Kuhl Filho, 461, Limeira, SP, Brasil"
+   "endereco": "Parque Cidade de Limeira: Rua João Kuhl Filho, 461, Limeira, SP, Brasil",
+   "inscricoes_ate": "2027-09-02",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 179.9,
+   "preco_min": 109.9
   },
   {
    "id": "sp-x48acbd08",
@@ -100359,10 +102078,11 @@
     "Sacola/mochila",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://nightrun.com.br/_media/etapa/convite/medalha.webp?v=631078b09c",
    "instagram": [
     "https://www.instagram.com/o2correbrasil/"
-   ]
+   ],
+   "preco_max": 64.0,
+   "preco_min": 64.0
   },
   {
    "id": "mg-65821",
@@ -100385,7 +102105,11 @@
    "organizador": "AEESB e 213 Sports",
    "site": "https://www.ticketsports.com.br/e/WTR+ROTA+VULC%C3%82NICA+2027-88850",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/66RI42S9DNGXY38HGCKJCFTCAFNA66SIVZJ8S11YQGW3D3UPRC.png",
-   "endereco": "Poços de Caldas, MG, Brasil"
+   "endereco": "Poços de Caldas, MG, Brasil",
+   "inscricoes_ate": "2027-09-06",
+   "instagram": [
+    "https://www.instagram.com/worldtrailraces/"
+   ]
   },
   {
    "id": "pe-x7226b2b8",
@@ -100475,7 +102199,23 @@
    "lon": null,
    "largada": "Depende da Distância",
    "organizador": "On Eventos Esportivos",
-   "site": "https://www.onsportsoficial.com.br/evento/4022/desafio-internacional-rota-da-baleia-80k-2027"
+   "site": "https://www.onsportsoficial.com.br/evento/4022/desafio-internacional-rota-da-baleia-80k-2027",
+   "inscricoes_ate": "2027-08-11",
+   "instagram": [
+    "https://www.instagram.com/onsportsoficial/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Squeeze/garrafa",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "preco_max": 719.0,
+   "preco_min": 134.5
   },
   {
    "id": "sc-xdbe232a9",
@@ -100549,10 +102289,11 @@
     "Sacola/mochila",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://nightrun.com.br/_media/etapa/convite/medalha.webp?v=631078b09c",
    "instagram": [
     "https://www.instagram.com/o2correbrasil/"
-   ]
+   ],
+   "preco_max": 84.0,
+   "preco_min": 84.0
   },
   {
    "id": "ba-66922",
@@ -100624,7 +102365,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "mg-67096",
@@ -100663,7 +102407,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "mg-65717",
@@ -100776,7 +102523,17 @@
    "largada": "Cais da Alfândega",
    "site": "https://www.ticketsports.com.br/e/2%C2%AA+Corrida+Z%C3%A9+Atacadista-89015",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/J0PF5SFRT03AAXD5HGP9NE1OYBXW2GYYJOFNM0LF39KPKWKMD3.png",
-   "endereco": "Cais da Alfândega: Av Cais da Alfândega, S/N, PE, Brasil"
+   "endereco": "Cais da Alfândega: Av Cais da Alfândega, S/N, PE, Brasil",
+   "inscricoes_ate": "2027-08-29",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação"
+   ],
+   "preco_max": 115.0,
+   "preco_min": 70.0
   },
   {
    "id": "pr-x26730bf8",
@@ -100832,7 +102589,18 @@
    "organizador": "Associação dos Corredores de Rua de Macaé",
    "site": "https://www.ticketsports.com.br/e/19%C2%AA+CORRIDA+ECOL%C3%93GICA+DO+SANA+%2B+MARATONA+TRAIL+2026-88783",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/Y41NJTDVU95O7OW2WP14D5PEF81AC06P5D307JIKVMBB3K32XA.png",
-   "endereco": "Campo de Futebol - Sana Camping, Macaé - RJ, Macaé, RJ, Brasil"
+   "endereco": "Campo de Futebol - Sana Camping, Macaé - RJ, Macaé, RJ, Brasil",
+   "inscricoes_ate": "2027-08-15",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação"
+   ],
+   "preco_max": 230.0,
+   "preco_min": 69.0
   },
   {
    "id": "rn-67173",
@@ -101059,7 +102827,16 @@
    "largada": "Ginásio Poliesportivo Adib Moysés Dib",
    "site": "https://www.ticketsports.com.br/e/THE+WORLD+RUN+-+ETAPA+IT%C3%81LIA-89438",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/B5HGPFB28A31QSE46MWXL5R23CNOI90Q85OJGWUNDO3UM167DP.png",
-   "endereco": "Ginásio Poliesportivo - Adib Moysés Dib: Av. Kennedy, 1155 - Parque Anchieta, São Bernardo do Campo, SP, Brasil"
+   "endereco": "Ginásio Poliesportivo - Adib Moysés Dib: Av. Kennedy, 1155 - Parque Anchieta, São Bernardo do Campo, SP, Brasil",
+   "inscricoes_ate": "2027-08-31",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Sacola/mochila"
+   ],
+   "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/89438/e15ec3633c8248f38344e35cfda3a2cc639335507557873973.jpeg",
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "sp-67166",
@@ -101087,7 +102864,19 @@
    "organizador": "Avatar Sports",
    "site": "https://www.ticketsports.com.br/e/3%C2%AA+MARATONA+DE+S%C3%83O+JOS%C3%89+2027-89403",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/VHG92Z9YVIWBFOXN93M08XQCPDTYM9RNM8M1XAMQC1N009IIEM.png",
-   "endereco": "Paço Municipal de São José dos Campos: Av. Teotônio Vilela, São José dos Campos, SP, Brasil"
+   "endereco": "Paço Municipal de São José dos Campos: Av. Teotônio Vilela, São José dos Campos, SP, Brasil",
+   "inscricoes_ate": "2027-09-07",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Copo",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "preco_max": 285.0,
+   "preco_min": 97.5
   },
   {
    "id": "sp-67148",
@@ -101126,7 +102915,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "sp-65696",
@@ -101171,7 +102963,11 @@
    "lat": -7.3317,
    "lon": -35.3317,
    "largada": "Praça Epitácio Pessoa",
-   "site": "https://www.race83.com.br/evento/3-corrida-de-rua-sem-limites-night-run-2026"
+   "site": "https://www.race83.com.br/evento/3-corrida-de-rua-sem-limites-night-run-2026",
+   "inscricoes_ate": "2027-09-17",
+   "instagram": [
+    "https://www.instagram.com/83race/"
+   ]
   },
   {
    "id": "rj-65854",
@@ -101193,7 +102989,12 @@
    "organizador": "Corre Eventos",
    "site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+DA+RESERVA+-+8%C2%B0+EDI%C3%87%C3%83O-89100",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/NMO6SVE719JKXIFHRRBDU8F58MOT47YB28AN2OVDI2HVRKHQ9G.png",
-   "endereco": "Praça Tim Maia: Cruzamento da Estrada do Pontal com a Avenida Lúcio Costa, no bairro Recreio dos Bandeirantes, Zona Oeste, Rio de Janeiro, RJ, Brasil"
+   "endereco": "Praça Tim Maia: Cruzamento da Estrada do Pontal com a Avenida Lúcio Costa, no bairro Recreio dos Bandeirantes, Zona Oeste, Rio de Janeiro, RJ, Brasil",
+   "inscricoes_ate": "2027-08-22",
+   "kit": [
+    "Camiseta",
+    "Medalha"
+   ]
   },
   {
    "id": "rn-xe7df1d10",
@@ -101318,7 +103119,12 @@
    "modalidade": "triatlo",
    "site": "https://hakarace.com.br/evento/19",
    "lat": -22.6405,
-   "lon": -47.0487
+   "lon": -47.0487,
+   "instagram": [
+    "https://www.instagram.com/hakarace/"
+   ],
+   "preco_max": 160.0,
+   "preco_min": 10.0
   },
   {
    "id": "sp-65697",
@@ -101364,7 +103170,18 @@
    "lat": -12.9718,
    "lon": -38.5011,
    "largada": "Praça Bahia Sol - Olinda",
-   "site": "https://www.centraldasinscricoes.com.br/evento/9426/corrida-saude-cronica-fundacao-jose-silveira-etapa-salvador-2027"
+   "site": "https://www.centraldasinscricoes.com.br/evento/9426/corrida-saude-cronica-fundacao-jose-silveira-etapa-salvador-2027",
+   "inscricoes_ate": "2027-09-17",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Sacola/mochila",
+    "Hidratação",
+    "Seguro"
+   ],
+   "preco_max": 80.0,
+   "preco_min": 60.0
   },
   {
    "id": "ce-65711",
@@ -101520,6 +103337,13 @@
    "cartaz": "https://viaesporte.com/assets/upload/evento/3cde70403aa0017c662ee738298048ec.webp",
    "instagram": [
     "https://www.instagram.com/viaesporteoficial/"
+   ],
+   "medalha_foto": "https://viaesporte.com/assets/upload/evento/fe86a89322b3ff2b2c96fa00d8ee48b4.webp",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    3.429,
+    1.667,
+    0.138
    ]
   },
   {
@@ -101559,7 +103383,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "pr-xa0df8377",
@@ -101582,7 +103409,16 @@
    "origem": "site",
    "site": "https://www.b22reventos.com.br/evento/2027/7-ultra-trail-vale-do-jordao",
    "lat": -25.3902,
-   "lon": -51.4623
+   "lon": -51.4623,
+   "inscricoes_ate": "2027-09-18",
+   "instagram": [
+    "https://www.instagram.com/b22r.eventosesportivos/"
+   ],
+   "kit": [
+    "Camiseta"
+   ],
+   "preco_max": 279.0,
+   "preco_min": 29.9
   },
   {
    "id": "rj-65853",
@@ -101606,7 +103442,12 @@
    "organizador": "Corre Eventos",
    "site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+DA+RESERVA+-+8%C2%B0+EDI%C3%87%C3%83O-89100",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/NMO6SVE719JKXIFHRRBDU8F58MOT47YB28AN2OVDI2HVRKHQ9G.png",
-   "endereco": "Praça Tim Maia: Cruzamento da Estrada do Pontal com a Avenida Lúcio Costa, no bairro Recreio dos Bandeirantes, Zona Oeste, Rio de Janeiro, RJ, Brasil"
+   "endereco": "Praça Tim Maia: Cruzamento da Estrada do Pontal com a Avenida Lúcio Costa, no bairro Recreio dos Bandeirantes, Zona Oeste, Rio de Janeiro, RJ, Brasil",
+   "inscricoes_ate": "2027-08-22",
+   "kit": [
+    "Camiseta",
+    "Medalha"
+   ]
   },
   {
    "id": "rj-67137",
@@ -101645,7 +103486,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "rj-x142156c8",
@@ -101715,7 +103559,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "sc-66419",
@@ -101738,7 +103585,19 @@
    "lat": -27.6727,
    "lon": -49.0191,
    "organizador": "JH Eventos Esportivos",
-   "site": "https://www.maissport.com.br/evento/2027/corrida-de-rua/corrida-desafio-mirante-alto-da-boa-vista-2027"
+   "site": "https://www.maissport.com.br/evento/2027/corrida-de-rua/corrida-desafio-mirante-alto-da-boa-vista-2027",
+   "inscricoes_ate": "2027-08-20",
+   "instagram": [
+    "https://www.instagram.com/mais_esporte_eventosesportivos/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 129.9,
+   "preco_min": 44.95
   },
   {
    "id": "sp-64802",
@@ -101766,7 +103625,16 @@
    "cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/1788350515079MeiaMaratonaOficialdeFrancaSicoobCredicocapec2027appimage.png",
    "instagram": [
     "https://www.instagram.com/oticketplay/"
-   ]
+   ],
+   "endereco": "Franca, SP",
+   "inscricoes_ate": "2027-09-01",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 139.9,
+   "preco_min": 30.0
   },
   {
    "id": "sp-x100605b2",
@@ -101890,7 +103758,15 @@
    "origem": "site",
    "site": "https://nortecorrida.com.br/inscription?event_id=evt_corrida_sao_raimundo_2026",
    "lat": 0.0349,
-   "lon": -51.0694
+   "lon": -51.0694,
+   "cancelada": true,
+   "inscricoes_ate": "2027-09-25",
+   "kit": [
+    "Medalha",
+    "Frutas/lanche"
+   ],
+   "preco_max": 82.25,
+   "preco_min": 52.5
   },
   {
    "id": "ba-64200",
@@ -101914,7 +103790,8 @@
    "organizador": "MP3 Marketing Promocional",
    "site": "https://www.ticketsports.com.br/e/MARATONA+SALVADOR+2027-88571",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/W8GPCG9B3ON39IWEFUTCH346UCMG4IVRRRP73G85BH9DHA1OPP.png",
-   "endereco": "SALVADOR/BA: Salvador, BA, Brasil"
+   "endereco": "SALVADOR/BA: Salvador, BA, Brasil",
+   "inscricoes_ate": "2027-09-24"
   },
   {
    "id": "rs-54888",
@@ -101939,7 +103816,17 @@
    "organizador": "MegaRace",
    "site": "https://www.ticketsports.com.br/e/BIORUN+EXPERIENCE+2027+-88561",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/R10D9I6FRHUIB561DA1NIW3YKXJ9HX4283BKZSXJMSO2HIDRLH.png",
-   "endereco": "Academia BioHiit: R. Duque de Caxias - Centro, Encantado, RS, Brasil"
+   "endereco": "Academia BioHiit: R. Duque de Caxias - Centro, Encantado, RS, Brasil",
+   "inscricoes_ate": "2027-09-19",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ],
+   "preco_max": 115.0,
+   "preco_min": 85.0
   },
   {
    "id": "rs-xec99dd53",
@@ -102008,7 +103895,15 @@
    "organizador": "Noblu Sports",
    "site": "https://www.ticketsports.com.br/e/42%C2%AA+CORRIDA+INTEGRA%C3%87%C3%83O+CAMPINAS+-+2027-89066",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/0GHHNTDVXSVC18F3S3UDJT9TQFDVM4J8IRBZCVZEQSNZGU7D7B.png",
-   "endereco": "Praça Arautos da Paz: Rua Vital Brasil, Campinas, SP, Brasil"
+   "endereco": "Praça Arautos da Paz: Rua Vital Brasil, Campinas, SP, Brasil",
+   "inscricoes_ate": "2027-09-21",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila"
+   ]
   },
   {
    "id": "sp-x9becdc4b",
@@ -102162,7 +104057,8 @@
    "organizador": "MP3 Marketing Promocional",
    "site": "https://www.ticketsports.com.br/e/MARATONA+SALVADOR+2027-88571",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/W8GPCG9B3ON39IWEFUTCH346UCMG4IVRRRP73G85BH9DHA1OPP.png",
-   "endereco": "SALVADOR/BA: Salvador, BA, Brasil"
+   "endereco": "SALVADOR/BA: Salvador, BA, Brasil",
+   "inscricoes_ate": "2027-09-24"
   },
   {
    "id": "ba-65741",
@@ -102226,7 +104122,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "ce-x83007c08",
@@ -102280,7 +104179,20 @@
    "lon": -47.9297,
    "organizador": "IBO - Instituto Brasiliense De Otorrino",
    "site": "https://centraldacorrida.com.br/evento/corrida-caminhos-da-audicao-2027",
-   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1797966678907x825674754831579000/9%C2%AA%20Edi%C3%A7%C3%A3o%20%C2%B7%20Banner%20OTORUN%401x%20%281%29.png"
+   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1797966678907x825674754831579000/9%C2%AA%20Edi%C3%A7%C3%A3o%20%C2%B7%20Banner%20OTORUN%401x%20%281%29.png",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Boné/viseira",
+    "Squeeze/garrafa",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "preco_max": 179.9,
+   "preco_min": 69.9
   },
   {
    "id": "go-65737",
@@ -102445,7 +104357,19 @@
    "organizador": "3LR",
    "site": "https://www.ticketsports.com.br/e/MARATONA+DE+CRICI%C3%9AMA+2027-88611",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/Z9UZYQZSRY8S86DQFFYZIAFBWMA2XAL67D44UARH6S4Z9X5GJC.png",
-   "endereco": "Rua da Gente, Criciúma, SC, Brasil"
+   "endereco": "Rua da Gente, Criciúma, SC, Brasil",
+   "inscricoes_ate": "2027-09-22",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Frutas/lanche",
+    "Seguro"
+   ],
+   "preco_max": 189.9,
+   "preco_min": 30.0
   },
   {
    "id": "sp-65974",
@@ -102471,7 +104395,15 @@
    "organizador": "Noblu Sports",
    "site": "https://www.ticketsports.com.br/e/42%C2%AA+CORRIDA+INTEGRA%C3%87%C3%83O+CAMPINAS+-+2027-89066",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/0GHHNTDVXSVC18F3S3UDJT9TQFDVM4J8IRBZCVZEQSNZGU7D7B.png",
-   "endereco": "Praça Arautos da Paz: Rua Vital Brasil, Campinas, SP, Brasil"
+   "endereco": "Praça Arautos da Paz: Rua Vital Brasil, Campinas, SP, Brasil",
+   "inscricoes_ate": "2027-09-21",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila"
+   ]
   },
   {
    "id": "sp-65731",
@@ -102537,7 +104469,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "sp-65572",
@@ -102589,10 +104524,11 @@
     "Sacola/mochila",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://nightrun.com.br/_media/etapa/convite/medalha.webp?v=631078b09c",
    "instagram": [
     "https://www.instagram.com/o2correbrasil/"
-   ]
+   ],
+   "preco_max": 99.0,
+   "preco_min": 99.0
   },
   {
    "id": "df-67248",
@@ -102620,10 +104556,11 @@
     "Sacola/mochila",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://nightrun.com.br/_media/etapa/convite/medalha.webp?v=631078b09c",
    "instagram": [
     "https://www.instagram.com/o2correbrasil/"
-   ]
+   ],
+   "preco_max": 109.9,
+   "preco_min": 98.0
   },
   {
    "id": "mg-x02a3976a",
@@ -102742,7 +104679,11 @@
    "instagram": [
     "https://www.instagram.com/outubrorosarun/",
     "https://www.instagram.com/oticketplay/"
-   ]
+   ],
+   "encerradas": true,
+   "endereco": "Franca, SP",
+   "preco_max": 102.0,
+   "preco_min": 99.9
   },
   {
    "id": "ba-xc72496da",
@@ -102907,7 +104848,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "rn-xa849c102",
@@ -103032,7 +104976,12 @@
    "organizador": "ACORSJ",
    "site": "https://www.ticketsports.com.br/e/CORRIDA++OUTUBRO+ROSA+-89036",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/VLBC9JWRHTIH20A7AK9C1I2ZKSAXYFEU9WPEPE6QB9G4HMSXJ8.png",
-   "endereco": "ARENA CENTRO MULTIUSO : Av. Acioni Souza Filho, s/n - Campinas, São José - SC, São José, SC, Brasil"
+   "endereco": "ARENA CENTRO MULTIUSO : Av. Acioni Souza Filho, s/n - Campinas, São José - SC, São José, SC, Brasil",
+   "inscricoes_ate": "2027-09-21",
+   "kit": [
+    "Camiseta",
+    "Medalha"
+   ]
   },
   {
    "id": "sp-65857",
@@ -103059,7 +105008,22 @@
    "organizador": "Move Star",
    "site": "https://www.ticketsports.com.br/e/SOROCITY+HALF+MARATHON+2027++++++-89081",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/9LNIDZ7YJUNIC0IMG1C54KJ8V4QIIZHMTYHN2NZRNH6FUTXDG9.png",
-   "endereco": "Parque das Águas, Sorocaba/SP: R. Antônio Joaquim Santana - Jardim Maria do Carmo, Sorocaba - SP, 18081-295, Sorocaba, SP, Brasil"
+   "endereco": "Parque das Águas, Sorocaba/SP: R. Antônio Joaquim Santana - Jardim Maria do Carmo, Sorocaba - SP, 18081-295, Sorocaba, SP, Brasil",
+   "inscricoes_ate": "2027-09-26",
+   "kit": [
+    "Camiseta",
+    "Medalha"
+   ],
+   "kit_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/89081/f8b3a756892c4359a5166c092ae564d9639307014032498782.png",
+   "preco_max": 259.0,
+   "preco_min": 119.0,
+   "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/89081/57dabe9e85b842f796a134bbfd7ffb0f639307015588771144.png",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.02,
+    0.02,
+    0.0
+   ]
   },
   {
    "id": "sp-67205",
@@ -103088,11 +105052,17 @@
     "Chip",
     "Hidratação"
    ],
-   "medalha_foto": "https://girlpowerseries.com.br/_media/etapa/medalha/fundo.webp?v=abc2d97308",
    "kit_foto": "https://girlpowerseries.com.br/_media/etapa/kit/foto_celular.jpg?v=13dd39f2f6",
    "cartaz": "https://girlpowerseries.com.br/_media/seo/compartilhar.jpg",
    "instagram": [
     "https://www.instagram.com/o2correbrasil/"
+   ],
+   "medalha_foto": "https://girlpowerseries.com.br/_media/etapa/medalha/atleta.webp?v=d50cf891b0",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    2.597,
+    0.0,
+    0.0
    ]
   },
   {
@@ -103168,7 +105138,15 @@
    "organizador": "Sportsland",
    "site": "https://www.ticketsports.com.br/e/JURERE+MARATHON+%7C+HOSPITAL+SOS+CARDIO+2027-88792",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/1IE140E13PN1KDJZCIF5SLDNK5J8E0OL4YQHATS6KRVB9VQ9GR.png",
-   "endereco": "Florianópolis, SC, Brasil"
+   "endereco": "Florianópolis, SC, Brasil",
+   "inscricoes_ate": "2027-10-06",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila"
+   ]
   },
   {
    "id": "sc-x5337c385",
@@ -103259,7 +105237,12 @@
     "https://www.instagram.com/brunoluvizotto/",
     "https://www.instagram.com/priscilla.luvizotto.dermato/"
    ],
-   "endereco": "Imperatriz - Ma, Imperatriz, MA"
+   "endereco": "Imperatriz - Ma, Imperatriz, MA",
+   "kit": [
+    "Chip"
+   ],
+   "medalha_foto": "https://storage.googleapis.com/corridinhas-production/race-images/unauthorized/Topchip-cacddf3f-c9a5-4291-b9e9-727934e87eaa-b2d0ca04.png",
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "mg-xd93f7343",
@@ -103327,13 +105310,6 @@
    "cartaz": "https://mountaindo.com.br/raizes/pantanal/wp-content/uploads/2024/11/Share-Image.webp",
    "instagram": [
     "https://www.instagram.com/mountaindo.sports/"
-   ],
-   "medalha_foto": "https://mountaindo.com.br/wp-content/uploads/2025/09/10.-PANTANAL.png",
-   "medalha_origem": "reconhecida",
-   "medalha_recorte": [
-    1.99,
-    0.0,
-    0.496
    ]
   },
   {
@@ -103359,7 +105335,14 @@
    "largada": "Polo Cultural de Serra Negra",
    "site": "https://www.ticketsports.com.br/e/PTR+-+PROJECT+TRAIL+RUN+%7C+SERRA+NEGRA+2027-89269",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/VEJOYKG94F0JT1F62CWAW2TL33XZJEVN5T5EJ6QWAA4IADO2S6.png",
-   "endereco": "Polo Cultural de Serra Negra, Bezerros, PE, Brasil"
+   "endereco": "Polo Cultural de Serra Negra, Bezerros, PE, Brasil",
+   "inscricoes_ate": "2027-10-01",
+   "kit": [
+    "Camiseta",
+    "Número de peito",
+    "Squeeze/garrafa",
+    "Hidratação"
+   ]
   },
   {
    "id": "rj-x33c28246",
@@ -103380,7 +105363,25 @@
    "origem": "site",
    "site": "https://gominhasinscricoes.com.br/evento/3-meia-maratona-de-penedo-penedo-rj",
    "lat": -22.4897,
-   "lon": -44.5675
+   "lon": -44.5675,
+   "inscricoes_ate": "2027-05-26",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "preco_max": 145.0,
+   "preco_min": 110.0,
+   "medalha_foto": "https://api-portal.gominhasinscricoes.com.br/api/v1/event-info-images/33529d368e9b5d166146e3b08b3556fc9906126c.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.986,
+    0.0,
+    1.056
+   ]
   },
   {
    "id": "rs-66882",
@@ -103478,7 +105479,15 @@
    "organizador": "Sportsland",
    "site": "https://www.ticketsports.com.br/e/JURERE+MARATHON+%7C+HOSPITAL+SOS+CARDIO+2027-88792",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/1IE140E13PN1KDJZCIF5SLDNK5J8E0OL4YQHATS6KRVB9VQ9GR.png",
-   "endereco": "Florianópolis, SC, Brasil"
+   "endereco": "Florianópolis, SC, Brasil",
+   "inscricoes_ate": "2027-10-06",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila"
+   ]
   },
   {
    "id": "sc-65151",
@@ -103501,7 +105510,13 @@
    "largada": "Shopping Mueller Joinville",
    "organizador": "42K Assessoria Esportiva",
    "site": "https://www.ticketsports.com.br/e/CORRIDA+PELA+VIDA+2027+-+JOINVILLE-SC+-88920",
-   "endereco": "Shopping Muller Joinville:  Senador Felipe Schimidt , 235 - CENTRO, Joinville, SC, Brasil"
+   "endereco": "Shopping Muller Joinville:  Senador Felipe Schimidt , 235 - CENTRO, Joinville, SC, Brasil",
+   "inscricoes_ate": "2027-10-04",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito"
+   ]
   },
   {
    "id": "sp-66405",
@@ -103604,10 +105619,11 @@
     "Sacola/mochila",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://nightrun.com.br/_media/etapa/convite/medalha.webp?v=631078b09c",
    "instagram": [
     "https://www.instagram.com/o2correbrasil/"
-   ]
+   ],
+   "preco_max": 99.0,
+   "preco_min": 99.0
   },
   {
    "id": "ce-x2342e85d",
@@ -103750,7 +105766,16 @@
    "lat": -29.1662,
    "lon": -51.5165,
    "largada": "Praça Achyles Mincarone",
-   "site": "https://app.sprinta.com.br/event/281863697a2a0543b27"
+   "site": "https://app.sprinta.com.br/event/281863697a2a0543b27",
+   "instagram": [
+    "https://www.instagram.com/instasprinta/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Hidratação"
+   ],
+   "preco_max": 189.0,
+   "preco_min": 70.0
   },
   {
    "id": "rs-x5d397930",
@@ -103792,7 +105817,14 @@
    "lon": -46.1396,
    "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/6L5LUCPC3RBD6VFL2NHEDYDW217ELBCKSQS4KGCJ7KU39DAHV5.png",
-   "endereco": "Bora Bora: Bertioga, SP, Brasil"
+   "endereco": "Bora Bora: Bertioga, SP, Brasil",
+   "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/73620/ab3ec56deddc4caebac0bdd78b2778e9639058060243477370.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    2.546,
+    0.773,
+    0.432
+   ]
   },
   {
    "id": "al-xb8e1118f",
@@ -103839,7 +105871,15 @@
    "origem": "site",
    "site": "https://nortecorrida.com.br/inscription?event_id=evt_corrida_emporio_semente_do_bem_2027",
    "lat": 0.0349,
-   "lon": -51.0694
+   "lon": -51.0694,
+   "inscricoes_ate": "2027-10-02",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 151.8,
+   "preco_min": 15.0
   },
   {
    "id": "ba-x1274889f",
@@ -103996,7 +106036,18 @@
    "lon": -48.6192,
    "largada": "Arena MMG - Rua Dr Elmo Kinseski",
    "organizador": "PDA Esportes",
-   "site": "https://site.blueticket.com.br/evento/42134/meia-maratona-de-garopaba-3-edicao-2027"
+   "site": "https://site.blueticket.com.br/evento/42134/meia-maratona-de-garopaba-3-edicao-2027",
+   "cartaz": "https://cdn.blueticket.com.br/images/imagens/full/NcbPg1yucOLhU39m2vNDvL0X2fLrGFK5y3MXFO4N.jpeg",
+   "endereco": "Rua Elmo Kinseski, Rua Dr. Elmo Kinseski, Garopaba, SC",
+   "inscricoes_ate": "2027-06-01",
+   "instagram": [
+    "https://www.instagram.com/blueticketbrasil/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito"
+   ]
   },
   {
    "id": "sc-64521",
@@ -104053,7 +106104,19 @@
    "organizador": "Chelso Sports",
    "site": "https://www.ticketsports.com.br/e/CIRCUITO+DE+CORRIDAS+PAGUE+MENOS+-+7%C2%AA+ETAPA+JAGUARI%C3%9ANA+-+2027-88980",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/W732F9VGMHFOR082VBFDPMB0SO8WPOUL1RX5BOYDFNZA6M6I8I.png",
-   "endereco": "Jaguariúna, SP, Brasil"
+   "endereco": "Jaguariúna, SP, Brasil",
+   "inscricoes_ate": "2027-10-12",
+   "kit": [
+    "Camiseta"
+   ],
+   "kit_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/88980/2daf86f124134eb796802285999764ea639301648354039348.png",
+   "medalha_foto": "https://cdn.ticketsports.com.br/ticketagora/images/W732F9VGMHFOR082VBFDPMB0SO8WPOUL1RX5BOYDFNZA6M6I8I.png",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    2.721,
+    1.577,
+    0.0
+   ]
   },
   {
    "id": "sp-66404",
@@ -104180,10 +106243,11 @@
     "Sacola/mochila",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://nightrun.com.br/_media/etapa/convite/medalha.webp?v=631078b09c",
    "instagram": [
     "https://www.instagram.com/o2correbrasil/"
-   ]
+   ],
+   "preco_max": 89.9,
+   "preco_min": 80.0
   },
   {
    "id": "rj-67066",
@@ -104205,7 +106269,12 @@
    "organizador": "Tribus",
    "site": "https://www.ticketsports.com.br/e/+XC+RUN+BUZIOS+2027-89345",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/NMSCAKGWOOKN7IJ5HXLTZ7A4SMV2LLZ569BBXS6421K1LILBOT.png",
-   "endereco": "Búzios: Rua das pedras, Armação dos Búzios, RJ, Brasil"
+   "endereco": "Búzios: Rua das pedras, Armação dos Búzios, RJ, Brasil",
+   "inscricoes_ate": "2027-10-14",
+   "kit": [
+    "Camiseta",
+    "Medalha"
+   ]
   },
   {
    "id": "sc-64842",
@@ -104293,7 +106362,6 @@
     "Sacola/mochila",
     "Squeeze/garrafa"
    ],
-   "medalha_foto": "https://zbrevents.com.br/guaranirace/pita/wp-content/uploads/2025/11/img-emotion-pita-2026.jpg",
    "kit_foto": "https://zbrevents.com.br/guaranirace/pita/wp-content/uploads/2026/12/info-left-pita2027-23out-min.png",
    "cartaz": "https://zbrevents.com.br/guaranirace/pita/wp-content/uploads/2026/05/og-whatsapp-pita-2026.jpg",
    "instagram": [
@@ -104368,7 +106436,13 @@
    "lon": -47.944,
    "largada": "Armazém Laquis Culinária Árabe",
    "organizador": "A2 Run",
-   "site": "https://www.oxyscrono.com.br/evento/7833/2-laquis-run"
+   "site": "https://www.oxyscrono.com.br/evento/7833/2-laquis-run",
+   "inscricoes_ate": "2027-10-23",
+   "instagram": [
+    "https://www.instagram.com/oxyscrono/"
+   ],
+   "preco_max": 100.0,
+   "preco_min": 50.0
   },
   {
    "id": "ma-x4d8b9677",
@@ -104428,7 +106502,14 @@
    "modalidade": "triatlo",
    "site": "https://www.velhooesteeventos.com/calendario?temporada=2027",
    "lat": -24.7246,
-   "lon": -53.7412
+   "lon": -53.7412,
+   "instagram": [
+    "https://www.instagram.com/velhooeste_oficial/"
+   ],
+   "kit": [
+    "Medalha",
+    "Número de peito"
+   ]
   },
   {
    "id": "rs-xb21b3fc4",
@@ -104472,7 +106553,17 @@
    "lon": -51.145,
    "largada": "Sede Campestre Sintep Vales",
    "organizador": "Bkintschner Race Running",
-   "site": "https://www.apuracrono.com.br/evento/4941/sapuca-trail-2027"
+   "site": "https://www.apuracrono.com.br/evento/4941/sapuca-trail-2027",
+   "inscricoes_ate": "2027-09-30",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila"
+   ],
+   "preco_max": 200.0,
+   "preco_min": 135.0
   },
   {
    "id": "rs-67235",
@@ -104588,7 +106679,16 @@
    "organizador": "ON Eventos Esportivos",
    "site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+TUBAR%C3%83O-89393",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/KCPONDI5NPRZY0JMV1DJEB51BWK6X96TB61UGKS33YR6UIELNC.png",
-   "endereco": "Tubarão, SC, Brasil"
+   "endereco": "Tubarão, SC, Brasil",
+   "inscricoes_ate": "2027-10-18",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 109.0,
+   "preco_min": 32.0
   },
   {
    "id": "sp-64398",
@@ -104613,7 +106713,8 @@
    "site": "https://www.ticketsports.com.br/e/CORRIDA+E+CAMINHADA+PROTEA+2027-88737",
    "encerradas": true,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/W66SV4ZE19A9EFK1JGI1J3EQOB5BIYM3QCK5GNWU6UFONM1Z3C.png",
-   "endereco": "GINASIO POLIESPORTIVO JOSÉ CORREIA: Av. Guilherme Perereca Guglielmo, 1000, Barueri, SP, Brasil"
+   "endereco": "GINASIO POLIESPORTIVO JOSÉ CORREIA: Av. Guilherme Perereca Guglielmo, 1000, Barueri, SP, Brasil",
+   "inscricoes_ate": "2027-09-30"
   },
   {
    "id": "sp-65724",
@@ -104688,7 +106789,23 @@
    "organizador": "Acope - Associação dos Corredores de Pernambuco",
    "site": "https://www.ticketsports.com.br/e/CRIST%C3%83O+RUN+-88126",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/221AEU270WJKXC49F1JQHW7BDSPY2ZIG8IDRJGWEFNGSUNQRY4.png",
-   "endereco": "RUA DA AURORA: RUA DA AURORA, SN, Recife, PE, Brasil"
+   "endereco": "RUA DA AURORA: RUA DA AURORA, SN, Recife, PE, Brasil",
+   "inscricoes_ate": "2027-10-25",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Sacola/mochila"
+   ],
+   "kit_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/88126/4397fb6e2f2c4e64babfcf3eae18e598639222479826049219.jpg",
+   "preco_max": 149.0,
+   "preco_min": 109.99,
+   "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/88126/4397fb6e2f2c4e64babfcf3eae18e598639222479826049219.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.984,
+    0.0,
+    0.535
+   ]
   },
   {
    "id": "rs-x1e09424f",
@@ -104813,7 +106930,18 @@
    "cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/17985627277112VOLTADOATERRADINHOappimage.jpeg",
    "instagram": [
     "https://www.instagram.com/oticketplay/"
-   ]
+   ],
+   "endereco": "Borda da Mata, MG",
+   "inscricoes_ate": "2027-10-14",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ],
+   "preco_max": 80.0,
+   "preco_min": 30.0
   },
   {
    "id": "rn-65018",
@@ -104901,7 +107029,21 @@
    "lon": -49.0144,
    "largada": "Praça Ivo Prim",
    "organizador": "On Sports",
-   "site": "https://www.onsportsoficial.com.br/evento/7659/meia-do-farol-2027-circuito-cortuba"
+   "site": "https://www.onsportsoficial.com.br/evento/7659/meia-do-farol-2027-circuito-cortuba",
+   "inscricoes_ate": "2027-10-22",
+   "instagram": [
+    "https://www.instagram.com/onsportsoficial/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Boné/viseira",
+    "Hidratação"
+   ],
+   "preco_max": 399.0,
+   "preco_min": 30.0
   },
   {
    "id": "se-65839",
@@ -104997,7 +107139,12 @@
    "lat": -12.2664,
    "lon": -38.9663,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/DF4OY115I7JCPZBX84CC2K8739S9SXLDYFBYHN2MK4SRBIP6B0.png",
-   "endereco": "Não informado"
+   "endereco": "Não informado",
+   "inscricoes_ate": "2027-11-05",
+   "kit": [
+    "Camiseta",
+    "Número de peito"
+   ]
   },
   {
    "id": "ba-x15787427",
@@ -105043,10 +107190,11 @@
     "Sacola/mochila",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://nightrun.com.br/_media/etapa/convite/medalha.webp?v=631078b09c",
    "instagram": [
     "https://www.instagram.com/o2correbrasil/"
-   ]
+   ],
+   "preco_max": 89.0,
+   "preco_min": 89.0
   },
   {
    "id": "rs-xac8b914c",
@@ -105090,7 +107238,11 @@
    "largada": "Parque Capivari",
    "site": "https://www.ticketsports.com.br/e/WTR+CAMPOS+DO+JORD%C3%83O+2027-88851",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/5MN5YUN897L9FTQQES2PS7LX2SNIDJP5SI1LAPRJAODXENB426.png",
-   "endereco": "Campos do Jordão: Campos do Jordão, SP, Brasil"
+   "endereco": "Campos do Jordão: Campos do Jordão, SP, Brasil",
+   "inscricoes_ate": "2027-11-01",
+   "instagram": [
+    "https://www.instagram.com/worldtrailraces/"
+   ]
   },
   {
    "id": "sp-65814",
@@ -105114,7 +107266,11 @@
    "largada": "Parque Capivari",
    "site": "https://www.ticketsports.com.br/e/WTR+CAMPOS+DO+JORD%C3%83O+2027-88851",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/5MN5YUN897L9FTQQES2PS7LX2SNIDJP5SI1LAPRJAODXENB426.png",
-   "endereco": "Campos do Jordão: Campos do Jordão, SP, Brasil"
+   "endereco": "Campos do Jordão: Campos do Jordão, SP, Brasil",
+   "inscricoes_ate": "2027-11-01",
+   "instagram": [
+    "https://www.instagram.com/worldtrailraces/"
+   ]
   },
   {
    "id": "sp-67084",
@@ -105134,7 +107290,8 @@
    "organizador": "Fênix Marketing Esportivo",
    "site": "https://www.ticketsports.com.br/e/ULTRAMARATONA+F%C3%8ANIX+5%C2%AA+Edi%C3%A7%C3%A3o-89420",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/7UJKXTZBR5HFX189QUZNK7L1TW1DF6842R0U6EJ8Z5XG70KHXH.png",
-   "endereco": "Arena Caixa Atletismo SBCampo: Av Tiradentes, 1845, São Bernardo do Campo, SP, Brasil"
+   "endereco": "Arena Caixa Atletismo SBCampo: Av Tiradentes, 1845, São Bernardo do Campo, SP, Brasil",
+   "inscricoes_ate": "2027-10-25"
   },
   {
    "id": "al-x94e813e7",
@@ -105205,7 +107362,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "ba-xebfa884d",
@@ -105230,7 +107390,15 @@
    "lat": -12.9718,
    "lon": -38.5011,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/T9W5E4ODLQISLNHX3QRBBFSQ3F5WBVUT93O2UMJWPHA8IQ2YIO.png",
-   "endereco": "Não informado"
+   "endereco": "Não informado",
+   "inscricoes_ate": "2027-11-06",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito"
+   ],
+   "preco_max": 20.0,
+   "preco_min": 20.0
   },
   {
    "id": "df-65703",
@@ -105366,7 +107534,17 @@
    "organizador": "+Sports",
    "site": "https://www.ticketsports.com.br/e/TR+EXPLORE+AREIA+2027-88935",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/EEP6787IMOAVYPY23CYSUXYFG6TVX0UVSFAYAYHXZJSLOM033J.png",
-   "endereco": "A definir: Areia, PB, Brasil"
+   "endereco": "A definir: Areia, PB, Brasil",
+   "inscricoes_ate": "2027-11-01",
+   "instagram": [
+    "https://www.instagram.com/tr.explore10/"
+   ],
+   "kit": [
+    "Número de peito",
+    "Chip",
+    "Squeeze/garrafa",
+    "Hidratação"
+   ]
   },
   {
    "id": "rj-66993",
@@ -105391,7 +107569,20 @@
    "largada": "Avenida Litorânea",
    "organizador": "Santorine Produções",
    "site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+INTERNACIONAL+DE+CABO+FRIO+DE+2027-89242",
-   "endereco": "Hotel Mandai : Av Litorânea 400, Cabo Frio - RJ, 400, Cabo Frio, RJ, Brasil"
+   "endereco": "Hotel Mandai : Av Litorânea 400, Cabo Frio - RJ, 400, Cabo Frio, RJ, Brasil",
+   "inscricoes_ate": "2027-10-31",
+   "instagram": [
+    "https://www.instagram.com/meiamaratonadecabofrio/"
+   ],
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Boné/viseira"
+   ],
+   "preco_max": 210.0,
+   "preco_min": 40.0
   },
   {
    "id": "rj-xb2e1f9c2",
@@ -105479,7 +107670,16 @@
    "organizador": "ON Eventos Esportivos",
    "site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+ITAJA%C3%8D-89394",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/VCVK2J0SNGAO227GEN3NOX3STIEOXS0U61G9XDZOAPYMVGMO2G.png",
-   "endereco": "Itajaí, SC, Brasil"
+   "endereco": "Itajaí, SC, Brasil",
+   "inscricoes_ate": "2027-11-01",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 109.0,
+   "preco_min": 32.0
   },
   {
    "id": "sc-66944",
@@ -105558,7 +107758,17 @@
    "organizador": "Pepper Sports",
    "site": "https://www.ticketsports.com.br/e/Sorocaba+Speed+Series+-+Performance+Run-89143",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/HW7IXE7BR49KROTX169YHU2J2RBUCGKL0ZNY10AZM9SB8D0RYX.png",
-   "endereco": "Parque das Águas Maria Barbosa Silva: Av. Dom Aguirre, Sorocaba, SP, Brasil"
+   "endereco": "Parque das Águas Maria Barbosa Silva: Av. Dom Aguirre, Sorocaba, SP, Brasil",
+   "inscricoes_ate": "2027-10-31",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila"
+   ],
+   "preco_max": 144.9,
+   "preco_min": 144.9
   },
   {
    "id": "sp-65162",
@@ -105581,7 +107791,25 @@
    "organizador": "Runners Suzano",
    "site": "https://www.ticketsports.com.br/e/5%C2%BA+CORRIDA+ROGER%C2%B4S+FASTRUN+2027+-88896",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/O9WZZ3F9EKTSS0AX5Z88QKYH7NS9Y8CJHEHB3NST548DA0DXQ7.png",
-   "endereco": "Suzano  (a definir): Suzano, SP, Brasil"
+   "endereco": "Suzano  (a definir): Suzano, SP, Brasil",
+   "inscricoes_ate": "2027-10-31",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "preco_max": 149.0,
+   "preco_min": 10.0,
+   "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/88896/589844e9dd9b43a8b4b423e5d2da4b98639294936378591429.jpeg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.02,
+    0.02,
+    0.0
+   ]
   },
   {
    "id": "sp-66413",
@@ -105658,10 +107886,11 @@
     "Sacola/mochila",
     "Boné/viseira"
    ],
-   "medalha_foto": "https://nightrun.com.br/_media/etapa/convite/medalha.webp?v=631078b09c",
    "instagram": [
     "https://www.instagram.com/o2correbrasil/"
-   ]
+   ],
+   "preco_max": 74.0,
+   "preco_min": 74.0
   },
   {
    "id": "ba-66330",
@@ -105808,7 +108037,22 @@
    "largada": "Orla de Manaíra, Cabo Branco",
    "site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+DE+JO%C3%83O+PESSOA+-+2027-89241",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/SLNAHDYK8OSM3BI0CNDUUXSURYIHZ12W2U2IEHHHX565NNTNFZ.png",
-   "endereco": "Orla do Cabo Branco: Av. Cabo Branco, 1758 - Cabo Branco, João Pessoa - PB, 1758, João Pessoa, PB, Brasil"
+   "endereco": "Orla do Cabo Branco: Av. Cabo Branco, 1758 - Cabo Branco, João Pessoa - PB, 1758, João Pessoa, PB, Brasil",
+   "inscricoes_ate": "2027-11-10",
+   "instagram": [
+    "https://www.instagram.com/meiamaratonadejoaopessoa/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação",
+    "Seguro"
+   ],
+   "preco_max": 50.0,
+   "preco_min": 10.0
   },
   {
    "id": "pb-66388",
@@ -105829,7 +108073,22 @@
    "largada": "Orla de Manaíra, Cabo Branco",
    "site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+DE+JO%C3%83O+PESSOA+-+2027-89241",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/SLNAHDYK8OSM3BI0CNDUUXSURYIHZ12W2U2IEHHHX565NNTNFZ.png",
-   "endereco": "Orla do Cabo Branco: Av. Cabo Branco, 1758 - Cabo Branco, João Pessoa - PB, 1758, João Pessoa, PB, Brasil"
+   "endereco": "Orla do Cabo Branco: Av. Cabo Branco, 1758 - Cabo Branco, João Pessoa - PB, 1758, João Pessoa, PB, Brasil",
+   "inscricoes_ate": "2027-11-10",
+   "instagram": [
+    "https://www.instagram.com/meiamaratonadejoaopessoa/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação",
+    "Seguro"
+   ],
+   "preco_max": 50.0,
+   "preco_min": 10.0
   },
   {
    "id": "se-xee8a53c8",
@@ -106029,7 +108288,16 @@
    "lat": -10.99,
    "lon": -37.3078,
    "largada": "Povoado Nova Descoberta",
-   "site": "https://www.sportschrono.com.br/evento/2026/corrida-de-rua/2-corrida-da-farmacia-sa"
+   "site": "https://www.sportschrono.com.br/evento/2026/corrida-de-rua/2-corrida-da-farmacia-sa",
+   "encerradas": true,
+   "instagram": [
+    "https://www.instagram.com/sportschrono/"
+   ],
+   "kit": [
+    "Chip"
+   ],
+   "preco_max": 110.0,
+   "preco_min": 55.0
   },
   {
    "id": "al-x223767cc",
@@ -106299,7 +108567,16 @@
    "organizador": "ON Eventos Esportivos",
    "site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+CA%C3%87ADOR-89395",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/8A4NE9D0Q5VOBQO65DMSLA3L90IBF3MT29Z42XM8BKYYM5BLHE.png",
-   "endereco": "Caçador, SC, Brasil"
+   "endereco": "Caçador, SC, Brasil",
+   "inscricoes_ate": "2027-11-15",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 109.0,
+   "preco_min": 32.0
   },
   {
    "id": "se-xc700a170",
@@ -106389,7 +108666,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "sp-x8159b221",
@@ -106431,7 +108711,22 @@
    "organizador": "Sim Esporte & Lazer",
    "site": "https://www.ticketsports.com.br/e/3%C2%AA+TRIVITT+RUN+-89413",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/Q0HSPZ3ICNNH2KJPWD9XPTMF74OSY2JOF9YULQAM52JTR86CCH.png",
-   "endereco": "PARQUE CERET - Centro Esportivo e Recreativo Tatuapé: Rua Canuto Abreu, s/n - Jardim Anália Franco , São Paulo, SP, Brasil"
+   "endereco": "PARQUE CERET - Centro Esportivo e Recreativo Tatuapé: Rua Canuto Abreu, s/n - Jardim Anália Franco , São Paulo, SP, Brasil",
+   "inscricoes_ate": "2027-11-14",
+   "instagram": [
+    "https://www.instagram.com/simesportelazer/",
+    "https://www.instagram.com/itallianhairtech/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação"
+   ],
+   "preco_max": 229.0,
+   "preco_min": 139.0
   },
   {
    "id": "sp-65505",
@@ -106454,7 +108749,20 @@
    "organizador": "Chelso Sports",
    "site": "https://www.ticketsports.com.br/e/CIRCUITO+DE+CORRIDAS+PAGUE+MENOS+-+8%C2%AA+ETAPA+VALINHOS+-+2027-88982",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/QBI18U6IDQODHRL86S9NQVDMYHNL7R84CQ33NMID8DV7TQI21P.png",
-   "endereco": "Valinhos, SP, Brasil"
+   "endereco": "Valinhos, SP, Brasil",
+   "inscricoes_ate": "2027-11-16",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Frutas/lanche"
+   ],
+   "medalha_foto": "https://cdn.ticketsports.com.br/ticketagora/images/QBI18U6IDQODHRL86S9NQVDMYHNL7R84CQ33NMID8DV7TQI21P.png",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    2.721,
+    1.721,
+    0.02
+   ]
   },
   {
    "id": "df-65809",
@@ -106664,7 +108972,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "df-65810",
@@ -106688,7 +108999,20 @@
    "organizador": "Monumental Eventos Esportivos",
    "site": "https://www.ticketsports.com.br/e/maratona-monumental-de-braslia-2027-88993",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/DVLFRH7RM758XXM8PP3GWOEL76GWRXHVNUOTDU5LBVYBM5OSEO.png",
-   "endereco": "Brasília: Esplanada dos Ministérios, Brasília, DF, Brasil"
+   "endereco": "Brasília: Esplanada dos Ministérios, Brasília, DF, Brasil",
+   "inscricoes_ate": "2027-10-31",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Frutas/lanche"
+   ],
+   "preco_max": 69.9,
+   "preco_min": 30.0,
+   "medalha_foto": "https://cdn.ticketsports.com.br/ticketagora/images/DVLFRH7RM758XXM8PP3GWOEL76GWRXHVNUOTDU5LBVYBM5OSEO.png",
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "mg-67095",
@@ -106726,7 +109050,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "mt-xa055af9b",
@@ -106859,7 +109186,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "pr-65751",
@@ -106906,7 +109236,12 @@
    "site": "https://natalcorridas.com.br/6doevida",
    "instagram": [
     "https://www.instagram.com/natal_corridas/"
-   ]
+   ],
+   "kit": [
+    "Camiseta"
+   ],
+   "preco_max": 70.0,
+   "preco_min": 10.0
   },
   {
    "id": "rs-xae8a941e",
@@ -107012,6 +109347,13 @@
    "site": "https://iguanasports.com.br/blogs/calendario-corridas-de-rua/venus-womens-half-marathon-2026",
    "instagram": [
     "https://www.instagram.com/iguanasports/"
+   ],
+   "medalha_foto": "https://iguanasports.com.br/cdn/shop/files/card_combo-circuito-athenas_opcao-175_1440x2000_3967135c-1e1e-4098-8ade-f41eeafc4d1a_720x.jpg?v=1797862929",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.429,
+    0.429,
+    0.534
    ]
   },
   {
@@ -107038,7 +109380,8 @@
     "Chip",
     "Sacola/mochila"
    ],
-   "cartaz": "https://bravusrace.com.br/_media/seo/compartilhar.jpg"
+   "cartaz": "https://bravusrace.com.br/_media/seo/compartilhar.jpg",
+   "kit_foto": "https://bravusrace.com.br/_media/etapa/speed2/kit_produtos.webp?v=215ae7a82b"
   },
   {
    "id": "rs-x197fb8a8",
@@ -107135,7 +109478,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "ma-xe0ea936f",
@@ -107190,7 +109536,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "rj-67138",
@@ -107228,7 +109577,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "rs-x2b336cc1",
@@ -107271,7 +109623,16 @@
    "organizador": "ON Eventos Esportivos",
    "site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+LAGES-89396",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/ULICUNV4PF36V80D0BQ69QMLU1MI228W93F7YUV1SI4RZS5E9F.png",
-   "endereco": "Lages, SC, Brasil"
+   "endereco": "Lages, SC, Brasil",
+   "inscricoes_ate": "2027-11-29",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 109.0,
+   "preco_min": 32.0
   },
   {
    "id": "sc-x11b240c4",
@@ -107291,7 +109652,8 @@
    "lat": -27.6136,
    "lon": -48.6366,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/4OF2ZSZ7U5U7R88NY68VFG7NAJC61ZR1O4ULE2Z0YF70IEGXOA.png",
-   "endereco": "Rua José Airton de Castro, 357:  Rua José Airton de Castro, 357 - Roçado - São José, 357, São José, SC, Brasil"
+   "endereco": "Rua José Airton de Castro, 357:  Rua José Airton de Castro, 357 - Roçado - São José, 357, São José, SC, Brasil",
+   "inscricoes_ate": "2027-12-05"
   },
   {
    "id": "se-66383",
@@ -107317,7 +109679,16 @@
    "site": "https://www.ticketsports.com.br/e/CORRIDA+MEIA+DA+CONCEI%C3%87%C3%83O+2027-89270",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/QMXXVW78FN781KY2UMEZ30VA03CTLVTYFP6Y1P4FLI07AKZFZ9.png",
    "endereco": "Bar do Alves: Orla do Atalaia, Aracaju, SE, Brasil",
-   "inscricoes_ate": "2027-11-22",
+   "inscricoes_ate": "2027-11-30",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Boné/viseira",
+    "Frutas/lanche"
+   ],
    "medalha_foto": "https://cdn.ticketsports.com.br/ticketagora/images/QMXXVW78FN781KY2UMEZ30VA03CTLVTYFP6Y1P4FLI07AKZFZ9.png",
    "medalha_origem": "reconhecida",
    "medalha_recorte": [
@@ -107344,7 +109715,8 @@
    "lat": -10.9091,
    "lon": -37.0677,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/GPS1CFBLSS275E0ALTZSZ9782SAUSUY18IKNBS58YHPC4K3ZHT.png",
-   "endereco": "Aracaju, SE, Brasil"
+   "endereco": "Aracaju, SE, Brasil",
+   "inscricoes_ate": "2027-12-05"
   },
   {
    "id": "sp-65277",
@@ -107364,7 +109736,15 @@
    "lon": -45.0154,
    "largada": "Centro de Evangelização, Canção Nova",
    "organizador": "Faculdade Canção Nova",
-   "site": "https://estounessa.com.br/#/evento/3-volta-da-faculdade-cancao-nova-trofeu-padre-jonas-abib"
+   "site": "https://estounessa.com.br/#/evento/3-volta-da-faculdade-cancao-nova-trofeu-padre-jonas-abib",
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ],
+   "preco_max": 90.0,
+   "preco_min": 50.0
   },
   {
    "id": "sp-65683",
@@ -107411,7 +109791,8 @@
    "lat": -10.24,
    "lon": -48.3558,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/6SIJZ3NFJH3XF8R6ZZP6IERZW36DOW26MAC8QZ587NIQTJWH6K.png",
-   "endereco": "Palmas, TO, Brasil"
+   "endereco": "Palmas, TO, Brasil",
+   "inscricoes_ate": "2027-12-05"
   },
   {
    "id": "pb-65550",
@@ -107437,6 +109818,13 @@
    "instagram": [
     "https://www.instagram.com/web5.digital/",
     "https://www.instagram.com/correparaiba_/"
+   ],
+   "medalha_foto": "https://correparaiba.com.br/uploads/eventos/278/3896529102026092538.jpeg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.02,
+    0.0,
+    0.331
    ]
   },
   {
@@ -107632,7 +110020,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "ce-x193c781b",
@@ -107705,7 +110096,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "rs-67129",
@@ -107743,7 +110137,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "sp-65734",
@@ -107999,7 +110396,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "sp-67149",
@@ -108037,7 +110437,10 @@
    "instagram": [
     "https://www.instagram.com/ativo_com/",
     "https://www.instagram.com/savioamagaldi/"
-   ]
+   ],
+   "preco_max": 358.9,
+   "preco_min": 179.0,
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "sp-65687",
@@ -108178,7 +110581,8 @@
    "lat": -9.975,
    "lon": -67.8243,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/HUFVVOHSX4Q5L1T77F6TT08RQ0W4F914X2VY91FX9XSTYJU29O.png",
-   "endereco": "Rio Branco, AC, Brasil"
+   "endereco": "Rio Branco, AC, Brasil",
+   "inscricoes_ate": "2027-12-05"
   },
   {
    "id": "al-xe20626b9",
@@ -108198,7 +110602,8 @@
    "lat": -9.666,
    "lon": -35.735,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/BUM95G9IG9Q3YMRZLRXQGM6S44OV2W5VWSNJXJCPS0YBH7ATSV.png",
-   "endereco": "Maceió, AL, Brasil"
+   "endereco": "Maceió, AL, Brasil",
+   "inscricoes_ate": "2027-12-05"
   },
   {
    "id": "am-x5df194f3",
@@ -108218,7 +110623,8 @@
    "lat": -3.1187,
    "lon": -60.0212,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/26GC9JC7YTEYO6DDS1LOSMD8VL8CIFMTVRKU59TZVIGBQJZMWZ.png",
-   "endereco": "Manaus, AM, Brasil"
+   "endereco": "Manaus, AM, Brasil",
+   "inscricoes_ate": "2027-12-05"
   },
   {
    "id": "ba-x2b0393b8",
@@ -108238,7 +110644,8 @@
    "lat": -12.9718,
    "lon": -38.5011,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/CQSKRQ2DHE3ZE5P1MY1TORLD3DA0Q47HLQHV8GOYGPWBGWZGM6.png",
-   "endereco": "Salvador, BA, Brasil"
+   "endereco": "Salvador, BA, Brasil",
+   "inscricoes_ate": "2027-12-31"
   },
   {
    "id": "df-xce1d289e",
@@ -108258,7 +110665,8 @@
    "lat": -15.7795,
    "lon": -47.9297,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/Q5UJPAJL6KEBUL02YJRNHQQZD2Z3XE5ZQB3366OJZRQDDZ3XII.png",
-   "endereco": "Brasília, DF, Brasil"
+   "endereco": "Brasília, DF, Brasil",
+   "inscricoes_ate": "2027-12-31"
   },
   {
    "id": "es-xa3775c5c",
@@ -108278,7 +110686,8 @@
    "lat": -20.3155,
    "lon": -40.3128,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/3MCB98TIX86CKX90OGH3JY63D605DNQDXRWWWJZZWRIS07HM3M.png",
-   "endereco": "Vitória, ES, Brasil"
+   "endereco": "Vitória, ES, Brasil",
+   "inscricoes_ate": "2027-12-31"
   },
   {
    "id": "go-x15f76ac4",
@@ -108298,7 +110707,8 @@
    "lat": -16.6864,
    "lon": -49.2643,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/JOXZ553K2RDCAPZ73RC9KYNKSCSKTVU2YLQUISI2UCW61ATJ08.png",
-   "endereco": "Goiânia, GO, Brasil"
+   "endereco": "Goiânia, GO, Brasil",
+   "inscricoes_ate": "2027-12-31"
   },
   {
    "id": "ma-x4ea646ff",
@@ -108318,7 +110728,8 @@
    "lat": -2.5387,
    "lon": -44.2825,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/B2075Q1Q985YC77YSTONKQAUXY4K5S7MOTTWY81TQQ7H2K56PQ.png",
-   "endereco": "São Luís, MA, Brasil"
+   "endereco": "São Luís, MA, Brasil",
+   "inscricoes_ate": "2027-12-31"
   },
   {
    "id": "mg-x8af1cfe4",
@@ -108338,7 +110749,8 @@
    "lat": -19.9102,
    "lon": -43.9266,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/UDIQIVW0IR58HUK3QAQHFTU2BED73UCZX8PXJWXOLEQ7KKSFL7.png",
-   "endereco": "Belo Horizonte, MG, Brasil"
+   "endereco": "Belo Horizonte, MG, Brasil",
+   "inscricoes_ate": "2027-12-31"
   },
   {
    "id": "ms-x5bdf47fd",
@@ -108358,7 +110770,8 @@
    "lat": -20.4486,
    "lon": -54.6295,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/DEIFWCZMOP1DUWGWHXORY30DAB0QFU1MBTZGA3WS50SMHKA4WZ.png",
-   "endereco": "Campo Grande, MS, Brasil"
+   "endereco": "Campo Grande, MS, Brasil",
+   "inscricoes_ate": "2027-12-31"
   },
   {
    "id": "mt-x59945a74",
@@ -108378,7 +110791,8 @@
    "lat": -15.601,
    "lon": -56.0974,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/YUIBQ95924F0O23WUZW0UU2J9CWK8RWZ3K5Y1SVK41HIN54Y2U.png",
-   "endereco": "Cuiabá, MT, Brasil"
+   "endereco": "Cuiabá, MT, Brasil",
+   "inscricoes_ate": "2027-12-31"
   },
   {
    "id": "pa-xaeb433b2",
@@ -108398,7 +110812,8 @@
    "lat": -1.4554,
    "lon": -48.4898,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/5X39STVRCBPR5LFBI3HDWHIB6TFU9OCOZ1ATVSK0VA2FHGTMPP.png",
-   "endereco": "Belém, PA, Brasil"
+   "endereco": "Belém, PA, Brasil",
+   "inscricoes_ate": "2027-12-31"
   },
   {
    "id": "pb-xe9dc221b",
@@ -108418,7 +110833,8 @@
    "lat": -7.1151,
    "lon": -34.8641,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/VD31K73DOSFJKVEMAFXWND1IGS9GJRC1LTRG9AAXZJY5ME9F0S.png",
-   "endereco": "João Pessoa, PB, Brasil"
+   "endereco": "João Pessoa, PB, Brasil",
+   "inscricoes_ate": "2027-12-31"
   },
   {
    "id": "pe-xd2fbaa7b",
@@ -108438,7 +110854,8 @@
    "lat": -8.0467,
    "lon": -34.8771,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/VD37O9SCKCQJAVNA8FFWMEX5LGF5PGE2A7P4OT0PD0RG1HXM29.png",
-   "endereco": "Recife, PE, Brasil"
+   "endereco": "Recife, PE, Brasil",
+   "inscricoes_ate": "2027-12-31"
   },
   {
    "id": "pi-x18a38794",
@@ -108458,7 +110875,8 @@
    "lat": -5.0919,
    "lon": -42.8034,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/JMPMW8L4E8Q355DN0TUXV8E3H7AU2IXM5VJ3VOPQT8TIUEA8VN.png",
-   "endereco": "Teresina, PI, Brasil"
+   "endereco": "Teresina, PI, Brasil",
+   "inscricoes_ate": "2027-12-31"
   },
   {
    "id": "pr-x848742f4",
@@ -108478,7 +110896,8 @@
    "lat": -25.4195,
    "lon": -49.2646,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/0BXKNZJXG5MGK1YU2KH40RKBS6303XGSDXVNVS0WSV5B0RIGGA.png",
-   "endereco": "Curitiba, PR, Brasil"
+   "endereco": "Curitiba, PR, Brasil",
+   "inscricoes_ate": "2027-12-31"
   },
   {
    "id": "rj-x80c6b326",
@@ -108499,6 +110918,7 @@
    "lon": -43.2003,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/N8IC9XVCM5KXLNIAV8MYF83YT490K9NUJI2NLWE91PRQX54IGA.png",
    "endereco": "Rio de Janeiro, RJ, Brasil",
+   "inscricoes_ate": "2027-12-31",
    "data_incerta": true
   },
   {
@@ -108519,7 +110939,8 @@
    "lat": -5.7936,
    "lon": -35.1986,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/CAZG9QSK2TU6S7PLSFMPDJ5NK6CPK0LOYBTQG430GFQMWV3E7Q.png",
-   "endereco": "Natal, RN, Brasil"
+   "endereco": "Natal, RN, Brasil",
+   "inscricoes_ate": "2027-12-05"
   },
   {
    "id": "ro-x874f6d9e",
@@ -108539,7 +110960,8 @@
    "lat": -8.7608,
    "lon": -63.8999,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/E4S57TGWPIN2YQVLQFZADUDW1VPYC7T3Q61JFHE57XWXA7UBGR.png",
-   "endereco": "Porto Velho, RO, Brasil"
+   "endereco": "Porto Velho, RO, Brasil",
+   "inscricoes_ate": "2027-12-05"
   },
   {
    "id": "rs-x5037c4cc",
@@ -108580,7 +111002,10 @@
    "lat": -30.0318,
    "lon": -51.2065,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/2HFDF4OB3ELXHFU5KZKJQJEKYNOJFP8KTGWIIXXUOCSZ76S5D0.png",
-   "endereco": "Porto Alegre, RS, Brasil"
+   "endereco": "Porto Alegre, RS, Brasil",
+   "inscricoes_ate": "2027-12-05",
+   "preco_max": 200.0,
+   "preco_min": 200.0
   },
   {
    "id": "sp-xd98dcc02",
@@ -108600,7 +111025,8 @@
    "lat": -23.5329,
    "lon": -46.6395,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/5D56SFC9RY7C0SBMS6VXXSYTMSVG32RU8QNVKIDK29ENG3XBBL.png",
-   "endereco": "São Paulo, SP, Brasil"
+   "endereco": "São Paulo, SP, Brasil",
+   "inscricoes_ate": "2027-12-19"
   }
  ]
 }
