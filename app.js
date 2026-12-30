@@ -117,11 +117,7 @@ function aplicarTema(t) {
   document.querySelector('meta[name="theme-color"]').content =
     getComputedStyle(document.documentElement).getPropertyValue("--fundo").trim();
 }
-const escuroNoAparelho = matchMedia("(prefers-color-scheme: dark)");
 aplicarTema(document.documentElement.getAttribute("data-tema") || "claro");
-escuroNoAparelho.addEventListener("change", (e) => {
-  if (!["claro", "escuro"].includes(ler("tema"))) aplicarTema(e.matches ? "escuro" : "claro");
-});
 el.tema.addEventListener("click", () => {
   const novo = document.documentElement.getAttribute("data-tema") === "escuro" ? "claro" : "escuro";
   aplicarTema(novo);

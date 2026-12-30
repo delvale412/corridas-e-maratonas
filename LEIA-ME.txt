@@ -16,8 +16,11 @@ Página que lista corridas de rua e maratonas do Brasil.
 - "Perto de mim": calcula a distância no navegador; a localização nunca sai
   do aparelho.
 - Sem resultado, a página mostra o que afrouxar e as provas mais próximas.
-- A cor indica a distância da prova; a placa mostra os km de verdade.
-- No computador a prova abre ao lado da lista; no celular, por cima.
+- Mapa do Brasil com um ponto em cada cidade que tem prova (quanto maior, mais
+  provas). Ele acompanha a busca: acende só o que combina e aproxima do lugar
+  escolhido. Tocar num ponto escolhe a cidade.
+- No computador a prova abre por cima do mapa; no celular, por cima da página.
+- Tema claro ou escuro no botão do topo.
 - Miniatura da lista: medalha; se não houver, kit; se não houver, cartaz.
 - vitrine.py escolhe todo dia boas fotos de medalha para completar as provas.
 - Foto da medalha: o coletor procura na página de inscrição imagens com
@@ -68,8 +71,9 @@ rápidas, porque só abrem as páginas de provas novas ou antigas.
 
 O que tem aqui
 --------------
-index.html, estilo.css, app.js   A página (claro e escuro automático).
-                                 Ao mudar app.js ou estilo.css, aumente o
+index.html, estilo.css, app.js   A página. mapa.css e mapa.js: o visual e o
+                                 mapa do Brasil (dados/brasil-pontos.json).
+                                 Ao mudar algum .css ou .js, aumente o
                                  número "?v=" no index.html (evita cache).
 busca.js                         Entende o que é digitado na busca.
 dados/cidades.json               Cidades do Brasil (IBGE), para a busca.

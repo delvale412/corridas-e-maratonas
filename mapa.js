@@ -1,7 +1,7 @@
 "use strict";
-// Exemplo 1: o mapa é a resposta. Cada ponto é uma cidade com prova; a busca acende os pontos e leva a câmera até lá.
+// O mapa é a resposta. Cada ponto é uma cidade com prova; a busca acende os pontos e leva a câmera até lá.
 Modelo.fichaSobDemanda = true;
-Modelo.margem = () => (innerWidth < 1100 ? innerHeight * 0.46 + 10 : 20);
+Modelo.margem = () => (innerWidth < 1100 ? innerHeight * 0.46 + 10 : 76);
 Modelo.linha = ({ p, km }, comData) => {
   const sit = situacao(p), li = criar("li", "p1");
   li.dataset.prova = p.id;
@@ -21,7 +21,10 @@ Modelo.linha = ({ p, km }, comData) => {
   const px = (lon) => lon + 75, py = (lat) => (6 - lat) * 1.03;
   const cam = { x: 20, y: 20, z: 10 }, alvo = { x: 20, y: 20, z: 10 };
   let voo = null, W = 0, H = 0, terra = [], todas = [], cidades = [], porChave = new Map(), rodando = false, antes = 0, primeira = true, sobre = null, linhaSobre = null, aberta = null, raio = { r: 0, a: 0 }, ondas = [];
-  const COR = "#d3145a", parado = semMovimento;
+  const parado = semMovimento;
+  let T = {}; // cores do tema, lidas do CSS
+  const lerCores = () => { const e = getComputedStyle(document.documentElement), v = (n) => e.getPropertyValue(n).trim(); T = { mag: v("--mag"), ponto: v("--ponto"), cidade: v("--cidade"), mar: v("--mar"), tinta: v("--tinta") }; };
+  lerCores();
   const tamanho = () => {
     const d = Math.min(2, devicePixelRatio || 1), b = tela.getBoundingClientRect();
     W = b.width; H = b.height;
@@ -109,26 +112,26 @@ Modelo.linha = ({ p, km }, comData) => {
   function desenho(t) {
     c.clearRect(0, 0, W, H);
     const rt = Math.max(1.1, Math.min(3, cam.z * 0.115));
-    c.fillStyle = "#cfcad3"; c.globalAlpha = 1 - Math.min(1, Math.max(0, (cam.z - 45) / 70));
+    c.fillStyle = T.ponto; c.globalAlpha = 1 - Math.min(1, Math.max(0, (cam.z - 45) / 70));
     c.beginPath();
     for (const o of terra) { const [x, y] = naTela(o); if (x < -5 || y < -5 || x > W + 5 || y > H + 5) continue; c.moveTo(x + rt, y); c.arc(x, y, rt, 0, 7); }
     c.fill(); c.globalAlpha = 1;
     // de perto aparecem todas as cidades do Brasil, bem claras, para dar a noção do lugar
     const perto = Math.min(1, Math.max(0, (cam.z - 45) / 70));
     if (perto > 0) {
-      c.globalAlpha = perto; c.fillStyle = "#b9b3be"; c.beginPath();
+      c.globalAlpha = perto; c.fillStyle = T.cidade; c.beginPath();
       for (const o of todas) { const [x, y] = naTela(o); if (x < -4 || y < -4 || x > W + 4 || y > H + 4) continue; c.moveTo(x + 2, y); c.arc(x, y, 2, 0, 7); }
       c.fill(); c.globalAlpha = 1;
     }
     const l = estado.lugar;
     if (raio.r > 0.02 && l && l.lat != null) {
       const [x, y] = naTela({ x: px(l.lon), y: py(l.lat) });
-      c.beginPath(); c.arc(x, y, raio.r * cam.z, 0, 7);
-      c.fillStyle = "rgb(211 20 90 / .07)"; c.fill();
-      c.strokeStyle = "rgb(211 20 90 / .55)"; c.lineWidth = 1.5; c.stroke();
+      c.beginPath(); c.arc(x, y, Math.max(0, raio.r) * cam.z, 0, 7);
+      c.fillStyle = c.strokeStyle = T.mag; c.lineWidth = 1.5;
+      c.globalAlpha = 0.08; c.fill(); c.globalAlpha = 0.6; c.stroke(); c.globalAlpha = 1;
     }
     const escala = Math.max(0.62, Math.min(2.1, 0.45 + cam.z / 42)) * (W < 700 ? 0.8 : 1);
-    c.fillStyle = COR; c.strokeStyle = "rgb(255 255 255 / .85)"; c.lineWidth = 1;
+    c.fillStyle = T.mag; c.strokeStyle = T.mar; c.lineWidth = 1;
     for (const o of cidades) {
       if (o.r < 0.1) continue;
       const [x, y] = naTela(o);
@@ -138,12 +141,12 @@ Modelo.linha = ({ p, km }, comData) => {
       c.globalAlpha = 1; c.stroke();
     }
     for (const q of ondas) {
-      const k = (t - q.t) / 1100, [x, y] = naTela(q.o), e = 1 - (1 - k) ** 3;
+      const k = Math.max(0, t - q.t) / 1100, [x, y] = naTela(q.o), e = 1 - (1 - k) ** 3;
       c.beginPath(); c.arc(x, y, q.o.r * escala + e * 46, 0, 7);
-      c.strokeStyle = `rgb(211 20 90 / ${0.7 * (1 - k)})`; c.lineWidth = 2.5; c.stroke();
+      c.strokeStyle = T.mag; c.globalAlpha = 0.7 * (1 - k); c.lineWidth = 2.5; c.stroke(); c.globalAlpha = 1;
     }
     const foco = linhaSobre || sobre || aberta;
-    if (foco) { const [x, y] = naTela(foco); c.beginPath(); c.arc(x, y, Math.max(4, foco.r * escala) + 5, 0, 7); c.strokeStyle = "#1d1720"; c.lineWidth = 2; c.stroke(); }
+    if (foco) { const [x, y] = naTela(foco); c.beginPath(); c.arc(x, y, Math.max(4, foco.r * escala) + 5, 0, 7); c.strokeStyle = T.tinta; c.lineWidth = 2; c.stroke(); }
     nomes(escala, foco);
   }
   function nomes(escala, foco) { // só as maiores, sem um nome por cima do outro
@@ -158,9 +161,9 @@ Modelo.linha = ({ p, km }, comData) => {
       if (x < 4 || cx.c > W - 4 || y < 14 || y > H - 14 || postos.some((q) => q.a < cx.c && q.c > cx.a && q.b < cx.d && q.d > cx.b)) continue;
       postos.push(cx);
       c.globalAlpha = Math.min(1, o.r / 4);
-      c.lineWidth = 4; c.strokeStyle = "rgb(241 239 242 / .92)"; c.lineJoin = "round";
+      c.lineWidth = 4; c.strokeStyle = T.mar; c.lineJoin = "round";
       c.strokeText(o.nome, x0, y);
-      c.fillStyle = "#1d1720"; c.fillText(o.nome, x0, y);
+      c.fillStyle = T.tinta; c.fillText(o.nome, x0, y);
       c.globalAlpha = 1;
     }
   }
@@ -194,6 +197,7 @@ Modelo.linha = ({ p, km }, comData) => {
   el.lista.addEventListener("pointerleave", () => { linhaSobre = null; acordar(); });
   lerJson("dados/brasil-pontos.json").then((l) => { terra = l.map(([lon, lat]) => ({ x: px(lon), y: py(lat) })); acordar(); });
   extras.then(([, l]) => { todas = l.map(([, , lat, lon]) => ({ x: px(lon), y: py(lat) })); acordar(); });
+  new MutationObserver(() => { lerCores(); acordar(); }).observe(document.documentElement, { attributeFilter: ["data-tema"] });
   new ResizeObserver(tamanho).observe(tela.parentElement);
   document.fonts?.ready.then(acordar);
 })();
