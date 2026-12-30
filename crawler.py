@@ -135,8 +135,8 @@ class Falha(Exception):
     """Não deu para abrir agora. "recusada" = o site não mostra suas fotos fora dele."""
 
 
-def abrir_imagem(url):
-    """Lê a imagem na memória (nada é gravado). None se não servir (pequena, proibida de exibir)."""
+def ler_imagem(url):
+    """Lê a imagem na memória, com transparência (nada é gravado). None se o site não deixa exibir."""
     u = urllib.parse.quote(url, safe=":/?&=%#,;+@!()*'~$[]")
     if not c.permitido(u):
         raise Falha("robots")
@@ -159,6 +159,14 @@ def abrir_imagem(url):
         raise Falha("rede" if isinstance(e, (urllib.error.URLError, TimeoutError, ConnectionError)) else "ilegivel")
     except Exception:
         raise Falha("ilegivel")
+    return im
+
+
+def abrir_imagem(url):
+    """Imagem em fundo branco para reconhecer. None se não servir (pequena, proibida de exibir)."""
+    im = ler_imagem(url)
+    if im is None:
+        return None
     if min(im.size) < 110 or max(im.size) > 5 * min(im.size):
         return None
     im.thumbnail((720, 720))

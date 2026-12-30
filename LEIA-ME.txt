@@ -12,10 +12,11 @@ Página que lista corridas de rua e maratonas do Brasil.
 - Ordenar por data, menor valor ou mais perto de mim.
 - "Perto de mim": calcula a distância no navegador; a localização nunca sai
   do aparelho.
-- Ao lado de cada prova: foto da medalha; se não houver, foto do kit; se
-  não houver, o cartaz de divulgação da prova; se não houver nenhuma, um
-  botão para o Instagram da prova ou para procurar fotos da medalha.
-  Toque na foto para ampliar.
+- Alto da página: porta-medalhas com medalhas de provas que ainda vão
+  acontecer. O robô escolhe sozinho, todo dia (vitrine.py), as fotos com
+  fundo transparente ou branco em que a fita sai pelo alto da imagem.
+- Ao lado de cada prova: foto da medalha; se não houver, a do kit; se não
+  houver, o cartaz; se não houver nenhuma, a distância da prova.
 - Foto da medalha: o coletor procura na página de inscrição imagens com
   "medalha"/"kit" no nome do arquivo, na descrição (alt), no id/classe da
   imagem ou da seção, ou no texto logo antes/depois (título ou legenda).
@@ -28,11 +29,12 @@ Página que lista corridas de rua e maratonas do Brasil.
 - Instagram: o Instagram proíbe coleta automática (robots.txt) e exige
   login, então o site não copia fotos de lá; mostra o link do perfil da
   prova quando a página de inscrição o informa.
-- Cada prova mostra também quanto falta
-  ("amanhã", "em 5 dias"), valor, distâncias, tipo, itens do kit, largada
-  com link para o mapa, organizador, botão de inscrição, agenda (com lembrete
-  um dia antes), compartilhar e previsão do tempo (até 15 dias antes; só é
-  consultada quando você toca no botão).
+- Toque na prova para abrir tudo: fotos, local, kit, valor, mapa, agenda
+  (com lembrete um dia antes), compartilhar e previsão do tempo (até 15 dias
+  antes). O botão "voltar" do celular fecha a prova. O link compartilhado
+  abre direto nela.
+- No celular dá para instalar como aplicativo: menu do navegador >
+  "Adicionar à tela inicial".
 - Modo "Fotos": galeria só com as provas que têm foto (medalha, kit ou cartaz).
 - Favoritas (estrela) ficam guardadas só neste navegador.
 - Os filtros ficam no endereço da página: salve nos favoritos do navegador.
@@ -95,10 +97,9 @@ Aviso
 Confirme sempre no site do organizador: datas, valores, kits e inscrições
 podem mudar.
 
-Painel da prova (botão "Medalha, kit, valores e local"): mostra dentro da
-página as fotos (medalha, kit, cartaz), os itens do kit, o valor, o endereço
-da largada e o mapa. Só a inscrição e "Detalhes no CorridasBR" levam para
-outro site.
+Ficha da prova (toque no cartão): mostra dentro da página as fotos (medalha,
+kit, cartaz), os itens do kit, o valor, o endereço da largada e o mapa. Só a
+inscrição, "CorridasBR" e as fotos do Instagram levam para outro site.
 
 FOTOS DE MEDALHA: DE ONDE VÊM
 1. Lista manual (fotos-medalhas.txt): você escreve "parte do nome | link da

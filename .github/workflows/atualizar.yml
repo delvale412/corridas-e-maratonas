@@ -79,6 +79,10 @@ jobs:
       - name: Juntar as medalhas à lista
         if: steps.guarda.outputs.pular != 'sim'
         run: python -u coletar.py --max-detalhes=0 --max-inscricoes=0
+      - name: Escolher as medalhas penduradas no topo da página
+        if: steps.guarda.outputs.pular != 'sim'
+        continue-on-error: true
+        run: python -u vitrine.py
       - name: Gravar se mudou
         if: always() && steps.guarda.outputs.pular != 'sim'
         run: bash .github/gravar.sh "Atualiza medalhas das corridas"
