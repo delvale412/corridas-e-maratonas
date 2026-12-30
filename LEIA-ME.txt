@@ -4,19 +4,22 @@ CORRIDAS E MARATONAS
 Site: https://delvale412.github.io/corridas-e-maratonas/
 
 Página que lista corridas de rua e maratonas do Brasil.
-- Filtros: busca por nome/cidade/organizador, estado, cidade, mês, valor
-  máximo (ou só gratuitas), distância (5K, 10K, 21K, 42K), "este fim de
-  semana", "próximos 7/30 dias", tipo de prova (noturna, trail, caminhada,
-  kids, pet, feminina, solidária, Natal/fim de ano, revezamento, ultra),
-  "com foto da medalha", "com valor", "com kit" e "minhas favoritas".
-- Ordenar por data, menor valor ou mais perto de mim.
+- Um campo só para buscar: cidade, estado, nome da prova ou tudo junto
+  ("meia curitiba março", "10k campinas", "maratona sp"). Aceita qualquer
+  cidade do Brasil (mostra as provas até 50 km, dá para mudar), apelidos
+  (bh, floripa, sampa) e pequenos erros de digitação.
+- Distância (5K, 10K, 21K, 42K, trail) e data (fins de semana e meses)
+  sempre à vista, com a quantidade de provas em cada opção.
+- "Mais filtros": valor, com valor, com kit e tipo de prova.
+- Abas: Abertas, Encerradas e Já aconteceram.
+- Ordenar por data, menor valor ou mais perto.
 - "Perto de mim": calcula a distância no navegador; a localização nunca sai
   do aparelho.
-- Alto da página: porta-medalhas com medalhas de provas que ainda vão
-  acontecer. O robô escolhe sozinho, todo dia (vitrine.py), as fotos com
-  fundo transparente ou branco em que a fita sai pelo alto da imagem.
-- Ao lado de cada prova: foto da medalha; se não houver, a do kit; se não
-  houver, o cartaz; se não houver nenhuma, a distância da prova.
+- Sem resultado, a página mostra o que afrouxar e as provas mais próximas.
+- A cor indica a distância da prova; a placa mostra os km de verdade.
+- No computador a prova abre ao lado da lista; no celular, por cima.
+- Miniatura da lista: medalha; se não houver, kit; se não houver, cartaz.
+- vitrine.py escolhe todo dia boas fotos de medalha para completar as provas.
 - Foto da medalha: o coletor procura na página de inscrição imagens com
   "medalha"/"kit" no nome do arquivo, na descrição (alt), no id/classe da
   imagem ou da seção, ou no texto logo antes/depois (título ou legenda).
@@ -35,7 +38,7 @@ Página que lista corridas de rua e maratonas do Brasil.
   abre direto nela.
 - No celular dá para instalar como aplicativo: menu do navegador >
   "Adicionar à tela inicial".
-- Modo "Fotos": galeria só com as provas que têm foto (medalha, kit ou cartaz).
+- "Ver em fotos": galeria só com as provas que têm foto (medalha, kit ou cartaz).
 - Favoritas (estrela) ficam guardadas só neste navegador.
 - Os filtros ficam no endereço da página: salve nos favoritos do navegador.
 
@@ -52,8 +55,8 @@ Nada sai da lista por estar encerrado; cada prova ganha um aviso:
 - "Inscrições encerradas": esgotadas (todos os lotes), encerradas ou com o
   prazo vencido ("inscrições até 10/12", "de 16/11 a 06/12");
 - "Cancelada ou adiada";
-- "Já aconteceu": aparecem no fim da lista, por 60 dias depois da data.
-O filtro "Só inscrições abertas" esconde todas essas.
+- "Já aconteceu": ficam por 60 dias depois da data.
+Elas ficam nas abas "Encerradas" e "Já aconteceram".
 Isso é lido no texto da página de inscrição. Provas dos próximos 15 dias
 são reconferidas todo dia; as demais, a cada 7 dias. Se a inscrição
 reabrir, o selo sai. Provas sem página de inscrição não têm como ser
@@ -68,6 +71,8 @@ O que tem aqui
 index.html, estilo.css, app.js   A página (claro e escuro automático).
                                  Ao mudar app.js ou estilo.css, aumente o
                                  número "?v=" no index.html (evita cache).
+busca.js                         Entende o que é digitado na busca.
+dados/cidades.json               Cidades do Brasil (IBGE), para a busca.
 dados/corridas.json              As provas (a página lê este arquivo).
 dados/detalhes.json              Memória dos detalhes já lidos (largada, site).
 dados/inscricoes.json            Memória do que foi lido nas inscrições.

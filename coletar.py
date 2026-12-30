@@ -150,6 +150,17 @@ def carregar_coordenadas():
     return tabela
 
 
+CIDADES = Path(__file__).resolve().parent / "dados" / "cidades.json"
+
+
+def gravar_cidades(tabela):
+    """Lista de cidades para o campo de busca da página: [nome, UF, lat, lon]."""
+    linhas = sorted([NOMES_CIDADES[c], c[1], round(lat, 2), round(lon, 2)] for c, (lat, lon) in tabela.items())
+    if len(linhas) > 5000:  # tabela incompleta não substitui a boa
+        CIDADES.parent.mkdir(exist_ok=True)
+        CIDADES.write_text(json.dumps(linhas, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
 MESES = ["janeiro", "fevereiro", "marco", "abril", "maio", "junho", "julho", "agosto",
          "setembro", "outubro", "novembro", "dezembro"]
 
@@ -1045,6 +1056,7 @@ def main():
     ufs = [a.upper() for a in args if not a.startswith("--")] or UFS
     print("Baixando coordenadas dos municípios...")
     coords = carregar_coordenadas()
+    gravar_cidades(coords)
     todas, erros, vistos = [], [], set()
     for tentativa in range(3):
         if tentativa:  # o CorridasBR às vezes fica fora do ar por alguns minutos
