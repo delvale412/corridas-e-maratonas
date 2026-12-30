@@ -95,9 +95,14 @@ def main():
     with ThreadPoolExecutor(12) as ex:  # sites diferentes ao mesmo tempo; no mesmo site, um a cada 3 s
         list(ex.map(olhar, novas.items()))
 
+    # evento de dois dias com a mesma foto: fica na prova de maior distância (medalha de 42K)
+    maior = {}
+    for k, _, p in candidatas:
+        if k not in maior or max(p.get("km") or [0]) > max(maior[k].get("km") or [0]):
+            maior[k] = p
     circuitos, escolhidas = set(), []
     for k, url, p in candidatas:
-        if vistas.get(k) and raiz(p["nome"]) not in circuitos and len(escolhidas) < MAXIMO:
+        if maior[k] is p and vistas.get(k) and raiz(p["nome"]) not in circuitos and len(escolhidas) < MAXIMO:
             circuitos.add(raiz(p["nome"]))
             escolhidas.append({"id": p["id"], "foto": url, "caixa": vistas[k]})
     usadas = {k: vistas[k] for k, _, _ in candidatas if k in vistas}
