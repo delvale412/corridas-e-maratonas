@@ -16,6 +16,18 @@
 "site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+DE+MACEI%C3%93+-+2027-88057",
 "visto": "2026-12-30"
 },
+"al-62003": {
+"largada": "Arena Maratona Maceió – Estacionamento do Jaraguá",
+"organizador": "Done Sports",
+"site": "https://www.ticketsports.com.br/e/CIRCUITO+AMERICAN+RUN+2026+-+ETAPA+AR+E+TERRA-74704",
+"visto": "2026-12-30"
+},
+"al-62004": {
+"largada": "Arena Maratona Maceió – Estacionamento do Jaraguá",
+"organizador": "Done Sports",
+"site": "https://www.ticketsports.com.br/e/CIRCUITO+AMERICAN+RUN+2026+-+ETAPA+AR+E+TERRA-74704",
+"visto": "2026-12-30"
+},
 "al-62498": {
 "largada": "Restaurante Massaguerinha",
 "organizador": "Hibiscus Eventos",
@@ -32,6 +44,10 @@
 "organizador": "Igreja Batista do Pinheiro",
 "site": "https://www.ticketsports.com.br/e/CORRIDA+DA+B%C3%8DBLIA+IGREJA+BATISTA+DO+PINHEIRO++-+2026-88306",
 "visto": "2026-12-22"
+},
+"al-64004": {
+"site": "https://www.realtiming.com.br/evento/circuito-zona-da-mata-trailrun-etapa-branquinha-3",
+"visto": "2026-12-30"
 },
 "al-64006": {
 "site": "https://www.realtiming.com.br/evento/3-edicao-da-meia-maratona-da-liberdade",
@@ -123,6 +139,10 @@
 "al-66600": {
 "site": "https://www.realtiming.com.br/evento/meia-de-uniao-dos-palmares2026",
 "visto": "2026-12-22"
+},
+"al-66601": {
+"site": "https://www.realtiming.com.br/evento/traipu-run-2027",
+"visto": "2026-12-30"
 },
 "al-66603": {
 "site": "https://www.realtiming.com.br/evento/integra-run-2027",
@@ -265,6 +285,16 @@
 "site": "https://www.circuitodasestacoes.com.br/manaus-inverno",
 "visto": "2026-12-30"
 },
+"am-67122": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/manaus-primavera",
+"visto": "2026-12-30"
+},
+"am-67123": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/manaus-verao",
+"visto": "2026-12-30"
+},
 "ap-65646": {
 "largada": "Praça da Samaúma",
 "site": "https://esportecorrida.com.br/v3/evento.php?evt=2903",
@@ -286,6 +316,11 @@
 "largada": "Estrada do Riacho da Guia",
 "organizador": "Grupo Correndo para Viver",
 "site": "https://www.ticketsports.com.br/e/trilha-encantada-2027-86458",
+"visto": "2026-12-30"
+},
+"ba-53058": {
+"organizador": "Norte Mktg Esportivo",
+"site": "https://nightrun.com.br/salvador-night-run",
 "visto": "2026-12-30"
 },
 "ba-55281": {
@@ -348,6 +383,16 @@
 "site": "https://www.centraldasinscricoes.com.br/evento/9854/rafael-cunha-run-2027",
 "visto": "2026-12-22"
 },
+"ba-64199": {
+"organizador": "MP3 Marketing Promocional",
+"site": "https://www.ticketsports.com.br/e/MARATONA+SALVADOR+2027-88571",
+"visto": "2026-12-30"
+},
+"ba-64200": {
+"organizador": "MP3 Marketing Promocional",
+"site": "https://www.ticketsports.com.br/e/MARATONA+SALVADOR+2027-88571",
+"visto": "2026-12-30"
+},
 "ba-64232": {
 "site": "https://centraldacorrida.com.br/evento/autenticos-run-experience",
 "visto": "2026-12-30"
@@ -389,6 +434,11 @@
 "site": "https://platoon.com.br/corridarustica2027",
 "visto": "2026-12-30"
 },
+"ba-64794": {
+"largada": "Praça da Matriz",
+"site": "https://platoon.com.br/blogrunestacoes",
+"visto": "2026-12-30"
+},
 "ba-64852": {
 "largada": "Praia de Piatã",
 "organizador": "ATP Mkt Esportivo",
@@ -410,6 +460,12 @@
 "largada": "Famec",
 "site": "https://www.centraldasinscricoes.com.br/evento/treinao-do-robsao-2027",
 "visto": "2026-12-22"
+},
+"ba-65054": {
+"largada": "Aerosheike",
+"organizador": "Bora Eventos",
+"site": "https://www.races.com.br/corrida-pela-vida2027",
+"visto": "2026-12-30"
 },
 "ba-65364": {
 "site": "https://www.centraldasinscricoes.com.br/evento/2156/meia-maratona-farol-a-farol-25-edicao-2027",
@@ -449,6 +505,18 @@
 "site": "https://app.sprinta.com.br/e/1-corrida-beneficente-do-instituto-erica-boson_2245",
 "visto": "2026-12-22"
 },
+"ba-65740": {
+"largada": "Shopping Villa Forma",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/2272333a-ccb6-4c18-b2cc-3460aec73f52/",
+"visto": "2026-12-30"
+},
+"ba-65741": {
+"largada": "Shopping Paralela",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/45708328-c15d-4ae3-9306-0ba5cd49ba73/",
+"visto": "2026-12-30"
+},
 "ba-65742": {
 "largada": "Salvador Shopping",
 "organizador": "TF Sports",
@@ -465,6 +533,12 @@
 "largada": "Avenida Cardeal da Silva",
 "organizador": "TF Sports",
 "site": "https://www.tfsports.com.br/eventos/1f893d84-8c7a-4efa-a9ed-8ae45cb6ff5f/",
+"visto": "2026-12-30"
+},
+"ba-65748": {
+"largada": "Shopping Barra",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/182b2e6c-9f0a-4c24-810a-e53c32aad3c0/",
 "visto": "2026-12-30"
 },
 "ba-65779": {
@@ -558,6 +632,12 @@
 "site": "https://doity.com.br/corridakids-autismosertaoruncintea2027",
 "visto": "2026-12-30"
 },
+"ba-66330": {
+"largada": "Rua Santa Isabel",
+"organizador": "UTCD Eventos Ltda",
+"site": "https://www.sympla.com.br/evento/ultra-trail-chapada-diamantina-utcd-2027/3670947?",
+"visto": "2026-12-30"
+},
 "ba-66475": {
 "largada": "Igreja Nossa Senhora das Dores",
 "organizador": "Lanilson Soares Santos",
@@ -618,6 +698,11 @@
 "site": "https://www.centraldasinscricoes.com.br/evento/6688/corrida-saude-cronica-fundacao-jose-silveira-etapa-jequie-2027",
 "visto": "2026-12-30"
 },
+"ba-66704": {
+"largada": "Praça Bahia Sol - Olinda",
+"site": "https://www.centraldasinscricoes.com.br/evento/9426/corrida-saude-cronica-fundacao-jose-silveira-etapa-salvador-2027",
+"visto": "2026-12-30"
+},
 "ba-66705": {
 "largada": "Av. Da França – Comércio",
 "site": "https://www.centraldasinscricoes.com.br/evento/2-corrida-do-corpo-de-fuzileiros-navais-2027",
@@ -666,6 +751,12 @@
 "site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+DE+FEIRA+2027-88990",
 "visto": "2026-12-30"
 },
+"ba-66795": {
+"largada": "Av. Senhor dos Passos",
+"organizador": "RG+",
+"site": "https://www.ticketsports.com.br/e/DESAFIO+15K+CASA+ESPORTIVA+2027-89003",
+"visto": "2026-12-30"
+},
 "ba-66804": {
 "largada": "Orla de Patamares",
 "organizador": "Corre Eventos",
@@ -683,10 +774,22 @@
 "site": "https://tickets.siuni.com.br/eventos/2-desafio-da-starfitness",
 "visto": "2026-12-30"
 },
+"ba-66916": {
+"largada": "Avenida Noide Cerqueira",
+"organizador": "Fna Fotos",
+"site": "https://www.sympla.com.br/evento/1-corrida-dos-fotografos-corre-e-click-feira-de-santana-ba/3682838",
+"visto": "2026-12-30"
+},
 "ba-66918": {
 "largada": "Ginásio de Esportes",
 "organizador": "Os Aprovados Cursos",
 "site": "https://doity.com.br/corrida-por-elas",
+"visto": "2026-12-30"
+},
+"ba-66922": {
+"largada": "Piatã",
+"organizador": "Vega Assessoria",
+"site": "https://www.sympla.com.br/evento/asics-run-challenge-etapa-salvador/3678033",
 "visto": "2026-12-30"
 },
 "ba-66932": {
@@ -704,6 +807,12 @@
 "largada": "Igreja da Conceição da Praia",
 "organizador": "Convida",
 "site": "https://ingressosmais.com.br/events/corrida-sagrada-2027#/checkout",
+"visto": "2026-12-30"
+},
+"ba-67030": {
+"largada": "Monumento Luís Eduardo Magalhães",
+"organizador": "convida",
+"site": "https://ingressosmais.com.br/events/6a-corrida-do-profissional-de-educacao-fisica#/checkout",
 "visto": "2026-12-30"
 },
 "ba-67031": {
@@ -742,6 +851,21 @@
 "site": "https://www.circuitodasestacoes.com.br/salvador-outono",
 "visto": "2026-12-30"
 },
+"ba-67140": {
+"organizador": "Norte Mktg Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/salvador-inverno",
+"visto": "2026-12-30"
+},
+"ba-67141": {
+"organizador": "Norte Mktg Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/salvador-primavera",
+"visto": "2026-12-30"
+},
+"ba-67142": {
+"organizador": "Norte Mktg Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/salvador-verao",
+"visto": "2026-12-30"
+},
 "ba-67175": {
 "largada": "Colégio da Polícia Militar - CPM",
 "organizador": "Jardel Moura Assessoria Esportiva",
@@ -760,6 +884,19 @@
 "ba-67233": {
 "organizador": "Sandro Bitencourt",
 "site": "https://www.atletis.com.br/evento/dia-esportivo-em-prol-da-recuperacao-de-sandro-bitencourt-3480",
+"visto": "2026-12-30"
+},
+"ba-67320": {
+"largada": "Campus da UFRB",
+"site": "https://platoon.com.br/corridaetreinodobem2027",
+"visto": "2026-12-30"
+},
+"ba-67345": {
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2891",
+"visto": "2026-12-30"
+},
+"ba-67365": {
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2888",
 "visto": "2026-12-30"
 },
 "ce-61982": {
@@ -854,6 +991,12 @@
 "site": "https://runlife.com.br/evento/corrida-tend-tudo",
 "visto": "2026-12-30"
 },
+"ce-65708": {
+"largada": "Shopping RioMar",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/93f95278-94ac-4a83-97ca-ec64de05d329/",
+"visto": "2026-12-30"
+},
 "ce-65709": {
 "largada": "Shopping RioMar",
 "organizador": "TF Sports",
@@ -865,6 +1008,12 @@
 "organizador": "TF Sports",
 "site": "https://www.tfsports.com.br/eventos/aedf365a-8d35-4a34-9d5d-ae8bf128a713/",
 "visto": "2026-12-22"
+},
+"ce-65711": {
+"largada": "Shopping Del Paseo",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/5a787a7e-4241-4f5b-809b-d94f86c4ddd2/",
+"visto": "2026-12-30"
 },
 "ce-65712": {
 "largada": "Iguatemi Fortaleza",
@@ -920,6 +1069,12 @@
 "organizador": "Like Comunicação e Marketing",
 "site": "https://www.atletis.com.br/evento/carna-treino-fit-life-pinheiro-1921",
 "visto": "2026-12-22"
+},
+"ce-66161": {
+"largada": "Hotel das Falésias - Av. Assis Moreira",
+"organizador": "Denilson Alcântara",
+"site": "https://runlife.com.br/evento/corrida-das-falesias",
+"visto": "2026-12-30"
 },
 "ce-66162": {
 "largada": "Rua Beira Mar, Prainha",
@@ -1003,6 +1158,12 @@
 "organizador": "Instituto Athos",
 "site": "https://esportecorrida.com.br/v3/evento.php?evt=2962",
 "visto": "2026-12-25"
+},
+"ce-66798": {
+"largada": "Praia de Iracema",
+"organizador": "Vega Sports",
+"site": "https://page.ticketsports.com.br/asics-golden-run-2027-etapa-fortaleza/",
+"visto": "2026-12-30"
 },
 "ce-66812": {
 "largada": "Platô da Praia de Lagoa do Mato",
@@ -1128,6 +1289,16 @@
 "site": "https://www.circuitodasestacoes.com.br/fortaleza-inverno",
 "visto": "2026-12-30"
 },
+"ce-67116": {
+"organizador": "Norte Mktg Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/fortaleza-primavera",
+"visto": "2026-12-30"
+},
+"ce-67117": {
+"organizador": "Norte Mktg Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/fortaleza-verao",
+"visto": "2026-12-30"
+},
 "ce-67177": {
 "largada": "Duro Beach - Rua Beatriz Corréa",
 "site": "https://www.sympla.com.br/evento/downwind-run-16-01-27sabado/3689208",
@@ -1136,6 +1307,29 @@
 "ce-67197": {
 "largada": "Lagoa da Caiçara",
 "site": "https://www.sympla.com.br/evento/bloquinho-cerveja-run-clube-2027/3689175",
+"visto": "2026-12-30"
+},
+"ce-67249": {
+"organizador": "Norte Mktg Esportivo",
+"site": "https://nightrun.com.br/fortaleza-night-run",
+"visto": "2026-12-30"
+},
+"ce-67321": {
+"largada": "Posto Allana",
+"organizador": "Diego Oliveira de Sousa",
+"site": "https://cronusride.com.br/event/1-corrida-do-posto-allana",
+"visto": "2026-12-30"
+},
+"ce-67322": {
+"largada": "Praça da Igreja Matriz",
+"organizador": "Almir Jarbas",
+"site": "https://runlife.com.br/evento/atypical-run",
+"visto": "2026-12-30"
+},
+"ce-67323": {
+"largada": "Lagoa do Modumbim",
+"organizador": "Wellison Alencar",
+"site": "https://runlife.com.br/evento/treinao-2anos-waestillo",
 "visto": "2026-12-30"
 },
 "df-54247": {
@@ -1161,6 +1355,11 @@
 "site": "https://www.sympla.com.br/evento/4-corrida-de-sao-sebastiao/3562665",
 "visto": "2026-12-22"
 },
+"df-63267": {
+"largada": "Esplanada dos Ministérios",
+"site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+DE+BRAS%C3%8DLIA+-+2027-88312",
+"visto": "2026-12-30"
+},
 "df-64740": {
 "largada": "Orla da Ponte JK",
 "organizador": "MKS Esportes",
@@ -1179,10 +1378,22 @@
 "site": "https://brasilcorrida.com.br/#/evento/15k-brasilia-2026",
 "visto": "2026-12-22"
 },
+"df-65360": {
+"largada": "Bosque do Sudoeste",
+"organizador": "Grupo Band Brasília",
+"site": "https://centraldacorrida.com.br/evento/pinkforliferun2027",
+"visto": "2026-12-30"
+},
 "df-65361": {
 "largada": "Memorial dos Povos Indígenas",
 "organizador": "Grupo Band Brasília",
 "site": "https://centraldacorrida.com.br/evento/tanosangue2027",
+"visto": "2026-12-30"
+},
+"df-65657": {
+"largada": "Parque das Águas - Ponte das Garças",
+"organizador": "MKS Esportes",
+"site": "https://www.mksesportes.com.br/bsb-ultra",
 "visto": "2026-12-30"
 },
 "df-65661": {
@@ -1221,6 +1432,18 @@
 "site": "https://www.tfsports.com.br/eventos/b5a68049-c89b-40c0-ad3f-629b405af8a9/",
 "visto": "2026-12-22"
 },
+"df-65702": {
+"largada": "SDN, CNB - Asa Norte",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/49c527e1-c01e-4ee1-b75a-b0853b803594/",
+"visto": "2026-12-30"
+},
+"df-65703": {
+"largada": "Iguatemi Shopping",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/990442fb-89a7-41cb-b068-a6f7f2e0eb66/",
+"visto": "2026-12-30"
+},
 "df-65704": {
 "largada": "Boulevard Shopping Brasília",
 "organizador": "TF Sports",
@@ -1231,6 +1454,18 @@
 "organizador": "Rota 61 Produções",
 "site": "https://centraldacorrida.com.br/evento/cmbrun27",
 "visto": "2026-12-22"
+},
+"df-65809": {
+"largada": "Arena Monumental - Esplanada dos Ministérios",
+"organizador": "Monumental Eventos Esportivos",
+"site": "https://www.maratonamonumentalbsb.com.br",
+"visto": "2026-12-30"
+},
+"df-65810": {
+"largada": "Arena Monumental - Esplanada dos Ministérios",
+"organizador": "Monumental Eventos Esportivos",
+"site": "https://www.maratonamonumentalbsb.com.br",
+"visto": "2026-12-30"
 },
 "df-65811": {
 "organizador": "MMB Eventos",
@@ -1302,6 +1537,12 @@
 "site": "https://brasilcorrida.com.br/#/evento/corrida-da-infantaria-2027",
 "visto": "2026-12-30"
 },
+"df-66905": {
+"largada": "Praça do Buriti",
+"organizador": "Vega Assessoria",
+"site": "https://www.sympla.com.br/evento/asics-run-challenge-etapa-brasilia/3677816",
+"visto": "2026-12-30"
+},
 "df-66906": {
 "largada": "Esplanada dos Ministérios",
 "organizador": "One23Go Mkt Esportivo",
@@ -1323,6 +1564,31 @@
 "site": "https://www.circuitodasestacoes.com.br/brasilia-inverno",
 "visto": "2026-12-30"
 },
+"df-67105": {
+"organizador": "Norte Mktg Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/brasilia-verao",
+"visto": "2026-12-30"
+},
+"df-67106": {
+"organizador": "Norte Mktg Esportivo",
+"visto": "2026-12-30"
+},
+"df-67174": {
+"organizador": "IBO - Instituto Brasiliense De Otorrino",
+"site": "https://centraldacorrida.com.br/evento/corrida-caminhos-da-audicao-2027",
+"visto": "2026-12-30"
+},
+"df-67248": {
+"organizador": "Norte Mktg Esportivo",
+"site": "https://nightrun.com.br/brasilia-night-run",
+"visto": "2026-12-30"
+},
+"df-67327": {
+"largada": "Em Frente à Catedral Metropolitana",
+"organizador": "Bruno Atleta Eventos",
+"site": "https://brasilcorrida.com.br/#/evento/bsb-half-marathon---dia-internacional-da-mulher",
+"visto": "2026-12-30"
+},
 "es-62152": {
 "largada": "Praça do Ciclista",
 "organizador": "ATP Mkt Esportivo",
@@ -1341,6 +1607,18 @@
 "site": "https://suainscricao.com/evento/trail-race-etapa-rota-imperial-viana-es",
 "visto": "2026-12-30"
 },
+"es-62936": {
+"largada": "Praça do Papa",
+"organizador": "Pace Eventos",
+"site": "https://www.ticketsports.com.br/e/MARATONA+DE+VIT%C3%93RIA+2027-88251",
+"visto": "2026-12-30"
+},
+"es-62937": {
+"largada": "Praça do Papa",
+"organizador": "Pace Eventos",
+"site": "https://www.ticketsports.com.br/e/MARATONA+DE+VIT%C3%93RIA+2027-88251",
+"visto": "2026-12-30"
+},
 "es-64117": {
 "largada": "Praia de Coqueiral",
 "organizador": "Marcus Pimentel",
@@ -1356,6 +1634,11 @@
 "largada": "Av. Joubert de Barros (Rua da Prefeitura)",
 "organizador": "Instituto Grande Loja",
 "site": "https://www.ticketsports.com.br/e/CORRIDA+MA%C3%87%C3%94NICA+CIDADE+DE+VIT%C3%93RIA+2027-88646",
+"visto": "2026-12-30"
+},
+"es-64319": {
+"largada": "Brutus Hamburgueria",
+"site": "https://esportecorrida.com.br/v3/evento.php?evt=2799",
 "visto": "2026-12-30"
 },
 "es-64540": {
@@ -1386,6 +1669,12 @@
 "organizador": "Arete Soluções",
 "site": "https://www.ticketsports.com.br/e/CORRIDA+ROCK+RUNNING+-+OBSTACLE+RACE+2027+-89032",
 "visto": "2026-12-22"
+},
+"es-65749": {
+"largada": "Shopping Vitória",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/02362bc9-9236-4db8-82a0-d858ec90622e/",
+"visto": "2026-12-30"
 },
 "es-65750": {
 "largada": "Shopping Vitória",
@@ -1426,6 +1715,12 @@
 "largada": "Rua Desembargador Homero Mafra",
 "site": "https://www.fleventosvix.com.br/evento.php?id=52",
 "visto": "2026-12-22"
+},
+"es-66287": {
+"largada": "Praça Dr Arthur Gerhardt",
+"organizador": "KM42 Sports",
+"site": "https://www.ticketsports.com.br/e/UPRISE+BRASIL++MEGA+MARATONA+-89238",
+"visto": "2026-12-30"
 },
 "es-66297": {
 "organizador": "DL Eventos",
@@ -1598,6 +1893,10 @@
 "largada": "Praça Caio da Cunha",
 "organizador": "Texas Sports",
 "site": "https://suainscricao.com/evento/1656",
+"visto": "2026-12-30"
+},
+"es-67348": {
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2890",
 "visto": "2026-12-30"
 },
 "go-59124": {
@@ -1786,6 +2085,12 @@
 "site": "https://www.oxyscrono.com.br/evento/wf-run-nova-america",
 "visto": "2026-12-22"
 },
+"go-65737": {
+"largada": "Aeroporto de Goiânia - Santa Genoveva",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/73a5f74a-f96a-4872-8adf-ca51b57d102f/",
+"visto": "2026-12-30"
+},
 "go-65738": {
 "largada": "Bougainville Shopping",
 "organizador": "TF Sports",
@@ -1879,6 +2184,12 @@
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2842",
 "visto": "2026-12-22"
 },
+"go-66409": {
+"largada": "City Incorporadora",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/a3c507e3-afab-49f8-bb8f-6c5a41d1a5c8/",
+"visto": "2026-12-30"
+},
 "go-66410": {
 "largada": "Jardim Botânico de Goiânia",
 "organizador": "TF Sports",
@@ -1910,10 +2221,26 @@
 "site": "https://www.oxyscrono.com.br/evento/corre-crixas",
 "visto": "2026-12-23"
 },
+"go-66667": {
+"largada": "Vila Boa Vista",
+"organizador": "Fernando Henrique Lima",
+"site": "https://nexarena.com.br/orgs/fernando-henrique-lima-dos-reis/events/corre-uruacu-2027",
+"visto": "2026-12-30"
+},
+"go-66668": {
+"site": "https://nexarena.com.br/orgs/maratona-de-santana/events/meia-maratona-de-santana-2027",
+"visto": "2026-12-30"
+},
 "go-66759": {
 "organizador": "Prefeitura Municipal",
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2868",
 "visto": "2026-12-24"
+},
+"go-66760": {
+"largada": "Barrigômetro - Av Beira-rio",
+"organizador": "Luan Runner",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2864",
+"visto": "2026-12-30"
 },
 "go-66763": {
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2860",
@@ -1951,14 +2278,93 @@
 "site": "https://correagora.com.br/event/v2/XvSy09WDmUsrox5GwmKt",
 "visto": "2026-12-30"
 },
+"go-67245": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://nightrun.com.br/goiania-night-run",
+"visto": "2026-12-30"
+},
 "go-67298": {
 "organizador": "Oxys Crono",
 "site": "https://nexarena.com.br/orgs/eduardo-a2-run/events/corrida-quadrangular-50-anos",
 "visto": "2026-12-30"
 },
+"go-67300": {
+"largada": "Armazém Laquis Culinária Árabe",
+"organizador": "A2 Run",
+"site": "https://www.oxyscrono.com.br/evento/7833/2-laquis-run",
+"visto": "2026-12-30"
+},
 "go-67302": {
 "largada": "Histórias Casa de Festas",
 "site": "https://nexarena.com.br/orgs/corre-pro/events/corre-pro-historias",
+"visto": "2026-12-30"
+},
+"go-67346": {
+"largada": "Avenida Anápolis",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2902",
+"visto": "2026-12-30"
+},
+"go-67347": {
+"organizador": "Grupo Dora e as Aventureiras",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2879",
+"visto": "2026-12-30"
+},
+"go-67349": {
+"largada": "Praça Central",
+"organizador": "Corretur",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2871",
+"visto": "2026-12-30"
+},
+"go-67350": {
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2898",
+"visto": "2026-12-30"
+},
+"go-67351": {
+"largada": "Parque da Família",
+"organizador": "Aguea",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2874",
+"visto": "2026-12-30"
+},
+"go-67352": {
+"largada": "Parque da Família",
+"organizador": "AGUEA",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2908",
+"visto": "2026-12-30"
+},
+"go-67354": {
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2894",
+"visto": "2026-12-30"
+},
+"go-67358": {
+"organizador": "Kássio Runner",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2909",
+"visto": "2026-12-30"
+},
+"go-67359": {
+"largada": "Em frente ao PUB45",
+"organizador": "Móveis Estrela",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2880",
+"visto": "2026-12-30"
+},
+"go-67360": {
+"largada": "Barrigômetro",
+"organizador": "LR Assessoria",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2893",
+"visto": "2026-12-30"
+},
+"go-67363": {
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2899",
+"visto": "2026-12-30"
+},
+"go-67364": {
+"organizador": "Treinão entre Amigos",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2889",
+"visto": "2026-12-30"
+},
+"go-67366": {
+"largada": "Estacionamento do Shopping Singapura",
+"organizador": "Arena AR",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2882",
 "visto": "2026-12-30"
 },
 "ma-62399": {
@@ -1970,6 +2376,11 @@
 "organizador": "Curso de Medicina UFMA",
 "site": "https://www.topchip.com.br/medrun",
 "visto": "2026-12-22"
+},
+"ma-64245": {
+"largada": "Top Sports",
+"site": "https://www.topchip.com.br/corrida-salvar-vidas-2027",
+"visto": "2026-12-30"
 },
 "ma-64271": {
 "largada": "Praça do Pescador",
@@ -1983,6 +2394,11 @@
 "site": "https://giroingressos.com.br/e/3-corridao-bombeiro-extremo",
 "visto": "2026-12-22"
 },
+"ma-64633": {
+"organizador": "CT Ireni Camargo",
+"site": "https://www.topchip.com.br/irenecamargo",
+"visto": "2026-12-30"
+},
 "ma-64634": {
 "organizador": "TopChip",
 "site": "https://www.topchip.com.br/federal2027",
@@ -1993,9 +2409,27 @@
 "site": "https://www.topchip.com.br/autismo2027",
 "visto": "2026-12-22"
 },
+"ma-65059": {
+"largada": "Top Sports",
+"site": "https://www.corridinhas.com.br/race/ii-corrida-ultramef-2027",
+"visto": "2026-12-30"
+},
 "ma-65415": {
 "largada": "Top Sports",
 "site": "https://www.topchip.com.br/torcidas2027",
+"visto": "2026-12-30"
+},
+"ma-65416": {
+"largada": "Top Sports",
+"site": "https://www.topchip.com.br/aeroclick",
+"visto": "2026-12-30"
+},
+"ma-65882": {
+"site": "https://www.topchip.com.br/barirun2027",
+"visto": "2026-12-30"
+},
+"ma-66238": {
+"site": "https://www.topchip.com.br/boracorreroprtofranco2027",
 "visto": "2026-12-30"
 },
 "ma-66327": {
@@ -2016,6 +2450,11 @@
 "site": "https://www.sacrono.com.br/evento/corrida-de-reis-sotense-2027",
 "visto": "2026-12-22"
 },
+"ma-66917": {
+"organizador": "Guarda Municipal de Imperatriz",
+"site": "https://www.topchip.com.br/marinho2027",
+"visto": "2026-12-30"
+},
 "ma-67044": {
 "largada": "Praça do Pescador",
 "organizador": "Bora Correr",
@@ -2025,6 +2464,11 @@
 "ma-67145": {
 "organizador": "Norte MKT Esportivo",
 "site": "https://www.circuitodasestacoes.com.br/sao-luis-outono",
+"visto": "2026-12-30"
+},
+"ma-67247": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://nightrun.com.br/sao-luis-night-run",
 "visto": "2026-12-30"
 },
 "ma-67288": {
@@ -2135,6 +2579,11 @@
 "site": "https://www.portaldascorridas.com.br/event-details/1-corrida-difusora-live",
 "visto": "2026-12-22"
 },
+"mg-63311": {
+"organizador": "ACRU",
+"site": "https://sportbro.com.br/v3/maratona-geoparque-uberaba-2027",
+"visto": "2026-12-30"
+},
 "mg-63312": {
 "organizador": "Sportbro Eventos Esportivos",
 "site": "https://sportbro.com.br/v3/desafio-geoparque-2027-etapa-1-dino-trail-run",
@@ -2163,6 +2612,11 @@
 "site": "https://www.atalaiachronos.com.br/evento/2026/corrida-de-rua/night-run",
 "visto": "2026-12-22"
 },
+"mg-63657": {
+"largada": "Fazenda Sinimbu",
+"site": "https://www.atletis.com.br/evento/kta-trail-etapa-sinimbu-2027-6415",
+"visto": "2026-12-30"
+},
 "mg-63720": {
 "largada": "Praça Antônio Megale",
 "organizador": "Desafio Eventos Esportivos",
@@ -2171,6 +2625,11 @@
 },
 "mg-63890": {
 "site": "https://www.portaldascorridas.com.br/event-details/dinossauros-trail-run-2027",
+"visto": "2026-12-30"
+},
+"mg-63940": {
+"largada": "Praça de Luminosa",
+"site": "https://www.portaldascorridas.com.br/event-details/corrida-da-fe-2027",
 "visto": "2026-12-30"
 },
 "mg-63941": {
@@ -2297,6 +2756,12 @@
 "site": "https://www.inscricaodecorrida.com.br/evento/10a-corrida-de-reis-de-bom-despacho",
 "visto": "2026-12-22"
 },
+"mg-65040": {
+"largada": "Rua Nossa Senhora Abadia",
+"organizador": "63º BPM",
+"site": "https://www.inscricaodecorrida.com.br/evento/4o-edicao-do-corre-63-formiga",
+"visto": "2026-12-30"
+},
 "mg-65066": {
 "largada": "Embaúba Tênis Clube",
 "site": "https://www.sympla.com.br/evento/corre-bebe/3633777",
@@ -2336,6 +2801,12 @@
 "mg-65170": {
 "largada": "Área de Festas",
 "site": "https://www.multsportseventos.com/event-details/3-corrida-rustica-de-alto-caparao-mg",
+"visto": "2026-12-30"
+},
+"mg-65193": {
+"largada": "Alto da Serra de Ouro Branco",
+"organizador": "Estrada Real Eventos",
+"site": "https://www.ticketsports.com.br/e/XI+MEIA+MARATONA+ESTRADA+REAL+2027+-88870",
 "visto": "2026-12-30"
 },
 "mg-65238": {
@@ -2405,6 +2876,11 @@
 "site": "https://keepsporting.com/cr/6af4931e9a1c794cfeb1b25d",
 "visto": "2026-12-30"
 },
+"mg-65540": {
+"largada": "Fazenda Horizonte Perdido",
+"site": "https://www.rnsports.com.br/event-details/terras-raras-trail-run-2027",
+"visto": "2026-12-30"
+},
 "mg-65541": {
 "site": "https://www.rnsports.com.br/event-details/9-corrida-e-caminhada-de-carnaval-2027",
 "visto": "2026-12-22"
@@ -2445,10 +2921,27 @@
 "site": "https://esportecorrida.com.br/v3/evento.php?evt=2914",
 "visto": "2026-12-22"
 },
+"mg-65671": {
+"largada": "Praça José Pereira Filho",
+"site": "https://oticketplay.com.br/event/t-2-volta-do-aterradinho",
+"visto": "2026-12-30"
+},
+"mg-65717": {
+"largada": "DiamondMall",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/c72ec9bc-5594-4a72-ad0f-3696675480a0/",
+"visto": "2026-12-30"
+},
 "mg-65718": {
 "largada": "Aeroporto da Pampulha",
 "organizador": "TF Sports",
 "site": "https://www.tfsports.com.br/eventos/7db19f21-6e60-4e47-aff2-ee1dc07ca2c1/",
+"visto": "2026-12-30"
+},
+"mg-65719": {
+"largada": "Unimed Nova Lima",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/3036df6a-a28b-46f2-89cf-9d081b2fa8f0/",
 "visto": "2026-12-30"
 },
 "mg-65773": {
@@ -2468,6 +2961,11 @@
 "organizador": "DSF Sports",
 "site": "https://keepsporting.com/cr/6afd93573619925b08716f74/",
 "visto": "2026-12-22"
+},
+"mg-65821": {
+"organizador": "AEESB e 213 Sports",
+"site": "https://www.ticketsports.com.br/e/WTR+ROTA+VULC%C3%82NICA+2027-88850",
+"visto": "2026-12-30"
 },
 "mg-65859": {
 "largada": "Estádio Municipal Parque do Sabiá",
@@ -2595,6 +3093,12 @@
 "largada": "Avenida Levindo Coelho",
 "site": "https://ticketclub.com.br/evento/jornada-da-familia",
 "visto": "2026-12-22"
+},
+"mg-66271": {
+"largada": "Parque Natural Municipal das Andorinhas",
+"organizador": "Esquece o Pace",
+"site": "https://ticketclub.com.br/evento/iv-festival-esquece-o-pace-trail-run",
+"visto": "2026-12-30"
 },
 "mg-66273": {
 "largada": "R. Mal. Deodoro",
@@ -2922,6 +3426,12 @@
 "site": "https://ticketrunning.com.br/evento/78/marchao-delas",
 "visto": "2026-12-30"
 },
+"mg-66837": {
+"largada": "Praça do Loteamento Vale das Pedras",
+"organizador": "Piranguçu EcoTurismo",
+"site": "https://ticketrunning.com.br/evento/58/pirangucu-trail-run-edicao-2027",
+"visto": "2026-12-30"
+},
 "mg-66850": {
 "largada": "Feirinha",
 "organizador": "Equipe Corra Manhumirim",
@@ -2991,6 +3501,21 @@
 "mg-67046": {
 "largada": "Lagoa da Pampulha",
 "site": "https://beta.centraldoseventos.com.br/ronaldinhorun",
+"visto": "2026-12-30"
+},
+"mg-67095": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/belo-horizonte-verao.html",
+"visto": "2026-12-30"
+},
+"mg-67096": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/belo-horizonte-primavera",
+"visto": "2026-12-30"
+},
+"mg-67097": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/belo-horizonte-inverno",
 "visto": "2026-12-30"
 },
 "mg-67098": {
@@ -3079,6 +3604,11 @@
 "site": "https://sportbro.com.br/v3/2-desafio-gruta-dos-palhares--sacramento-mg",
 "visto": "2026-12-30"
 },
+"mg-67250": {
+"organizador": "Norte Mktg Esportivo",
+"site": "https://nightrun.com.br/belo-horizonte-night-run",
+"visto": "2026-12-30"
+},
 "mg-67281": {
 "organizador": "Academia Léo Fitness",
 "site": "https://giroingressos.com.br/e/1-treinao-de-corrida-da-academia-leo-fitness",
@@ -3094,6 +3624,10 @@
 "site": "https://nexarena.com.br/orgs/origem-outdoor/events/origem-trail-fest-2027",
 "visto": "2026-12-30"
 },
+"mg-67306": {
+"site": "https://www.portaldascorridas.com.br/event-details/corrida-do-bombeiro-etapa-varginha-2",
+"visto": "2026-12-30"
+},
 "mg-67307": {
 "organizador": "Michelle Rocha",
 "site": "https://www.portaldascorridas.com.br/event-details/construindo-saude-corrida-beneficente",
@@ -3106,6 +3640,46 @@
 "mg-67313": {
 "largada": "Praça Frei Paulo",
 "site": "https://suainscricao.com/evento/1653",
+"visto": "2026-12-30"
+},
+"mg-67332": {
+"largada": "Centro de Eventos Nabih Zaiat",
+"organizador": "SuperAção Eventos",
+"site": "https://www.corridaderuasuperacao.com.br/evento/2a-corrida-sao-joao-supermercados/917",
+"visto": "2026-12-30"
+},
+"mg-67333": {
+"largada": "Ginásio Dr Arthur de Mendonça Chaves",
+"organizador": "Sintracom Sul Minas",
+"site": "https://www.corridaderuasuperacao.com.br/evento/1a-corrida-do-trabalhador/910",
+"visto": "2026-12-30"
+},
+"mg-67334": {
+"largada": "Em frente à Loja do Galo – Rua Bernardo Guimarães",
+"organizador": "TBH Esportes",
+"site": "https://www.tbhesportes.com.br/event/treinao-aniversario-do-galo-119-anos-2027-14032027",
+"visto": "2026-12-30"
+},
+"mg-67335": {
+"largada": "Praça Nova (Pampulha)",
+"organizador": "TBH Esportes",
+"site": "https://www.ticketez.com.br/events/mamonas-assassinas-run-2027",
+"visto": "2026-12-30"
+},
+"mg-67355": {
+"organizador": "Celina Lima",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2900",
+"visto": "2026-12-30"
+},
+"mg-67361": {
+"largada": "Café Tijucano",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2873",
+"visto": "2026-12-30"
+},
+"mg-67368": {
+"largada": "Praça Maria Augusta de Resende Ávila",
+"organizador": "FAMEP",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2906",
 "visto": "2026-12-30"
 },
 "ms-57875": {
@@ -3135,6 +3709,18 @@
 "largada": "Av. Cel. Ponciano",
 "site": "https://giroingressos.com.br/e/epic-run-1-edicao",
 "visto": "2026-12-22"
+},
+"ms-63083": {
+"largada": "Av Ricardo Brandão",
+"organizador": "Instituto MS Mais Bonito",
+"site": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+DE+CAMPO+GRANDE+2027-88256",
+"visto": "2026-12-30"
+},
+"ms-63084": {
+"largada": "Av Dr. Fadel Tajher Lunes",
+"organizador": "Instituto MS Mais Bonito",
+"site": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+DE+CAMPO+GRANDE+2027-88256",
+"visto": "2026-12-30"
 },
 "ms-63265": {
 "largada": "Praça de Piraputanga",
@@ -3209,6 +3795,12 @@
 "ms-66127": {
 "organizador": "Time Certo Cronometragem Esportiva",
 "site": "https://www.kmaisclube.com.br/eventos/1-corrida-do-gari-ivinhema-ms/jwzGk43GZ13X6OyLLIoS",
+"visto": "2026-12-30"
+},
+"ms-66571": {
+"largada": "Praça da Liberdade",
+"organizador": "G2 Esportes",
+"site": "https://www.ticketsports.com.br/e/MARATONA+DE+BONITO-89115",
 "visto": "2026-12-30"
 },
 "ms-66637": {
@@ -3296,6 +3888,12 @@
 "site": "https://www.morro-mt.com.br/eventos/4a-corrida-cultural-sao-goncalo-beira-rio-796",
 "visto": "2026-12-22"
 },
+"mt-65735": {
+"largada": "Pantanal Shopping",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/8f92fbbd-11b9-42fe-bc23-b6be912d0ab5/",
+"visto": "2026-12-30"
+},
 "mt-65921": {
 "site": "https://agitoesportes.com.br/event/correfolia-2027-sorriso",
 "visto": "2026-12-22"
@@ -3373,6 +3971,16 @@
 "mt-67107": {
 "organizador": "Norte Marketing Esportivo",
 "site": "https://www.circuitodasestacoes.com.br/cuiaba-outono",
+"visto": "2026-12-30"
+},
+"mt-67337": {
+"site": "https://agitoesportes.com.br/event/1-corrida-do-agro-de-tapurah",
+"visto": "2026-12-30"
+},
+"mt-67338": {
+"largada": "Em frente à Seguros Matogrosso – Av Tancredo Neves",
+"organizador": "Seguros Matogrosso",
+"site": "https://agitoesportes.com.br/event/4-desafio-passos-solidarios",
 "visto": "2026-12-30"
 },
 "pa-54820": {
@@ -3585,6 +4193,12 @@
 "site": "https://viaesporte.com/evento/1-corrida-passos-solidariedade",
 "visto": "2026-12-22"
 },
+"pa-66476": {
+"largada": "Loteamento Buriti",
+"organizador": "Nilcimar Sousa Lima",
+"site": "https://viaesporte.com/evento/1-corrida-do-agro-e-agropecuaria-do-projeto-santana-bora-correr",
+"visto": "2026-12-30"
+},
 "pa-66477": {
 "largada": "Rua Raul Cláudio Prates",
 "organizador": "Nilcimar Sousa Lima",
@@ -3648,6 +4262,12 @@
 "site": "https://jrticket.store/eventos/corrida-de-95-anos-de-castanhal-copia-r5eu",
 "visto": "2026-12-24"
 },
+"pa-66775": {
+"largada": "Avenida Raul Cláudio Prates",
+"organizador": "Nilcimar Sousa Lima",
+"site": "https://viaesporte.com/evento/1-corrida-dos-professores",
+"visto": "2026-12-30"
+},
 "pa-67010": {
 "largada": "CT Box Rondon",
 "site": "https://www.chipcarajas.com.br/evento/aniversario-ctboxrondon",
@@ -3667,6 +4287,21 @@
 "site": "https://www.circuitodasestacoes.com.br/belem-outono",
 "visto": "2026-12-30"
 },
+"pa-67100": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/belem-inverno",
+"visto": "2026-12-30"
+},
+"pa-67101": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/belem-primavera",
+"visto": "2026-12-30"
+},
+"pa-67102": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/belem-verao",
+"visto": "2026-12-30"
+},
 "pa-67213": {
 "organizador": "CronoPrime",
 "site": "https://correaieventos.com/events/855453db-5fe3-472a-92f3-625b26a8fb20/details",
@@ -3681,6 +4316,17 @@
 "largada": "53º BIS - Batalhão de Infantaria de Selva",
 "organizador": "53º BIS",
 "site": "https://giroingressos.com.br/e/corrida-de-aniversario-53-bis",
+"visto": "2026-12-30"
+},
+"pa-67326": {
+"largada": "Shopping Bosque Grão Pará",
+"organizador": "PS Cronos Produção de Eventos",
+"site": "https://pscronos.com.br/#/evento/kids-run",
+"visto": "2026-12-30"
+},
+"pa-67367": {
+"largada": "Praça de Eventos",
+"site": "https://www.chipcarajas.com.br/evento/2026/trail-run/1-corrida-do-treino-do-bonja",
 "visto": "2026-12-30"
 },
 "pb-60281": {
@@ -3771,6 +4417,11 @@
 "site": "https://correparaiba.com.br/1-corrida-liper-paes",
 "visto": "2026-12-22"
 },
+"pb-65550": {
+"organizador": "Prefeitura Municipal",
+"site": "https://correparaiba.com.br/ii-corrida-da-astronomia",
+"visto": "2026-12-30"
+},
 "pb-65551": {
 "organizador": "Supermercado Ebenézer",
 "site": "https://correparaiba.com.br/1-corrida-ebenezer-run",
@@ -3836,6 +4487,11 @@
 "site": "https://www.mccrono.com.br/event-details/5-desafio-de-sao-jose",
 "visto": "2026-12-22"
 },
+"pb-65841": {
+"organizador": "+Sports",
+"site": "https://www.ticketsports.com.br/e/TR+EXPLORE+AREIA+2027-88935",
+"visto": "2026-12-30"
+},
 "pb-65972": {
 "largada": "Avenida Juscelino Kubitscheck",
 "organizador": "SM Crono",
@@ -3866,6 +4522,16 @@
 "site": "https://www.ticketsports.com.br/e/4%C2%BA+CORRIDA+GUARDI%C3%95ES+DO+VALE-89048",
 "visto": "2026-12-22"
 },
+"pb-66388": {
+"largada": "Orla de Manaíra, Cabo Branco",
+"site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+DE+JO%C3%83O+PESSOA+-+2027-89241",
+"visto": "2026-12-30"
+},
+"pb-66389": {
+"largada": "Orla de Manaíra, Cabo Branco",
+"site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+DE+JO%C3%83O+PESSOA+-+2027-89241",
+"visto": "2026-12-30"
+},
 "pb-66408": {
 "largada": "Manaira Shopping",
 "organizador": "TF Sports",
@@ -3891,6 +4557,11 @@
 "largada": "Cca - Ufpb - Areia",
 "site": "https://www.smcrono.com.br/evento/1770/desafio-das-cidades-areia-remigio",
 "visto": "2026-12-22"
+},
+"pb-66453": {
+"largada": "Theatro Santa Ignês",
+"site": "https://www.smcrono.com.br/evento/4713/desafio-uphill-15k",
+"visto": "2026-12-30"
 },
 "pb-66612": {
 "largada": "Praia de Campina",
@@ -3936,6 +4607,34 @@
 "site": "https://tiquet.com.br/evento/2027-13-corrida-de-emancipacao-de-gurjao-65-anos/",
 "visto": "2026-12-30"
 },
+"pb-67312": {
+"largada": "Praça Epitácio Pessoa",
+"site": "https://www.race83.com.br/evento/3-corrida-de-rua-sem-limites-night-run-2026",
+"visto": "2026-12-30"
+},
+"pb-67341": {
+"largada": "Praça da Matriz",
+"organizador": "Alaide Maria",
+"site": "https://correparaiba.com.br/7-corrida-da-mulher-enilde-figueiroa",
+"visto": "2026-12-30"
+},
+"pb-67342": {
+"largada": "Em frente ao Supermercados Araújo",
+"site": "https://correparaiba.com.br/3-corrida-dos-supermercados-araujo",
+"visto": "2026-12-30"
+},
+"pb-67343": {
+"largada": "Zezão",
+"organizador": "Prefeitura Municipal",
+"site": "https://correparaiba.com.br/2-corrida-municipal-de-itaporanga-%C3%A2%C2%80%C2%93-pb",
+"visto": "2026-12-30"
+},
+"pb-67344": {
+"largada": "Em frente a Igreja São José Operário",
+"organizador": "Paróquia São José Operário",
+"site": "https://correparaiba.com.br/5-corrida-de-sao-jose",
+"visto": "2026-12-30"
+},
 "pe-54838": {
 "largada": "Hamburgueria Ailton Burguer",
 "organizador": "Ailton Burguer",
@@ -3951,10 +4650,28 @@
 "site": "https://minhasinscricoes.com.br/Evento/CORRIDADASPONTESDORECIFE",
 "visto": "2026-12-30"
 },
+"pe-62147": {
+"largada": "Rua da Aurora",
+"organizador": "Acope - Associação dos Corredores de Pernambuco",
+"site": "https://www.ticketsports.com.br/e/CRIST%C3%83O+RUN+-88126",
+"visto": "2026-12-30"
+},
 "pe-62753": {
 "largada": "Praça Padre Cícero",
 "site": "https://eventosesportes.com.br/196/1-Bella-Casa-Run",
 "visto": "2026-12-22"
+},
+"pe-63147": {
+"largada": "Terminal Marítimo do Recife",
+"organizador": "FEPE",
+"site": "https://www.movnow.com.br/eventos/323-maratona-internacional-de-pernambuco",
+"visto": "2026-12-30"
+},
+"pe-63148": {
+"largada": "Terminal Marítimo do Recife",
+"organizador": "FEPE",
+"site": "https://www.movnow.com.br/eventos/323-maratona-internacional-de-pernambuco",
+"visto": "2026-12-30"
 },
 "pe-63272": {
 "organizador": "Trilheiros do Monte",
@@ -4001,6 +4718,10 @@
 "largada": "São Domingos",
 "site": "https://www.realtiming.com.br/evento/jf-running",
 "visto": "2026-12-22"
+},
+"pe-64012": {
+"site": "https://www.realtiming.com.br/evento/coroa-grande-run2027-verao",
+"visto": "2026-12-30"
 },
 "pe-64019": {
 "largada": "Vila Malhada de Pedra",
@@ -4153,6 +4874,12 @@
 "site": "https://www.movnow.com.br/eventos/421-meia-maratona-veneza-brasileira",
 "visto": "2026-12-30"
 },
+"pe-65745": {
+"largada": "RioMar Recife",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/00a7f0b4-020b-48e2-8141-b89426561bd0/",
+"visto": "2026-12-30"
+},
 "pe-65746": {
 "largada": "Shopping Recife",
 "organizador": "TF Sports",
@@ -4171,10 +4898,21 @@
 "site": "https://www.ticketsports.com.br/e/CORRIDA+MORMAII+BEACH-89020",
 "visto": "2026-12-22"
 },
+"pe-65828": {
+"largada": "Recife Antigo",
+"organizador": "Adrenalina Eventos",
+"site": "https://www.ticketsports.com.br/e/3+MEIA+MARATONA+DO+MARCO+ZERO+-87893",
+"visto": "2026-12-30"
+},
 "pe-65843": {
 "largada": "Polo do Repente - R. Frei Caneca",
 "organizador": "Abase Comunicação",
 "site": "https://www.ticketsports.com.br/e/MUSIC+RUNNING+ETAPA+CARUARU+-+PE+6%C2%AA+EDI%C3%87%C3%83O-89091",
+"visto": "2026-12-30"
+},
+"pe-65885": {
+"organizador": "Assoc. Atletas Desportivas de Fernando de Noronha",
+"site": "https://www.sympla.com.br/evento/xv-corrida-e-caminhada-rene-jeronimo-2027/3666033",
 "visto": "2026-12-30"
 },
 "pe-65893": {
@@ -4203,6 +4941,16 @@
 "largada": "PE-123 - Pista de Cross Imbirúçu",
 "site": "https://uticket.com.br/evento/1-corrida-obstaculo/01MLFXPN054RWQ",
 "visto": "2026-12-22"
+},
+"pe-66110": {
+"organizador": "Farmácias Cavalcante",
+"site": "https://www.realtiming.com.br/evento/cavalcante-run-sao-bento-2027",
+"visto": "2026-12-30"
+},
+"pe-66111": {
+"organizador": "Farmácias Cavalcante",
+"site": "https://www.realtiming.com.br/evento/cavalcante-run-belo-jardim2027",
+"visto": "2026-12-30"
 },
 "pe-66112": {
 "largada": "Fazenda Nova",
@@ -4259,6 +5007,16 @@
 "site": "https://www.ticketsports.com.br/e/3%C2%AA+Corrida+da+Pol%C3%ADcia+Civil+de+Pernambuco++-89181",
 "visto": "2026-12-30"
 },
+"pe-66384": {
+"largada": "Cais da Alfândega",
+"site": "https://www.ticketsports.com.br/e/2%C2%AA+Corrida+Z%C3%A9+Atacadista-89015",
+"visto": "2026-12-30"
+},
+"pe-66570": {
+"largada": "Polo Cultural de Serra Negra",
+"site": "https://www.ticketsports.com.br/e/PTR+-+PROJECT+TRAIL+RUN+%7C+SERRA+NEGRA+2027-89269",
+"visto": "2026-12-30"
+},
 "pe-66587": {
 "largada": "Praça Cantor Augusto César",
 "site": "https://www.ticketsports.com.br/e/ELAS+RUN+2027-89286",
@@ -4313,6 +5071,12 @@
 "site": "https://ticketrunning.com.br/evento/87/corrida-mar-de-trilhas-2027",
 "visto": "2026-12-30"
 },
+"pe-66923": {
+"largada": "Forte do Brum",
+"organizador": "Vega Assessoria",
+"site": "https://www.sympla.com.br/evento/asics-run-challenge-etapa-recife/3678056",
+"visto": "2026-12-30"
+},
 "pe-66924": {
 "largada": "Área externa do Geraldão",
 "organizador": "100% Sports",
@@ -4345,6 +5109,21 @@
 "pe-67130": {
 "organizador": "Norte MKT Esportivo",
 "site": "https://www.circuitodasestacoes.com.br/recife-outono",
+"visto": "2026-12-30"
+},
+"pe-67131": {
+"organizador": "Norte MKT Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/recife-inverno",
+"visto": "2026-12-30"
+},
+"pe-67133": {
+"organizador": "Norte MKT Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/recife-primavera",
+"visto": "2026-12-30"
+},
+"pe-67134": {
+"organizador": "Norte MKT Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/recife-verao",
 "visto": "2026-12-30"
 },
 "pe-67182": {
@@ -4405,6 +5184,22 @@
 "largada": "Projeto Bebedouro",
 "organizador": "Williany Alves",
 "site": "https://cronoschip.com.br/provas?id=368",
+"visto": "2026-12-30"
+},
+"pe-67340": {
+"largada": "Studio Thais Alves - Trevo de Tavira",
+"organizador": "Studio Thais Alves",
+"site": "https://correparaiba.com.br/5-corrida-de-tabira-pe",
+"visto": "2026-12-30"
+},
+"pe-67353": {
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2907",
+"visto": "2026-12-30"
+},
+"pe-67362": {
+"largada": "Forte Orange",
+"organizador": "Run Visão Nordeste",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2897",
 "visto": "2026-12-30"
 },
 "pi-64937": {
@@ -4560,6 +5355,12 @@
 "site": "https://www.ticketsports.com.br/e/CORRIDA+DA+VIRADA+2026+-+GUARATUBA-88661",
 "visto": "2026-12-22"
 },
+"pr-64414": {
+"largada": "Parque Zerão",
+"organizador": "Mahamudra Londrina",
+"site": "https://www.ticketsports.com.br/e/ULTRAMARATONA+100K+NIGHT+RUN+LONDRINA+2027-88149",
+"visto": "2026-12-30"
+},
 "pr-64513": {
 "organizador": "AJM Eventos",
 "site": "https://agendaoffroad.com.br/garagerun_verao",
@@ -4622,6 +5423,12 @@
 "site": "https://www.ticketsports.com.br/e/CORRIDA+DA+MULHER+2027-88944",
 "visto": "2026-12-30"
 },
+"pr-65201": {
+"largada": "Parque Araça",
+"organizador": "LM Pro Evento",
+"site": "https://www.ticketsports.com.br/e/ULTRAMARATONA+DOS+PERDIDOS+2027-88586",
+"visto": "2026-12-30"
+},
 "pr-65237": {
 "site": "https://www.paguecorridas.com.br/evento/826/quarta-run-verao-2027",
 "visto": "2026-12-22"
@@ -4667,6 +5474,18 @@
 "site": "https://www.tfsports.com.br/eventos/10a4ab32-c4a0-456b-8482-4943934c74cb/",
 "visto": "2026-12-22"
 },
+"pr-65707": {
+"largada": "ParkShopping Barigui",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/5794b50d-d306-4b67-820d-2c3f64790ff8/",
+"visto": "2026-12-30"
+},
+"pr-65751": {
+"largada": "Aeroporto Internacional Afonso Pena",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/1e7e88ec-18b9-402b-8087-5737aae9eb90/",
+"visto": "2026-12-30"
+},
 "pr-65755": {
 "largada": "Sky Mall",
 "organizador": "TF Sports",
@@ -4678,6 +5497,18 @@
 "organizador": "TF Sports",
 "site": "https://www.tfsports.com.br/eventos/a7186235-5894-4b0e-81d9-4b57dc8405dc/",
 "visto": "2026-12-22"
+},
+"pr-65819": {
+"largada": "Praça Dante Luiz Junior",
+"organizador": "SportS360 Consultoria e Eventos",
+"site": "https://www.ticketsports.com.br/e/MARATONA+DO+LITORAL-88915",
+"visto": "2026-12-30"
+},
+"pr-65820": {
+"largada": "Praça Dante Luiz Junior",
+"organizador": "SportS360 Consultoria e Eventos",
+"site": "https://www.ticketsports.com.br/e/MARATONA+DO+LITORAL-88915",
+"visto": "2026-12-30"
 },
 "pr-65842": {
 "largada": "Loja Nissan Ninja - Av. Costa e Silva",
@@ -4696,6 +5527,18 @@
 "organizador": "GLPromo",
 "site": "https://www.ticketsports.com.br/e/DISCOVER+TRAIL+-+WITMARSUM+2027-89120",
 "visto": "2026-12-22"
+},
+"pr-65982": {
+"largada": "Sociedade Rural de Maringá",
+"organizador": "Voa Eventos",
+"site": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+DE+MARING%C3%81+-+2027-89049",
+"visto": "2026-12-30"
+},
+"pr-65983": {
+"largada": "Sociedade Rural de Maringá",
+"organizador": "Voa Eventos",
+"site": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+DE+MARING%C3%81+-+2027-89049",
+"visto": "2026-12-30"
 },
 "pr-65984": {
 "largada": "Lar Escola da Criança",
@@ -4767,6 +5610,12 @@
 "organizador": "Capelli Kovalski Ltda",
 "site": "https://www.ticketsports.com.br/e/KR+CHOPP+RUN-89055",
 "visto": "2026-12-22"
+},
+"pr-66518": {
+"largada": "Parque Municipal Angelo Zeglin Palu",
+"organizador": "Correr e Nadar",
+"site": "https://www.correrenadar.com.br/evento/ultra-pr-mandirituba/",
+"visto": "2026-12-30"
 },
 "pr-66526": {
 "largada": "Hangar Fit",
@@ -4991,6 +5840,21 @@
 "site": "https://www.circuitodasestacoes.com.br/curitiba-outono",
 "visto": "2026-12-30"
 },
+"pr-67111": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/curitiba-inverno",
+"visto": "2026-12-30"
+},
+"pr-67112": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/curitiba-primavera",
+"visto": "2026-12-30"
+},
+"pr-67113": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/curitiba-verao",
+"visto": "2026-12-30"
+},
 "pr-67160": {
 "largada": "Vila Olímpica Antônio Lacerda Braga",
 "organizador": "CL Run Assessoria Esportiva",
@@ -5013,6 +5877,11 @@
 "largada": "Rua XV de Novembro 208",
 "organizador": "Spids Sports",
 "site": "https://app.assessocor.online/evento/corrida-da-felicidade-night-run/960",
+"visto": "2026-12-30"
+},
+"pr-67251": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://nightrun.com.br/curitiba-night-run",
 "visto": "2026-12-30"
 },
 "pr-67287": {
@@ -5108,6 +5977,12 @@
 "site": "https://www.ticketsports.com.br/e/corrida-viradouro-2027-87528",
 "visto": "2026-12-22"
 },
+"rj-61915": {
+"largada": "Eco Parque",
+"organizador": "Loucos por Montanhas",
+"site": "https://minhasinscricoes.com.br/Evento/3MEIAMARATONADERESENDE-RJ",
+"visto": "2026-12-30"
+},
 "rj-62646": {
 "largada": "Quadra do Renatão",
 "organizador": "Circuito Zec",
@@ -5126,11 +6001,22 @@
 "site": "https://www.ticketsports.com.br/e/CORRIDA+E+CAMINHADA+NOSTALGIA+MICKEY+E+MINNIE+-+STEAMBOAT+WILLIE+1928-88273",
 "visto": "2026-12-22"
 },
+"rj-63061": {
+"largada": "Praia de Icaraí",
+"site": "https://giroingressos.com.br/e/corrida-turbo-kids",
+"visto": "2026-12-30"
+},
 "rj-63125": {
 "largada": "Praça do Bem Estar",
 "organizador": "Saquatrilhas",
 "site": "https://esportecorrida.com.br/v3/evento.php?evt=2748",
 "visto": "2026-12-22"
+},
+"rj-63343": {
+"largada": "Depende da Distância",
+"organizador": "Yescom",
+"site": "https://www.yescom.com.br/meiadorio/2027/index.html",
+"visto": "2026-12-30"
 },
 "rj-63522": {
 "largada": "Associação Vale das Palmeiras",
@@ -5175,6 +6061,12 @@
 "organizador": "FF Eventos Esportivos",
 "site": "https://www.movnow.com.br/eventos/391-circuito-cervejeiro-de-corrida-etapa-sao-pedro-da-serra",
 "visto": "2026-12-22"
+},
+"rj-64211": {
+"largada": "Visconde de Mauá",
+"organizador": "Org Eventos",
+"site": "https://www.amuralha.com.br/",
+"visto": "2026-12-30"
 },
 "rj-64281": {
 "largada": "Avenida das Acácias",
@@ -5238,6 +6130,12 @@
 "organizador": "Chronos Adventure Cronometragem",
 "site": "https://www.ticketsports.com.br/e/GYM+RUN+2027-88755",
 "visto": "2026-12-22"
+},
+"rj-64828": {
+"largada": "Sana Camping",
+"organizador": "Associação dos Corredores de Rua de Macaé",
+"site": "https://www.ticketsports.com.br/e/19%C2%AA+CORRIDA+ECOL%C3%93GICA+DO+SANA+%2B+MARATONA+TRAIL+2026-88783",
+"visto": "2026-12-30"
 },
 "rj-64832": {
 "largada": "Musal - Campo do Afonsos",
@@ -5401,6 +6299,18 @@
 "site": "https://www.ticketsports.com.br/e/CORRIDA+E+CAMINHADA+LOBO+MAU-89088",
 "visto": "2026-12-30"
 },
+"rj-65853": {
+"largada": "Posto 12 – Praça Tim Maia",
+"organizador": "Corre Eventos",
+"site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+DA+RESERVA+-+8%C2%B0+EDI%C3%87%C3%83O-89100",
+"visto": "2026-12-30"
+},
+"rj-65854": {
+"largada": "Posto 12 – Praça Tim Maia",
+"organizador": "Corre Eventos",
+"site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+DA+RESERVA+-+8%C2%B0+EDI%C3%87%C3%83O-89100",
+"visto": "2026-12-30"
+},
 "rj-65877": {
 "largada": "Praça do Km 51",
 "site": "https://www.sympla.com.br/evento/lets-bora-run/3663889?utm_campaign=race-lets-bora-run-2027",
@@ -5427,6 +6337,12 @@
 "largada": "Aterro do Flamengo",
 "organizador": "CPR Eventos e Produções",
 "site": "https://www.ticketsports.com.br/e/CORRIDA+DAS+PODEROSAS+2027+-+1%C2%AA+ETAPA-88981",
+"visto": "2026-12-30"
+},
+"rj-65987": {
+"largada": "Bosque da Glória",
+"organizador": "Vega Sports",
+"site": "https://www.ticketsports.com.br/e/ASICS+GOLDEN+RUN+2027+-+ETAPA+RJ-89065",
 "visto": "2026-12-30"
 },
 "rj-66090": {
@@ -5519,6 +6435,12 @@
 "organizador": "Equipe 022Runners",
 "site": "https://www.022runners.com.br/evento/corre-pra-ver-se-estou-no-esquina",
 "visto": "2026-12-22"
+},
+"rj-66301": {
+"largada": "Quinta da Boa Vista",
+"organizador": "JF Sports",
+"site": "https://www.ticketsports.com.br/e/CORRIDA+DO+CHAVES+2027+-+ETAPA+RJ-89239",
+"visto": "2026-12-30"
 },
 "rj-66302": {
 "largada": "Quinta da Boa Vista",
@@ -5756,9 +6678,21 @@
 "site": "https://www.ticketsports.com.br/e/ATR+RUNNING+-+12%C2%AA+EDI%C3%87%C3%83O+-89386",
 "visto": "2026-12-30"
 },
+"rj-66993": {
+"largada": "Avenida Litorânea",
+"organizador": "Santorine Produções",
+"site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+INTERNACIONAL+DE+CABO+FRIO+DE+2027-89242",
+"visto": "2026-12-30"
+},
 "rj-67042": {
 "organizador": "Kreative",
 "site": "https://uticket.com.br/evento/3-edicao-chamados-para-correr-night-run-neon/01MNOO7S8KUO96",
+"visto": "2026-12-30"
+},
+"rj-67066": {
+"largada": "Rua das Pedras",
+"organizador": "Tribus",
+"site": "https://www.ticketsports.com.br/e/+XC+RUN+BUZIOS+2027-89345",
 "visto": "2026-12-30"
 },
 "rj-67067": {
@@ -5787,6 +6721,16 @@
 "rj-67136": {
 "organizador": "Norte Marketing Esportivo",
 "site": "https://www.circuitodasestacoes.com.br/rio-de-janeiro-inverno",
+"visto": "2026-12-30"
+},
+"rj-67137": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/rio-de-janeiro-primavera",
+"visto": "2026-12-30"
+},
+"rj-67138": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/rio-de-janeiro-verao",
 "visto": "2026-12-30"
 },
 "rj-67161": {
@@ -5921,6 +6865,12 @@
 "site": "https://tiquet.com.br/evento/2027-13-1a-corrida-sal-sol/",
 "visto": "2026-12-22"
 },
+"rn-65018": {
+"largada": "Ilha de Santana",
+"organizador": "MC Eventos",
+"site": "https://www.mccrono.com.br/event-details/7-corrida-do-rosario",
+"visto": "2026-12-30"
+},
 "rn-65211": {
 "largada": "Avenida das Fronteiras",
 "site": "https://www.atletis.com.br/evento/4-corrida-e-caminhada-do-lagartao-7317",
@@ -5958,10 +6908,22 @@
 "site": "https://oticketplay.com.br/event/t-corrida-da-policia-penal-federal-etapa-mossoro",
 "visto": "2026-12-22"
 },
+"rn-65753": {
+"largada": "Natal Shopping",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/216e999f-f5c1-4850-8b8e-f7d5084fc7e3/",
+"visto": "2026-12-30"
+},
 "rn-65754": {
 "largada": "Midway Mall",
 "organizador": "TF Sports",
 "site": "https://www.tfsports.com.br/eventos/75ab2b87-1bcc-4abc-a27a-eea270a8a04a/",
+"visto": "2026-12-30"
+},
+"rn-65847": {
+"largada": "Praia do Forte",
+"organizador": "Trilhando Esportes",
+"site": "https://www.ticketsports.com.br/e/MARATONA+NATAL+-+2027-87879",
 "visto": "2026-12-30"
 },
 "rn-65889": {
@@ -6020,6 +6982,12 @@
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2865",
 "visto": "2026-12-24"
 },
+"rn-66801": {
+"largada": "Via Costeira",
+"organizador": "084 Sports",
+"site": "https://www.ticketsports.com.br/e/CORRIDA+POTIGUAR+2027-89335",
+"visto": "2026-12-30"
+},
 "rn-66941": {
 "largada": "Arena das Dunas",
 "organizador": "SESC",
@@ -6034,6 +7002,32 @@
 "rn-67124": {
 "organizador": "Norte Marketing Esportivo",
 "site": "https://www.circuitodasestacoes.com.br/natal-outono",
+"visto": "2026-12-30"
+},
+"rn-67173": {
+"largada": "Sede do Rotary",
+"site": "https://www.mccrono.com.br/event-details/2-rotary-run",
+"visto": "2026-12-30"
+},
+"rn-67222": {
+"largada": "Via Costeria",
+"site": "https://natalcorridas.com.br/6doevida",
+"visto": "2026-12-30"
+},
+"rn-67271": {
+"largada": "Em frente a Igreja Batista da Lagoinha",
+"organizador": "Igreja Batista da Lagoinha",
+"site": "https://tiquet.com.br/evento/2027-13-corrida-champions-lagoinha/",
+"visto": "2026-12-30"
+},
+"rn-67339": {
+"organizador": "Space Silk Sublimações",
+"site": "https://correparaiba.com.br/space-silk-run-2026-2-edicao",
+"visto": "2026-12-30"
+},
+"rn-67357": {
+"largada": "Santuário dos Santos Reis",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2905",
 "visto": "2026-12-30"
 },
 "ro-63864": {
@@ -6091,6 +7085,11 @@
 "site": "https://www.largaai.com.br/evento/five-box-colors",
 "visto": "2026-12-22"
 },
+"ro-66436": {
+"organizador": "RAV Sports",
+"site": "https://www.largaai.com.br/evento/1-meia-maratona-int-l-da-cidade-de-ji-parana",
+"visto": "2026-12-30"
+},
 "ro-66437": {
 "organizador": "RAV Sports",
 "site": "https://www.largaai.com.br/evento/desafio-r8-etapa-costa-marques",
@@ -6101,10 +7100,22 @@
 "site": "https://viaesporte.com/evento/7-desafio-no-limite-5k-2027",
 "visto": "2026-12-22"
 },
+"ro-66692": {
+"largada": "Catedral Diocesana de Ji Paraná",
+"organizador": "OAF Sports",
+"site": "https://www.sympla.com.br/evento/2-corrida-e-caminhada-sao-joao-bosco/3672822",
+"visto": "2026-12-30"
+},
 "ro-66767": {
 "largada": "3ª Companhia de Polícia Militar",
 "site": "https://agitoesportes.com.br/event/4-corrida-e-caminhada-tiradentes--pimenta-bueno",
 "visto": "2026-12-24"
+},
+"ro-67356": {
+"largada": "Parque Circuito",
+"organizador": "Super Liga Rondoniense de Futebol",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2895",
+"visto": "2026-12-30"
 },
 "rr-66053": {
 "largada": "Ministério Público do Estado de Roraima",
@@ -6117,6 +7128,12 @@
 "organizador": "Eventos Roraima",
 "site": "https://inscricoesroraima.com.br/corridas/mibvb-2027",
 "visto": "2026-12-22"
+},
+"rs-54888": {
+"largada": "Em frente à Academia Biohiit",
+"organizador": "MegaRace",
+"site": "https://www.ticketsports.com.br/e/BIORUN+EXPERIENCE+2027+-88561",
+"visto": "2026-12-30"
 },
 "rs-55182": {
 "largada": "Balneário de Capilha",
@@ -6232,6 +7249,18 @@
 "site": "https://www.trichip.com.br/evento/2027/corrida-de-rua/guapor-night-run-2027",
 "visto": "2026-12-22"
 },
+"rs-62502": {
+"largada": "Av. Padre Cacique",
+"organizador": "Run Sports",
+"site": "https://www.newbalance.com.br/corrida-nb-42k-poa",
+"visto": "2026-12-30"
+},
+"rs-62503": {
+"largada": "Av. Padre Cacique",
+"organizador": "Run Sports",
+"site": "https://www.newbalance.com.br/corrida-nb-42k-poa",
+"visto": "2026-12-30"
+},
 "rs-63046": {
 "largada": "Shopping Villagio",
 "organizador": "10km",
@@ -6325,6 +7354,11 @@
 "site": "https://podioticket.com.br/events/running-day-oficial-brasil-23c0",
 "visto": "2026-12-22"
 },
+"rs-64934": {
+"largada": "Praça Achyles Mincarone",
+"site": "http://www.sparklingnightrun.com.br/",
+"visto": "2026-12-30"
+},
 "rs-64952": {
 "largada": "Orla de Cacha Pregos",
 "site": "https://platoon.com.br/corridadeverao2027",
@@ -6359,6 +7393,12 @@
 "site": "https://www.apuracrono.com.br/evento/3846/ragnarok-desafio-viking-8-edicao",
 "visto": "2026-12-30"
 },
+"rs-65335": {
+"largada": "Sede Campestre Sintep Vales",
+"organizador": "Bkintschner Race Running",
+"site": "https://www.apuracrono.com.br/evento/4941/sapuca-trail-2027",
+"visto": "2026-12-30"
+},
 "rs-65344": {
 "largada": "Vinícola Casa Perini",
 "site": "https://www.ticketsports.com.br/e/CASA+PERINI+VINO+RUN+SUMMER+2027+-+FIT+BUBBLES+SPECIAL+EDITION-88798",
@@ -6368,6 +7408,11 @@
 "largada": "Paróquia Nossa Senhora de Fátima",
 "organizador": "Lêmur Eventos",
 "site": "https://www.ticketsports.com.br/e/2%C2%AA+CORRIDA+E+CAMINHADA+DE+NOSSA+SENHORA+DE+F%C3%81TIMA-88983",
+"visto": "2026-12-30"
+},
+"rs-65527": {
+"largada": "Mercado Público de Porto Alegre",
+"site": "https://www.esportif.com.br/evento/MEIAMERCADOPUBLICOPOA",
 "visto": "2026-12-30"
 },
 "rs-65528": {
@@ -6412,6 +7457,12 @@
 "rs-66004": {
 "organizador": "Manus Bier",
 "site": "https://event.windfit.app/manos-bier-trail-run-27",
+"visto": "2026-12-30"
+},
+"rs-66008": {
+"largada": "Parque Tomasini",
+"organizador": "TH2 Eventos",
+"site": "https://www.th2eventos.com.br/x-treme-run-ultra-trail-gramado",
 "visto": "2026-12-30"
 },
 "rs-66029": {
@@ -6560,6 +7611,12 @@
 "site": "https://nexteventosbrasil.com/evento/sapucaia-corre-pela-saude",
 "visto": "2026-12-30"
 },
+"rs-66569": {
+"largada": "Mirante de Monte Belo do Sul",
+"organizador": "SNOC Eventos",
+"site": "https://www.movnow.com.br/eventos/444-wine-run-vale-dos-vinhedos-2027",
+"visto": "2026-12-30"
+},
 "rs-66620": {
 "largada": "Parque Esportivo General Vargas",
 "organizador": "Caroline Lago",
@@ -6655,6 +7712,36 @@
 "site": "https://www.sesc-rs.com.br/circuitodecorridas/",
 "visto": "2026-12-30"
 },
+"rs-66878": {
+"organizador": "SESC",
+"site": "https://www.sesc-rs.com.br/circuitodecorridas/",
+"visto": "2026-12-30"
+},
+"rs-66879": {
+"organizador": "SESC",
+"site": "https://www.sesc-rs.com.br/circuitodecorridas/",
+"visto": "2026-12-30"
+},
+"rs-66880": {
+"organizador": "SESC",
+"site": "https://www.sesc-rs.com.br/circuitodecorridas/",
+"visto": "2026-12-30"
+},
+"rs-66881": {
+"organizador": "SESC",
+"site": "https://www.sesc-rs.com.br/circuitodecorridas/",
+"visto": "2026-12-30"
+},
+"rs-66882": {
+"organizador": "SESC",
+"site": "https://www.sesc-rs.com.br/circuitodecorridas/",
+"visto": "2026-12-30"
+},
+"rs-66883": {
+"organizador": "SESC",
+"site": "https://www.sesc-rs.com.br/circuitodecorridas/",
+"visto": "2026-12-30"
+},
 "rs-66884": {
 "largada": "Praça da Republica",
 "organizador": "SESC",
@@ -6724,6 +7811,21 @@
 "site": "https://www.trichip.com.br/evento/8-desafio-de-protasio-alves-apac-e-3-passeio-e-desafio-ciclistico-de-protasio-alves",
 "visto": "2026-12-30"
 },
+"rs-66897": {
+"largada": "Praça da Prainha",
+"site": "https://boraeventosmkt.com.br/corridas/maratorres",
+"visto": "2026-12-30"
+},
+"rs-66898": {
+"largada": "Loja Shopmasp",
+"site": "https://boraeventosmkt.com.br/corridas/Corrida-da-meia-noite",
+"visto": "2026-12-30"
+},
+"rs-66899": {
+"largada": "Praia dos Molhes",
+"site": "https://boraeventosmkt.com.br/corridas/Corrida-e-Luau-no-Farol-dos-Molhes",
+"visto": "2026-12-30"
+},
 "rs-67015": {
 "largada": "Praça Central",
 "organizador": "ACRAMS",
@@ -6746,10 +7848,31 @@
 "site": "https://www.circuitodasestacoes.com.br/porto-alegre-inverno",
 "visto": "2026-12-30"
 },
+"rs-67128": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/porto-alegre-primavera",
+"visto": "2026-12-30"
+},
+"rs-67129": {
+"organizador": "Norte Marketing",
+"site": "https://www.circuitodasestacoes.com.br/porto-alegre-verao",
+"visto": "2026-12-30"
+},
 "rs-67193": {
 "largada": "Av Edvaldo Pereira Paiva",
 "organizador": "Arthur Reis Digital",
 "site": "https://www.sympla.com.br/evento/1-meia-maratona-secops-summit-2027/3685965",
+"visto": "2026-12-30"
+},
+"rs-67235": {
+"largada": "Parque de Rodeios Hercelino Batista Nunes",
+"organizador": "RSF Pro Eventos",
+"site": "https://www.atletis.com.br/evento/uae-67k-ultra-ausentes-extreme-2222",
+"visto": "2026-12-30"
+},
+"rs-67252": {
+"organizador": "Norte Mktg Esportivo",
+"site": "https://nightrun.com.br/porto-alegre-night-run",
 "visto": "2026-12-30"
 },
 "rs-67259": {
@@ -6767,6 +7890,12 @@
 "rs-67316": {
 "organizador": "Pablo Santos",
 "site": "https://app.sprinta.com.br/e/2-corrida-de-aniversario---academia-vida-e-forma_228d",
+"visto": "2026-12-30"
+},
+"rs-67336": {
+"largada": "Clube Soremi",
+"organizador": "Cronometra Eventos Esportivos",
+"site": "https://www.cronometraeventos.com.br/evento.php?id=346",
 "visto": "2026-12-30"
 },
 "sc-53366": {
@@ -6857,6 +7986,24 @@
 "site": "https://www.onsportsoficial.com.br/evento/2027/trail-run/trac-2027-movement-is-trail",
 "visto": "2026-12-30"
 },
+"sc-61804": {
+"largada": "Camping Lagoamar",
+"organizador": "Cortuba",
+"site": "https://www.onsportsoficial.com.br/evento/2646/21k-garopaba-run-adventure-2027-circuito-cortuba",
+"visto": "2026-12-30"
+},
+"sc-61805": {
+"largada": "Parque Municipal De Eventos",
+"organizador": "On Sports",
+"site": "https://www.onsportsoficial.com.br/evento/6107/paulo-lopes-trail-run-2027",
+"visto": "2026-12-30"
+},
+"sc-62120": {
+"largada": "Parque das Palmeiras",
+"organizador": "RSF Pro Eventos",
+"site": "https://www.atletis.com.br/evento/meia-maratona-110-anos-de-chapeco-5611",
+"visto": "2026-12-30"
+},
 "sc-62269": {
 "largada": "Pavilhão de Eventos Henry Paul",
 "organizador": "KW Eventos",
@@ -6896,6 +8043,18 @@
 "largada": "Beira Mar Continental",
 "organizador": "Norte Marketing Esportivo",
 "site": "https://www.maratonafloripa.com.br/",
+"visto": "2026-12-30"
+},
+"sc-62930": {
+"largada": "Praça Sesquicentenário - Beiramar Norte",
+"organizador": "Grupo STC",
+"site": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+DE+FLORIPA+FIBRA+2027-88278",
+"visto": "2026-12-30"
+},
+"sc-62931": {
+"largada": "Praça Sesquicentenário - Beiramar Norte",
+"organizador": "Grupo STC",
+"site": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+DE+FLORIPA+FIBRA+2027-88278",
 "visto": "2026-12-30"
 },
 "sc-62934": {
@@ -6964,6 +8123,12 @@
 "site": "https://www.racetop.com.br/evento/9378/1-encano-run2",
 "visto": "2026-12-22"
 },
+"sc-63968": {
+"largada": "Rua XV de Novembro",
+"organizador": "Corblu",
+"site": "https://www.ticketsports.com.br/e/+29%C2%AA+MARATONA+INTERNACIONAL+DE+BLUMENAU++-+2027-88478",
+"visto": "2026-12-30"
+},
 "sc-63993": {
 "largada": "Asmoart",
 "site": "https://www.pfeventos.com.br/evento/2027/corrida-de-rua/3-corrida-e-caminhada-bella-citta",
@@ -6980,6 +8145,12 @@
 "organizador": "NTN Marketing e Eventos",
 "site": "https://www.ticketsports.com.br/e/CORRIDA+DE+CARNAVAL+BEIRA-MAR+DE+S%C3%83O+JOS%C3%89+-+5+KM-88539",
 "visto": "2026-12-22"
+},
+"sc-64184": {
+"largada": "Rua da Gente",
+"organizador": "3LR",
+"site": "https://www.ticketsports.com.br/e/MARATONA+DE+CRICI%C3%9AMA+2027-88611",
+"visto": "2026-12-30"
 },
 "sc-64203": {
 "organizador": "Corre Brasil Marketing Esportivo",
@@ -7009,6 +8180,12 @@
 "site": "https://www.atletis.com.br/evento/volta-a-ilha-2027-8079",
 "visto": "2026-12-30"
 },
+"sc-64521": {
+"largada": "Complexo Esportivo Irineu Bornhausen",
+"organizador": "Cortuba",
+"site": "https://www.onsportsoficial.com.br/evento/5501/treze-run-2027-circuito-cortuba",
+"visto": "2026-12-30"
+},
 "sc-64783": {
 "largada": "Área de Lazer",
 "site": "https://www.pfeventos.com.br/evento/2027/trail-run/1-trail-run-fire",
@@ -7036,6 +8213,24 @@
 "largada": "Praça Henrique Lage",
 "organizador": "Corre Brasil",
 "site": "https://www.riodorastromarathon.com.br/",
+"visto": "2026-12-30"
+},
+"sc-64841": {
+"largada": "Barra Sul",
+"organizador": "Corre Brasil Marketing Esportivo",
+"site": "https://vemcorrer.com/evento/392-15a-corrida-brisas-n-exclusiva-para-mulheres",
+"visto": "2026-12-30"
+},
+"sc-64842": {
+"largada": "Pórtico Turístico Sul",
+"organizador": "Corre Brasil Marketing Esportivo",
+"site": "https://vemcorrer.com/evento/397-maratona-internacional-de-pomerode-2027",
+"visto": "2026-12-30"
+},
+"sc-64843": {
+"largada": "Pórtico Turístico Sul",
+"organizador": "Corre Brasil Marketing Esportivo",
+"site": "https://vemcorrer.com/evento/397-maratona-internacional-de-pomerode-2027",
 "visto": "2026-12-30"
 },
 "sc-64891": {
@@ -7071,6 +8266,16 @@
 "site": "https://www.pfeventos.com.br/evento/corrida-do-fogo-2027",
 "visto": "2026-12-22"
 },
+"sc-64968": {
+"organizador": "Sportsland",
+"site": "https://www.ticketsports.com.br/e/JURERE+MARATHON+%7C+HOSPITAL+SOS+CARDIO+2027-88792",
+"visto": "2026-12-30"
+},
+"sc-64969": {
+"organizador": "Sportsland",
+"site": "https://www.ticketsports.com.br/e/JURERE+MARATHON+%7C+HOSPITAL+SOS+CARDIO+2027-88792",
+"visto": "2026-12-30"
+},
 "sc-65132": {
 "largada": "Igreja Luterana de Bela Aliança",
 "organizador": "CJR Academia e Eventos",
@@ -7089,6 +8294,12 @@
 "site": "https://www.ticketsports.com.br/e/CORRIDA+PELA+INCLUS%C3%83O+2027+-+JOINVILLE-SC+-88899",
 "visto": "2026-12-30"
 },
+"sc-65151": {
+"largada": "Shopping Mueller Joinville",
+"organizador": "42K Assessoria Esportiva",
+"site": "https://www.ticketsports.com.br/e/CORRIDA+PELA+VIDA+2027+-+JOINVILLE-SC+-88920",
+"visto": "2026-12-30"
+},
 "sc-65175": {
 "largada": "Rua Elmo Kinseski",
 "organizador": "PDA Esportes",
@@ -7101,6 +8312,12 @@
 "site": "https://www.blueticket.com.br/evento/42120",
 "visto": "2026-12-22"
 },
+"sc-65177": {
+"largada": "Arena MMG - Rua Dr Elmo Kinseski",
+"organizador": "PDA Esportes",
+"site": "https://site.blueticket.com.br/evento/42134/meia-maratona-de-garopaba-3-edicao-2027",
+"visto": "2026-12-30"
+},
 "sc-65178": {
 "largada": "Ponta do Papagaio",
 "organizador": "Pda Esportes",
@@ -7112,6 +8329,12 @@
 "organizador": "Jorge Fernando Hammes",
 "site": "https://www.evemaster.app/evento/corrida-carnaval-palhoca",
 "visto": "2026-12-22"
+},
+"sc-65212": {
+"largada": "Hotel Du Rastro",
+"organizador": "RSF Pro Eventos",
+"site": "https://www.atletis.com.br/evento/serpente-negra-night-run-a-lenda-9747",
+"visto": "2026-12-30"
 },
 "sc-65214": {
 "largada": "Estádio Heriberto Hulse",
@@ -7134,6 +8357,12 @@
 "largada": "Rodeio do Herval",
 "site": "https://www.ticketsports.com.br/e/WEST+MUD+RACE+2027-89031",
 "visto": "2026-12-22"
+},
+"sc-65583": {
+"largada": "Rua Candida Maria dos Santos - Guarda do Embaú",
+"organizador": "AFESC",
+"site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+GUARDA+DO+EMBA%C3%9A+BANLEK+2027-89001",
+"visto": "2026-12-30"
 },
 "sc-65612": {
 "largada": "Rua Antônio Lima / Balneário Esplanada",
@@ -7169,10 +8398,21 @@
 "site": "https://www.pfeventos.com.br/evento/cross-country-liveness-itapiranga-edicao-2027-2026",
 "visto": "2026-12-30"
 },
+"sc-65715": {
+"largada": "Villa Romana Shopping",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/1d400e82-df37-4f28-b9d2-156de16ea840/",
+"visto": "2026-12-30"
+},
 "sc-65716": {
 "largada": "Balneário Shopping",
 "organizador": "TF Sports",
 "site": "https://www.tfsports.com.br/eventos/05965891-4a65-4376-96d0-5fc6b047bcb6/",
+"visto": "2026-12-30"
+},
+"sc-65782": {
+"largada": "Avenida dos Lagos",
+"site": "https://www.evemaster.app/evento/oktober-run-2027",
 "visto": "2026-12-30"
 },
 "sc-65818": {
@@ -7181,11 +8421,29 @@
 "site": "https://www.ticketsports.com.br/e/CORRIDA+DOS+NAMORADOS+2027-89009",
 "visto": "2026-12-30"
 },
+"sc-65856": {
+"largada": "Centro Multiuso",
+"organizador": "ACORSJ",
+"site": "https://www.ticketsports.com.br/e/CORRIDA++OUTUBRO+ROSA+-89036",
+"visto": "2026-12-30"
+},
+"sc-65978": {
+"largada": "Paroquia Senhor Bom Jesus",
+"organizador": "CJR Academia e Eventos",
+"site": "https://www.ticketsports.com.br/e/3%C2%AA+CORRIDA+COM+O+SENHOR+BOM+JESUS-89144",
+"visto": "2026-12-30"
+},
 "sc-65988": {
 "largada": "Centro Multiuso de São José",
 "organizador": "ACORSJ",
 "site": "https://www.ticketsports.com.br/e/CORRIDA+DA+VIRADA+DE+S%C3%83O+JOS%C3%89-89163",
 "visto": "2026-12-22"
+},
+"sc-65990": {
+"largada": "Academia Progressive",
+"organizador": "CJR Academia e Eventos",
+"site": "https://www.ticketsports.com.br/e/2%C2%AA+PROGRESSSIVE+RUN-89145",
+"visto": "2026-12-30"
 },
 "sc-66134": {
 "largada": "Parque da Festa da Melancia",
@@ -7222,6 +8480,12 @@
 "site": "https://www.ticketsports.com.br/e/1%C2%AA+CORRIDA+FLAITAJA%C3%8D+2027-89131",
 "visto": "2026-12-22"
 },
+"sc-66315": {
+"largada": "Sociedade Esportiva E Recreativa Progresso",
+"organizador": "Vale Europeu Running",
+"site": "https://www.racetop.com.br/evento/6161/2-encano-run",
+"visto": "2026-12-30"
+},
 "sc-66395": {
 "largada": "Em frente ao Sinergia Sistema de Ensino",
 "organizador": "FTA Sports",
@@ -7232,6 +8496,11 @@
 "largada": "Praia Alegre - Rua Ivo Silveira",
 "organizador": "FTA Sports",
 "site": "https://vemcorrer.com/evento/404-5-o-corrida-de-verAo-penha-sc",
+"visto": "2026-12-30"
+},
+"sc-66397": {
+"organizador": "Corre Brasil Marketing Esportivo",
+"site": "https://vemcorrer.com/evento/396-costa-esmeralda-trail-2027",
 "visto": "2026-12-30"
 },
 "sc-66402": {
@@ -7246,16 +8515,39 @@
 "site": "https://www.ticketsports.com.br/e/4%C2%AA+TRAIL+RUN+SERRA+ALTA+-+S%C3%83O+BENTO+DO+SUL+(SC)-89275",
 "visto": "2026-12-30"
 },
+"sc-66419": {
+"organizador": "JH Eventos Esportivos",
+"site": "https://www.maissport.com.br/evento/2027/corrida-de-rua/corrida-desafio-mirante-alto-da-boa-vista-2027",
+"visto": "2026-12-30"
+},
 "sc-66566": {
 "largada": "Pontal Norte",
 "organizador": "DTO Sports",
 "site": "https://www.ticketsports.com.br/e/3%C2%B0+CORRIDA+CASA+BIEL-89303",
 "visto": "2026-12-22"
 },
+"sc-66567": {
+"largada": "Parque Linear Itacolomi",
+"organizador": "FTA Sports",
+"site": "https://www.ticketsports.com.br/e/2%C2%AA+MEIA+MARATONA+DE+BALNE%C3%81RIO+PI%C3%87ARRAS+-+SC-89313",
+"visto": "2026-12-30"
+},
+"sc-66568": {
+"largada": "Parque Linear Itacolomi",
+"organizador": "FTA Sports",
+"site": "https://www.ticketsports.com.br/e/2%C2%AA+MEIA+MARATONA+DE+BALNE%C3%81RIO+PI%C3%87ARRAS+-+SC-89313",
+"visto": "2026-12-30"
+},
 "sc-66573": {
 "largada": "9º Batalhão do Corpo de Bombeiros Militar",
 "organizador": "Nikki Sports",
 "site": "https://www.ticketsports.com.br/e/2%C2%AA+CORRIDA+DO+FOGO+-+BOMBEIROS+DE+CANOINHAS-89279",
+"visto": "2026-12-30"
+},
+"sc-66578": {
+"largada": "Sítio do Brema Gastronomia e Adrenalina",
+"organizador": "DNTB",
+"site": "https://www.ticketsports.com.br/e/TROPA+BRUTA+TRAIL+RUN+2027-89285",
 "visto": "2026-12-30"
 },
 "sc-66619": {
@@ -7275,6 +8567,18 @@
 "organizador": "CILL Construtora e Incorporadora",
 "site": "https://www.movnow.com.br/eventos/443-cill-run-a-cidade-corre-no-ritmo-do-mar",
 "visto": "2026-12-22"
+},
+"sc-66768": {
+"largada": "Depende da Distância",
+"organizador": "On Eventos Esportivos",
+"site": "https://www.onsportsoficial.com.br/evento/4022/desafio-internacional-rota-da-baleia-80k-2027",
+"visto": "2026-12-30"
+},
+"sc-66769": {
+"largada": "Praça Ivo Prim",
+"organizador": "On Sports",
+"site": "https://www.onsportsoficial.com.br/evento/7659/meia-do-farol-2027-circuito-cortuba",
+"visto": "2026-12-30"
 },
 "sc-66770": {
 "largada": "Em frente ao Shopping Pátio Chapecó",
@@ -7300,6 +8604,18 @@
 "site": "https://www.sesc-sc.com.br/agenda/atividade-fisica/circuito-sesc-de-corridas-?u=47",
 "visto": "2026-12-30"
 },
+"sc-66944": {
+"largada": "Em frente ao SESC",
+"organizador": "SESC",
+"site": "https://www.sesc-sc.com.br/agenda/atividade-fisica/circuito-sesc-de-corridas-?u=47",
+"visto": "2026-12-30"
+},
+"sc-66945": {
+"largada": "Rua Jorge Zipperer",
+"organizador": "SESC",
+"site": "https://www.sesc-sc.com.br/agenda/atividade-fisica/circuito-sesc-de-corridas-?u=47",
+"visto": "2026-12-30"
+},
 "sc-66949": {
 "organizador": "On Sports",
 "site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+BLUMENAU-89390",
@@ -7316,9 +8632,19 @@
 "site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+BRUSQUE-89385",
 "visto": "2026-12-30"
 },
+"sc-66952": {
+"organizador": "ON Eventos Esportivos",
+"site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+CA%C3%87ADOR-89395",
+"visto": "2026-12-30"
+},
 "sc-66953": {
 "organizador": "ON Eventos Esportivos",
 "site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+CONC%C3%93RDIA-89376",
+"visto": "2026-12-30"
+},
+"sc-66954": {
+"organizador": "ON Eventos Esportivos",
+"site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+ITAJA%C3%8D-89394",
 "visto": "2026-12-30"
 },
 "sc-66955": {
@@ -7331,14 +8657,29 @@
 "site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+JOINVILLE-89391",
 "visto": "2026-12-30"
 },
+"sc-66957": {
+"organizador": "ON Eventos Esportivos",
+"site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+LAGES-89396",
+"visto": "2026-12-30"
+},
 "sc-66958": {
 "organizador": "ON Eventos Esportivos",
 "site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+RIO+DO+SUL-89387",
 "visto": "2026-12-30"
 },
+"sc-66959": {
+"organizador": "ON Eventos Esportivos",
+"site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+S%C3%83O+BENTO+DO+SUL-89392",
+"visto": "2026-12-30"
+},
 "sc-66960": {
 "organizador": "ON Eventos Esportivos",
 "site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+S%C3%83O+MIGUEL+DO+OESTE-89388",
+"visto": "2026-12-30"
+},
+"sc-66961": {
+"organizador": "ON Eventos Esportivos",
+"site": "https://www.ticketsports.com.br/e/CORRIDAS+DO+BEM+SESI+%2B+SA%C3%9ADE+2027+-+ETAPA+TUBAR%C3%83O-89393",
 "visto": "2026-12-30"
 },
 "sc-66963": {
@@ -7423,10 +8764,28 @@
 "site": "https://www.sympla.com.br/evento/butecada-run-2027-indaial/3567995",
 "visto": "2026-12-30"
 },
+"sc-67228": {
+"largada": "Avenida Beira Mar",
+"organizador": "RSF Pro Eventos",
+"site": "https://www.atletis.com.br/evento/21k-dunas-morro-trail-5661",
+"visto": "2026-12-30"
+},
+"sc-67229": {
+"largada": "Avenida Beira Mar",
+"organizador": "RSF Pro Eventos",
+"site": "https://www.atletis.com.br/evento/21k-dunas-morro-trail-5661",
+"visto": "2026-12-30"
+},
 "sc-67230": {
 "largada": "Rua das Irmãs Clarissas",
 "organizador": "RSF Pro Eventos",
 "site": "https://www.atletis.com.br/evento/corrida-adcs-movimento-que-nos-une-897",
+"visto": "2026-12-30"
+},
+"sc-67231": {
+"largada": "Posto Paulino",
+"organizador": "RSF Pro Eventos",
+"site": "https://www.atletis.com.br/evento/lombas-trail-run-7152",
 "visto": "2026-12-30"
 },
 "sc-67234": {
@@ -7435,10 +8794,25 @@
 "site": "https://www.atletis.com.br/evento/corrida-dos-vinhedos-villa-francioni-8581",
 "visto": "2026-12-30"
 },
+"sc-67244": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://nightrun.com.br/florianopolis-night-run",
+"visto": "2026-12-30"
+},
 "sc-67311": {
 "largada": "Praça Central Olices Stefani",
 "organizador": "Quedas Adventure e Pinduca Running",
 "site": "https://quedasadventure.com.br/EVENTOS/index.php?id=108",
+"visto": "2026-12-30"
+},
+"sc-67324": {
+"organizador": "PF Eventos Esportivos",
+"site": "https://www.pfeventos.com.br/evento/3-corrida-sicoob-rotacao-2026",
+"visto": "2026-12-30"
+},
+"sc-67325": {
+"largada": "Autódromo",
+"site": "https://www.pfeventos.com.br/evento/sunset-run-unicooper",
 "visto": "2026-12-30"
 },
 "se-61377": {
@@ -7446,6 +8820,11 @@
 "organizador": "Go Bravos Gestão e Marketing Esportivo",
 "site": "https://centraldacorrida.com.br/evento/meiadoparque2027",
 "visto": "2026-12-22"
+},
+"se-63443": {
+"largada": "Povoado Nova Descoberta",
+"site": "https://www.sportschrono.com.br/evento/2026/corrida-de-rua/2-corrida-da-farmacia-sa",
+"visto": "2026-12-30"
 },
 "se-65713": {
 "largada": "Cinelândia - Av. Santos Dummont",
@@ -7496,6 +8875,12 @@
 "largada": "Colina do Santo Antônio",
 "organizador": "Conceito Soluções Esportivas",
 "site": "https://www.ticketsports.com.br/e/34%C2%AA+CORRIDA+DA+COLINA+DO+SANTO+ANTONIO+2027-89452",
+"visto": "2026-12-30"
+},
+"sp-54330": {
+"largada": "O Castelo",
+"organizador": "Morro das Pedras Eventos",
+"site": "https://www.ravelisports.com.br/evento/2027/trail-run/3-edicao-o-castelo-trail-run",
 "visto": "2026-12-30"
 },
 "sp-55497": {
@@ -7654,6 +9039,11 @@
 "site": "https://runff.com.br/evento/438",
 "visto": "2026-12-22"
 },
+"sp-62284": {
+"organizador": "Equilíbrio Esportes",
+"site": "https://www.ticketsports.com.br/e/CORRIDA+DO+HC+-+MOVIMENTO+QUE+CUIDA-88129",
+"visto": "2026-12-30"
+},
 "sp-62378": {
 "largada": "Esporte Clube Piracicabano de Automobilismo",
 "organizador": "Chelso Sports",
@@ -7684,6 +9074,12 @@
 "site": "https://www.ticketsports.com.br/e/4%C2%BA+Virada+Caraguatatubense++-88142",
 "visto": "2026-12-22"
 },
+"sp-62861": {
+"largada": "UNESP - FCL de Assis, em frente ao Prédio de Letra",
+"organizador": "UNESP - Faculdade de Ciências e Letras de Assis",
+"site": "https://tvcomrunning.com.br/x-prova-pedestre-e-caminhada-da-saude-unesp-assis-2027",
+"visto": "2026-12-30"
+},
 "sp-63088": {
 "largada": "Cervejaria Caminho do Ouro",
 "organizador": "Ibardi Experiencias",
@@ -7705,6 +9101,12 @@
 "largada": "Parque Ecológico do Tietê",
 "organizador": "Meta Real Esports",
 "site": "https://www.ticketsports.com.br/e/META+REAL+SOMOS+UM-87981",
+"visto": "2026-12-30"
+},
+"sp-63507": {
+"largada": "Agencia Prata Expediçoes",
+"organizador": "Agencia Prata Expediçoes",
+"site": "https://www.ticketsports.com.br/e/7+%C2%AA+ETAPA+GUAR%C3%81+TRAIL+RUN+2027-88389",
 "visto": "2026-12-30"
 },
 "sp-63508": {
@@ -7848,6 +9250,12 @@
 "site": "https://www.ticketsports.com.br/e/3%C2%AA+CORRIDA+DE+RUA+EM+ALTAIR+SP-88725",
 "visto": "2026-12-30"
 },
+"sp-64398": {
+"largada": "Ginásio José Corrêa",
+"organizador": "JF Eventos Esportivos",
+"site": "https://www.ticketsports.com.br/e/CORRIDA+E+CAMINHADA+PROTEA+2027-88737",
+"visto": "2026-12-30"
+},
 "sp-64411": {
 "largada": "Trilha ecológica do Viva Parque",
 "organizador": "M9 Superação – Academia e Eventos",
@@ -7899,6 +9307,12 @@
 "sp-64800": {
 "largada": "Rua Ecedyr Mortate",
 "site": "https://oticketplay.com.br/event/vz-trail-run",
+"visto": "2026-12-30"
+},
+"sp-64802": {
+"largada": "Av. Wilson Sábio de Mello",
+"organizador": "Personew Assessoria Esportiva",
+"site": "https://oticketplay.com.br/event/meia-maratona-oficial-de-franca-sicoobcredicocapec-2027-fghbdaadsfbna",
 "visto": "2026-12-30"
 },
 "sp-64826": {
@@ -8046,6 +9460,11 @@
 "site": "https://www.ticketsports.com.br/e/SAMBAX%C3%89+RUN-88778",
 "visto": "2026-12-22"
 },
+"sp-65141": {
+"organizador": "Iguana Sports",
+"site": "https://iguanasports.com.br/blogs/calendario-corridas-de-rua/nike-sp-city-marathon-2027",
+"visto": "2026-12-30"
+},
 "sp-65145": {
 "largada": "Estrada Aurelino Alves dos Santos",
 "organizador": "FF Eventos Esportivos",
@@ -8062,6 +9481,11 @@
 "largada": "Complexo Esportivo Paulo Geanetti Machado",
 "organizador": "K10 Marketing Esportivo",
 "site": "https://www.ticketsports.com.br/e/1%C2%AA+EDI%C3%87%C3%83O+CORRIDA+CONDE+DE+MATUT%C3%93IA+DE+GUARAREMA+-88890",
+"visto": "2026-12-30"
+},
+"sp-65162": {
+"organizador": "Runners Suzano",
+"site": "https://www.ticketsports.com.br/e/5%C2%BA+CORRIDA+ROGER%C2%B4S+FASTRUN+2027+-88896",
 "visto": "2026-12-30"
 },
 "sp-65163": {
@@ -8122,6 +9546,12 @@
 "organizador": "4Pro Live Marketing",
 "site": "https://www.movnow.com.br/eventos/410-trilhas-secretas-trail-challenge-women",
 "visto": "2026-12-22"
+},
+"sp-65277": {
+"largada": "Centro de Evangelização, Canção Nova",
+"organizador": "Faculdade Canção Nova",
+"site": "https://estounessa.com.br/#/evento/3-volta-da-faculdade-cancao-nova-trofeu-padre-jonas-abib",
+"visto": "2026-12-30"
 },
 "sp-65279": {
 "largada": "Av Café Filho",
@@ -8189,6 +9619,12 @@
 "site": "https://www.movnow.com.br/eventos/431-3-summer-run-2027",
 "visto": "2026-12-22"
 },
+"sp-65439": {
+"largada": "Avenida Cívica",
+"organizador": "IMPEC",
+"site": "https://www.sympla.com.br/evento/corrida-night-race-2027/3638889",
+"visto": "2026-12-30"
+},
 "sp-65453": {
 "largada": "Academia Nu-Fit",
 "organizador": "Leão & Leite Assessoria Esportiva",
@@ -8253,10 +9689,32 @@
 "site": "https://www.ticketsports.com.br/e/CIRCUITO+DE+CORRIDAS+PAGUE+MENOS+-+1%C2%AA+ETAPA+INDAIATUBA+2027-88889",
 "visto": "2026-12-30"
 },
+"sp-65502": {
+"largada": "Av. José Lozano Araújo",
+"organizador": "Chelso Sports",
+"site": "https://www.ticketsports.com.br/e/CIRCUITO+DE+CORRIDAS+PAGUE+MENOS+-+5%C2%AA+ETAPA+PAUL%C3%8DNIA+2027-88916",
+"visto": "2026-12-30"
+},
+"sp-65503": {
+"largada": "Aquário Municipal",
+"organizador": "Chelso Sports",
+"site": "https://www.ticketsports.com.br/e/CIRCUITO+DE+CORRIDAS+PAGUE+MENOS+-+6%C2%AA+ETAPA+PIRACICABA+-+2027-88960",
+"visto": "2026-12-30"
+},
 "sp-65504": {
 "largada": "Ribeirânia",
 "organizador": "Chelso Sports",
 "site": "https://www.ticketsports.com.br/e/CIRCUITO+DE+CORRIDAS+PAGUE+MENOS+-+4%C2%AA+ETAPA+RIBEIR%C3%83O+PRETO+2027-88927",
+"visto": "2026-12-30"
+},
+"sp-65505": {
+"organizador": "Chelso Sports",
+"site": "https://www.ticketsports.com.br/e/CIRCUITO+DE+CORRIDAS+PAGUE+MENOS+-+8%C2%AA+ETAPA+VALINHOS+-+2027-88982",
+"visto": "2026-12-30"
+},
+"sp-65506": {
+"organizador": "Chelso Sports",
+"site": "https://www.ticketsports.com.br/e/CIRCUITO+DE+CORRIDAS+PAGUE+MENOS+-+7%C2%AA+ETAPA+JAGUARI%C3%9ANA+-+2027-88980",
 "visto": "2026-12-30"
 },
 "sp-65566": {
@@ -8277,6 +9735,29 @@
 "site": "https://iguanasports.com.br/products/athenas-run-stronger-2027?variant=67887752970513",
 "visto": "2026-12-30"
 },
+"sp-65569": {
+"largada": "Ponte Estaiada",
+"organizador": "Iguana Sports",
+"site": "https://iguanasports.com.br/blogs/calendario-corridas-de-rua/run-the-bridge",
+"visto": "2026-12-30"
+},
+"sp-65570": {
+"largada": "Parque do Povo",
+"organizador": "Iguana Sports",
+"site": "https://iguanasports.com.br/blogs/calendario-corridas-de-rua/athenas-run-longer-2027",
+"visto": "2026-12-30"
+},
+"sp-65571": {
+"largada": "Parque do Povo",
+"organizador": "Iguana Sports",
+"site": "https://iguanasports.com.br/blogs/calendario-corridas-de-rua/venus-womens-half-marathon-2026",
+"visto": "2026-12-30"
+},
+"sp-65572": {
+"organizador": "Iguana Sports",
+"site": "https://iguanasports.com.br/blogs/calendario-corridas-de-rua/sp-10k",
+"visto": "2026-12-30"
+},
 "sp-65573": {
 "largada": "Fazenda Espírito Santo Rota dos Cavaleiros",
 "organizador": "Raveli Sports",
@@ -8287,6 +9768,11 @@
 "largada": "Praça Giovanni Breda",
 "organizador": "Instituto da Mulher Brasileira",
 "site": "https://www.ticketsports.com.br/e/FOLIA+DETERMINADA+-+2%C2%B0+EDI%C3%87%C3%83O-89038",
+"visto": "2026-12-30"
+},
+"sp-65575": {
+"organizador": "Diverse Produções e Eventos",
+"site": "https://www.ticketsports.com.br/e/ATAQUE+AO+PICO+DO+GAVI%C3%83O+2027-89025",
 "visto": "2026-12-30"
 },
 "sp-65578": {
@@ -8391,6 +9877,12 @@
 "site": "https://www.tfsports.com.br/eventos/61e666ee-1f61-419e-98fe-d7076fc21951/",
 "visto": "2026-12-22"
 },
+"sp-65683": {
+"largada": "Shopping Vila Olímpia",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/b0d8c9e5-cf26-4ae7-996b-176271ac8c3a/",
+"visto": "2026-12-30"
+},
 "sp-65684": {
 "largada": "Shopping Villa Lobos",
 "organizador": "TF Sports",
@@ -8403,10 +9895,22 @@
 "site": "https://www.tfsports.com.br/eventos/ae2eb30c-9782-4d85-82b9-ade0ac350b88/",
 "visto": "2026-12-30"
 },
+"sp-65687": {
+"largada": "Shopping Villa Lobos",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/d9e591f0-e304-4d89-aa92-ecb0e3bc5bcf/",
+"visto": "2026-12-30"
+},
 "sp-65688": {
 "largada": "Shopping Cidade Jardim",
 "organizador": "TF Sports",
 "site": "https://www.tfsports.com.br/eventos/d619d347-8f27-48b2-9f12-2f1bca8d89f2/",
+"visto": "2026-12-30"
+},
+"sp-65689": {
+"largada": "Shopping Cidade Jardim",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/3bd30383-5ca3-4e72-9aca-8d5f58d67863/",
 "visto": "2026-12-30"
 },
 "sp-65690": {
@@ -8433,10 +9937,34 @@
 "site": "https://www.tfsports.com.br/eventos/77d7cc40-11dd-48c5-8dd2-41bd0745ab3a/",
 "visto": "2026-12-30"
 },
+"sp-65695": {
+"largada": "Shopping Center Norte",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/40b5b7b6-408b-41e6-a75f-f2205e7334e8/",
+"visto": "2026-12-30"
+},
+"sp-65696": {
+"largada": "Esporte Clube Pinheiros",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/81ad6867-a7e2-4f9d-9490-5a94da167b31/",
+"visto": "2026-12-30"
+},
+"sp-65697": {
+"largada": "Praça Charles Muller",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/52d73b4d-e3cf-4e88-bfda-0463825a472a/",
+"visto": "2026-12-30"
+},
 "sp-65698": {
 "largada": "Tietê Plaza Shopping",
 "organizador": "TF Sports",
 "site": "https://www.tfsports.com.br/eventos/15d18cfb-d92c-44e7-a2ca-75a8904ee166/",
+"visto": "2026-12-30"
+},
+"sp-65699": {
+"largada": "Clube Paineiras Do Morumby",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/4811a647-6a4f-4026-8ba4-e2af3dc36d34/",
 "visto": "2026-12-30"
 },
 "sp-65722": {
@@ -8451,6 +9979,12 @@
 "site": "https://www.tfsports.com.br/eventos/5c1e208e-a9d9-4749-a227-e1d360d42bf1/",
 "visto": "2026-12-30"
 },
+"sp-65724": {
+"largada": "Center Vale Shopping",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/8ff58210-5f52-4a3b-ae67-f5968fcb8ca8/",
+"visto": "2026-12-30"
+},
 "sp-65725": {
 "largada": "Colinas Shopping",
 "organizador": "TF Sports",
@@ -8463,10 +9997,34 @@
 "site": "https://www.tfsports.com.br/eventos/cbdfd4b6-d0c9-43c5-a03c-32440f5766cd/",
 "visto": "2026-12-22"
 },
+"sp-65727": {
+"largada": "Colinas Shopping",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/c5c21d73-c45a-40dc-827d-a59357892cf5/",
+"visto": "2026-12-30"
+},
+"sp-65728": {
+"largada": "Aquário Municipal de Santos",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/50d30592-c643-47e9-8674-177bb9037259/",
+"visto": "2026-12-30"
+},
 "sp-65729": {
 "largada": "Aquário Municipal de Santos",
 "organizador": "TF Sports",
 "site": "https://www.tfsports.com.br/eventos/ee5e2e7d-b6c9-46c9-b7d1-73b097faa660/",
+"visto": "2026-12-30"
+},
+"sp-65730": {
+"largada": "Shopping ABC",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/198e0bf8-8f34-4f35-b4d7-2bffd879f287/",
+"visto": "2026-12-30"
+},
+"sp-65731": {
+"largada": "Ribeirão Shopping",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/e7494ea8-69e4-47a3-bfad-71cf57b8c009/",
 "visto": "2026-12-30"
 },
 "sp-65732": {
@@ -8479,6 +10037,12 @@
 "largada": "Jundiaí Shopping",
 "organizador": "TF Sports",
 "site": "https://www.tfsports.com.br/eventos/4e5f7793-8b3a-4dcb-8a1e-fd49b8398a36/",
+"visto": "2026-12-30"
+},
+"sp-65734": {
+"largada": "Golden Square Shopping",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/8b437c6b-5ba9-4ce9-9f03-88cfb49eb5cd/",
 "visto": "2026-12-30"
 },
 "sp-65758": {
@@ -8502,9 +10066,37 @@
 "site": "https://www.ticketsports.com.br/e/CORRIDA+DO+CENTEN%C3%81RIO+-+ESPORTE+CLUBE+PRIMAVERA-89058",
 "visto": "2026-12-22"
 },
+"sp-65813": {
+"largada": "Parque Capivari",
+"site": "https://www.ticketsports.com.br/e/WTR+CAMPOS+DO+JORD%C3%83O+2027-88851",
+"visto": "2026-12-30"
+},
+"sp-65814": {
+"largada": "Parque Capivari",
+"site": "https://www.ticketsports.com.br/e/WTR+CAMPOS+DO+JORD%C3%83O+2027-88851",
+"visto": "2026-12-30"
+},
+"sp-65816": {
+"largada": "Stand Menin Mond - Avenida João Procópio da Silva",
+"organizador": "MF Eventos",
+"site": "https://www.ticketsports.com.br/e/7%C2%AA+MAR%C3%8DLIA+HALF+MARATHON+-+MEIA+MARATONA-89083",
+"visto": "2026-12-30"
+},
+"sp-65817": {
+"largada": "Parque da Cidade",
+"organizador": "Noblu Sports",
+"site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+DE+LIMEIRA+-+2027-89047",
+"visto": "2026-12-30"
+},
 "sp-65822": {
 "organizador": "Chelso Sports",
 "site": "https://www.ticketsports.com.br/e/12%C2%AA+CORRIDINHA+TURISTICA+DE+PIRACICABA-88885",
+"visto": "2026-12-30"
+},
+"sp-65823": {
+"largada": "Estacionamento da Prefeitura de Osasco",
+"organizador": "JF Sports",
+"site": "https://www.ticketsports.com.br/e/RUN+DAY+-+OSASCO+-88738",
 "visto": "2026-12-30"
 },
 "sp-65824": {
@@ -8552,6 +10144,12 @@
 "sp-65855": {
 "largada": "Estrada do Hawai",
 "site": "https://www.ticketsports.com.br/e/DESAFIO+PERSONAL+RUNNING+5K+CORRIDA+R%C3%9ASTICA+ETAPA+TOP+NET-89084",
+"visto": "2026-12-30"
+},
+"sp-65857": {
+"largada": "Parque das Águas",
+"organizador": "Move Star",
+"site": "https://www.ticketsports.com.br/e/SOROCITY+HALF+MARATHON+2027++++++-89081",
 "visto": "2026-12-30"
 },
 "sp-65858": {
@@ -8620,6 +10218,16 @@
 "site": "https://www.ravelisports.com.br/evento/2026/corrida-de-rua/corrida-cornetas-running-2026",
 "visto": "2026-12-22"
 },
+"sp-65941": {
+"organizador": "Bora Corrida",
+"site": "https://streetracebrasil.com.br/desafio-bora-corrida-2027",
+"visto": "2026-12-30"
+},
+"sp-65942": {
+"organizador": "Sou Running",
+"site": "https://streetracebrasil.com.br/circuito-assis-360-4-etapa-oeste",
+"visto": "2026-12-30"
+},
 "sp-65943": {
 "organizador": "Sou Running",
 "site": "https://streetracebrasil.com.br/circuito-assis-360-4-etapa-oeste",
@@ -8659,6 +10267,18 @@
 "site": "https://tickets.siuni.com.br/eventos/corridadaserracruzeiro",
 "visto": "2026-12-30"
 },
+"sp-65973": {
+"largada": "Praça Arautos da Paz",
+"organizador": "Noblu Sports",
+"site": "https://www.ticketsports.com.br/e/42%C2%AA+CORRIDA+INTEGRA%C3%87%C3%83O+CAMPINAS+-+2027-89066",
+"visto": "2026-12-30"
+},
+"sp-65974": {
+"largada": "Praça Arautos da Paz",
+"organizador": "Noblu Sports",
+"site": "https://www.ticketsports.com.br/e/42%C2%AA+CORRIDA+INTEGRA%C3%87%C3%83O+CAMPINAS+-+2027-89066",
+"visto": "2026-12-30"
+},
 "sp-65989": {
 "largada": "Shopping ParkCity Sumaré",
 "site": "https://www.ticketsports.com.br/e/CORRIDA+LETS+RUN+GIRLS+-+BRILHE+DO+SEU+JEITO+-89139",
@@ -8669,10 +10289,28 @@
 "site": "https://www.ticketsports.com.br/e/CORRIDA+TUR%C3%8DSTICA+DE+SOROCABA+2026-89159",
 "visto": "2026-12-30"
 },
+"sp-65992": {
+"largada": "Parque das Águas",
+"organizador": "Pepper Sports",
+"site": "https://www.ticketsports.com.br/e/Sorocaba+Speed+Series+-+Evolution+Run-89142",
+"visto": "2026-12-30"
+},
+"sp-65993": {
+"largada": "Parque das Águas",
+"organizador": "Pepper Sports",
+"site": "https://www.ticketsports.com.br/e/Sorocaba+Speed+Series+-+Performance+Run-89143",
+"visto": "2026-12-30"
+},
 "sp-65994": {
 "largada": "Parque do Povo",
 "organizador": "Asics Brasil",
 "site": "https://www.ticketsports.com.br/e/ASICS+GOLDEN+RUN+2027+-+ETAPA+SP-89064",
+"visto": "2026-12-30"
+},
+"sp-66001": {
+"largada": "Bosque Maia",
+"organizador": "Rotary Club de Guarulhos",
+"site": "https://nacorrida.com/rotaryrun",
 "visto": "2026-12-30"
 },
 "sp-66007": {
@@ -8680,6 +10318,11 @@
 "organizador": "Prefeitura Municipal",
 "site": "https://www.corpuseventos.com/events/corrida-de-sao-sebastiao-1",
 "visto": "2026-12-22"
+},
+"sp-66018": {
+"organizador": "Projeto Correr é Vida",
+"site": "https://www.inscricoesxtreme.com.br/shop/product/serra-dos-eucaliptos-ultra-trail-60k-2027",
+"visto": "2026-12-30"
 },
 "sp-66039": {
 "largada": "Hotel Recanto São Cristóvão",
@@ -8712,6 +10355,12 @@
 "largada": "Praça Barão do Rio Branco",
 "site": "https://oticketplay.com.br/event/travessia-bonfim-ribeirao-2026",
 "visto": "2026-12-22"
+},
+"sp-66159": {
+"largada": "Av. Dr. Ismael Alonso",
+"organizador": "Personew Sports",
+"site": "https://oticketplay.com.br/event/t-8-corrida-outubro-rosa-sunset-run-2027",
+"visto": "2026-12-30"
 },
 "sp-66226": {
 "largada": "Praça de Eventos do Porto Novo",
@@ -8775,6 +10424,11 @@
 "largada": "Haras Rancho dos Meninos",
 "organizador": "Rota do Pico",
 "site": "https://ticketrunning.com.br/evento/89/rota-do-pico-etapa-rota-trail-4-edicao",
+"visto": "2026-12-30"
+},
+"sp-66299": {
+"organizador": "Jornal Tribuna Ribeirão",
+"site": "https://www.ticketsports.com.br/e/15%C2%AA+MEIA+MARATONA+INTERNACIONAL+DE+RIBEIR%C3%83O+PRETO+%7C+2027+RIBEIR%C3%83O+PRETO-89231",
 "visto": "2026-12-30"
 },
 "sp-66303": {
@@ -8867,10 +10521,52 @@
 "site": "https://www.ticketsports.com.br/e/CORRIDA+MIX+FOLIA+TABO%C3%83O+2027-89233",
 "visto": "2026-12-30"
 },
+"sp-66404": {
+"largada": "Shopping Center Norte",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/a6496c41-531b-4673-8f48-645b13ddf7f6/",
+"visto": "2026-12-30"
+},
+"sp-66405": {
+"largada": "Shopping JK Iguatemi",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/f44c23d2-57b3-42e5-925b-6dd4bccb4f5d/",
+"visto": "2026-12-30"
+},
+"sp-66406": {
+"largada": "MorumbiShopping",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/dfcf2723-47cc-496e-b490-b93df09fea65/",
+"visto": "2026-12-30"
+},
+"sp-66407": {
+"largada": "Shopping Eldorado",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/4a39fed2-9fe2-4c84-ac21-34c2c9ba5bd4/",
+"visto": "2026-12-30"
+},
+"sp-66411": {
+"largada": "Galleria Shopping",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/a6904b47-344b-4e7c-97c3-81ad6385f993/",
+"visto": "2026-12-30"
+},
 "sp-66412": {
 "largada": "Iguatemi São José do Rio Preto",
 "organizador": "TF Sports",
 "site": "https://www.tfsports.com.br/eventos/358fbfb6-b2fe-4eec-8d99-bcdf9f26aeae/",
+"visto": "2026-12-30"
+},
+"sp-66413": {
+"largada": "Complexo Multifuncional Carareto",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/52266281-de79-40ce-baa8-31bd9dfe8734/",
+"visto": "2026-12-30"
+},
+"sp-66414": {
+"largada": "Parque Shopping Maia",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/340dd5b8-c6e5-4456-8f23-9a3819f129b0/",
 "visto": "2026-12-30"
 },
 "sp-66415": {
@@ -8878,6 +10574,12 @@
 "organizador": "TF Sports",
 "site": "https://www.tfsports.com.br/eventos/d37fcfbb-e2ae-4cdd-a2c5-c8a43a912cd9/",
 "visto": "2026-12-22"
+},
+"sp-66416": {
+"largada": "Iguatemi Alphaville",
+"organizador": "TF Sports",
+"site": "https://www.tfsports.com.br/eventos/7908ce91-b589-49f9-bd5f-747f6d7bf956/",
+"visto": "2026-12-30"
 },
 "sp-66417": {
 "largada": "Iguatemi Alphaville",
@@ -8945,11 +10647,23 @@
 "site": "https://www.ticketsports.com.br/e/Corrida+do+Zeca-89281",
 "visto": "2026-12-30"
 },
+"sp-66588": {
+"largada": "Villa René – Estrada Municipal das Cerejeiras",
+"organizador": "AVIS",
+"site": "https://www.ticketsports.com.br/e/CAMPO+BASE+TRAIL+RUN-89278",
+"visto": "2026-12-30"
+},
 "sp-66590": {
 "largada": "APS - Avenida Rodrigues Alves",
 "organizador": "DBueno Eventos",
 "site": "https://www.ticketsports.com.br/e/+8%C2%BA+CORRIDA+FESTIVAL+PORTO+CIDADE+-89267",
 "visto": "2026-12-22"
+},
+"sp-66594": {
+"largada": "Cidade Universitária",
+"organizador": "Beta Sports",
+"site": "https://www.ticketsports.com.br/e/MARATONA+FILA+2027-89260",
+"visto": "2026-12-30"
 },
 "sp-66596": {
 "largada": "CERET",
@@ -9019,6 +10733,11 @@
 "site": "https://oticketplay.com.br/event/micareta-run",
 "visto": "2026-12-24"
 },
+"sp-66747": {
+"organizador": "Leomosk Assessoria Esportiva",
+"site": "https://incentivoesporte.com.br/#/evento/4-edicao-leomosk-run",
+"visto": "2026-12-30"
+},
 "sp-66748": {
 "largada": "Loja Zápith",
 "organizador": "Superando Treinos e Eventos",
@@ -9086,6 +10805,12 @@
 "largada": "Em frente ao Ginásio José Corrêa",
 "organizador": "JF Sports",
 "site": "https://www.ticketsports.com.br/e/NIGHT+MUSIC+RUN+-+ETAPA+BARUERI-89355",
+"visto": "2026-12-30"
+},
+"sp-66799": {
+"largada": "Av. Galileu Bicudo",
+"organizador": "ABS Sports",
+"site": "https://www.ticketsports.com.br/e/ABS+STREET+RACE+-+CIRCUITO+7+MARAVILHAS+DO+MUNDO+2027-89339",
 "visto": "2026-12-30"
 },
 "sp-66805": {
@@ -9310,6 +11035,12 @@
 "site": "https://eventiabr.com.br/eventos/corrida-do-trabalho-5k",
 "visto": "2026-12-30"
 },
+"sp-67055": {
+"largada": "Parque Ecológico do Tietê",
+"organizador": "Atletas do Bem",
+"site": "https://eventiabr.com.br/eventos/gatas-do-aslfato",
+"visto": "2026-12-30"
+},
 "sp-67056": {
 "largada": "Autódromo de Interlagos",
 "organizador": "TF Sports",
@@ -9322,10 +11053,51 @@
 "site": "https://eventiabr.com.br/eventos/princesas-run-2027-circuito-tbf-etapa-itu-sp-1",
 "visto": "2026-12-30"
 },
+"sp-67071": {
+"largada": "Shopping Serramar",
+"organizador": "PROEESP",
+"site": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+CARAGUATATUBA-89329",
+"visto": "2026-12-30"
+},
+"sp-67072": {
+"largada": "Shopping Serramar",
+"organizador": "PROEESP",
+"site": "https://www.ticketsports.com.br/e/MARATONA+INTERNACIONAL+CARAGUATATUBA-89329",
+"visto": "2026-12-30"
+},
 "sp-67074": {
 "largada": "Av. Júlio Prestes",
 "organizador": "Track & Move Events",
 "site": "https://www.ticketsports.com.br/e/SUMMER+RUN+-+GUARULHOS-89425",
+"visto": "2026-12-30"
+},
+"sp-67079": {
+"largada": "Estrada Municipal Antônio Viotti de Sá",
+"organizador": "Loucos Por Trail",
+"site": "https://www.ticketsports.com.br/e/7%C2%AA+EDI%C3%87%C3%83O+DESAFIO+LPTR+-+MORRO+DO+CAMELO-89427",
+"visto": "2026-12-30"
+},
+"sp-67083": {
+"largada": "Ginásio Poliesportivo Adib Moysés Dib",
+"site": "https://www.ticketsports.com.br/e/THE+WORLD+RUN+-+ETAPA+IT%C3%81LIA-89438",
+"visto": "2026-12-30"
+},
+"sp-67084": {
+"largada": "Arena Caixa",
+"organizador": "Fênix Marketing Esportivo",
+"site": "https://www.ticketsports.com.br/e/ULTRAMARATONA+F%C3%8ANIX+5%C2%AA+Edi%C3%A7%C3%A3o-89420",
+"visto": "2026-12-30"
+},
+"sp-67085": {
+"largada": "Paço Municipal",
+"organizador": "Avatar Sports",
+"site": "https://www.ticketsports.com.br/e/8%C2%AA+MEIA+MARATONA+DE+SAO+JOS%C3%89+2027-89399",
+"visto": "2026-12-30"
+},
+"sp-67086": {
+"largada": "Parque CERET",
+"organizador": "Sim Esporte & Lazer",
+"site": "https://www.ticketsports.com.br/e/3%C2%AA+TRIVITT+RUN+-89413",
 "visto": "2026-12-30"
 },
 "sp-67087": {
@@ -9380,9 +11152,34 @@
 "site": "https://www.circuitodasestacoes.com.br/sao-paulo-inverno",
 "visto": "2026-12-30"
 },
+"sp-67148": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/sao-paulo-primavera",
+"visto": "2026-12-30"
+},
+"sp-67149": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/sao-paulo-verao",
+"visto": "2026-12-30"
+},
 "sp-67150": {
 "organizador": "Norte Marketing Esportivo",
 "site": "https://www.circuitodasestacoes.com.br/sao-jose-dos-campos-outono",
+"visto": "2026-12-30"
+},
+"sp-67151": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/sao-jose-dos-campos-inverno",
+"visto": "2026-12-30"
+},
+"sp-67152": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/sao-jose-dos-campos-primavera",
+"visto": "2026-12-30"
+},
+"sp-67153": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/sao-jose-dos-campos-verao",
 "visto": "2026-12-30"
 },
 "sp-67154": {
@@ -9400,6 +11197,16 @@
 "site": "https://www.circuitodasestacoes.com.br/campinas-inverno",
 "visto": "2026-12-30"
 },
+"sp-67157": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/campinas-primavera",
+"visto": "2026-12-30"
+},
+"sp-67158": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://www.circuitodasestacoes.com.br/campinas-verao",
+"visto": "2026-12-30"
+},
 "sp-67159": {
 "largada": "Parque do Peão de Barretos",
 "site": "https://www.ticketsports.com.br/e/PARQUE+NIGHT+RUN+-+Xi+EDICAO-89459",
@@ -9408,6 +11215,12 @@
 "sp-67162": {
 "largada": "Em frente ao Supermercado Tenda",
 "site": "https://www.ticketsports.com.br/e/1%C2%BA+CORRIDA+DE+STARTRUN-89430",
+"visto": "2026-12-30"
+},
+"sp-67166": {
+"largada": "Paço Municipal",
+"organizador": "Avatar Sports",
+"site": "https://www.ticketsports.com.br/e/3%C2%AA+MARATONA+DE+S%C3%83O+JOS%C3%89+2027-89403",
 "visto": "2026-12-30"
 },
 "sp-67170": {
@@ -9460,6 +11273,11 @@
 "site": "https://girlpowerseries.com.br/sao-paulo-etapa-1",
 "visto": "2026-12-30"
 },
+"sp-67205": {
+"organizador": "Norte Marketing Esportivo",
+"site": "https://girlpowerseries.com.br/rio-de-janeiro-girl-power-run",
+"visto": "2026-12-30"
+},
 "sp-67223": {
 "organizador": "Corra Mais",
 "site": "https://sportbro.com.br/v3/tropical-run",
@@ -9468,6 +11286,27 @@
 "sp-67243": {
 "organizador": "Norte Mktg Esportivo",
 "site": "https://nightrun.com.br/sao-paulo-etapa-1",
+"visto": "2026-12-30"
+},
+"sp-67246": {
+"organizador": "Norte Marketing",
+"site": "https://nightrun.com.br/campinas-night-run",
+"visto": "2026-12-30"
+},
+"sp-67255": {
+"organizador": "Norte Mktg Esportivo",
+"site": "https://nightrun.com.br/ribeirao-preto-night-run",
+"visto": "2026-12-30"
+},
+"sp-67256": {
+"largada": "Parque das Águas",
+"site": "https://spsrun.com.br/corrida/776--space-colors-run",
+"visto": "2026-12-30"
+},
+"sp-67257": {
+"largada": "Av Roberto Simonsen",
+"organizador": "SPS Run",
+"site": "https://spsrun.com.br/corrida/798--corrida-base-de-apoio-regional-de-sorocaba",
 "visto": "2026-12-30"
 },
 "sp-67261": {
@@ -9519,6 +11358,41 @@
 "sp-67290": {
 "organizador": "HM Assessoria Esportiva",
 "site": "https://agendaoffroad.com.br/hm_etapaverao",
+"visto": "2026-12-30"
+},
+"sp-67293": {
+"largada": "Rua Máximo Zanella",
+"organizador": "ER Assessoria Esportiva",
+"site": "https://agendaoffroad.com.br/goldenvale2027",
+"visto": "2026-12-30"
+},
+"sp-67317": {
+"largada": "Poliesportivo Adib Moysés Dib",
+"organizador": "Iug Esportes",
+"site": "https://koro.com.br/eventos/gastro-abc-run-2027-2ei2",
+"visto": "2026-12-30"
+},
+"sp-67328": {
+"largada": "Centro Social Urbano (Primec)",
+"organizador": "Zona 5 Esportes e Eventos",
+"site": "https://incentivoesporte.com.br/#/evento/3-corrida-e-caminhada-forca-tatica",
+"visto": "2026-12-30"
+},
+"sp-67329": {
+"largada": "Deck do Gordão",
+"organizador": "Palazzo Eventos",
+"site": "https://incentivoesporte.com.br/#/evento/corrida-dos-bares---barra-bonita",
+"visto": "2026-12-30"
+},
+"sp-67330": {
+"largada": "Avenida Durval Nicolau",
+"site": "https://www.corridaderuasuperacao.com.br/evento/corrida-unimed-leste-paulista/909",
+"visto": "2026-12-30"
+},
+"sp-67331": {
+"largada": "Centro Esportivo Amauri Caveanha",
+"organizador": "Corre Virtual Oganização de Eventos",
+"site": "https://www.corridaderuasuperacao.com.br/evento/3o-carnarun-do-corre/918",
 "visto": "2026-12-30"
 },
 "to-66370": {
