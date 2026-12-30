@@ -1876,6 +1876,12 @@
 "versao": 7,
 "visto": "2026-12-30"
 },
+"ba-67345": {
+"bloqueado": true,
+"site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2891",
+"versao": 7,
+"visto": "2026-12-30"
+},
 "ba-x01023091": {
 "cartaz": "https://www.races.com.br/upload/bannerq/819_abb42ac9b5c126e39e2c967168a540b8.jpg",
 "endereco": "VITÓRIA DA CONQUISTA - BA, Avenida Juracy Magalhães, VITÓRIA DA CONQUISTA, BA",
@@ -2102,12 +2108,6 @@
 "preco_max": 95.0,
 "preco_min": 95.0,
 "site": "https://www.races.com.br/corrida-do-cuscuz-2027",
-"versao": 7,
-"visto": "2026-12-30"
-},
-"ba-x28c273a6": {
-"bloqueado": true,
-"site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2891",
 "versao": 7,
 "visto": "2026-12-30"
 },
@@ -4715,6 +4715,11 @@
 "versao": 7,
 "visto": "2026-12-30"
 },
+"es-67348": {
+"site": "https://gominhasinscricoes.com.br/evento/regiao-5-vila-velha-corrida-das-estacoes-etapa-verao",
+"versao": 7,
+"visto": "2026-12-30"
+},
 "es-x429c0640": {
 "site": "https://gominhasinscricoes.com.br/evento/corrida-das-cores-2026-vila-velha",
 "versao": 7,
@@ -4782,11 +4787,6 @@
 "es-xc8bc66fd": {
 "endereco": "Leroy Merlin, Vitória / ES",
 "site": "https://capixabadeferro.com.br/eventos/corrida/",
-"versao": 7,
-"visto": "2026-12-30"
-},
-"es-xcd84c12d": {
-"site": "https://gominhasinscricoes.com.br/evento/regiao-5-vila-velha-corrida-das-estacoes-etapa-verao",
 "versao": 7,
 "visto": "2026-12-30"
 },
@@ -5313,6 +5313,30 @@
 "versao": 7,
 "visto": "2026-12-30"
 },
+"go-67346": {
+"bloqueado": true,
+"site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2902",
+"versao": 7,
+"visto": "2026-12-30"
+},
+"go-67347": {
+"bloqueado": true,
+"site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2879",
+"versao": 7,
+"visto": "2026-12-30"
+},
+"go-67349": {
+"bloqueado": true,
+"site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2871",
+"versao": 7,
+"visto": "2026-12-30"
+},
+"go-67351": {
+"bloqueado": true,
+"site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2874",
+"versao": 7,
+"visto": "2026-12-30"
+},
 "go-x08920740": {
 "cartaz": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/rascunhos/28d0b281-3fa6-478c-a360-751f8a699869/capa.jpg?v=1794363244926",
 "kit": [
@@ -5358,12 +5382,6 @@
 "go-x328d1ce2": {
 "bloqueado": true,
 "site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2880",
-"versao": 7,
-"visto": "2026-12-30"
-},
-"go-x437a2cc8": {
-"bloqueado": true,
-"site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2902",
 "versao": 7,
 "visto": "2026-12-30"
 },
@@ -5434,12 +5452,6 @@
 "versao": 7,
 "visto": "2026-12-30"
 },
-"go-xae0bb44e": {
-"bloqueado": true,
-"site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2871",
-"versao": 7,
-"visto": "2026-12-30"
-},
 "go-xb49fe172": {
 "bloqueado": true,
 "site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2832",
@@ -5493,20 +5505,8 @@
 "versao": 7,
 "visto": "2026-12-30"
 },
-"go-xe97ac51b": {
-"bloqueado": true,
-"site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2879",
-"versao": 7,
-"visto": "2026-12-30"
-},
 "go-xefde05b3": {
 "site": "https://app.sprinta.com.br/event/4071116b2a7daa1bf93",
-"versao": 7,
-"visto": "2026-12-30"
-},
-"go-xf64ceb66": {
-"bloqueado": true,
-"site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2874",
 "versao": 7,
 "visto": "2026-12-30"
 },
@@ -11412,6 +11412,19 @@
 "versao": 7,
 "visto": "2026-12-30"
 },
+"pb-67344": {
+"cartaz": "https://correparaiba.com.br/uploads/eventos/290/5799824122026132501.jpeg",
+"inscricoes_ate": "2027-03-12",
+"instagram": [
+"https://www.instagram.com/web5.digital/",
+"https://www.instagram.com/correparaiba_/"
+],
+"preco_max": 79.9,
+"preco_min": 49.9,
+"site": "https://correparaiba.com.br/5-corrida-de-sao-jose",
+"versao": 7,
+"visto": "2026-12-30"
+},
 "pb-x21e88487": {
 "endereco": "Patos, PB, Brasil",
 "instagram": [
@@ -11427,19 +11440,6 @@
 "https://www.instagram.com/tfsportsoficial/"
 ],
 "site": "https://www.tfsports.com.br/eventos/8dfbf7d9-2d8b-4429-8c50-df38db87a54d/",
-"versao": 7,
-"visto": "2026-12-30"
-},
-"pb-x6b22e915": {
-"cartaz": "https://correparaiba.com.br/uploads/eventos/290/5799824122026132501.jpeg",
-"inscricoes_ate": "2027-03-12",
-"instagram": [
-"https://www.instagram.com/web5.digital/",
-"https://www.instagram.com/correparaiba_/"
-],
-"preco_max": 79.9,
-"preco_min": 49.9,
-"site": "https://correparaiba.com.br/5-corrida-de-sao-jose",
 "versao": 7,
 "visto": "2026-12-30"
 },
@@ -12281,6 +12281,12 @@
 "versao": 7,
 "visto": "2026-12-30"
 },
+"pe-67353": {
+"bloqueado": true,
+"site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2907",
+"versao": 7,
+"visto": "2026-12-30"
+},
 "pe-x003bff7d": {
 "cartaz": "https://images.even3.com/LHLfh-ODuQI8NSnrZ3RMJP_TTos=/1100x440/smart/https://static.even3.com/banner/Cartazda3.CorridadeSantagueda.e152fbab7b1f47a69ba0.png",
 "kit": [
@@ -12337,12 +12343,6 @@
 "site": "https://runpass.app.br/mulheres-pro-max",
 "versao": 7,
 "visto": "2026-12-24"
-},
-"pe-x50b9dd24": {
-"bloqueado": true,
-"site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2907",
-"versao": 7,
-"visto": "2026-12-30"
 },
 "pe-x527cd3e1": {
 "cartaz": "https://nightrun.com.br/_media/seo/compartilhar.jpg",

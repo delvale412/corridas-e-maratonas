@@ -1,11 +1,11 @@
 {
- "coletado_em": "2026-12-30T15:17:08+00:00",
+ "coletado_em": "2026-12-30T15:20:50+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
  },
- "total": 4024,
- "dos_sites_de_inscricao": 1167,
+ "total": 4026,
+ "dos_sites_de_inscricao": 1159,
  "com_aviso": {
   "realizadas": 1023,
   "canceladas": 7,
@@ -22936,37 +22936,6 @@
    "preco_min": 9.0
   },
   {
-   "id": "pe-67241",
-   "nome": "Longão Raiz",
-   "data": "2027-01-03",
-   "cidade": "Garanhuns",
-   "uf": "PE",
-   "distancias": "10k",
-   "km": [
-    10.0
-   ],
-   "faixas": [
-    "10K"
-   ],
-   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67241",
-   "lat": -8.8824,
-   "lon": -36.4966,
-   "largada": "Relógio das Flores",
-   "site": "https://eventosesportes.com.br/290/Longao-Raiz",
-   "encerradas": true,
-   "inscricoes_ate": "2026-12-28",
-   "instagram": [
-    "https://www.instagram.com/_u/"
-   ],
-   "kit": [
-    "Medalha",
-    "Hidratação",
-    "Frutas/lanche"
-   ],
-   "preco_max": 24.99,
-   "preco_min": 10.0
-  },
-  {
    "id": "pe-66122",
    "nome": "Longão Raiz",
    "data": "2027-01-03",
@@ -22984,6 +22953,37 @@
    "lon": -36.4966,
    "largada": "Relógio das Flores",
    "organizador": "Corredores GUS",
+   "site": "https://eventosesportes.com.br/290/Longao-Raiz",
+   "encerradas": true,
+   "inscricoes_ate": "2026-12-28",
+   "instagram": [
+    "https://www.instagram.com/_u/"
+   ],
+   "kit": [
+    "Medalha",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "preco_max": 24.99,
+   "preco_min": 10.0
+  },
+  {
+   "id": "pe-67241",
+   "nome": "Longão Raiz",
+   "data": "2027-01-03",
+   "cidade": "Garanhuns",
+   "uf": "PE",
+   "distancias": "10k",
+   "km": [
+    10.0
+   ],
+   "faixas": [
+    "10K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67241",
+   "lat": -8.8824,
+   "lon": -36.4966,
+   "largada": "Relógio das Flores",
    "site": "https://eventosesportes.com.br/290/Longao-Raiz",
    "encerradas": true,
    "inscricoes_ate": "2026-12-28",
@@ -24711,11 +24711,11 @@
    "cartaz": "https://ingressosmais.com.br/storage/events/December2026/1797554222S2P1icnVsz.webp"
   },
   {
-   "id": "ba-x28c273a6",
-   "nome": "Corrida e Caminhada Liga das Mulheres",
+   "id": "ba-67345",
+   "nome": "2ª Corrida e Caminhada Liga das Mulheres",
    "data": "2027-01-10",
-   "uf": "BA",
    "cidade": "Antônio Cardoso",
+   "uf": "BA",
    "distancias": "6km",
    "km": [
     6.0
@@ -24723,11 +24723,10 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-e-caminhada-liga-das-mulheres",
-   "origem": "site",
-   "site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2891",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67345",
    "lat": -12.4335,
-   "lon": -39.1176
+   "lon": -39.1176,
+   "site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2891"
   },
   {
    "id": "ba-xb03e7559",
@@ -35198,7 +35197,7 @@
    "nome": "Corrida e Caminhada em Homenagem Ao Bom Jesus",
    "data": "2027-01-24",
    "uf": "BA",
-   "cidade": "Condeuba",
+   "cidade": "Condeúba",
    "distancias": "5/3/1km",
    "km": [
     5.0,
@@ -36236,7 +36235,7 @@
    "nome": "Aniversário CDM Running",
    "data": "2027-01-24",
    "uf": "MA",
-   "cidade": "Campestre Do Maranhão",
+   "cidade": "Campestre do Maranhão",
    "distancias": "",
    "km": [],
    "faixas": [
@@ -46641,24 +46640,22 @@
    "cartaz": "https://fpcorridas.com/upload/2026_12_14_07_12_06SaveClip.App_953508695_18663212815017016_787731588133812218_n.jpg"
   },
   {
-   "id": "go-x437a2cc8",
+   "id": "go-67346",
    "nome": "Ritmo da Fé",
    "data": "2027-02-07",
-   "uf": "GO",
    "cidade": "Aparecida de Goiânia",
-   "distancias": "5/3km",
+   "uf": "GO",
+   "distancias": "5km",
    "km": [
-    5.0,
-    3.0
+    5.0
    ],
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/ritmo-da-fe",
-   "origem": "site",
-   "site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2902",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67346",
    "lat": -16.8198,
-   "lon": -49.2469
+   "lon": -49.2469,
+   "site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2902"
   },
   {
    "id": "go-x8e80656f",
@@ -52621,11 +52618,11 @@
    ]
   },
   {
-   "id": "pe-x50b9dd24",
-   "nome": "Corrida Canela Seca - Passos da Cultura",
+   "id": "pe-67353",
+   "nome": "1ª Corrida Canela Seca",
    "data": "2027-02-21",
-   "uf": "PE",
    "cidade": "São Lourenço da Mata",
+   "uf": "PE",
    "distancias": "5km",
    "km": [
     5.0
@@ -52633,11 +52630,10 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-canela-seca-passos-da-cultura",
-   "origem": "site",
-   "site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2907",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67353",
    "lat": -8.0068,
-   "lon": -35.0124
+   "lon": -35.0124,
+   "site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2907"
   },
   {
    "id": "pi-x6e3d7f3a",
@@ -56215,11 +56211,11 @@
    ]
   },
   {
-   "id": "go-xe97ac51b",
-   "nome": "Corrida Carnaval das Cores - Aparecida de Goiânia",
+   "id": "go-67347",
+   "nome": "Corrida Carnaval das Cores",
    "data": "2027-02-28",
-   "uf": "GO",
    "cidade": "Aparecida de Goiânia",
+   "uf": "GO",
    "distancias": "5km",
    "km": [
     5.0
@@ -56227,11 +56223,10 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-carnaval-das-cores-aparecida-de-goiania",
-   "origem": "site",
-   "site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2879",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67347",
    "lat": -16.8198,
-   "lon": -49.2469
+   "lon": -49.2469,
+   "site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2879"
   },
   {
    "id": "go-66665",
@@ -58976,24 +58971,37 @@
    ]
   },
   {
-   "id": "go-xf64ceb66",
-   "nome": "Corrida da Mulher Natunutra",
+   "id": "go-67352",
+   "nome": "Circuito AGUEA Kids 2027 - 1ª Etapa",
    "data": "2027-03-06",
-   "uf": "GO",
    "cidade": "Senador Canedo",
-   "distancias": "5/3km",
+   "uf": "GO",
+   "distancias": "",
+   "km": [],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67352",
+   "lat": -16.7084,
+   "lon": -49.0914
+  },
+  {
+   "id": "go-67351",
+   "nome": "Corrida da Mulher Natunutra - 1ª Edição",
+   "data": "2027-03-06",
+   "cidade": "Senador Canedo",
+   "uf": "GO",
+   "distancias": "5km",
    "km": [
-    5.0,
-    3.0
+    5.0
    ],
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-da-mulher-natunutra",
-   "origem": "site",
-   "site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2874",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67351",
    "lat": -16.7084,
-   "lon": -49.0914
+   "lon": -49.0914,
+   "site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2874"
   },
   {
    "id": "mg-x341c3d2d",
@@ -65652,11 +65660,11 @@
    "preco_min": 39.9
   },
   {
-   "id": "pb-x6b22e915",
-   "nome": "Corrida de São José - Cajazeiras",
+   "id": "pb-67344",
+   "nome": "5ª Corrida de São José",
    "data": "2027-03-14",
-   "uf": "PB",
    "cidade": "Cajazeiras",
+   "uf": "PB",
    "distancias": "5km",
    "km": [
     5.0
@@ -65664,11 +65672,10 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-de-sao-jose-cajazeiras",
-   "origem": "site",
-   "site": "https://correparaiba.com.br/5-corrida-de-sao-jose",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67344",
    "lat": -6.88,
    "lon": -38.5577,
+   "site": "https://correparaiba.com.br/5-corrida-de-sao-jose",
    "preco_min": 49.9,
    "preco_max": 79.9,
    "inscricoes_ate": "2027-03-12",
@@ -67637,11 +67644,11 @@
    ]
   },
   {
-   "id": "es-xcd84c12d",
-   "nome": "Corrida das Estações - Região 5 Vila Velha",
+   "id": "es-67348",
+   "nome": "Corrida das Estações",
    "data": "2027-03-20",
-   "uf": "ES",
    "cidade": "Vila Velha",
+   "uf": "ES",
    "distancias": "5km",
    "km": [
     5.0
@@ -67649,11 +67656,10 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-das-estacoes-regiao-5-vila-velha/2027-03-20",
-   "origem": "site",
-   "site": "https://gominhasinscricoes.com.br/evento/regiao-5-vila-velha-corrida-das-estacoes-etapa-verao",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67348",
    "lat": -20.3417,
    "lon": -40.2875,
+   "site": "https://gominhasinscricoes.com.br/evento/regiao-5-vila-velha-corrida-das-estacoes-etapa-verao",
    "kit": [
     "Camiseta",
     "Medalha",
@@ -67661,6 +67667,23 @@
    ],
    "preco_max": 100.0,
    "preco_min": 30.0
+  },
+  {
+   "id": "go-67350",
+   "nome": "Circuito de Corrida É Show - Senador Canedo",
+   "data": "2027-03-20",
+   "cidade": "Senador Canedo",
+   "uf": "GO",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67350",
+   "lat": -16.7084,
+   "lon": -49.0914
   },
   {
    "id": "mg-x8e6daca8",
@@ -85263,24 +85286,22 @@
    "endereco": "SALTO CORUMBÁ, RODOVIA BR 414, KM 383, CORUMBÁ DE GOIÁS, GO"
   },
   {
-   "id": "go-xae0bb44e",
-   "nome": "Corrida de Rua Corretur",
+   "id": "go-67349",
+   "nome": "1ª Corrida de Rua Corretur",
    "data": "2027-05-16",
+   "cidade": "Turvelandia",
    "uf": "GO",
-   "cidade": "Turvelândia",
-   "distancias": "5/3km",
+   "distancias": "5km",
    "km": [
-    5.0,
-    3.0
+    5.0
    ],
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-de-rua-corretur",
-   "origem": "site",
-   "site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2871",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67349",
    "lat": -17.8502,
-   "lon": -50.3024
+   "lon": -50.3024,
+   "site": "https://www.sporttimer.com.br/site/eventosel.php?ev=2871"
   },
   {
    "id": "ma-xf4562951",
