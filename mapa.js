@@ -105,7 +105,7 @@ Modelo.semFoto = (p) => {
     if (Modelo.atual === "lista") Modelo.modo("mapa");
     else if (!Modelo.listarArea()) Modelo.modo("lista");
   };
-  botao.addEventListener("click", alternar);
+  botao.addEventListener("click", () => { if (Modelo.atual === "lista" && performance.now() - (Modelo.subiu || 0) < 700) return; alternar(); }); // a lista acabou de subir sozinha: o toque era para abrir
   document.querySelector(".pular").addEventListener("click", (ev) => { ev.preventDefault(); Modelo.modo("lista"); el.lista.focus(); });
 
   // puxar com o dedo: pela alça em qualquer hora; pelo corpo quando está baixa ou no topo da rolagem
@@ -291,7 +291,7 @@ Modelo.semFoto = (p) => {
       if (!tem) { if (!naLista) Modelo.modo("inicio"); } else if (!naLista || (!dentro && !direto && (mudouLugar || estreito()))) Modelo.modo("mapa");
       if (!direto) { livre = false; ms = enquadrar(false); }
       if (direto) Modelo.modo("lista");
-      else if (tem && Modelo.atual !== "lista" && !abrindo) Modelo.subida = setTimeout(() => { if (!livre) Modelo.modo("lista"); }, parado.matches ? 0 : ms + 750);
+      else if (tem && Modelo.atual !== "lista" && !abrindo) Modelo.subida = setTimeout(() => { if (!livre) { Modelo.subiu = performance.now(); Modelo.modo("lista"); } }, parado.matches ? 0 : ms + 750);
     }
     volta.hidden = !caixa && !livre;
 

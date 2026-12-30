@@ -435,7 +435,7 @@ def _precos_jsonld(t):
     return valores
 
 
-def _lotes_texto(texto):
+def _lotes_texto(texto, teto=3000):
     """[(rótulo, valor)] dos preços citados no texto; o rótulo é o que vem antes na mesma linha."""
     lotes = []
     for m in RE_REAIS.finditer(texto):
@@ -448,7 +448,7 @@ def _lotes_texto(texto):
         if not RE_CONTEXTO_PRECO.search(antes + depois):
             continue
         v = valor_reais(m.group(1))
-        if not 5 <= v <= 3000:
+        if not 5 <= v <= teto:
             continue
         linha = texto[max(0, m.start() - 80):m.start()].split("\n")[-1]
         rotulo = re.sub(r"\s+", " ", re.split(r"[|•·]", linha)[-1]).strip(" :-–—=(")
@@ -837,15 +837,25 @@ def _html_embutido(t):
     return "\n".join(extra), fechado
 
 
+def _ironman(nome):
+    return bool(re.search(r"iron ?man|\b70\.3\b", sem_acento(nome)))
+
+
+def _versao(nome):
+    return VERSAO_INSCRICAO + _ironman(nome)  # Ironman: relido com a regra da pré-venda
+
+
 def analisar_inscricao(t, url, nome="", data_prova=""):
     extra, fechado = _html_embutido(t)
     pagina = t + "\n" + extra
     texto = _texto_pagina(pagina)
-    plano = re.sub(r"\s+", " ", sem_acento(texto))
+    # venda antecipada (clientes de um banco, por exemplo) tem prazo e fim próprios: não vale para a prova
+    plano = re.sub(r"pre-?venda[^.$]{0,220}?(?:esgotad[oa]s?|\.|r\$)", " ", re.sub(r"\s+", " ", sem_acento(texto)))
     info = {}
     valores = _precos_jsonld(t)
-    lotes = [] if valores else _lotes_texto(texto)
-    if lotes:  # valor muito acima dos outros, ou só valores altos, é prêmio e não inscrição
+    caro = _ironman(nome)  # inscrição passa de R$ 3 mil
+    lotes = [] if valores else _lotes_texto(texto, 7000 if caro else 3000)
+    if lotes and not caro:  # valor muito acima dos outros, ou só valores altos, é prêmio e não inscrição
         menor = min(v for _, v in lotes)
         lotes = [(r, v) for r, v in lotes if v < 700 or (menor < 1000 and v <= 6 * menor)]
     valores = valores or [v for _, v in lotes]
@@ -901,11 +911,11 @@ def completar_inscricoes(provas, limite=None):
     cache = {k: v for k, v in cache.items() if k in ids}
 
     def validade(p):
-        # provas dos próximos 15 dias são reconferidas todo dia (inscrição pode fechar)
-        return 1 if (date.fromisoformat(p["data"]) - hoje).days <= 15 else DIAS_VALIDADE_INSCRICAO
+        # provas dos próximos 15 dias e Ironman são reconferidas todo dia (inscrição abre e esgota rápido)
+        return 1 if _ironman(p["nome"]) or (date.fromisoformat(p["data"]) - hoje).days <= 15 else DIAS_VALIDADE_INSCRICAO
     faltam = [p for p in provas if p.get("site") and (
         p["id"] not in cache or cache[p["id"]].get("site") != p["site"] or
-        cache[p["id"]].get("versao", 1) < VERSAO_INSCRICAO or
+        cache[p["id"]].get("versao", 1) < _versao(p["nome"]) or
         (hoje - date.fromisoformat(cache[p["id"]].get("visto", "2000-01-01"))).days >= validade(p))]
     # quando só o leitor ficou melhor, relê aos poucos (as provas mais próximas primeiro)
     so_versao = [p for p in faltam if cache.get(p["id"], {}).get("site") == p["site"]
@@ -917,7 +927,7 @@ def completar_inscricoes(provas, limite=None):
     print(f"Inscrições: {len(faltam)} páginas de organizadores para abrir.", flush=True)
 
     def uma(p):
-        info = {"site": p["site"], "visto": hoje.isoformat(), "versao": VERSAO_INSCRICAO}
+        info = {"site": p["site"], "visto": hoje.isoformat(), "versao": _versao(p["nome"])}
         try:
             pagina = baixar(p["site"])
             info.update(analisar_inscricao(pagina, URL_FINAL.get(p["site"], p["site"]), p["nome"], p["data"]))

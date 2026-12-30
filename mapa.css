@@ -477,3 +477,5 @@ body:not([data-modo="inicio"]) .chamada { grid-template-rows: 0fr; opacity: 0; }
   /* a ficha aberta esconde o cartão da cidade, que tapava o ponto; ao fechar, ele volta */
   body:has(.lado:not([hidden])) .cartao { display: none; }
 }
+.fechadas { margin: 28px 0 8px; }
+.fechadas h3 { padding-bottom: 8px; border-bottom: 1px solid var(--linha); font-size: 1.1875rem; font-weight: 650; letter-spacing: -.015em; }

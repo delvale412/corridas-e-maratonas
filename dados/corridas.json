@@ -9,11 +9,11 @@
  "com_aviso": {
   "realizadas": 1023,
   "canceladas": 8,
-  "inscricoes_encerradas": 232
+  "inscricoes_encerradas": 231
  },
  "cobertura": {
   "com_link_inscricao": 3236,
-  "com_valor": 1727,
+  "com_valor": 1735,
   "com_kit": 1885,
   "com_foto_medalha": 456,
   "com_foto_kit": 360,
@@ -71201,11 +71201,13 @@
    "site": "https://unlimitedsports.com.br/ironman-70-3-curitiba/",
    "lat": -25.4195,
    "lon": -49.2646,
-   "encerradas": true,
    "instagram": [
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/amopacoquita/"
-   ]
+   ],
+   "preco_min": 3200.0,
+   "preco_max": 5500.0,
+   "encerradas": true
   },
   {
    "id": "pr-66286",
@@ -80133,11 +80135,13 @@
    "site": "https://unlimitedsports.com.br/ironman-70-3-brasilia/",
    "lat": -15.7795,
    "lon": -47.9297,
-   "encerradas": true,
    "instagram": [
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/amopacoquita/"
-   ]
+   ],
+   "preco_min": 3400.0,
+   "preco_max": 3400.0,
+   "encerradas": true
   },
   {
    "id": "go-xbf44ba58",
@@ -91419,11 +91423,13 @@
    "site": "https://unlimitedsports.com.br/ironman-brasil-florianopolis/",
    "lat": -27.5945,
    "lon": -48.5477,
-   "encerradas": true,
    "instagram": [
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/amopacoquita/"
-   ]
+   ],
+   "preco_min": 4950.0,
+   "preco_max": 5050.0,
+   "encerradas": true
   },
   {
    "id": "sc-61794",
@@ -95902,11 +95908,12 @@
    "site": "https://unlimitedsports.com.br/ironman-70-3-goiania/",
    "lat": -16.6864,
    "lon": -49.2643,
-   "encerradas": true,
    "instagram": [
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/amopacoquita/"
-   ]
+   ],
+   "preco_min": 3650.0,
+   "preco_max": 3750.0
   },
   {
    "id": "ma-xc5aff386",
@@ -97871,11 +97878,13 @@
    "site": "https://unlimitedsports.com.br/ironman-70-3-rio-de-janeiro/",
    "lat": -22.9129,
    "lon": -43.2003,
-   "encerradas": true,
    "instagram": [
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/amopacoquita/"
-   ]
+   ],
+   "preco_min": 3650.0,
+   "preco_max": 6500.0,
+   "encerradas": true
   },
   {
    "id": "rs-x33f4c08b",
@@ -101812,11 +101821,13 @@
    "site": "https://unlimitedsports.com.br/ironman-70-3-sao-paulo/",
    "lat": -23.5329,
    "lon": -46.6395,
-   "encerradas": true,
    "instagram": [
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/amopacoquita/"
-   ]
+   ],
+   "preco_min": 3650.0,
+   "preco_max": 3650.0,
+   "encerradas": true
   },
   {
    "id": "rj-xbb1e5147",
@@ -104511,11 +104522,13 @@
    "site": "https://unlimitedsports.com.br/ironman-70-3-florianopolis/",
    "lat": -27.5945,
    "lon": -48.5477,
-   "encerradas": true,
    "instagram": [
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/aguaotimista/"
-   ]
+   ],
+   "preco_min": 3650.0,
+   "preco_max": 3650.0,
+   "encerradas": true
   },
   {
    "id": "sc-64843",
@@ -106308,7 +106321,9 @@
    "instagram": [
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/amopacoquita/"
-   ]
+   ],
+   "preco_min": 3200.0,
+   "preco_max": 3450.0
   },
   {
    "id": "sp-65942",

@@ -5182,8 +5182,10 @@
 "https://www.instagram.com/unlimitedsportsbrasil/",
 "https://www.instagram.com/amopacoquita/"
 ],
+"preco_max": 3400.0,
+"preco_min": 3400.0,
 "site": "https://unlimitedsports.com.br/ironman-70-3-brasilia/",
-"versao": 8,
+"versao": 9,
 "visto": "2026-12-30"
 },
 "es-62152": {
@@ -6684,13 +6686,14 @@
 "visto": "2026-12-30"
 },
 "go-xde66dd36": {
-"encerradas": true,
 "instagram": [
 "https://www.instagram.com/unlimitedsportsbrasil/",
 "https://www.instagram.com/amopacoquita/"
 ],
+"preco_max": 3750.0,
+"preco_min": 3650.0,
 "site": "https://unlimitedsports.com.br/ironman-70-3-goiania/",
-"versao": 8,
+"versao": 9,
 "visto": "2026-12-30"
 },
 "go-xe552dc1b": {
@@ -16644,8 +16647,10 @@
 "https://www.instagram.com/unlimitedsportsbrasil/",
 "https://www.instagram.com/amopacoquita/"
 ],
+"preco_max": 5500.0,
+"preco_min": 3200.0,
 "site": "https://unlimitedsports.com.br/ironman-70-3-curitiba/",
-"versao": 8,
+"versao": 9,
 "visto": "2026-12-30"
 },
 "pr-x01537f88": {
@@ -19123,8 +19128,10 @@
 "https://www.instagram.com/unlimitedsportsbrasil/",
 "https://www.instagram.com/amopacoquita/"
 ],
+"preco_max": 6500.0,
+"preco_min": 3650.0,
 "site": "https://unlimitedsports.com.br/ironman-70-3-rio-de-janeiro/",
-"versao": 8,
+"versao": 9,
 "visto": "2026-12-30"
 },
 "rj-xafac1368": {
@@ -23791,8 +23798,10 @@
 "https://www.instagram.com/unlimitedsportsbrasil/",
 "https://www.instagram.com/amopacoquita/"
 ],
+"preco_max": 5050.0,
+"preco_min": 4950.0,
 "site": "https://unlimitedsports.com.br/ironman-brasil-florianopolis/",
-"versao": 8,
+"versao": 9,
 "visto": "2026-12-30"
 },
 "sc-x11b240c4": {
@@ -24205,8 +24214,10 @@
 "https://www.instagram.com/unlimitedsportsbrasil/",
 "https://www.instagram.com/aguaotimista/"
 ],
+"preco_max": 3650.0,
+"preco_min": 3650.0,
 "site": "https://unlimitedsports.com.br/ironman-70-3-florianopolis/",
-"versao": 8,
+"versao": 9,
 "visto": "2026-12-30"
 },
 "sc-xd4b83f65": {
@@ -24614,8 +24625,10 @@
 "https://www.instagram.com/unlimitedsportsbrasil/",
 "https://www.instagram.com/amopacoquita/"
 ],
+"preco_max": 3450.0,
+"preco_min": 3200.0,
 "site": "https://unlimitedsports.com.br/ironman-70-3-sergipe/",
-"versao": 8,
+"versao": 9,
 "visto": "2026-12-30"
 },
 "se-xe1b13232": {
@@ -30429,8 +30442,10 @@
 "https://www.instagram.com/unlimitedsportsbrasil/",
 "https://www.instagram.com/amopacoquita/"
 ],
+"preco_max": 3650.0,
+"preco_min": 3650.0,
 "site": "https://unlimitedsports.com.br/ironman-70-3-sao-paulo/",
-"versao": 8,
+"versao": 9,
 "visto": "2026-12-30"
 },
 "sp-xd55522ea": {

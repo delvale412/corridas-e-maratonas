@@ -777,6 +777,7 @@ function prepararDia() { // guarda a situação de cada prova uma vez por dia
   for (const p of estado.provas) {
     const s = situacao(p);
     p._aba = p.data < corte ? "" : s === "realizada" ? "realizadas" : s ? "encerradas" : "abertas";
+    p._junto = s === "encerrada" && p.data > hoje && p.faixas.includes("ironman"); // são poucas e esgotam em minutos: aparecem com as abertas, com o aviso
   }
 }
 function periodo() { // [desde, até] do filtro rápido de datas
@@ -806,7 +807,7 @@ function criarTeste(menos = {}, troca = {}) {
   const soFav = e.so.has("favoritas");
   return (p) => {
     if (soFav && !estado.favoritas.has(p.id)) return false;
-    if (menos.aba || soFav ? !p._aba : p._aba !== e.aba) return false;
+    if (menos.aba || soFav ? !p._aba : p._aba !== e.aba && !(p._junto && e.aba === "abertas")) return false;
     if (!menos.faixas && e.faixas.size && !p.faixas.some((f) => e.faixas.has(f))) return false;
     if (!menos.tipos && e.tipos.size && !tiposDa(p).some((t) => (!menos.trail || t !== "trail") && e.tipos.has(t)) && !(menos.trail && e.tipos.size === 1 && e.tipos.has("trail"))) return false;
     if (!menos.quando && e.mes && !per && p.data.slice(0, 7) !== e.mes) return false;
@@ -1394,7 +1395,7 @@ function semResultado() {
     v.lastChild.style.marginTop = "18px";
     return v;
   }
-  v.append(criar("h3", "", "Nenhuma prova com essa busca"));
+  v.append(criar("h3", "", fechadasDaBusca().length ? "Nenhuma com inscrição aberta" : "Nenhuma prova com essa busca"));
   const saidas = criar("div", "saidas"), l = estado.lugar;
   const por = (texto, troca) => {
     const n = contarCom(troca);
@@ -1429,6 +1430,19 @@ function semResultado() {
   }
   return v;
 }
+// quem procura uma cidade ou uma prova também vê, no fim, as que já fecharam a inscrição
+function fechadasDaBusca() {
+  if (estado.aba !== "abertas" || estado.so.has("favoritas") || !escolhas().length) return [];
+  const t = criarTeste({}, { aba: "encerradas" }), hoje = hojeISO();
+  return estado.provas.filter((p) => !p._junto && p.data > hoje && t(p)).sort((a, b) => (a.data < b.data ? -1 : 1));
+}
+function blocoFechadas(lista) {
+  const s = criar("section", "fechadas"), ul = criar("ul");
+  ul.append(...lista.slice(0, 5).map((p) => linhaProva({ p, km: kmAte(p) }, true)));
+  s.append(criar("h3", "", "Já fecharam a inscrição"), ul);
+  if (lista.length > 5) s.append(botaoAcao("", `Ver as ${lista.length}`, () => { estado.aba = "encerradas"; mudou(); }, "botao claro mais"));
+  return s;
+}
 function desenhar() {
   prepararDia();
   gravarEndereco();
@@ -1451,6 +1465,8 @@ function desenhar() {
   else if (fotos) { const ul = criar("ul", "mural"); ul.append(...mostrar.map(cartaoFoto)); blocos = [ul]; }
   else if (estado.ordem === "data") blocos = desenharPorDia(mostrar);
   else { const ul = criar("ul"); ul.style.paddingTop = "14px"; ul.append(...mostrar.map((x) => linhaProva(x, true))); blocos = [ul]; }
+  const fechadas = fotos || r.length > mostrar.length ? [] : fechadasDaBusca();
+  if (fechadas.length) { if (r.length) blocos.push(blocoFechadas(fechadas)); else blocos.unshift(blocoFechadas(fechadas)); }
   if (r.length > mostrar.length) blocos.push(botaoAcao("", `Mostrar mais ${Math.min(POR_PAGINA, r.length - mostrar.length)}`, () => {
     const antes = estado.mostrando;
     estado.mostrando += POR_PAGINA;
