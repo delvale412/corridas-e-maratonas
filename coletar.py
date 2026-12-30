@@ -374,7 +374,7 @@ def completar_detalhes(provas, limite=None):
 # ---------- página de inscrição (site do organizador) ----------
 CACHE_INSCRICOES = SAIDA.parent / "inscricoes.json"
 DIAS_VALIDADE_INSCRICAO = 7  # valores mudam por lote
-VERSAO_INSCRICAO = 7  # aumente quando o leitor mudar, para reler todas as páginas
+VERSAO_INSCRICAO = 8  # aumente quando o leitor mudar, para reler todas as páginas
 ITENS_KIT = [  # (rótulo mostrado, padrão procurado no texto, sem acento)
     ("Camiseta", r"camiset|camisa (?:oficial|da prova|tecnica)|regata"),
     ("Medalha", r"medalha"),
@@ -382,7 +382,10 @@ ITENS_KIT = [  # (rótulo mostrado, padrão procurado no texto, sem acento)
     ("Chip", r"\bchip\b|cronometragem eletronica"),
     ("Sacola/mochila", r"sacola|mochila|gym ?sac|ecobag"),
     ("Boné/viseira", r"\bbone\b|viseira"),
-    ("Squeeze/garrafa", r"squeeze|garrafinha|garrafa (?:termica|oficial)"),
+    ("Squeeze/garrafa", r"squeeze|garrafinha|garrafa (?:termica|oficial|personalizada|exclusiva|de agua|da prova)|coqueteleira"),
+    ("Toalha", r"\btoalha"),
+    ("Copo", r"\bcopo (?:termico|oficial|personalizado|exclusivo|da prova)|\bcaneca"),
+    ("Meias", r"\bpar de meias|\bmeias? (?:esportiva|personalizada|exclusiva|oficial)s?\b"),
     ("Hidratação", r"hidratac|posto[s]? de agua|isotonico"),
     ("Frutas/lanche", r"fruta|lanche|cafe da manha|kit pos.prova"),
     ("Seguro", r"seguro atleta|seguro de vida|seguro pessoal|seguro contra acidente"),
@@ -631,6 +634,7 @@ def aplicar_crawler(provas):
         paginas, vistas = cache["paginas"], cache["imagens"]
     except (OSError, ValueError, KeyError):
         return 0
+    herdar(paginas, provas)
     n = 0
     for p in provas:
         a = paginas.get(p["id"], {})
@@ -876,12 +880,24 @@ def analisar_inscricao(t, url, nome="", data_prova=""):
     return info
 
 
+def herdar(cache, provas):
+    """O que já foi lido de uma página vale para a prova que aponta para ela, mesmo que o código da prova tenha mudado."""
+    import descobrir as d
+    por_link = {d.mesma(v["site"]): v for v in cache.values() if v.get("site") and not d.generica(v["site"])}
+    for p in provas:
+        if p.get("site") and cache.get(p["id"], {}).get("site") != p["site"]:
+            v = por_link.get(d.mesma(p["site"]))
+            if v:
+                cache[p["id"]] = {**v, "site": p["site"]}
+
+
 def completar_inscricoes(provas, limite=None):
     try:
         cache = json.loads(CACHE_INSCRICOES.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         cache = {}
     hoje = hoje_brasil()
+    herdar(cache, provas)
     ids = {p["id"] for p in provas}
     cache = {k: v for k, v in cache.items() if k in ids}
 
@@ -892,6 +908,11 @@ def completar_inscricoes(provas, limite=None):
         p["id"] not in cache or cache[p["id"]].get("site") != p["site"] or
         cache[p["id"]].get("versao", 1) < VERSAO_INSCRICAO or
         (hoje - date.fromisoformat(cache[p["id"]].get("visto", "2000-01-01"))).days >= validade(p))]
+    # quando só o leitor ficou melhor, relê aos poucos (as provas mais próximas primeiro)
+    so_versao = [p for p in faltam if cache.get(p["id"], {}).get("site") == p["site"]
+                 and (hoje - date.fromisoformat(cache[p["id"]].get("visto", "2000-01-01"))).days < validade(p)]
+    depois = {p["id"] for p in sorted(so_versao, key=lambda p: p["data"])[900:]}
+    faltam = [p for p in faltam if p["id"] not in depois]
     if limite is not None:
         faltam = faltam[:limite]
     print(f"Inscrições: {len(faltam)} páginas de organizadores para abrir.", flush=True)
@@ -933,6 +954,9 @@ def completar_inscricoes(provas, limite=None):
         futuros = [ex.submit(do_site, l) for l in sorted(por_site.values(), key=len, reverse=True)]
         for f in as_completed(futuros):
             for p, info in f.result():
+                velha = cache.get(p["id"], {})
+                if info.get("erro") and velha.get("site") == p["site"] and not velha.get("erro"):
+                    info = {**velha, "visto": info["visto"]}  # o site falhou hoje: fica o valor da última leitura
                 cache[p["id"]] = info
                 bloqueados += bool(info.get("bloqueado"))
                 feitos += 1

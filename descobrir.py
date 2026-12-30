@@ -508,6 +508,16 @@ def repetida(a, b):
     return comum >= 1 and comum >= 0.4 * min(len(pa), len(pb))
 
 
+def com_certeza(a, b):
+    """Mais exigente que repetida(): serve para pôr numa prova o link de inscrição lido em outro lugar."""
+    cidade = set(re.findall(r"[a-z0-9]{3,}", c.sem_acento(a["cidade"] + " " + b["cidade"])))
+    pa, pb = palavras(a["nome"]) - cidade, palavras(b["nome"]) - cidade
+    if pa and pb:
+        return len(pa & pb) >= max(1, 0.5 * min(len(pa), len(pb)))
+    ea, eb = _essencia(a["nome"]), _essencia(b["nome"])
+    return bool(ea and eb) and (ea in eb or eb in ea or difflib.SequenceMatcher(None, ea, eb).ratio() >= 0.8)
+
+
 def e_corrida(nome, plano, km):
     alvo = c.sem_acento(nome)
     if outro_esporte(alvo):
@@ -887,6 +897,16 @@ def juntar(provas, tabela, nomes_cidades):
     # a página inicial do organizador serve para várias provas: não identifica nenhuma
     ja = {mesma(p["site"]) for p in provas if p.get("site") and not generica(p["site"])}
     n = 0
+    antes, usados = {}, {p["id"] for p in provas}  # códigos da lista publicada
+    try:
+        for p in json.loads(c.SAIDA.read_text(encoding="utf-8"))["provas"]:
+            if p.get("origem") == "site":
+                antes[(p["data"], p["uf"], p["cidade"], c.sem_acento(p["nome"]))] = p["id"]
+                if p.get("site") and not generica(p["site"]):
+                    antes.setdefault(mesma(p["site"]) + p["data"], p["id"])
+    except (OSError, ValueError, KeyError):
+        pass
+
     def soma_km(p, km):
         """A mesma prova lida em outro lugar com mais distâncias (há calendário com uma linha para 21 km e outra para 42 km)."""
         no_nome = {float(x) for x in re.findall(r"\b(\d{1,2}) ?km?\b", p["nome"].lower())}
@@ -942,8 +962,20 @@ def juntar(provas, tabela, nomes_cidades):
         if achada:
             if k.startswith("maratonasdobrasil"):
                 soma_km(achada, km)
+            link = item.get("site") or (None if k.startswith(CALENDARIOS) else item["url"])
+            if link and (not achada.get("site") or (generica(achada["site"]) and not generica(link))) \
+                    and achada["data"] == nova["data"] and com_certeza(achada, nova):
+                achada["site"] = link  # a prova já estava na lista, mas sem o link da inscrição
+                ja.add(mesma(link))
             continue
-        nova = {"id": f"{e['uf'].lower()}-x{hashlib.md5(k.encode()).hexdigest()[:8]}", **nova,
+        codigo = f"{e['uf'].lower()}-x{hashlib.md5(k.encode()).hexdigest()[:8]}"
+        # a mesma prova vinda de outra fonte mantém o código: nele estão guardados valor, kit, fotos e favoritas
+        link = item.get("site") or item["url"]
+        velho = antes.get(mesma(link) + nova["data"]) or antes.get((nova["data"], nova["uf"], nova["cidade"], c.sem_acento(nova["nome"])))
+        if velho and velho not in usados:
+            codigo = velho
+        usados.add(codigo)
+        nova = {"id": codigo, **nova,
                 "distancias": "/".join(f"{x:g}".replace(".", ",") for x in km) + ("km" if km else ""),
                 "km": km, "faixas": c.faixas(km), "link": item["url"], "origem": "site"}
         if tri:

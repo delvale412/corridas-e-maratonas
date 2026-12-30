@@ -7,13 +7,13 @@ Modelo.linha = ({ p, km }, comData) => {
   const t = criar("div", "texto"), dados = criar("p", "dados");
   t.append(tituloCom(p, km), linhaOnde(p, km, comData));
   if ((p.km || []).length) dados.append(criar("span", "", [...p.km].sort((a, b) => a - b).slice(0, 5).map(kmTexto).join(" · ") + " km"));
-  const preco = p.preco_min ? (p.preco_max && p.preco_max !== p.preco_min ? "a partir de " : "") + reais.format(p.preco_min).replace(/,00$/, "") : gratuita(p) || p.preco_min === 0 ? "Grátis" : "";
-  if (preco) dados.append(criar("b", "", preco));
   if (dados.childElementCount) t.append(dados);
+  const vem = itensDoKit(p).filter((x) => KIT_TEXTOS[x][0] === "casa").slice(0, 4).map((x) => KIT_TEXTOS[x][1].toLowerCase());
+  if (vem.length) { const l = criar("p", "vem-curto"); l.append(criar("b", "", "Vem: "), vem.join(", ")); t.append(l); }
   if (p.data_incerta && !sit) t.appendChild(criar("p", "prazo", "Data a confirmar"));
   if (sit) t.appendChild(comIcone("p", "aviso " + sit, ...AVISO[sit]));
   else if (p.inscricoes_ate && diasAte(p.inscricoes_ate) <= 10) t.appendChild(criar("p", "prazo", textoPrazo(p)));
-  li.append(t, miniatura(p), estrelaDe(p));
+  li.append(t, miniatura(p), estrelaDe(p), linhaCompra(p));
   return li;
 };
 // sem foto ainda: o contorno de uma medalha com a maior distância da prova

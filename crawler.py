@@ -311,16 +311,20 @@ def ler_site(provas, fim, guardar):
                 if not com_js:
                     t = c.baixar(p["site"])
                     base = c.URL_FINAL.get(p["site"], base)
-                if (com_js or tamanho_texto(t) < TEXTO_MINIMO) and sem_ganho < 3:
+                sem_valor = p.get("preco_min") is None and not p.get("gratuita")
+                info["nav"] = 1
+                if (com_js or tamanho_texto(t) < TEXTO_MINIMO or sem_valor) and sem_ganho < 6:
                     if not nav:
                         vagas.acquire()
                         tem_vaga = True
                         nav = Navegador().__enter__()
                     antes = tamanho_texto(t) if t else 300
                     t2, base2 = nav.abrir(p["site"])
-                    if tamanho_texto(t2) > antes + 400:
-                        t, base, com_js, sem_ganho = t2, base2, True, 0
-                        campos = c.analisar_inscricao(t, base, p["nome"], p["data"])
+                    campos = c.analisar_inscricao(t2, base2, p["nome"], p["data"])
+                    cresceu = tamanho_texto(t2) > antes + 400
+                    if cresceu or (sem_valor and campos.get("preco_min") is not None):  # o Sympla só mostra o valor na tela montada
+                        com_js = com_js or (cresceu and tamanho_texto(t) < TEXTO_MINIMO)
+                        t, base, sem_ganho = t2, base2, 0
                         info["campos"] = {k: v for k, v in campos.items() if k != "medalha_foto"}
                         if campos.get("medalha_foto"):
                             info["campos"]["medalha_foto"] = campos["medalha_foto"]
@@ -361,6 +365,7 @@ def main():
     if cache.get("versao") != VERSAO:
         vistas = {k: v for k, v in vistas.items() if v != [0]}  # antes, falha passageira ficava como "não é medalha"
     hoje = c.hoje_brasil()
+    c.herdar(paginas, provas)
     ids = {p["id"] for p in provas}
     paginas = {k: v for k, v in paginas.items() if k in ids}
 
@@ -368,6 +373,8 @@ def main():
         a = paginas.get(p["id"])
         if not a or a.get("site") != p["site"] or a.get("versao") != VERSAO:
             return True
+        if p.get("preco_min") is None and not p.get("gratuita") and not a.get("nav"):
+            return True  # sem valor e ainda não aberta no navegador
         idade = (hoje - date.fromisoformat(a["visto"])).days
         perto = (date.fromisoformat(p["data"]) - hoje).days <= 15
         return idade >= (30 if a.get("foto") else 3 if perto else 7)

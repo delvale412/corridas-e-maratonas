@@ -30,8 +30,71 @@ const TRIATLO = /triat|triath|triatl|duat[hl]|duath|aquat[hl]|aquarun|swim ?(?:a
 const KIT_ICONES = {
   "Camiseta": "camiseta", "Medalha": "medalha", "Número de peito": "numero", "Chip": "relogio",
   "Sacola/mochila": "sacola", "Boné/viseira": "bone", "Squeeze/garrafa": "garrafa",
-  "Hidratação": "gota", "Frutas/lanche": "fruta", "Seguro": "escudo",
+  "Hidratação": "gota", "Frutas/lanche": "fruta", "Seguro": "escudo", "Toalha": "certo", "Copo": "garrafa", "Meias": "certo",
 };
+// o que é cada item, em uma linha: [grupo, nome na tela, explicação]
+const KIT_TEXTOS = {
+  "Medalha": ["casa", "Medalha", "Para quem completa a prova"],
+  "Camiseta": ["casa", "Camiseta", "A camiseta da prova; o tamanho é escolhido na inscrição"],
+  "Squeeze/garrafa": ["casa", "Garrafa de água", "Garrafinha (squeeze) para levar água"],
+  "Sacola/mochila": ["casa", "Sacola ou mochila", "Para carregar os itens do kit"],
+  "Boné/viseira": ["casa", "Boné ou viseira", "Para correr protegido do sol"],
+  "Copo": ["casa", "Copo", "Copo ou caneca da prova"],
+  "Toalha": ["casa", "Toalha", "Toalha da prova"],
+  "Meias": ["casa", "Meias", "Par de meias da prova"],
+  "Número de peito": ["prova", "Número de peito", "Seu número na prova; vai preso na camiseta"],
+  "Chip": ["prova", "Chip", "Marca o seu tempo da largada à chegada"],
+  "Seguro": ["prova", "Seguro", "Seguro do atleta no dia da prova"],
+  "Hidratação": ["prova", "Água", "Água ou isotônico no percurso ou na chegada"],
+  "Frutas/lanche": ["prova", "Frutas ou lanche", "Para comer depois da prova"],
+};
+const itensDoKit = (p) => {
+  const k = new Set(p.kit || []);
+  if (linkSeguro(p.medalha_foto, true) || linkSeguro(p.medalha_instagram, true)) k.add("Medalha"); // a foto dela já apareceu
+  return Object.keys(KIT_TEXTOS).filter((x) => k.has(x));
+};
+function oQueVem(p) {
+  const tem = itensDoKit(p), s = secao("O que vem na inscrição");
+  s.classList.add("vem");
+  if (!tem.length) {
+    s.append(criar("p", "vem-nota", linkSeguro(p.site) ? "A página da prova ainda não diz o que vem no kit. Confira antes de se inscrever." : "Ainda não achamos o que vem no kit desta prova."));
+    return s;
+  }
+  const grupo = (titulo, itens) => {
+    if (!itens.length) return;
+    const ul = criar("ul", "vem-lista");
+    ul.append(...itens.map((x) => {
+      const li = criar("li"), t = criar("div");
+      t.append(criar("b", "", KIT_TEXTOS[x][1]), criar("small", "", KIT_TEXTOS[x][2]));
+      li.append(icone(KIT_ICONES[x] || "certo"), t);
+      return li;
+    }));
+    s.append(criar("h4", "", titulo), ul);
+  };
+  grupo("Você leva para casa", tem.filter((x) => KIT_TEXTOS[x][0] === "casa"));
+  grupo("Para usar na prova", tem.filter((x) => KIT_TEXTOS[x][0] === "prova"));
+  const falta = [["Medalha", "medalha"], ["Camiseta", "camiseta"], ["Squeeze/garrafa", "garrafa"]].filter(([x]) => !tem.includes(x)).map(([, n]) => n);
+  if (falta.length) s.append(criar("p", "vem-nota", `A página da prova não cita: ${falta.join(", ")}.`));
+  s.append(criar("p", "vem-nota", "Pode mudar conforme o kit escolhido. Confira na inscrição."));
+  return s;
+}
+// valor e link da inscrição, direto na lista
+function linhaCompra(p) {
+  const d = criar("div", "compra"), sit = situacao(p), site = linkSeguro(p.site), outro = linkSeguro(p.link, true);
+  const v = criar("p", "compra-valor");
+  if (p.preco_min) {
+    if (p.preco_max && p.preco_max !== p.preco_min) v.append(criar("small", "", "a partir de "));
+    v.append(criar("b", "", reais.format(p.preco_min).replace(/,00$/, "")));
+  } else if (gratuita(p) || p.preco_min === 0) v.append(criar("b", "", "Grátis"));
+  else v.append(criar("small", "", sit ? "" : site ? "Valor na página da prova" : "Inscrição ainda não encontrada"));
+  d.append(v);
+  if (site || outro) {
+    const a = linkExterno(site || outro, site && !sit ? "botao" : "botao claro", site ? (sit ? "Página da prova" : "Inscrição") : "Mais detalhes");
+    a.setAttribute("aria-label", `${a.textContent}: ${p.nome} (abre em outra página)`);
+    d.append(a);
+  }
+  return d;
+}
 const TEMPO_CODIGOS = [
   [0, "sol", "céu limpo"], [2, "sol", "poucas nuvens"], [3, "nuvem", "nublado"], [48, "nuvem", "neblina"],
   [57, "chuva", "garoa"], [67, "chuva", "chuva"], [77, "nuvem", "neve"], [82, "chuva", "pancadas de chuva"],
@@ -637,7 +700,7 @@ function abrirFicha(p, km, sozinha) {
     const bt = botaoAcao("sol", "Previsão", () => previsao(p, tempo, bt));
     acoes.appendChild(bt);
   }
-  const partes = [faixaFotos(p), cabeca, etiquetas(p), acoes, tempo, fatos(p, km)];
+  const partes = [faixaFotos(p), cabeca, etiquetas(p), acoes, tempo, oQueVem(p), fatos(p, km)];
 
   // medalha: publicação do Instagram, fotos no site da prova ou busca
   const post = linkSeguro(p.medalha_instagram, true);
@@ -652,12 +715,6 @@ function abrirFicha(p, km, sozinha) {
   } else {
     if (GOOGLE_CX) partes.push(buscaFotos(p, sozinha));
     if (p.foto_no_site && site && !p.medalha_foto) partes.push(linkExterno(site, "acao", "Fotos no site da prova"));
-  }
-
-  if (p.kit && p.kit.length) {
-    const kit = criar("ul", "kit");
-    for (const item of p.kit) kit.appendChild(comIcone("li", "", KIT_ICONES[item] || "certo", item));
-    partes.push(secao("Kit", kit));
   }
 
   const onde = enderecoLimpo(p) || (p.largada ? `${p.largada}, ${p.cidade} - ${p.uf}` : `${p.cidade} - ${p.uf}`);
@@ -1288,7 +1345,7 @@ function cartaoFoto({ p, km }) {
   li.append(miniatura(p), tituloCom(p, km), linhaOnde(p, km, true));
   const s = situacao(p);
   if (s) li.appendChild(comIcone("p", "aviso " + s, ...AVISO[s]));
-  li.append(casas(p), estrelaDe(p));
+  li.append(casas(p), linhaCompra(p), estrelaDe(p));
   return li;
 }
 let porMes = new Map();

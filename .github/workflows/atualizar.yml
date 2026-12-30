@@ -61,7 +61,7 @@ jobs:
       - name: Procurar provas novas nos sites de inscrição
         if: steps.guarda.outputs.pular != 'sim'
         continue-on-error: true
-        run: python -u descobrir.py --minutos=80
+        run: python -u descobrir.py --minutos=70
       - name: Coletar detalhes, valores, kits e fotos
         if: steps.guarda.outputs.pular != 'sim'
         run: python -u coletar.py --max-detalhes=900  # o resto fica para o dia seguinte (limite de 5 h por rodada)
@@ -75,7 +75,7 @@ jobs:
       - name: Procurar medalhas nas páginas e imagens
         if: steps.guarda.outputs.pular != 'sim'
         continue-on-error: true
-        run: python -u crawler.py --minutos=90
+        run: python -u crawler.py --minutos=105
       - name: Juntar as medalhas à lista
         if: steps.guarda.outputs.pular != 'sim'
         run: python -u coletar.py --max-detalhes=0 --max-inscricoes=0

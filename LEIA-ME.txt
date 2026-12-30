@@ -12,6 +12,9 @@ Página que lista corridas de rua e maratonas do Brasil.
   sempre à vista, com a quantidade de provas em cada opção.
 - "Mais filtros": valor, com valor, com kit e tipo de prova.
 - Abas: Abertas, Encerradas e Já aconteceram.
+- Em cada prova da lista: valor, o que vem (medalha, camiseta, garrafa) e o
+  botão Inscrição, que abre direto a página da prova.
+- Na ficha: "O que vem na inscrição", item por item.
 - Ordenar por data, menor valor ou mais perto.
 - "Perto de mim": calcula a distância no navegador; a localização nunca sai
   do aparelho.
