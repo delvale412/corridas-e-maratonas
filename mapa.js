@@ -13,7 +13,7 @@ Modelo.linha = ({ p, km }, comData) => {
   t.append(linhaValor(p));
   if (p.data_incerta && !sit) t.appendChild(criar("p", "prazo", "Data a confirmar"));
   if (sit) t.appendChild(comIcone("p", "aviso " + sit, ...AVISO[sit]));
-  else if (p.inscricoes_ate && diasAte(p.inscricoes_ate) <= 10) t.appendChild(criar("p", "prazo", textoPrazo(p)));
+  else if (abreDepois(p) || (p.inscricoes_ate && diasAte(p.inscricoes_ate) <= 10)) t.appendChild(criar("p", "prazo", textoPrazo(p)));
   li.append(t, miniatura(p), estrelaDe(p));
   return li;
 };
@@ -335,7 +335,7 @@ Modelo.semFoto = (p) => {
       cam.x -= inercia.x * dt / cam.z; cam.y -= inercia.y * dt / cam.z;
       const k = Math.exp(-4.6 * dt); inercia.x *= k; inercia.y *= k;
       Object.assign(alvo, prender(cam));
-      if (Math.hypot(inercia.x, inercia.y) < 12) { inercia = null; contarArea(); }
+      if (Math.hypot(inercia.x, inercia.y) < 12) { inercia = null; voltarAoPais(); contarArea(); }
       vivo = true;
     }
     agrupar();
@@ -600,6 +600,14 @@ Modelo.semFoto = (p) => {
     const k = voo ? alvo : cam, f = folgas(), a = [(f.e - 20 - W / 2) / k.z + k.x, (f.t - 20 - H / 2) / k.z + k.y, (W - f.d + 20 - W / 2) / k.z + k.x, (H - f.b + 20 - H / 2) / k.z + k.y];
     return [lonDe(a[0]), latDe(a[3]), lonDe(a[2]), latDe(a[1])].map((v) => Math.round(v * 1000) / 1000);
   }
+  function voltarAoPais() { // o mapa foi solto no mar: volta até a cidade mais próxima
+    const f = folgas(), z = cam.z, x0 = cam.x + (f.e - W / 2) / z, x1 = cam.x + (W - f.d - W / 2) / z, y0 = cam.y + (f.t - H / 2) / z, y1 = cam.y + (H - f.b - H / 2) / z;
+    let perto = null, dist = Infinity;
+    for (const o of todas) { const dx = o.x < x0 ? o.x - x0 : o.x > x1 ? o.x - x1 : 0, dy = o.y < y0 ? o.y - y0 : o.y > y1 ? o.y - y1 : 0, d = Math.hypot(dx, dy); if (!d) return; if (d < dist) { dist = d; perto = [dx, dy]; } }
+    if (!perto) return;
+    const mx = Math.min(140 / z, (x1 - x0) / 3), my = Math.min(140 / z, (y1 - y0) / 3); // um pouco para dentro
+    voar(prender({ z, x: cam.x + perto[0] + Math.sign(perto[0]) * mx, y: cam.y + perto[1] + Math.sign(perto[1]) * my }), 380);
+  }
   let areaN = null;
   function contarArea() {
     const largo = !estreito(), valendo = livre && (largo || Modelo.atual !== "lista") && cidades.length;
@@ -634,6 +642,7 @@ Modelo.semFoto = (p) => {
     voar(prender({ z, x: mx - (x - W / 2) / z, y: my - (y - H / 2) / z }), dura);
   }
   const dedos = new Map();
+  let volteando = 0;
   let gesto = null, ultimoToque = null;
   const local = (ev) => { const b = tela.getBoundingClientRect(); return [ev.clientX - b.left, ev.clientY - b.top]; };
   const pinca = () => { const [a, b] = [...dedos.values()]; return { x: (a[0] + b[0]) / 2, y: (a[1] + b[1]) / 2, d: Math.max(10, Math.hypot(a[0] - b[0], a[1] - b[1])) }; };
@@ -658,7 +667,7 @@ Modelo.semFoto = (p) => {
       gesto.p = n;
     } else {
       if (!gesto.andou) { if (Math.hypot(x - gesto.x, y - gesto.y) < 7) return; gesto.andou = true; mexeu(); tela.classList.add("pegando"); }
-      const dt = Math.max(1, ev.timeStamp - gesto.t) / 1000;
+      const dt = Math.max(8, ev.timeStamp - gesto.t) / 1000;
       gesto.vx = gesto.vx * 0.6 + (x - ax) / dt * 0.4; gesto.vy = gesto.vy * 0.6 + (y - ay) / dt * 0.4; gesto.t = ev.timeStamp;
       cam.x -= (x - ax) / cam.z; cam.y -= (y - ay) / cam.z;
     }
@@ -673,7 +682,7 @@ Modelo.semFoto = (p) => {
     tela.classList.remove("pegando");
     if (!g || ev.type === "pointercancel") return contarArea();
     if (g.andou) {
-      if (!parado.matches && ev.timeStamp - g.t < 60 && Math.hypot(g.vx, g.vy) > 120) { inercia = { x: g.vx, y: g.vy }; acordar(); }
+      if (!parado.matches && ev.timeStamp - g.t < 60 && Math.hypot(g.vx, g.vy) > 120) { const k = Math.min(1, 1500 / Math.hypot(g.vx, g.vy)); inercia = { x: g.vx * k, y: g.vy * k }; acordar(); } else voltarAoPais(); // embalo com limite: um puxão não joga o mapa para longe
       return contarArea();
     }
     const o = debaixo(g.x, g.y, ev.pointerType === "mouse"), agora = ev.timeStamp;
@@ -690,7 +699,7 @@ Modelo.semFoto = (p) => {
   tela.addEventListener("wheel", (ev) => { ev.preventDefault(); const [x, y] = local(ev); aproximar(Math.exp(-Math.max(-240, Math.min(240, ev.deltaY * (ev.deltaMode ? 30 : 1))) * (ev.ctrlKey ? 0.008 : 0.0028)), x, y, 200); }, { passive: false });
   tela.addEventListener("keydown", (ev) => {
     const passo = { ArrowLeft: [-90, 0], ArrowRight: [90, 0], ArrowUp: [0, -90], ArrowDown: [0, 90] }[ev.key];
-    if (passo) { ev.preventDefault(); mexeu(); voar(prender({ z: alvo.z, x: alvo.x + passo[0] / alvo.z, y: alvo.y + passo[1] / alvo.z }), 200); }
+    if (passo) { ev.preventDefault(); mexeu(); voar(prender({ z: alvo.z, x: alvo.x + passo[0] / alvo.z, y: alvo.y + passo[1] / alvo.z }), 200); clearTimeout(volteando); volteando = setTimeout(voltarAoPais, 700); }
     else if (ev.key === "+" || ev.key === "=") aproximar(1.7);
     else if (ev.key === "-") aproximar(1 / 1.7);
   });

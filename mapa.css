@@ -336,7 +336,8 @@ body:not([data-modo="inicio"]) .chamada { grid-template-rows: 0fr; opacity: 0; }
 .numero strong { font-size: 1.75rem; font-weight: 700; font-stretch: 78%; letter-spacing: -.01em; line-height: 1; }
 .numero small { color: var(--sobre-suave); }
 .numeros .numero[aria-pressed="true"], .numeros .numero[aria-pressed="true"] small { color: var(--ouro-texto); }
-.numero.vaga { opacity: .55; }
+.numero.vaga { opacity: 1; }
+.numero.vaga strong { opacity: .6; }
 .alto .data.vaga { opacity: 1; background: none; box-shadow: inset 0 0 0 1px var(--sobre-linha); color: var(--sobre-suave); }
 #ver-area { box-shadow: 0 6px 24px var(--sombra-mapa); min-height: 48px; background: var(--ouro); color: var(--ouro-texto); }
 /* números de prova: estreitos e fortes, como no peito do corredor */
@@ -479,3 +480,5 @@ body:not([data-modo="inicio"]) .chamada { grid-template-rows: 0fr; opacity: 0; }
 }
 .fechadas { margin: 28px 0 8px; }
 .fechadas h3 { padding-bottom: 8px; border-bottom: 1px solid var(--linha); font-size: 1.1875rem; font-weight: 650; letter-spacing: -.015em; }
+/* contagem comprida quebra em duas linhas em vez de empurrar o botão */
+@media (max-width: 1099px) { .contagem { min-width: 0; white-space: normal; line-height: 1.12; } .puxador .botao { flex: none; } }

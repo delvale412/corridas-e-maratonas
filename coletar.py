@@ -726,6 +726,25 @@ def _prazo_inscricao(plano, data_prova):
     return max(validas) if validas else None
 
 
+def _abertura(plano, data_prova):
+    """Dia em que a venda para todos começa, quando ainda vai abrir ("público geral: de 20/01")."""
+    if not data_prova:
+        return None
+    hoje, prova, datas = hoje_brasil(), date.fromisoformat(data_prova), []
+    for m in re.finditer(r"(?:publico geral\s*:?\s*(?:de|a partir de)|inscric\w* (?:abrem?|iniciam?|comecam?|a partir de|abertas a partir de)(?: em| no dia| dia)?|"
+                         r"abertura das inscric\w*\s*:?(?: em| no dia| dia)?)\s+(\d{1,2})/(\d{1,2})(?:/(\d{4}|\d\d))?\b", plano):
+        ano = int(m[3]) + (2000 if len(m[3]) == 2 else 0) if m[3] else hoje.year
+        try:
+            dia = date(ano, int(m[2]), int(m[1]))
+            if not m[3] and dia < hoje - timedelta(days=180):
+                dia = date(ano + 1, int(m[2]), int(m[1]))
+        except ValueError:
+            continue
+        datas.append(dia)
+    # se alguma data de venda já chegou, já está aberta
+    return min(datas) if datas and hoje < min(datas) < prova else None
+
+
 def _encerrada(plano, t, fechado):
     if fechado:
         return True
@@ -866,6 +885,9 @@ def analisar_inscricao(t, url, nome="", data_prova=""):
     prazo = _prazo_inscricao(plano, data_prova)
     if prazo:
         info["inscricoes_ate"] = prazo.isoformat()
+    abre = _abertura(plano, data_prova)
+    if abre:
+        info["inscricoes_de"] = abre.isoformat()
     if _encerrada(plano, t, fechado) or (prazo and prazo < hoje_brasil()):
         info["encerradas"] = True
     if _cancelada(plano, t, data_prova):
@@ -979,7 +1001,7 @@ def completar_inscricoes(provas, limite=None):
         c = cache.get(p["id"], {})
         if c.get("site") != p.get("site"):
             continue
-        for campo in ("preco_min", "preco_max", "gratuita", "encerradas", "cancelada", "inscricoes_ate",
+        for campo in ("preco_min", "preco_max", "gratuita", "encerradas", "cancelada", "inscricoes_ate", "inscricoes_de",
                       "kit", "medalha_foto", "kit_foto", "cartaz", "instagram", "endereco",
                       "local_lat", "local_lon"):
             if campo in ("medalha_foto", "kit_foto") and c.get("versao", 1) < 6:

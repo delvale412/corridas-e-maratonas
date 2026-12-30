@@ -264,6 +264,7 @@ function tiposDa(p) {
     t.unshift("triatlo");
     p.faixas = [...p.faixas.filter((f) => f !== "outras"), "triatlo", ...(/iron ?man|ironkids|\b70\.3\b/.test(nome) ? ["ironman"] : [])];
   }
+  for (const k of p.km || []) { const x = Busca.exata(k); if (x && !p.faixas.includes(x)) p.faixas.push(x); } // "15 km" acha as de 15 km
   p._tipos = t;
   return t;
 }
@@ -621,7 +622,7 @@ function fatos(p, km) {
     [lugar && !semAcento(lugar).includes(semAcento(p.cidade)) ? `${p.cidade} – ${p.uf}` : "", km ? `a ${Math.round(km)} km de ${estado.lugar && estado.lugar.cidade || "você"}` : ""].filter(Boolean).join(" · "));
   if (p.horario) linha("relogio", "Horário", p.horario);
   if (p.distancias && !(p.km || []).length) linha("numero", "Distâncias", p.distancias);
-  if (p.inscricoes_ate && !situacao(p)) linha("relogio", "Inscrições", textoPrazo(p).replace(/^Inscrições /, "").replace(/^./, (c) => c.toUpperCase()));
+  if ((p.inscricoes_ate || abreDepois(p)) && !situacao(p)) linha("relogio", "Inscrições", textoPrazo(p).replace(/^Inscrições /, "").replace(/^./, (c) => c.toUpperCase()));
   if (p.organizador) linha("gente", "Organização", p.organizador);
   return dl.childElementCount ? dl : null;
 }
@@ -642,6 +643,7 @@ function abrirFicha(p, km, sozinha) {
   tempo.setAttribute("role", "status");
   const acoes = criar("div", "acoes"), falta = diasAte(p.data), guardar = estrelaDe(p);
   guardar.append(criar("span", "", "Favoritar"));
+  guardar.setAttribute("aria-label", `Favoritar ${p.nome}`);
   acoes.append(guardar);
   if (!sit && !p.data_incerta) acoes.appendChild(botaoAcao("agenda", "Agenda", () => baixarAgenda(p)));
   const comp = botaoAcao("enviar", "Enviar", () => compartilhar(p, comp));
@@ -687,7 +689,7 @@ function abrirFicha(p, km, sozinha) {
   pe.replaceChildren();
   const valor = criar("div", "pe-valor");
   if (preco) valor.append(criar("strong", "", preco));
-  const obs = sit ? (sit === "cancelada" ? "" : AVISO[sit][1]) : p.inscricoes_ate ? textoPrazo(p)
+  const obs = sit ? (sit === "cancelada" ? "" : AVISO[sit][1]) : p.inscricoes_ate || abreDepois(p) ? textoPrazo(p)
     : preco && p.preco_max && p.preco_max !== p.preco_min ? "Varia por distância, kit ou lote" : preco ? "" : site ? "Valor no site da prova" : "Link de inscrição ainda não encontrado";
   if (obs) valor.append(criar("small", "", obs));
   pe.appendChild(valor);
@@ -702,7 +704,7 @@ function abrirFicha(p, km, sozinha) {
   }
   corpo.scrollTop = 0;
   marcarEscolhida();
-  if (telaLarga.matches && !sozinha) mostrarInteira(p.id);
+  if (telaLarga.matches && !sozinha) { mostrarInteira(p.id); corpo.focus({ preventScroll: true }); } // o teclado segue dentro da prova; Esc volta à lista
   if (Modelo.aoAbrir) Modelo.aoAbrir(p);
 }
 // no computador, fechar a ficha que fica ao lado
@@ -785,6 +787,7 @@ function periodo() { // [desde, até] do filtro rápido de datas
   if (q === "fds") return fimDeSemana();
   if (q === "7" || q === "30") return [hojeISO(), somarDias(hojeISO(), Number(q))];
   if (/^\d{4}-\d\d-\d\d$/.test(q)) return [q, somarDias(q, 1)];
+  if (q[0] === "d") return [q.slice(1), q.slice(1)]; // um dia só
   return null;
 }
 function kmAte(p, l = estado.lugar) {
@@ -845,12 +848,12 @@ function textoFds(sab) {
 function nomeLugar(l = estado.lugar) {
   return !l ? "" : l.tipo === "uf" ? UF_NOMES[l.uf] : l.tipo === "cidade" ? `${l.cidade} – ${l.uf}` : l.tipo === "area" ? "Área do mapa" : "Perto de mim";
 }
-function textoQuando() {
-  const q = estado.quando;
+function textoQuando(q = estado.quando, mes = estado.mes) {
   if (q === "fds") return "Este fim de semana";
   if (q === "7" || q === "30") return `Próximos ${q} dias`;
+  if (q[0] === "d") { const x = partesData(q.slice(1)), n = diasAte(q.slice(1)); return (n === 0 ? "Hoje, " : n === 1 ? "Amanhã, " : "") + `${x.d} de ${MESES[x.m - 1]}`; }
   if (q) return textoFds(q);
-  return estado.mes ? nomeMes(estado.mes) : "";
+  return mes ? nomeMes(mes) : "";
 }
 const NOME_FAIXA = { "5K": "5K", "10K": "10K", "21K": "21K", "42K": "42K", triatlo: "Triatlo", ironman: "Ironman", outras: "Outras distâncias" };
 const NOME_SO = { medalha: "Com foto da medalha", valor: "Com valor", kit: "Com kit", favoritas: "Favoritas" };
@@ -901,14 +904,17 @@ function lerEndereco() {
   } else if (UF_NOMES[uf]) estado.lugar = { tipo: "uf", uf };
   const area = (q.get("area") || "").split(",").map(Number);
   if (area.length === 4 && area.every(Number.isFinite)) estado.lugar = { tipo: "area", caixa: area };
-  if (/^\d{4}-\d\d$/.test(q.get("mes") || "")) estado.mes = q.get("mes");
-  if (/^(fds|7|30|\d{4}-\d\d-\d\d)$/.test(q.get("quando") || "")) estado.quando = q.get("quando");
+  // link antigo com data que já passou: abre sem a data, em vez de vazio
+  const velha = (v) => q.get("ver") !== "realizadas" && v < hojeISO().slice(0, v.length);
+  const mes = q.get("mes") || "", quando = q.get("quando") || "";
+  if (/^\d{4}-(0[1-9]|1[0-2])$/.test(mes) && !velha(mes)) estado.mes = mes;
+  if (/^(fds|7|30)$/.test(quando) || (/^d?\d{4}-\d\d-\d\d$/.test(quando) && !isNaN(new Date(quando.replace("d", ""))) && !velha(somarDias(quando.replace("d", ""), quando[0] === "d" ? 0 : 1)))) estado.quando = quando;
   estado.texto = (q.get("q") || "").slice(0, 80);
-  if (["0", "50", "100", "150", "250"].includes(q.get("valor"))) estado.valor = q.get("valor");
+  if (/^\d{1,4}$/.test(q.get("valor") || "")) estado.valor = String(Number(q.get("valor")));
   if (["preco"].includes(q.get("ordem"))) estado.ordem = "preco";
   if (["encerradas", "realizadas"].includes(q.get("ver"))) estado.aba = q.get("ver");
   if (["fotos", "galeria"].includes(q.get("vista"))) estado.vista = "fotos";
-  lista("dist").filter((x) => NOME_FAIXA[x]).forEach((x) => estado.faixas.add(x));
+  lista("dist").filter((x) => NOME_FAIXA[x] || /^[1-9]\d{0,2}K$/.test(x)).forEach((x) => estado.faixas.add(x));
   lista("tipo").filter((x) => rotuloTipo[x]).forEach((x) => estado.tipos.add(x));
   lista("so").filter((x) => NOME_SO[x]).forEach((x) => estado.so.add(x));
 }
@@ -948,7 +954,7 @@ function destacar(i) {
 const nProvas = (n) => (n === 1 ? "1 prova" : `${inteiro.format(n)} provas`);
 function descrever(r) { // "Meia maratona · Curitiba – PR · março"
   return [r.texto && `“${r.texto}”`, ...r.faixas.map((f) => ({ "21K": "Meia maratona", "42K": "Maratona", triatlo: "Triatlo", ironman: "Ironman" }[f] || f)), ...r.tipos.map((t) => rotuloTipo[t]),
-    r.gratis && "Grátis", r.lugar && nomeLugar(r.lugar), r.mes && nomeMes(r.mes), r.quando && "este fim de semana"].filter(Boolean).join(" · ");
+    r.gratis && "Grátis", r.valor && `Até R$ ${r.valor}`, r.lugar && nomeLugar(r.lugar), (r.mes || r.quando) && textoQuando(r.quando, r.mes)].filter(Boolean).join(" · ");
 }
 function trocaDe(r) { // como o estado fica depois de aceitar a frase escrita
   const t = { texto: r.texto, lugar: r.lugar || estado.lugar };
@@ -957,7 +963,7 @@ function trocaDe(r) { // como o estado fica depois de aceitar a frase escrita
   if (r.tipos.length) t.tipos = new Set(r.tipos);
   if (r.mes) Object.assign(t, { mes: r.mes, quando: "" });
   if (r.quando) Object.assign(t, { quando: r.quando, mes: "" });
-  if (r.gratis) t.valor = "0";
+  if (r.gratis) t.valor = "0"; else if (r.valor) t.valor = r.valor;
   return t;
 }
 function contarCom(troca) { // conta como ficaria, sem mudar a tela
@@ -995,15 +1001,18 @@ function sugerir() {
     let r = Busca.interpretar(texto, estado.indice, hoje), corrigido = "";
     const cidades = Busca.cidadesCom(texto, estado.indice, 4), ufs = Busca.estadosCom(texto);
     const vale = (x) => Busca.partes(x) || (x.texto && contarCom({ ...trocaDe(x) }));
-    if (!cidades.length && !ufs.length) {
+    if (!cidades.length && !ufs.length && !(Busca.partes(r) && !r.texto)) { // já entendeu tudo: não há o que corrigir
       const c = Busca.corrigir(texto, estado.vocabulario);
       if (c) { const rc = Busca.interpretar(c, estado.indice, hoje); if (vale(rc)) { r = rc; corrigido = c; } }
     }
     const soLugar = Busca.partes(r) === 1 && r.lugar && !r.texto;
     if (Busca.partes(r) && !soLugar) {
-      const t = trocaDe(r);
-      grupos.push([corrigido ? "Você quis dizer" : "", [{ ic: "busca", titulo: descrever(r), sub: "", n: contarCom(t), agir: () => aplicar(t) }]]);
+      const opcao = (x) => { const t = trocaDe(x); return { ic: "busca", titulo: descrever(x), sub: "", n: contarCom(t), agir: () => aplicar(t) }; };
+      let o = opcao(r);
+      if (!o.n && r.texto) { const semPalavra = opcao({ ...r, texto: "" }); if (semPalavra.n) o = semPalavra; } // uma palavra a mais não pode zerar a busca
+      grupos.push([corrigido ? "Você quis dizer" : "", [o]]);
     }
+    if (/(^|\s)(perto|proxim[oa]s?)(\s+d[eo]|$)/.test(semAcento(texto))) grupos.push(["", [{ ic: "mira", titulo: "Perto de mim", sub: "", agir: () => { el.busca.value = ""; fecharSugestoes(); pertoDeMim(); } }]]);
     const lugares = [];
     if (soLugar && r.lugar.tipo === "uf") lugares.push(opcaoLugar(r.lugar, "Estado inteiro", contarCom({ lugar: r.lugar, texto: "" })));
     if (soLugar && r.lugar.tipo === "cidade" && !cidades.some((c) => c.nome === r.lugar.cidade && c.uf === r.lugar.uf)) { // apelido: "bh", "floripa"
@@ -1030,6 +1039,8 @@ function sugerir() {
       const n = contarCom(soAqui);
       if (achadas.length > 1 && n > 1) itens.unshift({ ic: "busca", titulo: `Todas com “${nome}”`, sub: "", n, agir: () => aplicar(soAqui) });
       grupos.push(["Provas", itens]);
+      const g = grupos[0]; // a frase não daria nada, mas há prova com esse nome: ela vem primeiro
+      if (g[0] !== "Provas" && g[1][0].n === 0 && g[1].length === 1) grupos.push(grupos.shift());
     }
   }
   const filhos = [];
@@ -1150,12 +1161,14 @@ let mesesAbertos = false;
 function arrumarMeses() {
   const b = $("mais-meses"), q = el.quando;
   q.classList.remove("todos");
+  q.scrollTop = 0;
   const cabe = q.scrollHeight <= q.clientHeight + 2, sel = q.querySelector('[aria-pressed="true"]'), topo = q.firstElementChild;
   const escondido = sel && sel.offsetTop > topo.offsetTop + 4;
   const abrir = !cabe && (mesesAbertos || escondido);
   q.classList.toggle("todos", !!abrir);
   b.hidden = cabe;
   b.setAttribute("aria-expanded", String(!!abrir));
+  for (const x of q.children) x.inert = !cabe && !abrir && x.offsetTop > topo.offsetTop + 4; // mês escondido não recebe o Tab
 }
 $("mais-meses").addEventListener("click", () => { mesesAbertos = $("mais-meses").getAttribute("aria-expanded") !== "true"; arrumarMeses(); });
 addEventListener("resize", () => arrumarMeses());
@@ -1175,7 +1188,8 @@ function mostrarQuando() {
   const anoAtual = new Date().getFullYear();
   for (const ym of [...todos].sort()) {
     const [a, m] = ym.split("-").map(Number);
-    const nome = MESES[m - 1].slice(0, 3) + (m === 1 || filhos.length === 0 || a < anoAtual ? ` ${a}` : "");
+    const repete = [...todos].some((x) => x !== ym && x.slice(5) === ym.slice(5)); // dezembro deste ano e do outro
+    const nome = MESES[m - 1].slice(0, 3) + (m === 1 || repete || filhos.length === 0 || a < anoAtual ? ` ${a}` : "");
     filhos.push(botaoData(nome, porMes[ym] || 0, estado.mes === ym && !estado.quando || (/^\d{4}/.test(estado.quando) && estado.mes === ym), { mes: ym }));
   }
   el.quando.replaceChildren(...filhos);
@@ -1202,6 +1216,8 @@ function mostrarQuando() {
   el.semanas.hidden = !semanas.length;
   el.semanas.replaceChildren(criar("span", "", "Fim de semana"), ...semanas);
 }
+// entre as que vêm e as que já foram, a data escolhida não serve: sai junto
+const soltaData = (aba) => (aba === "realizadas") !== (estado.aba === "realizadas");
 function mostrarEscolhas() {
   const itens = escolhas().slice(estado.lugar ? 1 : 0).filter(([t]) => t !== NOME_SO.favoritas); // o lugar já aparece no campo de busca, e as favoritas têm botão próprio
   el.ativos.hidden = !itens.length;
@@ -1215,8 +1231,8 @@ function mostrarEscolhas() {
   }));
   if (itens.length + (estado.lugar ? 1 : 0) > 1) el.ativos.appendChild(botaoAcao("", "Limpar tudo", () => { limparTudo(); mudou(); el.lista.focus({ preventScroll: true }); }, "ativo limpa"));
   // situação, com quantas há em cada uma
-  const t = criarTeste({ aba: true }), n = { abertas: 0, encerradas: 0, realizadas: 0 };
-  for (const p of estado.provas) if (t(p)) n[p._aba]++;
+  const t = criarTeste({ aba: true }), semData = criarTeste({ aba: true, quando: true }), n = { abertas: 0, encerradas: 0, realizadas: 0 };
+  for (const p of estado.provas) if (p._aba && (soltaData(p._aba) ? semData : t)(p)) n[p._aba]++;
   el.situacoes.hidden = estado.so.has("favoritas");
   const nomes = { abertas: "Abertas", encerradas: "Encerradas", realizadas: "Já aconteceram" };
   el.situacoes.querySelectorAll("button").forEach((b) => {
@@ -1260,7 +1276,9 @@ function criarTipos() {
 }
 
 // ---------- lista ----------
+const abreDepois = (p) => p.inscricoes_de && p.inscricoes_de > hojeISO();
 function textoPrazo(p) {
+  if (abreDepois(p)) { const [, m, d] = p.inscricoes_de.split("-"); return `Inscrições abrem em ${d}/${m}`; }
   const [, m, d] = p.inscricoes_ate.split("-").map(Number);
   return diasAte(p.inscricoes_ate) === 0 ? "Inscrições só até hoje" : `Inscrições até ${p2(d)}/${p2(m)}`;
 }
@@ -1316,6 +1334,7 @@ function miniatura(p, pular = 0) {
 }
 function tituloCom(p, km) {
   const h = criar("h4"), a = criar("a", "abrir", p.nome);
+  if (estado.vista === "fotos" || estado.ordem !== "data") { h.setAttribute("role", "heading"); h.setAttribute("aria-level", "3"); } // sem o título do mês em cima
   a.href = "?prova=" + encodeURIComponent(p.id);
   a.addEventListener("click", (ev) => abrirPeloLink(ev, p, km));
   h.appendChild(a);
@@ -1337,7 +1356,7 @@ function linhaProva({ p, km }, comData) {
   const texto = criar("div", "texto");
   texto.append(tituloCom(p, km), linhaOnde(p, km, comData));
   if (sit) texto.appendChild(comIcone("p", "aviso " + sit, ...AVISO[sit]));
-  else if (p.inscricoes_ate && diasAte(p.inscricoes_ate) <= 10) texto.appendChild(criar("p", "prazo", textoPrazo(p)));
+  else if (abreDepois(p) || (p.inscricoes_ate && diasAte(p.inscricoes_ate) <= 10)) texto.appendChild(criar("p", "prazo", textoPrazo(p)));
   const valor = criar("p", "valor");
   if (p.preco_min != null) {
     if (p.preco_max != null && p.preco_max !== p.preco_min) valor.append(criar("small", "", "a partir de"));
@@ -1434,7 +1453,7 @@ function semResultado() {
 function fechadasDaBusca() {
   if (estado.aba !== "abertas" || estado.so.has("favoritas") || !escolhas().length) return [];
   const t = criarTeste({}, { aba: "encerradas" }), hoje = hojeISO();
-  return estado.provas.filter((p) => !p._junto && p.data > hoje && t(p)).sort((a, b) => (a.data < b.data ? -1 : 1));
+  return estado.provas.filter((p) => !p._junto && p.data >= hoje && t(p)).sort((a, b) => (a.data < b.data ? -1 : 1));
 }
 function blocoFechadas(lista) {
   const s = criar("section", "fechadas"), ul = criar("ul");
@@ -1453,8 +1472,10 @@ function desenhar() {
   let r = filtrar();
   const fotos = estado.vista === "fotos";
   if (fotos) r = r.filter((x) => fotosDa(x.p).length);
-  const total = nProvas(r.length) + (fotos ? " com foto" : "");
-  el.contagem.textContent = estado.so.has("favoritas") ? (r.length === 1 ? "1 favorita" : `${r.length} favoritas`) : total;
+  const total = nProvas(r.length) + (fotos ? " com foto" : ""), esgotadas = estado.aba === "abertas" ? r.filter((x) => x.p._junto).length : 0;
+  el.contagem.textContent = estado.so.has("favoritas") ? (r.length === 1 ? "1 favorita" : `${r.length} favoritas`)
+    : !esgotadas || r.length >= 60 ? total
+      : `${total}${esgotadas < r.length ? `, ${esgotadas}` : ""} ${esgotadas === 1 ? "esgotada" : "esgotadas"}`;
   el.contagem.dataset.busca = el.contagem.textContent; // o mapa do celular troca o texto e depois devolve este
   $("ver-provas").textContent = r.length ? `Ver ${total}` : "Nenhuma prova";
   const mostrar = r.slice(0, estado.mostrando);
@@ -1497,7 +1518,7 @@ document.addEventListener("click", (ev) => {
   if (!b) return;
   const alterna = (conj, v) => { if (conj.has(v)) conj.delete(v); else conj.add(v); };
   const { faixa, so, tipo, quando, mes, valor, aba } = b.dataset;
-  if (aba) { estado.aba = aba; estado.mes = ""; estado.quando = ""; }
+  if (aba) { if (soltaData(aba)) { estado.mes = ""; estado.quando = ""; } estado.aba = aba; }
   else {
     if (so === "favoritas") verFavoritas(!estado.so.has(so));
     else if (faixa) alterna(estado.faixas, faixa);
@@ -1549,6 +1570,7 @@ function semRepetidas(provas) {
     vistas.set(k, fica);
     sobra.add(sai);
     trocadas.set(sai.id, fica.id);
+    if (estado.favoritas.has(sai.id)) { estado.favoritas.delete(sai.id); estado.favoritas.add(fica.id); salvarFavoritas(); }
   }
   return provas.filter((p) => !sobra.has(p));
 }

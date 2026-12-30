@@ -18,7 +18,7 @@
     rio: ["rio de janeiro", "RJ"], bh: ["belo horizonte", "MG"], sampa: ["sao paulo", "SP"], poa: ["porto alegre", "RS"],
     floripa: ["florianopolis", "SC"], bsb: ["brasilia", "DF"], cwb: ["curitiba", "PR"], ssa: ["salvador", "BA"],
     jampa: ["joao pessoa", "PB"], bc: ["balneario camboriu", "SC"], sjc: ["sao jose dos campos", "SP"],
-    minas: [null, "MG"],
+    minas: [null, "MG"], foz: ["foz do iguacu", "PR"], jf: ["juiz de fora", "MG"], ribeirao: ["ribeirao preto", "SP"],
   };
   const TIPOS = {
     trail: "trail", trilha: "trail", trilhas: "trail", montanha: "trail", noturna: "noturna", noturnas: "noturna",
@@ -34,6 +34,38 @@
     return null;
   }
 
+  // 5, 10, 21 e 42 têm botão; as outras valem pela distância certa ("15K")
+  const DE_BOTAO = [5, 10, 21, 42];
+  const exata = (km) => { const r = Math.floor(km + 0.25); return r > 0 && !DE_BOTAO.includes(r) ? r + "K" : null; };
+  const soma = (iso, n) => { const [a, m, d] = iso.split("-").map(Number); return new Date(Date.UTC(a, m - 1, d + n)).toISOString().slice(0, 10); };
+  const diaDaSemana = (iso) => new Date(iso + "T00:00:00Z").getUTCDay();
+
+  // tira da frase o que fala de data e de valor: "hoje", "21/04", "próximo fim de semana", "até 100 reais"
+  function dataEValor(frase, hoje, r) {
+    let t = " " + frase + " ";
+    const sai = (re, f) => { t = t.replace(re, (...m) => (f(m) === false ? m[0] : " ")); };
+    const domingo = soma(hoje, (7 - diaDaSemana(hoje)) % 7), [ano, mes] = hoje.split("-").map(Number);
+    const dia = (d, m, a) => {
+      const dd = String(d).padStart(2, "0"), mm = String(m).padStart(2, "0"), faz = (x) => `${x}-${mm}-${dd}`;
+      let iso = faz(a ? (a < 100 ? 2000 + a : a) : ano);
+      if (!a && iso < hoje) iso = faz(ano + 1);
+      const v = new Date(iso + "T00:00:00Z");
+      if (isNaN(v) || v.toISOString().slice(0, 10) !== iso) return false;
+      r.quando = "d" + iso;
+    };
+    sai(/\s(\d{1,2})\/(\d{1,2})(?:\/(\d{4}|\d\d))?(?=\s)/, (m) => dia(+m[1], +m[2], m[3] && +m[3]));
+    sai(new RegExp(`\\s(\\d{1,2})[ºo°]? de (${MESES.join("|")})(?: de (\\d{4}))?(?=\\s)`), (m) => dia(+m[1], MESES.indexOf(m[2]) + 1, m[3] && +m[3]));
+    sai(/\s(?:proximo|outro) (?:fim|final) de semana(?=\s)/, () => { r.quando = soma(domingo, 6); });
+    sai(/\s(?:n?este|n?esse) (?:fim|final) de semana(?=\s)/, () => { r.quando = "fds"; });
+    sai(/\s(?:(?:proxima|n?esta|n?essa) semana|semana que vem|proximos 7 dias)(?=\s)/, () => { r.quando = "7"; });
+    sai(/\sproximos 30 dias(?=\s)/, () => { r.quando = "30"; });
+    sai(/\s(?:proximo mes|mes que vem)(?=\s)/, () => { r.mes = mes === 12 ? `${ano + 1}-01` : `${ano}-${String(mes + 1).padStart(2, "0")}`; });
+    sai(/\sn?est?s?e mes(?=\s)/, () => { r.mes = hoje.slice(0, 7); });
+    sai(/\s(hoje|amanha|sabado|domingo)(?=\s)/, ([, w]) => { r.quando = "d" + (w === "hoje" ? hoje : w === "amanha" ? soma(hoje, 1) : w === "domingo" ? domingo : soma(hoje, (13 - diaDaSemana(hoje)) % 7)); });
+    sai(/\sate (r\$ ?)?(\d{1,4})(?:,00)?( reais| real)?(?=\s)/, (m) => { if (!m[1] && !m[3]) return false; r.valor = String(+m[2]); });
+    return t.trim();
+  }
+
   // cidades: [[nome, UF, lat, lon, quantas provas], ...]
   function indice(cidades) {
     const porNome = new Map();
@@ -47,8 +79,8 @@
   }
 
   function interpretar(texto, ind, hoje) {
-    let t = palavras(texto);
-    const r = { lugar: null, faixas: [], tipos: [], mes: "", quando: "", gratis: false, texto: "" };
+    const r = { lugar: null, faixas: [], tipos: [], mes: "", quando: "", valor: "", gratis: false, texto: "" };
+    let t = palavras(dataEValor(norm(texto).replace(/\s+/g, " ").trim(), hoje, r));
     const tirar = (i, n) => t.splice(i, n, null);
 
     // 1) lugar: cidade (nome mais comprido primeiro), depois estado
@@ -110,7 +142,7 @@
       const w = t[i];
       if (!w) continue;
       const km = w.match(/^(\d+(?:[.,]\d+)?)k$/);
-      const f = km && faixaDe(Number(km[1].replace(",", ".")));
+      const n = km && Number(km[1].replace(",", ".")), f = km && (exata(n) || faixaDe(n));
       if (f) { r.faixas.push(f); t[i] = null; }
       else if (w === "meia" || w === "meias") {
         r.faixas.push("21K");
@@ -124,10 +156,12 @@
     }
     r.faixas = [...new Set(r.faixas)];
     r.tipos = [...new Set(r.tipos)];
-    r.texto = t.filter((w) => w && !VAZIAS.has(w) && !/^20\d\d$/.test(w)).join(" ");
+    r.texto = t.filter((w) => w && !VAZIAS.has(w) && !/^20\d\d$/.test(w) && !(w === "capital" && r.lugar)).join(" ");
+    // número sozinho é distância: "42 curitiba"; "21ª" é edição
+    if (!r.faixas.length && /^([35678]|1[0256]|18|21|25|30|42|50|100)$/.test(r.texto) && !/\d\s*[ªº°]/.test(texto)) { r.faixas.push(exata(+r.texto) || r.texto + "K"); r.texto = ""; }
     return r;
   }
-  const partes = (r) => (r.lugar ? 1 : 0) + r.faixas.length + r.tipos.length + (r.mes ? 1 : 0) + (r.quando ? 1 : 0) + (r.gratis ? 1 : 0);
+  const partes = (r) => (r.lugar ? 1 : 0) + r.faixas.length + r.tipos.length + (r.mes ? 1 : 0) + (r.quando ? 1 : 0) + (r.gratis ? 1 : 0) + (r.valor ? 1 : 0);
 
   // cada palavra precisa ser o começo de alguma palavra da prova
   function bate(textoNorm, termos) { return termos.every((w) => textoNorm.includes(" " + w)); }
@@ -194,6 +228,6 @@
     return Object.entries(UFS).filter(([s, nome]) => s === q || nome.startsWith(q)).map(([s]) => s.toUpperCase());
   }
 
-  const api = { norm, palavras, indice, interpretar, partes, bate, termosDe, corrigir, cidadesCom, estadosCom, faixaDe };
+  const api = { norm, palavras, indice, interpretar, partes, bate, termosDe, corrigir, cidadesCom, estadosCom, faixaDe, exata };
   if (typeof module !== "undefined") module.exports = api; else raiz.Busca = api;
 })(this);

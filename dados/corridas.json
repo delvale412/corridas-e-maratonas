@@ -9,11 +9,11 @@
  "com_aviso": {
   "realizadas": 1023,
   "canceladas": 9,
-  "inscricoes_encerradas": 250
+  "inscricoes_encerradas": 249
  },
  "cobertura": {
   "com_link_inscricao": 3236,
-  "com_valor": 1981,
+  "com_valor": 1989,
   "com_kit": 2065,
   "com_foto_medalha": 484,
   "com_foto_kit": 382,
@@ -80980,7 +80980,10 @@
     1.989,
     0.989,
     0.779
-   ]
+   ],
+   "preco_min": 3400.0,
+   "preco_max": 3400.0,
+   "encerradas": true
   },
   {
    "id": "go-xbf44ba58",
@@ -108600,7 +108603,8 @@
     "https://www.instagram.com/amopacoquita/"
    ],
    "preco_min": 3200.0,
-   "preco_max": 3450.0
+   "preco_max": 3450.0,
+   "inscricoes_de": "2027-01-20"
   },
   {
    "id": "sp-65942",
