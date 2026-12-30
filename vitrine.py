@@ -63,9 +63,10 @@ def main():
     hoje = c.hoje_brasil().isoformat()
     provas = json.loads(c.SAIDA.read_text(encoding="utf-8"))["provas"]
     try:
-        vistas = json.loads(SAIDA.read_text(encoding="utf-8")).get("vistas", {})
+        anterior = json.loads(SAIDA.read_text(encoding="utf-8"))
     except (OSError, ValueError):
-        vistas = {}
+        anterior = {}
+    vistas = anterior.get("vistas", {})
     try:
         notas = json.loads(c.CACHE_CRAWLER.read_text(encoding="utf-8"))["imagens"]
     except (OSError, ValueError, KeyError):
@@ -105,6 +106,15 @@ def main():
         if maior[k] is p and vistas.get(k) and raiz(p["nome"]) not in circuitos and len(escolhidas) < MAXIMO:
             circuitos.add(raiz(p["nome"]))
             escolhidas.append({"id": p["id"], "foto": url, "caixa": vistas[k]})
+    # medalha que já estava na vitrine continua, mesmo se a foto dela sumiu da lista por uns dias
+    futuras = {p["id"]: p for p in provas if p["data"] > hoje and not p.get("cancelada") and not p.get("encerradas")}
+    for m in anterior.get("medalhas", []):
+        p = futuras.get(m["id"])
+        if (p and p.get("medalha_foto", m["foto"]) == m["foto"] and len(escolhidas) < MAXIMO
+                and raiz(p["nome"]) not in circuitos and all(m["foto"] != e["foto"] for e in escolhidas)):
+            circuitos.add(raiz(p["nome"]))
+            escolhidas.append(m)
+    escolhidas.sort(key=lambda m: futuras[m["id"]]["data"])
     usadas = {k: vistas[k] for k, _, _ in candidatas if k in vistas}
     SAIDA.write_text(json.dumps({"medalhas": escolhidas, "vistas": usadas}, ensure_ascii=False, indent=0), encoding="utf-8")
     print(f"Vitrine: {len(escolhidas)} medalhas ({len(novas)} fotos novas olhadas).")
