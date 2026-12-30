@@ -153,13 +153,14 @@ def carregar_coordenadas():
 MESES = ["janeiro", "fevereiro", "marco", "abril", "maio", "junho", "julho", "agosto",
          "setembro", "outubro", "novembro", "dezembro"]
 
-RE_LINHA = re.compile(
-    r"<td width=\"40\">(\d{2})\.(\d{2})</span></td>\s*"
-    r"<td width=\"160\">(?:<a [^>]*>)?(.*?)(?:</a>)?</td>\s*"
-    r"<td width=\"340\"><a href='mostracorrida\.asp\?escolha=(\d+)[^']*'[^>]*>(.*?)</a></td>\s*"
-    r"<td width=\"120\">(.*?)</td>",
+RE_DIA = re.compile(r'<h2 class="data-corridas">\s*(\d{2})/(\d{2})/(\d{4})\s*</h2>')
+RE_PROVA = re.compile(
+    r'<div class="corrida-cidade">(.*?)</div>.*?'
+    r'<a\s+href="corrida\.php\?codigo=(\d+)[^"]*"[^>]*>(.*?)</a>.*?'
+    r'<div class="corrida-distancia">(.*?)</div>',
     re.S,
 )
+MAX_GRUPOS = 25  # páginas por estado (os estados grandes vêm divididos)
 
 
 def faixas(km):
@@ -186,44 +187,50 @@ def analisar_distancias(texto):
     return texto, nums
 
 
-def analisar_pagina(texto, uf, hoje):
-    texto = re.sub(r"\s+", " ", texto)
-    provas, ano, mes_ant = [], hoje.year, None
-    for m in RE_LINHA.finditer(texto):
-        dia, mes = int(m.group(1)), int(m.group(2))
-        if mes_ant is None and mes < hoje.month:
-            ano += 1  # a lista começa no mês atual; mês anterior ao de hoje = ano seguinte
-        elif mes_ant is not None and mes < mes_ant:
-            ano += 1
-        mes_ant = mes
+def analisar_pagina(texto, uf):
+    """Provas de uma página do calendário: cada dia tem a data completa e a lista de provas."""
+    texto = re.sub(r"<!--.*?-->", "", texto, flags=re.S)
+    dias = list(RE_DIA.finditer(texto))
+    provas = []
+    for i, m in enumerate(dias):
         try:
-            data = date(ano, mes, dia)
+            data = date(int(m.group(3)), int(m.group(2)), int(m.group(1)))
         except ValueError:
             continue
-        cidade = html.unescape(re.sub(r"<[^>]+>", "", m.group(3))).strip()
-        nome = html.unescape(re.sub(r"<[^>]+>", "", m.group(5))).strip()
-        dist_txt, km = analisar_distancias(m.group(6))
-        provas.append({
-            "id": f"{uf.lower()}-{m.group(4)}",
-            "nome": nome,
-            "data": data.isoformat(),
-            "cidade": cidade,
-            "uf": uf,
-            "distancias": dist_txt,
-            "km": km,
-            "faixas": faixas(km),
-            "link": f"{BASE}/{uf}/mostracorrida.asp?escolha={m.group(4)}",
-        })
+        trecho = texto[m.end():dias[i + 1].start() if i + 1 < len(dias) else len(texto)]
+        for cidade, codigo, nome, distancia in RE_PROVA.findall(trecho):
+            dist_txt, km = analisar_distancias(re.sub(r"\s+", " ", distancia))
+            provas.append({
+                "id": f"{uf.lower()}-{codigo}",
+                "nome": limpar(nome, 200),
+                "data": data.isoformat(),
+                "cidade": limpar(cidade),
+                "uf": uf,
+                "distancias": dist_txt,
+                "km": km,
+                "faixas": faixas(km),
+                "link": f"{BASE}/desktop/corrida.php?codigo={codigo}",
+            })
+    return provas
+
+
+def ler_estado(uf):
+    """Lê o calendário de um estado, seguindo o "Próximas corridas" até a última página."""
+    provas, grupo = [], 1
+    while grupo <= MAX_GRUPOS:
+        url = f"{BASE}/desktop/porestado.php?uf={uf}" + (f"&grupo={grupo}" if grupo > 1 else "")
+        texto = baixar(url)
+        provas += analisar_pagina(texto, uf)
+        grupo += 1
+        if not re.search(rf"porestado\.php\?uf={uf}&(?:amp;)?grupo={grupo}\b", texto):
+            break
     return provas
 
 
 CACHE_DETALHES = SAIDA.parent / "detalhes.json"
 DIAS_VALIDADE = 10  # rebusca os detalhes de uma prova depois de tantos dias
-RE_CAMPO = re.compile(
-    r"<span class=\"tipo4\">\s*([^<:]{3,30}):\s*</span>\s*</td>\s*<td[^>]*>\s*<span class=\"tipo4\">(.*?)</span>",
-    re.S,
-)
-RE_SITE = re.compile(r"function paraonde\(\)\s*\{\s*window\.open\('[^']*?siteevento\.asp\?c=([^']+)'")
+RE_CAMPO = re.compile(r'<div class="detalhe-corrida[^"]*">.*?<strong>\s*([^<:]{3,30}):\s*</strong>(.*?)</(?:div|span)>', re.S)
+RE_SITE = re.compile(r'<a\s+href="([^"]+)"[^>]*class="botao-corrida"', re.S)
 
 
 def limpar(texto, limite=120):
@@ -285,7 +292,7 @@ def completar_detalhes(provas, limite=None):
     print(f"Detalhes: {len(faltam)} páginas para abrir (~{len(faltam) * INTERVALO / 60:.0f} min).", flush=True)
 
     def um(p):
-        return p, analisar_detalhe(baixar(p["link"], "cp1252"))
+        return p, analisar_detalhe(baixar(p["link"]))
     # duas conexões ao mesmo site, mas sempre com INTERVALO segundos entre um pedido e outro
     with ThreadPoolExecutor(max_workers=2) as ex:
         futuros = [ex.submit(um, p) for p in faltam]
@@ -1036,7 +1043,6 @@ def main():
         if a.startswith("--max-inscricoes="):
             limite_insc = int(a.split("=", 1)[1])
     ufs = [a.upper() for a in args if not a.startswith("--")] or UFS
-    hoje = hoje_brasil()
     print("Baixando coordenadas dos municípios...")
     coords = carregar_coordenadas()
     todas, erros, vistos = [], [], set()
@@ -1046,14 +1052,12 @@ def main():
             time.sleep(300)
             erros.clear()
         for uf in ufs:
-            url = f"{BASE}/{uf.lower()}/Calendario.asp"
             try:
-                texto = baixar(url, "cp1252")
+                provas = ler_estado(uf)
             except Exception as e:
                 print(f"{uf}: falhou ({e})")
                 erros.append(f"{uf}: {e}")
                 continue
-            provas = analisar_pagina(texto, uf, hoje)
             print(f"{uf}: {len(provas)} provas")
             for p in provas:
                 if p["id"] in vistos:
