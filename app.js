@@ -984,6 +984,7 @@ function montarVitrine(medalhas) {
     const [x0, y0, x1, y1, prop, branco] = caixa;
     const razao = prop * (x1 - x0) / (y1 - y0);
     if (!(razao > 0.2 && razao < 1.3)) continue;
+    if (!p.medalha_foto) p.medalha_foto = url; // a foto da vitrine também vale na ficha da prova
     const li = criar("li");
     const a = criar("a", "pendurada");
     a.href = "?prova=" + encodeURIComponent(p.id);
