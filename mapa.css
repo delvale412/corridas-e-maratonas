@@ -138,3 +138,106 @@ h1 { margin-bottom: 20px; font-size: clamp(1.75rem, 2.7vw, 2.5rem); font-weight:
   .p1 .foto-prova { grid-column: 2; grid-row: 1; }
   .dia { grid-template-columns: 62px minmax(0, 1fr); }
 }
+
+/* ---------- varal de medalhas ---------- */
+.varal { margin-top: 26px; }
+.varal h2 { font-size: 1.375rem; font-weight: 650; letter-spacing: -.025em; }
+.medalhas { display: flex; gap: 6px; margin: 12px -40px 0; padding: 0 34px 4px; border-top: 2px solid var(--linha-forte); overflow-x: auto; overflow-y: hidden; scrollbar-width: none; overscroll-behavior-x: contain; }
+.medalhas::-webkit-scrollbar { display: none; }
+.medalhas li { flex: none; }
+.medalha { width: 148px; padding: 0 0 6px; border: 0; border-radius: 14px; background: none; text-align: center; }
+.pendulo { display: block; transform-origin: 50% 0; will-change: transform; }
+.fita { display: block; width: 30px; height: 52px; margin: 0 auto; background: linear-gradient(90deg, var(--cheia) 0 34%, var(--fundo) 34% 66%, var(--cheia) 66%); clip-path: polygon(0 0, 100% 0, 100% 82%, 50% 100%, 0 82%); }
+.disco { position: relative; display: block; width: 116px; height: 116px; margin: -4px auto 0; border-radius: 50%; background: var(--quadro); box-shadow: 0 0 0 1px var(--linha), 0 10px 22px var(--sombra-mapa); overflow: hidden; }
+.disco > img { width: 100%; height: 100%; object-fit: cover; }
+.disco .recorte { position: absolute; inset: 0; width: 100%; height: 100%; }
+.medalha b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; margin: 14px 6px 0; overflow: hidden; font-size: .9375rem; font-weight: 600; line-height: 1.2; }
+.medalha small { display: block; margin-top: 3px; color: var(--suave); font-size: .875rem; }
+
+/* ---------- lista: medalha redonda com fita; sem foto, o molde dela ---------- */
+.mes-nome { display: flex; align-items: baseline; gap: 6px; font-size: 1.375rem; font-weight: 650; letter-spacing: -.025em; }
+.mes-nome small { margin-left: auto; color: var(--suave); font-size: .9375rem; font-weight: 450; letter-spacing: 0; }
+.p1 .foto-prova.de-medalha, .p1 .foto-prova.sem-foto { position: relative; overflow: visible; box-shadow: none; background: none; }
+.p1 .foto-prova.de-medalha::before, .p1 .foto-prova.sem-foto::before { content: ""; position: absolute; left: 50%; top: -12px; width: 22px; height: 26px; margin-left: -11px; background: linear-gradient(90deg, var(--cheia) 0 34%, var(--fundo) 34% 66%, var(--cheia) 66%); clip-path: polygon(0 0, 100% 0, 100% 78%, 50% 100%, 0 78%); }
+.p1 .foto-prova.sem-foto::before { background: var(--linha); }
+.p1 .foto-prova.de-medalha > img, .p1 .foto-prova.de-medalha > .recorte { position: relative; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 1px var(--linha), 0 6px 14px var(--sombra-mapa); }
+.molde { position: absolute; inset: 6px; display: grid; place-content: center; justify-items: center; border: 2px solid var(--linha); border-radius: 50%; background: var(--fundo); color: var(--suave); line-height: 1; }
+.molde b { font-size: 1.375rem; font-weight: 600; letter-spacing: -.03em; }
+.molde small { margin-top: 2px; font-size: .75rem; }
+
+/* ---------- a prova ---------- */
+.capa { margin: -4px -20px 0; }
+.lado .capa { margin-inline: -20px; }
+.capa .faixa-fotos { margin: 0; padding-inline: 20px; }
+.capa .quadro { width: 86%; max-width: none; height: 300px; border: 0; background: var(--suave-fundo); }
+.capa .quadro:only-child { width: 100%; height: 320px; }
+.capa .quadro > img:not(.quadro-fundo) { position: relative; width: 100%; height: 100%; min-width: 0; max-height: none; object-fit: contain; }
+.capa .quadro > .quadro-fundo { position: absolute; inset: 0; width: 100%; height: 100%; min-width: 0; max-width: none; max-height: none; object-fit: cover; filter: blur(22px) saturate(1.2); scale: 1.2; opacity: .6; }
+.capa .quadro .recorte { width: auto; height: 100%; margin: 0 auto; }
+.capa-mapa { overflow: hidden; background: var(--mar); }
+.mapinha { display: block; width: 100%; height: 190px; object-fit: cover; }
+.ficha-cabeca { justify-content: flex-start; gap: 16px; }
+.ficha-cabeca h2 { font-size: 1.5rem; font-weight: 650; line-height: 1.12; }
+.ficha-onde { margin-top: 6px; color: var(--suave); }
+.folhinha { flex: none; display: grid; justify-items: center; align-content: center; width: 62px; padding: 8px 0 9px; border-radius: 14px; background: var(--escolhida); color: var(--alerta); line-height: 1.1; }
+.folhinha b { font-size: 1.625rem; font-weight: 650; letter-spacing: -.03em; }
+.folhinha small { font-size: .8125rem; font-weight: 550; }
+.distancias { display: flex; flex-wrap: wrap; gap: 4px 22px; width: 100%; }
+.distancias li { font-size: 2rem; font-weight: 620; letter-spacing: -.04em; line-height: 1.1; }
+.distancias small { color: var(--suave); font-size: 1rem; font-weight: 450; letter-spacing: 0; }
+.etiquetas .tipo { border-radius: 16px; }
+.acoes .estrela { display: inline-flex; align-items: center; gap: 8px; width: auto; min-height: 44px; padding: 0 13px; border: 1px solid var(--linha-forte); border-radius: 22px; color: var(--tinta); font-weight: 600; font-size: .9375rem; }
+.acoes { gap: 6px; }
+.acoes .acao { padding-inline: 13px; }
+.acoes .estrela[aria-pressed="true"] { border-color: var(--mag); }
+.fatos { gap: 0; border-block: 1px solid var(--linha); }
+.fatos > div { display: grid; grid-template-columns: 124px minmax(0, 1fr); gap: 12px; padding: 13px 0; }
+.fatos > div + div { border-top: 1px solid var(--linha); }
+.fatos dt { align-self: start; font-size: .9375rem; }
+.fatos dt .ic { color: var(--mag); }
+.fatos dd { padding: 0; font-weight: 550; }
+.secao h3 { font-size: 1.1875rem; font-weight: 650; letter-spacing: -.015em; }
+.kit { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; }
+.kit li { flex-direction: column; justify-content: center; gap: 8px; min-height: 92px; padding: 12px 6px; border-radius: 14px; background: var(--suave-fundo); font-size: .9375rem; line-height: 1.2; text-align: center; }
+.kit .ic { width: 26px; height: 26px; color: var(--mag); }
+
+/* fotos do Instagram, já conferidas */
+.galeria { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.foto-achada { display: block; padding: 0; border: 0; border-radius: 12px; aspect-ratio: 1; overflow: hidden; background: var(--suave-fundo); cursor: zoom-in; }
+.foto-achada img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.foto-achada:first-child:nth-last-child(1), .foto-achada:first-child:nth-last-child(3), .foto-achada:first-child:nth-last-child(6) { grid-column: span 2; grid-row: span 2; }
+.galeria:has(> :nth-child(2):last-child) { grid-template-columns: 1fr 1fr; }
+.galeria-pe { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; }
+.galeria-pe img { flex: none; width: auto; height: 15px; }
+[data-tema="escuro"] .galeria-pe img { padding: 3px 6px; height: 21px; border-radius: 6px; background: #fff; }
+.sem-medalha { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 16px; border-radius: 14px; background: var(--suave-fundo); }
+.sem-medalha p { flex: 1; }
+.sem-medalha .ic { width: 26px; height: 26px; color: var(--suave); }
+.sem-medalha > a .ic { width: 16px; height: 16px; }
+.sem-medalha a { font-weight: 600; }
+.perto-daqui { display: grid; gap: 4px; margin-inline: -10px; }
+.perto-daqui a { display: flex; align-items: center; gap: 14px; padding: 8px 10px; border-radius: 14px; text-decoration: none; }
+.perto-daqui .folhinha { width: 54px; padding: 6px 0; background: var(--suave-fundo); color: var(--tinta); }
+.perto-daqui .folhinha b { font-size: 1.25rem; }
+.perto-daqui a b { font-weight: 600; line-height: 1.2; }
+.perto-daqui a > span { min-width: 0; }
+.perto-daqui a > span b, .perto-daqui a > span small { display: block; }
+.perto-daqui a > span small { margin-top: 2px; color: var(--suave); font-size: .9375rem; }
+.fonte-link { display: inline-block; padding: 12px 0; color: var(--suave); font-size: .9375rem; }
+#foto-post:empty { display: none; }
+.pe-valor strong { font-size: 1.25rem; font-weight: 650; letter-spacing: -.025em; }
+@media (hover: hover) { .perto-daqui a:hover { background: var(--passar); } .medalha:hover b { color: var(--mag); } }
+@media (prefers-reduced-motion: no-preference) {
+  .foto-achada img { animation: chega .3s var(--sai); }
+  @keyframes chega { from { opacity: 0; } }
+  .carregando { animation: pulsa 1.4s ease-in-out infinite alternate; }
+  @keyframes pulsa { to { opacity: .45; } }
+}
+@media (max-width: 1099px) {
+  .medalhas { margin-inline: -20px; padding-inline: 14px; }
+  .medalha { width: 132px; }
+  .disco { width: 104px; height: 104px; }
+  .p1 .foto-prova.sem-foto ~ .estrela { translate: 8px -30px; }
+  .molde b { font-size: 1.1875rem; }
+}
+#foto-post:not(:empty) { margin-top: 52px; }

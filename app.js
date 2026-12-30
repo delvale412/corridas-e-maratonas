@@ -191,7 +191,7 @@ function precoBase(p) { return gratuita(p) && p.preco_min == null ? 0 : p.preco_
 function textoPreco(p) {
   if (p.preco_min == null) return gratuita(p) ? "Gratuita" : "";
   if (p.preco_max != null && p.preco_max !== p.preco_min) {
-    return `${reais.format(p.preco_min)} a ${reais.format(p.preco_max)}`;
+    return `${reais.format(p.preco_min)} a ${reais.format(p.preco_max)}`.replace(/,00/g, "");
   }
   return reais.format(p.preco_min);
 }
@@ -379,6 +379,8 @@ function abrirFoto(p, tipo, foto) {
   posicionar(img, r);
   img.src = foto;
   img.alt = `${TIPO_FOTO[tipo]} – ${p.nome}`;
+  $("foto-quadro").hidden = false;
+  $("foto-post").replaceChildren();
   $("foto-titulo").textContent = `${TIPO_FOTO[tipo]} · ${p.nome}`;
   $("foto-nota").textContent = tipo === "medalha" && p.medalha_origem === "busca"
     ? `Foto encontrada na internet${p.medalha_fonte ? " (" + p.medalha_fonte + ")" : ""}; pode ser de outra edição.`
@@ -386,62 +388,123 @@ function abrirFoto(p, tipo, foto) {
   abrirJanela(el.foto);
 }
 
-// Quadro oficial de busca do Google (só Instagram), carregado só quando alguém pede
-let googlePronto = null;
+// A publicação do Instagram abre grande aqui dentro, no quadro oficial (público, sem login)
+function abrirPost(p, post, medalha) {
+  const quadro = document.createElement("iframe");
+  quadro.className = "instagram-post";
+  quadro.title = `Publicação no Instagram – ${p.nome}`;
+  quadro.src = post + "embed/";
+  $("foto-post").replaceChildren(quadro);
+  $("foto-quadro").hidden = true;
+  $("foto-miniaturas").replaceChildren();
+  $("foto-titulo").textContent = p.nome;
+  $("foto-nota").replaceChildren(medalha ? "Pode ser de outra edição. " : "", linkExterno(post, "", "Ver no Instagram"));
+  abrirJanela(el.foto);
+}
+el.foto.addEventListener("close", () => $("foto-post").replaceChildren());
+
+// Busca do Google (só Instagram). O Google entrega os resultados ao site antes de mostrar
+// (searchCallbacks); aqui só passam as publicações que falam mesmo da prova.
+let googlePronto = null, entregar = null;
 function carregarGoogle() {
   if (!googlePronto) {
     googlePronto = new Promise((ok, erro) => {
-      window.__gcse = { parsetags: "explicit", callback: ok };
+      const pronto = (nome, frase, promo, achados) => { if (entregar) entregar(achados || []); return true; };
+      window.__gcse = { parsetags: "explicit", callback: ok, searchCallbacks: { image: { ready: pronto }, web: { ready: pronto } } };
       const sc = document.createElement("script");
       sc.src = `https://cse.google.com/cse.js?cx=${encodeURIComponent(GOOGLE_CX)}`;
       sc.async = true;
-      sc.onerror = () => { googlePronto = null; erro(new Error("sem conexão com o Google")); };
+      sc.onerror = () => { googlePronto = null; sc.remove(); erro(new Error("sem conexão com o Google")); };
       document.head.appendChild(sc);
+    }).then(() => {
+      const alvo = criar("div");
+      alvo.id = "google-busca";
+      alvo.hidden = true;
+      document.body.appendChild(alvo);
+      window.google.search.cse.element.render({
+        div: alvo.id, tag: "searchresults-only", gname: alvo.id,
+        attributes: { enableImageSearch: true, defaultToImageSearch: true, disableWebSearch: true, safeSearch: "active" },
+      });
     });
   }
   return googlePronto;
 }
-// "medalha" obrigatória + nome sem o número da edição + ano; nome genérico ganha a cidade
-const NOME_GENERICO = /^(corridas?|maratona|meia|circuito|night|run|running|etapa|edicao|caminhada|rustica|pedestre|noturna|trail|kids|desafio|prova|treinao|natal|d[aeo]s?|em|n[ao]|\d.*)$/;
-function termoMedalha(p) {
-  const nome = p.nome.replace(/\d+\s*[ªºa°]?\s*(edi[çc][ãa]o|etapa)/gi, " ").replace(/^\s*\d+\s*[ªº°]\s*/, "")
-    .replace(/["\-–—]/g, " ").replace(/\b20\d\d\b/g, " ").replace(/\s+/g, " ").trim();
-  const proprias = semAcento(nome).split(" ").filter((w) => w.length > 1 && !NOME_GENERICO.test(w));
-  return `"medalha" ${nome} ${p.data.slice(0, 4)}${proprias.length < 2 ? " " + p.cidade : ""}`;
+let filaGoogle = Promise.resolve();
+function perguntar(frase) { // uma pergunta de cada vez
+  const vez = filaGoogle.then(carregarGoogle).then(() => new Promise((ok) => {
+    const t = setTimeout(() => ok([]), 6000);
+    entregar = (r) => { clearTimeout(t); entregar = null; ok(r); };
+    window.google.search.cse.element.getElement("google-busca").execute(frase);
+  }));
+  filaGoogle = vez.catch(() => {});
+  return vez;
 }
-let contadorBusca = 0;
-function buscaFotos(p, sozinha) {
-  const caixa = criar("div", "busca-fotos");
-  // o Instagram não deixa ver a foto grande fora do site dele: no lugar da imagem
-  // quebrada aparece um convite para abrir a publicação (o link é do próprio quadro)
-  for (const ev of ["error", "load"]) caixa.addEventListener(ev, (e) => {
-    if (e.target.classList?.contains("gs-imagePreview")) e.target.parentElement.classList.toggle("sem-previa", ev === "error");
-  }, true);
-  const buscar = async () => {
-    b.disabled = true;
-    b.querySelector("span").textContent = "Carregando…";
-    try {
-      await carregarGoogle();
-      const id = "gbusca-" + (++contadorBusca);
-      const alvo = criar("div", "busca-fotos-resultado");
-      alvo.id = id;
-      caixa.replaceChildren(alvo, criar("p", "nota", "Pode ser de outra edição."));
-      window.google.search.cse.element.render({
-        div: id, tag: "searchresults-only", gname: id,
-        attributes: { enableImageSearch: true, defaultToImageSearch: true, disableWebSearch: true,
-          imageSearchLayout: "popup", linkTarget: "_blank", safeSearch: "active" },
-      });
-      window.google.search.cse.element.getElement(id).execute(termoMedalha(p));
-    } catch (e) {
-      b.disabled = false;
-      b.querySelector("span").textContent = "Tentar de novo";
+const nomeLimpo = (p) => p.nome.replace(/\d+\s*[ªºa°]?\s*(edi[çc][ãa]o|etapa)/gi, " ").replace(/^\s*\d+\s*[ªº°]\s*/, "")
+  .replace(/["\-–—|()]/g, " ").replace(/\b20\d\d\b/g, " ").replace(/\s+/g, " ").trim();
+let conferir = null;
+const publicacoes = new Map(); // o que já foi achado nesta visita
+function acharPublicacoes(p) {
+  if (publicacoes.has(p.id)) return publicacoes.get(p.id);
+  conferir = conferir || Busca.criarConferencia(estado.provas);
+  const boas = new Map(), nome = nomeLimpo(p);
+  const juntar = (lista) => {
+    for (const r of lista) {
+      const post = /^https:\/\/www\.instagram\.com\/(?:[\w.]+\/)?(p|reel)\/([\w-]+)/.exec(r.contextUrl || ""), foto = linkSeguro(r.thumbnailImage && r.thumbnailImage.url, true);
+      const texto = `${r.titleNoFormatting || ""} ${r.contentNoFormatting || ""}`;
+      if (!post || !foto || boas.has(post[2]) || !conferir(p, texto)) continue;
+      boas.set(post[2], { post: `https://www.instagram.com/${post[1]}/${post[2]}/`, foto, medalha: /medalh/i.test(texto) });
     }
   };
-  const b = botaoAcao("busca", "Ver fotos da medalha", buscar);
-  caixa.appendChild(b);
+  const busca = (async () => {
+    juntar(await perguntar(`"medalha" ${nome} ${p.cidade}`));
+    if (boas.size < 3) juntar(await perguntar(`"${nome}" ${p.data.slice(0, 4)}`));
+    const l = [...boas.values()].sort((a, b) => b.medalha - a.medalha);
+    return l.slice(0, l.length >= 6 ? 6 : Math.min(3, l.length)); // 1 grande + 2, ou 1 grande + 5: sempre fecha o quadro
+  })();
+  publicacoes.set(p.id, busca);
+  busca.catch(() => publicacoes.delete(p.id));
+  return busca;
+}
+function buscaFotos(p, sozinha) { // a seção inteira: o título depende do que foi achado
+  const s = criar("section", "secao fotos-achadas"), titulo = criar("h3", "", p.medalha_foto ? "Mais fotos" : "Medalha");
+  const abrir = async () => {
+    const espera = criar("div", "galeria");
+    espera.append(...[0, 1, 2].map(() => criar("span", "foto-achada carregando")));
+    s.replaceChildren(titulo, espera);
+    s.setAttribute("aria-busy", "true");
+    let achadas;
+    try { achadas = await acharPublicacoes(p); } catch (e) {
+      s.replaceChildren(titulo, botaoAcao("busca", "Tentar de novo", abrir));
+      return;
+    } finally { s.removeAttribute("aria-busy"); }
+    if (!achadas.length) {
+      if (p.medalha_foto) { s.remove(); return; }
+      const v = criar("div", "sem-medalha"), perfil = linkSeguro(p.instagram, true);
+      v.append(icone("medalha"), criar("p", "", "Ainda sem foto da medalha"));
+      if (perfil) v.append(linkExterno(perfil, "", "Ver no Instagram"));
+      s.replaceChildren(titulo, v);
+      return;
+    }
+    const tem = achadas.some((x) => x.medalha), g = criar("div", "galeria");
+    if (!tem && !p.medalha_foto) titulo.textContent = "Fotos da prova";
+    g.append(...achadas.map((x) => {
+      const b = criar("button", "foto-achada");
+      b.type = "button";
+      b.setAttribute("aria-label", x.medalha ? "Ampliar publicação da medalha" : "Ampliar publicação da prova");
+      const im = novaImagem(x.foto, "");
+      im.addEventListener("error", () => b.remove());
+      b.append(im);
+      b.addEventListener("click", () => abrirPost(p, x.post, x.medalha));
+      return b;
+    }));
+    const pe = criar("div", "galeria-pe"), marca = document.querySelector("#google-busca .gcsc-branding-img-noclear");
+    pe.append(criar("p", "nota", "Do Instagram. Pode ser de outra edição."));
+    if (marca) { const im = marca.cloneNode(); im.removeAttribute("srcset"); im.alt = "Pesquisa do Google"; pe.append(im); }
+    s.replaceChildren(titulo, g, pe);
+  };
   // sem foto oficial da medalha, a busca já abre sozinha junto com a prova
-  if (!sozinha && !p.medalha_foto && !p.foto_no_site) setTimeout(buscar, 0);
-  return caixa;
+  if (!p.medalha_foto && !sozinha) abrir(); else s.append(botaoAcao("fotos", "Ver mais fotos", abrir));
+  return s;
 }
 
 // ---------- a prova por inteiro (tudo dentro da página) ----------
@@ -454,21 +517,68 @@ function secao(titulo, ...filhos) {
   s.append(criar("h3", "", titulo), ...filhos);
   return s;
 }
-function faixaFotos(p) {
-  const faixa = criar("div", "faixa-fotos");
-  const lista = fotosDa(p);
+function faixaFotos(p) { // capa da ficha: fotos da prova; sem foto, o mapa aproxima até a cidade
+  const capa = criar("div", "capa"), faixa = criar("div", "faixa-fotos"), lista = fotosDa(p);
+  const semFotos = () => {
+    const m = Modelo.capa && Modelo.capa(p);
+    if (m) { capa.className = "capa capa-mapa"; capa.replaceChildren(m); } else capa.remove();
+  };
   for (const [t, url] of lista) {
     const b = criar("button", "quadro de-" + t);
     b.type = "button";
     b.setAttribute("aria-label", `Ampliar: ${TIPO_FOTO[t]}`);
     const im = novaImagem(url, `${TIPO_FOTO[t]} – ${p.nome}`);
     im.loading = "eager";
-    aoFalhar(im, p, t, () => { b.remove(); if (!faixa.childElementCount) faixa.remove(); });
+    aoFalhar(im, p, t, () => { b.remove(); if (!faixa.childElementCount) semFotos(); });
+    if (!recorteDe(p, t)) { // a própria foto, desfocada, preenche as sobras
+      const fundo = novaImagem(url, "");
+      fundo.className = "quadro-fundo";
+      fundo.setAttribute("aria-hidden", "true");
+      fundo.addEventListener("error", () => fundo.remove());
+      b.append(fundo);
+    }
     b.append(enquadrar(im, p, t), criar("span", "quadro-nome", TIPO_FOTO[t]));
+    if (lista.length === 1) im.addEventListener("load", () => {
+      const r = recorteDe(p, t) ? 0 : im.naturalWidth / im.naturalHeight;
+      if (r > 1.25) { b.style.height = "auto"; b.style.aspectRatio = Math.min(2.4, r); }
+    });
     b.addEventListener("click", () => abrirFoto(p, t, im.src));
     faixa.appendChild(b);
   }
-  return lista.length ? faixa : null;
+  if (lista.length) capa.append(faixa); else semFotos();
+  return capa.childElementCount ? capa : null;
+}
+function blocoData(iso) { // folhinha: dia grande, mês e dia da semana
+  const { d, m, sem } = partesData(iso), t = criar("time", "folhinha");
+  t.dateTime = iso;
+  t.append(criar("small", "", MESES[m - 1].slice(0, 3)), criar("b", "", String(d)), criar("small", "", SEMANA[sem].slice(0, 3)));
+  return t;
+}
+function distanciasDe(p) { // "5/3km" vira 3 km e 5 km, em ordem
+  const kms = [...new Set(p.km || [])].sort((a, b) => a - b);
+  if (!kms.length) return null;
+  const l = criar("ul", "distancias");
+  l.append(...kms.map((k) => { const li = criar("li", "", kmTexto(k)); li.append(criar("small", "", " km")); return li; }));
+  return l;
+}
+function provasPerto(p) { // outras opções na região, em datas próximas
+  if (p.lat == null) return null;
+  const t0 = new Date(p.data).getTime(), hoje = hojeISO();
+  const r = estado.provas.filter((q) => q !== p && q._aba === "abertas" && q.lat != null && q.data >= hoje && !q.data_incerta)
+    .map((q) => ({ q, km: distanciaKm(p.lat, p.lon, q.lat, q.lon), dias: Math.abs(new Date(q.data).getTime() - t0) / 86400000 }))
+    .filter((x) => x.km <= 80 && x.dias <= 60).sort((a, b) => a.dias + a.km / 3 - b.dias - b.km / 3).slice(0, 4);
+  if (!r.length) return null;
+  const ul = criar("ul", "perto-daqui");
+  ul.append(...r.map(({ q, km }) => {
+    const li = criar("li"), a = criar("a"), t = criar("span");
+    a.href = "?prova=" + encodeURIComponent(q.id);
+    t.append(criar("b", "", q.nome), criar("small", "", `${q.cidade} – ${q.uf}${km >= 1 ? ` · a ${Math.round(km)} km` : ""}`));
+    a.append(blocoData(q.data), t);
+    a.addEventListener("click", (ev) => abrirPeloLink(ev, q, kmAte(q)));
+    li.append(a);
+    return li;
+  }));
+  return secao("Outras por perto", ul);
 }
 // alguns sites repetem o endereço ("Rua X, 1: Rua X, 1, Cidade"): fica só o mais completo
 function enderecoLimpo(p) {
@@ -488,24 +598,41 @@ function fatos(p, km) {
     d.append(dt, dd);
     dl.appendChild(d);
   };
-  linha("local", "Local", enderecoLimpo(p) || p.largada || `${p.cidade}, ${UF_NOMES[p.uf] || p.uf}`,
-    [p.endereco || p.largada ? `${p.cidade} – ${p.uf}` : "", km ? `a ${Math.round(km)} km de ${estado.lugar && estado.lugar.cidade || "você"}` : ""].filter(Boolean).join(" · "));
-  if (p.horario) linha("relogio", "Largada", p.horario);
-  if (p.distancias) linha("numero", "Distâncias", p.distancias);
+  const lugar = (enderecoLimpo(p) || p.largada || "").replace(/,?\s*\d{5}-?\d{3}\b.*$/, "");
+  if (lugar || km) linha("local", lugar ? "Largada" : "Cidade", lugar || `${p.cidade} – ${p.uf}`,
+    [lugar && !semAcento(lugar).includes(semAcento(p.cidade)) ? `${p.cidade} – ${p.uf}` : "", km ? `a ${Math.round(km)} km de ${estado.lugar && estado.lugar.cidade || "você"}` : ""].filter(Boolean).join(" · "));
+  if (p.horario) linha("relogio", "Horário", p.horario);
+  if (p.distancias && !(p.km || []).length) linha("numero", "Distâncias", p.distancias);
+  if (p.inscricoes_ate && !situacao(p)) linha("relogio", "Inscrições", textoPrazo(p).replace(/^Inscrições /, "").replace(/^./, (c) => c.toUpperCase()));
   if (p.organizador) linha("gente", "Organização", p.organizador);
-  return dl;
+  return dl.childElementCount ? dl : null;
 }
 function abrirFicha(p, km, sozinha) {
   estado.escolhida = p.id;
   const sit = situacao(p);
-  $("ficha-data").textContent = `${dataLonga(p.data)} · ${textoFalta(p.data)}`;
-  const corpo = $("ficha-corpo");
-  const fotos = faixaFotos(p);
-  const cabeca = criar("div", "ficha-cabeca");
-  const titulo = criar("h2", "", p.nome);
+  const semData = p.data_incerta || p.cancelada;
+  $("ficha-data").textContent = p.cancelada ? "" : p.data_incerta ? "Data a confirmar" : dataLonga(p.data);
+  const corpo = $("ficha-corpo"), cabeca = criar("div", "ficha-cabeca"), nomes = criar("div"), titulo = criar("h2", "", p.nome);
   titulo.id = "ficha-titulo";
-  cabeca.append(titulo, estrelaDe(p));
-  const partes = [fotos, cabeca, etiquetas(p), fatos(p, km)];
+  const quando = sit || semData ? "" : textoFalta(p.data);
+  nomes.append(titulo, criar("p", "ficha-onde", `${p.cidade} – ${p.uf}${quando ? ` · ${quando}` : ""}`));
+  if (!semData) cabeca.append(blocoData(p.data));
+  cabeca.append(nomes);
+
+  const tempo = criar("p", "tempo");
+  tempo.hidden = true;
+  tempo.setAttribute("role", "status");
+  const acoes = criar("div", "acoes"), falta = diasAte(p.data), guardar = estrelaDe(p);
+  guardar.append(criar("span", "", "Favoritar"));
+  acoes.append(guardar);
+  if (!sit && !p.data_incerta) acoes.appendChild(botaoAcao("agenda", "Agenda", () => baixarAgenda(p)));
+  const comp = botaoAcao("enviar", "Enviar", () => compartilhar(p, comp));
+  acoes.appendChild(comp);
+  if (p.lat != null && !sit && falta >= 0 && falta <= 15) {
+    const bt = botaoAcao("sol", "Previsão", () => previsao(p, tempo, bt));
+    acoes.appendChild(bt);
+  }
+  const partes = [faixaFotos(p), cabeca, etiquetas(p), acoes, tempo, fatos(p, km)];
 
   // medalha: publicação do Instagram, fotos no site da prova ou busca
   const post = linkSeguro(p.medalha_instagram, true);
@@ -518,10 +645,8 @@ function abrirFicha(p, km, sozinha) {
     quadro.src = post + "embed/";
     partes.push(secao("Medalha no Instagram", quadro));
   } else {
-    const filhos = [];
-    if (p.foto_no_site && site && !p.medalha_foto) filhos.push(linkExterno(site, "acao", "Fotos no site da prova"));
-    if (GOOGLE_CX) filhos.push(buscaFotos(p, sozinha));
-    if (filhos.length) partes.push(secao(p.medalha_foto ? "Mais fotos da medalha" : "Medalha", ...filhos));
+    if (GOOGLE_CX) partes.push(buscaFotos(p, sozinha));
+    if (p.foto_no_site && site && !p.medalha_foto) partes.push(linkExterno(site, "acao", "Fotos no site da prova"));
   }
 
   if (p.kit && p.kit.length) {
@@ -540,21 +665,9 @@ function abrirFicha(p, km, sozinha) {
   mapa.src = `https://maps.google.com/maps?q=${encodeURIComponent(q)}&z=${p.endereco || p.largada ? 15 : 12}&output=embed`;
   partes.push(secao(p.endereco || p.largada ? "Mapa da largada" : "Mapa da cidade", mapa));
 
-  const tempo = criar("p", "tempo");
-  tempo.hidden = true;
-  tempo.setAttribute("role", "status");
-  const acoes = criar("div", "acoes");
-  if (sit !== "realizada") acoes.appendChild(botaoAcao("agenda", "Pôr na agenda", () => baixarAgenda(p)));
-  const comp = botaoAcao("enviar", "Compartilhar", () => compartilhar(p, comp));
-  acoes.appendChild(comp);
-  const falta = diasAte(p.data);
-  if (p.lat != null && sit !== "realizada" && falta >= 0 && falta <= 15) {
-    const bt = botaoAcao("sol", "Previsão do tempo", () => previsao(p, tempo, bt));
-    acoes.appendChild(bt);
-  }
+  partes.push(provasPerto(p));
   const pag = linkSeguro(p.link, true);
-  if (pag && !p.origem) acoes.appendChild(linkExterno(pag, "acao", site ? "CorridasBR" : "Página da prova"));
-  partes.push(tempo, acoes);
+  if (pag && !p.origem) partes.push(linkExterno(pag, "fonte-link", site ? "Ver no CorridasBR" : "Página da prova"));
   corpo.replaceChildren(...partes.filter(Boolean));
 
   // pé: valor e inscrição sempre à mão
@@ -563,7 +676,7 @@ function abrirFicha(p, km, sozinha) {
   pe.replaceChildren();
   const valor = criar("div", "pe-valor");
   if (preco) valor.append(criar("strong", "", preco));
-  const obs = sit ? AVISO[sit][1] : p.inscricoes_ate ? textoPrazo(p)
+  const obs = sit ? (sit === "cancelada" ? "" : AVISO[sit][1]) : p.inscricoes_ate ? textoPrazo(p)
     : preco && p.preco_max && p.preco_max !== p.preco_min ? "Varia por distância, kit ou lote" : preco ? "" : "Valor no site da prova";
   if (obs) valor.append(criar("small", "", obs));
   pe.appendChild(valor);
@@ -1111,16 +1224,16 @@ function casas(p) { // 5, 10, 21 e 42 sempre na mesma coluna
   return c;
 }
 function etiquetas(p) {
-  const et = criar("div", "etiquetas"), sit = situacao(p);
+  const et = criar("div", "etiquetas"), sit = situacao(p), d = distanciasDe(p);
   if (sit) et.appendChild(comIcone("span", "aviso " + sit, ...AVISO[sit]));
-  for (const f of p.faixas) if (f !== "outras") et.appendChild(placa(p, f));
+  if (d) et.appendChild(d);
   for (const t of tiposDa(p)) et.appendChild(criar("span", "tipo", rotuloTipo[t]));
   return et.childElementCount ? et : null;
 }
 // na lista: medalha, kit ou cartaz; sem foto, fica vazio (sem caixa cinza)
 function miniatura(p, pular = 0) {
   const foto = fotosDa(p)[pular];
-  if (!foto) return criar("div", "foto-prova nada");
+  if (!foto) return (Modelo.semFoto && Modelo.semFoto(p)) || criar("div", "foto-prova nada");
   const [tipo, url] = foto, caixa = criar("div", "foto-prova de-" + tipo);
   const img = novaImagem(url, `${TIPO_FOTO[tipo]} – ${p.nome}`);
   aoFalhar(img, p, tipo, () => caixa.replaceWith(miniatura(p, pular + 1)));
@@ -1168,6 +1281,7 @@ function cartaoFoto({ p, km }) {
   li.append(casas(p), estrelaDe(p));
   return li;
 }
+let porMes = new Map();
 function desenharPorDia(itens) {
   const blocos = [];
   let mes = "", dia = "", ul = null;
@@ -1176,6 +1290,7 @@ function desenharPorDia(itens) {
     if (ym !== mes) {
       const [a, m] = ym.split("-").map(Number), h = criar("h3", "mes-nome", MESES[m - 1][0].toUpperCase() + MESES[m - 1].slice(1) + " ");
       h.appendChild(criar("span", "", String(a)));
+      if (porMes.get(ym)) h.appendChild(criar("small", "", nProvas(porMes.get(ym))));
       blocos.push(h);
       mes = ym;
     }
@@ -1252,6 +1367,8 @@ function desenhar() {
   $("resumo-n").textContent = nProvas(r.length);
   $("resumo-t").textContent = escolhas().map(([t]) => t).join(" · ") || "Todo o Brasil";
   const mostrar = r.slice(0, estado.mostrando);
+  porMes = new Map();
+  for (const { p } of r) porMes.set(p.data.slice(0, 7), (porMes.get(p.data.slice(0, 7)) || 0) + 1);
   let blocos;
   if (!r.length) blocos = [semResultado()];
   else if (fotos) { const ul = criar("ul", "mural"); ul.append(...mostrar.map(cartaoFoto)); blocos = [ul]; }
@@ -1381,7 +1498,7 @@ lerJson("dados/corridas.json")
     extras.then(([vit, cidades]) => {
       // fotos boas de medalha escolhidas pelo vitrine.py
       const porId = new Map(estado.provas.map((p) => [p.id, p])), mudaram = new Set();
-      for (const m of (vit && vit.medalhas) || []) { const p = porId.get(m.id), u = linkSeguro(m.foto, true); if (p && u && !p.medalha_foto) { p.medalha_foto = u; mudaram.add(p.id); } }
+      for (const m of (vit && vit.medalhas) || []) { const p = porId.get(m.id), u = linkSeguro(m.foto, true); if (!p || !u) continue; p._escolhida = true; if (!p.medalha_foto) { p.medalha_foto = u; mudaram.add(p.id); } }
       if (mudaram.size) {
         desenhar();
         const aberta = mudaram.has(estado.escolhida) && (telaLarga.matches || el.ficha.open) && porId.get(estado.escolhida);

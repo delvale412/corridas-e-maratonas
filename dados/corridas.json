@@ -30171,7 +30171,8 @@
    "origem": "site",
    "lat": -15.7795,
    "lon": -47.9297,
-   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1786657797371x363470142459133760/cabe%20adiado.png"
+   "cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1786657797371x363470142459133760/cabe%20adiado.png",
+   "cancelada": true
   },
   {
    "id": "df-66744",
@@ -30807,7 +30808,8 @@
    "cartaz": "https://images.sympla.com.br/6ad0cb5385a9b-lg.jpg",
    "endereco": "Paróquia Nossa Senhora de Nazareth, Praça Nossa Senhora de Nazaré 42, Saquarema - RJ",
    "local_lat": -22.93687,
-   "local_lon": -42.49262
+   "local_lon": -42.49262,
+   "data_incerta": true
   },
   {
    "id": "rn-65382",

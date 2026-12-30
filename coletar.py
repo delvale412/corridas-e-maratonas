@@ -694,6 +694,19 @@ def _encerrada(plano, t, fechado):
     return esgotados > 0 and precos > 0 and esgotados * 2 >= precos
 
 
+def marcar_datas_duvidosas(todas):
+    """Prova adiada que só o arquivo do cartaz conta ("cabe adiado.png") e data provisória:
+    sites que põem 31/12 enquanto a data não sai ("Corrida Outubro Rosa" em 31/12)."""
+    for p in todas:
+        arquivos = " ".join(urllib.parse.unquote(str(p.get(c) or "")).rsplit("/", 1)[-1] for c in ("cartaz", "kit_foto"))
+        if re.search(r"adiad|cancelad", arquivos, re.I) and not p.get("realizada"):
+            p["cancelada"] = True
+        p.pop("data_incerta", None)
+        if p["data"].endswith("-12-31") and re.search(
+                r"\b(?:janeiro|fevereiro|mar[çc]o|abril|maio|junho|julho|agosto|setembro|outubro|novembro)\b", p["nome"], re.I):
+            p["data_incerta"] = True
+
+
 def _cancelada(plano, t, data_prova=""):
     if re.search(r'eventStatus\\?"\s*:\s*\\?"https?://schema\.org/Event(?:Cancelled|Postponed)', t):
         return True
@@ -1128,6 +1141,7 @@ def main():
             p.pop("realizada", None)
         if p.get("inscricoes_ate") and p["inscricoes_ate"] < hoje.isoformat():
             p["encerradas"] = True
+    marcar_datas_duvidosas(todas)
     todas.sort(key=lambda p: (p["data"], p["uf"], p["cidade"], p["nome"]))
     n_real = sum(1 for p in todas if p.get("realizada"))
     n_canc = sum(1 for p in todas if p.get("cancelada") and not p.get("realizada"))
