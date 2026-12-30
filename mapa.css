@@ -432,3 +432,46 @@ body:not([data-modo="inicio"]) .chamada { grid-template-rows: 0fr; opacity: 0; }
 .vem-lista small { margin-top: 1px; color: var(--suave); font-size: .9375rem; line-height: 1.3; }
 .vem-nota { margin-top: 10px; color: var(--suave); font-size: .9375rem; }
 .mural .compra { flex-wrap: wrap; margin-top: 10px; }
+
+/* ---------- nada pela metade: ficha, lista, fotos e meses ---------- */
+.lado { align-self: stretch; }
+.capa { position: relative; }
+.capa .faixa-fotos { gap: 40px; scroll-padding-inline: 20px; scroll-snap-type: x mandatory; }
+.capa .quadro { width: 100%; }
+/* nome da foto e setas embaixo dela, para não cobrir nada */
+.passa-fotos { display: flex; align-items: center; gap: 2px; padding: 6px 14px 0 20px; font-size: .9375rem; }
+.passa-fotos b { margin-right: auto; font-weight: 600; }
+.passa-fotos > span { min-width: 52px; color: var(--suave); text-align: center; }
+.com-setas .quadro-nome { display: none; }
+.passa-fotos[hidden] { display: none; }
+.passa-fotos button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: none; color: inherit; }
+.passa-fotos button:disabled { opacity: .35; }
+.passa-fotos button span { display: none; }
+.passa-fotos .ic { width: 18px; height: 18px; }
+.passa-fotos .volta .ic { rotate: 180deg; }
+.mais-meses { display: none; }
+@media (min-width: 1100px) {
+  .dia { grid-template-columns: 72px minmax(0, 1fr); }
+  .p1 { margin-right: -14px; padding-right: 14px; scroll-margin: 12px; }
+  .p1 + .p1::before { right: 14px; }
+  .p1.escolhida::before, .p1.escolhida + .p1::before { opacity: 0; }
+  .puxador { border-bottom: 1px solid var(--linha); }
+  .medalhas { border-top: 0; }
+  .quando-caixa { display: flex; align-items: flex-start; gap: 6px; margin-top: 8px; padding-bottom: 16px; }
+  .quando { flex: 1; min-width: 0; flex-wrap: wrap; height: 40px; margin: 0; padding: 0; overflow: hidden; mask-image: none; }
+  .quando.todos { height: auto; }
+  .quando .data { flex: none; }
+  .controles { flex-wrap: wrap; margin-inline: 0; padding-inline: 0; overflow: visible; }
+  .mais-meses { display: flex; flex: none; align-items: center; gap: 6px; height: 40px; padding: 0 12px 0 16px; border: 1px solid var(--linha-forte); border-radius: 20px; background: none; font-weight: 600; }
+  .mais-meses[hidden] { display: none; }
+  .mais-meses .ic { width: 16px; height: 16px; rotate: 90deg; transition: rotate .2s var(--sai); }
+  .mais-meses[aria-expanded="true"] .ic { rotate: -90deg; }
+  /* com a ficha aberta, os botões do mapa ficam ao lado dela e não embaixo */
+  body:has(.lado:not([hidden])) .mapa-botoes { right: 464px; }
+}
+@media (min-width: 1100px) and (max-width: 1419px) {
+  body:has(.lado:not([hidden])) .mapa-botoes { flex-direction: column-reverse; align-items: flex-end; }
+}
+@media (min-width: 1100px) and (max-width: 1239px) {
+  body:has(.lado:not([hidden])) .mapa-botoes > .botao, body:has(.lado:not([hidden])) .ver-brasil { display: none; }
+}

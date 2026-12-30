@@ -614,7 +614,36 @@ function faixaFotos(p) { // capa da ficha: fotos da prova; sem foto, o mapa apro
     faixa.appendChild(b);
   }
   if (lista.length) capa.append(faixa); else semFotos();
+  if (lista.length > 1) passarFotos(capa, faixa);
   return capa.childElementCount ? capa : null;
+}
+function passarFotos(capa, faixa) { // uma foto inteira por vez, com setas e "1 de 3"
+  const nav = criar("div", "passa-fotos"), nome = criar("b"), n = criar("span"), calmo = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const atual = () => {
+    const x = faixa.getBoundingClientRect().left, d = [...faixa.children].map((q) => Math.abs(q.getBoundingClientRect().left - x));
+    return d.indexOf(Math.min(...d));
+  };
+  const ir = (passo) => {
+    const q = faixa.children[atual() + passo];
+    if (q) faixa.scrollBy({ left: q.getBoundingClientRect().left - faixa.children[0].getBoundingClientRect().left - (faixa.children[atual()].getBoundingClientRect().left - faixa.children[0].getBoundingClientRect().left), behavior: calmo ? "auto" : "smooth" });
+  };
+  const volta = botaoAcao("seta", "", () => ir(-1), "volta"), vai = botaoAcao("seta", "", () => ir(1), "vai");
+  volta.setAttribute("aria-label", "Foto anterior");
+  vai.setAttribute("aria-label", "Próxima foto");
+  const contar = () => {
+    const total = faixa.childElementCount, i = atual();
+    nav.hidden = total < 2;
+    capa.classList.toggle("com-setas", total > 1);
+    n.textContent = `${i + 1} de ${total}`;
+    nome.textContent = faixa.children[i]?.querySelector(".quadro-nome")?.textContent || "";
+    volta.disabled = i <= 0;
+    vai.disabled = i >= total - 1;
+  };
+  faixa.addEventListener("scroll", contar, { passive: true });
+  new MutationObserver(contar).observe(faixa, { childList: true });
+  nav.append(nome, volta, n, vai);
+  capa.append(nav);
+  requestAnimationFrame(contar);
 }
 function blocoData(iso) { // folhinha: dia grande, mês e dia da semana
   const { d, m, sem } = partesData(iso), t = criar("time", "folhinha");
@@ -754,6 +783,7 @@ function abrirFicha(p, km, sozinha) {
   }
   corpo.scrollTop = 0;
   marcarEscolhida();
+  if (telaLarga.matches && !sozinha) mostrarInteira(p.id);
   if (Modelo.aoAbrir) Modelo.aoAbrir(p);
 }
 // no computador, fechar a ficha que fica ao lado
@@ -767,6 +797,13 @@ function fecharLado() {
   marcarEscolhida();
   if (Modelo.aoFechar) Modelo.aoFechar();
   el.lista.querySelector(`[data-prova="${CSS.escape(id || "")}"] .abrir`)?.focus({ preventScroll: true });
+}
+function mostrarInteira(id) { // a prova tocada estava pela metade na lista: rola até ela caber
+  const li = el.lista.querySelector(`[data-prova="${CSS.escape(id)}"]`), cx = $("rolagem");
+  if (!li) return;
+  const a = li.getBoundingClientRect(), b = cx.getBoundingClientRect();
+  if (a.bottom < b.top || a.top > b.bottom) return;
+  li.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
 }
 function marcarEscolhida() {
   el.lista.querySelectorAll("[data-prova]").forEach((li) => {
@@ -1163,6 +1200,20 @@ function botaoData(rotulo, n, ligado, dados) {
   b.append(criar("b", "", rotulo), criar("small", "", inteiro.format(n)));
   return b;
 }
+// no computador os meses ficam em uma linha, sem nenhum pela metade; "Meses" abre os outros
+let mesesAbertos = false;
+function arrumarMeses() {
+  const b = $("mais-meses"), q = el.quando;
+  q.classList.remove("todos");
+  const cabe = q.scrollHeight <= q.clientHeight + 2, sel = q.querySelector('[aria-pressed="true"]'), topo = q.firstElementChild;
+  const escondido = sel && sel.offsetTop > topo.offsetTop + 4;
+  const abrir = !cabe && (mesesAbertos || escondido);
+  q.classList.toggle("todos", !!abrir);
+  b.hidden = cabe;
+  b.setAttribute("aria-expanded", String(!!abrir));
+}
+$("mais-meses").addEventListener("click", () => { mesesAbertos = $("mais-meses").getAttribute("aria-expanded") !== "true"; arrumarMeses(); });
+addEventListener("resize", () => arrumarMeses());
 function mostrarQuando() {
   const t = criarTeste({ quando: true }), porDia = {}, porMes = {};
   for (const p of estado.provas) if (t(p)) { porDia[p.data] = (porDia[p.data] || 0) + 1; const m = p.data.slice(0, 7); porMes[m] = (porMes[m] || 0) + 1; }
@@ -1183,6 +1234,7 @@ function mostrarQuando() {
   }
   el.quando.replaceChildren(...filhos);
   el.quando.scrollLeft = rolado;
+  arrumarMeses();
 
   // mês escolhido: os fins de semana dele
   const semanas = [];
@@ -1430,6 +1482,7 @@ function desenhar() {
   if (fotos) r = r.filter((x) => fotosDa(x.p).length);
   const total = nProvas(r.length) + (fotos ? " com foto" : "");
   el.contagem.textContent = estado.so.has("favoritas") ? (r.length === 1 ? "1 favorita" : `${r.length} favoritas`) : total;
+  el.contagem.dataset.busca = el.contagem.textContent; // o mapa do celular troca o texto e depois devolve este
   $("ver-provas").textContent = r.length ? `Ver ${total}` : "Nenhuma prova";
   const mostrar = r.slice(0, estado.mostrando);
   porMes = new Map();

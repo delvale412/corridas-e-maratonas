@@ -442,8 +442,8 @@ Modelo.semFoto = (p) => {
         c.font = `650 ${Math.min(16, Math.max(11, q * 0.78))}px "Instrument Sans", system-ui, sans-serif`; c.textAlign = "center"; c.fillStyle = T.numero; c.fillText(o.soma, x, y + 1); c.textAlign = "left"; }
       if (postos.length >= max) continue;
       c.font = `600 ${tam}px "Instrument Sans", system-ui, sans-serif`;
-      const w = c.measureText(o.nome).width; // à direita, à esquerda, embaixo ou em cima da bola
-      const lugar = [[x + q + 7, y], [x - q - 7 - w, y], [x - w / 2, y + q + 11], [x - w / 2, y - q - 11], [x, y + q + 11], [x - w, y + q + 11], [x, y - q - 11], [x - w, y - q - 11]].find(([v, u]) => {
+      const anel = o === foco ? 6 : 0, w = c.measureText(o.nome).width; // o anel da cidade escolhida pede mais espaço; à direita, à esquerda, embaixo ou em cima da bola
+      const lugar = [[x + q + 7 + anel, y], [x - q - 7 - anel - w, y], [x - w / 2, y + q + 11], [x - w / 2, y - q - 11], [x, y + q + 11], [x - w, y + q + 11], [x, y - q - 11], [x - w, y - q - 11]].find(([v, u]) => {
         const cx = { a: v - 3, b: u - 8, c: v + w + 3, d: u + 8 };
         return cx.a > esq && cx.c < fim && !postos.some((k) => bate(k, cx)) && !bolas.some((k) => k.o !== o && bate(k, cx));
       });
@@ -597,7 +597,6 @@ Modelo.semFoto = (p) => {
     const largo = !estreito(), valendo = livre && (largo || Modelo.atual !== "lista") && cidades.length;
     if (!valendo) { if (areaN !== null) { areaN = null; el.contagem.textContent = el.contagem.dataset.busca || el.contagem.textContent; } daqui.hidden = true; return; }
     const [a, b, d, e] = vista(), semL = estado.lugar;
-    if (areaN === null) el.contagem.dataset.busca = el.contagem.textContent;
     areaN = cidades.reduce((s, o) => s + (o.lon >= a && o.lon <= d && o.lat >= b && o.lat <= e ? (semL ? o.fora : o.n) : 0), 0);
     if (largo) { daqui.hidden = !areaN; daqui.textContent = areaN === 1 ? "Ver 1 prova daqui" : `Ver ${inteiro.format(areaN)} provas daqui`; } else el.contagem.textContent = `${nProvas(areaN)} aqui`;
   }
