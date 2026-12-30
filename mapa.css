@@ -348,6 +348,7 @@ body:not([data-modo="inicio"]) .chamada { grid-template-rows: 0fr; opacity: 0; }
 .numero, .numero[data-faixa], .numero[data-tipo] { min-height: 62px; border-radius: 18px; color: var(--sobre); }
 .numero strong { font-size: 1.75rem; font-weight: 700; font-stretch: 78%; letter-spacing: -.01em; line-height: 1; }
 .numero small { color: var(--sobre-suave); }
+.numeros .numero[aria-pressed="true"], .numeros .numero[aria-pressed="true"] small { color: var(--ouro-texto); }
 .numero.vaga { opacity: .55; }
 .alto .data.vaga { opacity: 1; background: none; box-shadow: inset 0 0 0 1px var(--sobre-linha); color: var(--sobre-suave); }
 #ver-area { box-shadow: 0 6px 24px var(--sombra-mapa); min-height: 48px; background: var(--ouro); color: var(--ouro-texto); }
