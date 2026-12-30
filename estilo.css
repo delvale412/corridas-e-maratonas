@@ -198,15 +198,6 @@ h1 { margin-bottom: 18px; font-size: clamp(1.875rem, 1.2rem + 2.4vw, 3rem); font
 .esqueleto { display: grid; gap: 1px; padding-top: 24px; }
 .esqueleto i { height: 84px; border-radius: 10px; background: var(--suave-fundo); margin-bottom: 8px; }
 
-/* resumo que acompanha a rolagem */
-.resumo { position: fixed; z-index: 15; inset: 0 0 auto; background: var(--fundo); border-bottom: 1px solid var(--linha); translate: 0 -101%; visibility: hidden; transition: translate .22s var(--sai), visibility 0s .22s; }
-.resumo.visivel { translate: 0 0; visibility: visible; transition: translate .22s var(--sai); }
-.resumo .conteudo { display: flex; align-items: center; gap: 16px; min-height: 60px; }
-.resumo p { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
-.resumo p b { font-weight: 700; margin-right: 8px; }
-.resumo p span { color: var(--suave); }
-.resumo .botao { min-height: 44px; padding: 0 16px; }
-
 /* ---------- a prova ---------- */
 #ficha-caixa { display: flex; flex-direction: column; min-height: 0; height: 100%; }
 .folha-topo { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 12px 10px 20px; touch-action: none; }
@@ -379,7 +370,6 @@ body.gsc-overflow-hidden { overflow: visible !important; } /* esse modo do Googl
   .prova .valor small { display: inline; margin-right: 3px; }
   .prova .estrela { grid-column: 2; grid-row: 2; justify-self: end; margin: -6px -10px -6px 0; }
   .mural { grid-template-columns: 1fr 1fr; gap: 22px 12px; }
-  .resumo .conteudo { min-height: 56px; gap: 10px; }
 }
 
 @media (prefers-reduced-motion: no-preference) {

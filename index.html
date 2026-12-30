@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#c9ccd1">
 <meta name="description" content="Ache sua corrida: provas de rua, maratonas e trail em todo o Brasil, por cidade, distância e data, com medalha, valor, kit e mapa.">
 <meta property="og:title" content="Corridas & Maratonas">
 <meta property="og:description" content="Medalha, valor, kit e local das corridas de rua do Brasil.">
 <meta property="og:image" content="https://delvale412.github.io/corridas-e-maratonas/icones/icone-512.png">
 <meta name="apple-mobile-web-app-title" content="Corridas">
 <title>Corridas & Maratonas</title>
-<link rel="icon" href="icones/logo.svg?v=24" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icones/icone-180.png?v=24">
+<link rel="icon" href="icones/logo.svg?v=27" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icones/icone-180.png?v=27">
 <link rel="manifest" href="site.webmanifest">
 <script>
 // tema antes de desenhar, para a página não piscar: abre claro; o botão guarda a escolha
@@ -26,10 +26,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" media="print" id="letra">
 <script>document.getElementById("letra").addEventListener("load", function () { this.media = "all"; });</script>
-<link rel="stylesheet" href="estilo.css?v=24">
-<link rel="stylesheet" href="mapa.css?v=24">
+<link rel="stylesheet" href="estilo.css?v=27">
+<link rel="stylesheet" href="mapa.css?v=27">
 </head>
-<body>
+<body data-modo="inicio">
 <svg class="sprite" aria-hidden="true" focusable="false">
   <symbol id="i-busca" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/></symbol>
   <symbol id="i-filtros" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.500"/><circle cx="8" cy="17" r="2.500"/></symbol>
@@ -62,14 +62,27 @@
   <symbol id="i-gota" viewBox="0 0 24 24"><path d="M12 3.500s6 6.200 6 10.500a6 6 0 0 1-12 0c0-4.300 6-10.500 6-10.500z"/></symbol>
   <symbol id="i-fruta" viewBox="0 0 24 24"><path d="M12 8c-3-2-7-.500-7 4.500 0 4 2.500 8 5 8 1 0 1.300-.500 2-.500s1 .500 2 .500c2.500 0 5-4 5-8C19 7.500 15 6 12 8zM12 8c0-2 1-4 3-4.500"/></symbol>
   <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3.500 5 6v5.500c0 4.500 3 7.500 7 9 4-1.500 7-4.500 7-9V6z"/></symbol>
-  <symbol id="i-logo" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#d3145a"/><path transform="translate(1.700 2.900) scale(.800)" d="M14 24.500V8L5.800 19.500h11.400M20.300 12.600c.200-2.700 2-4.200 4.500-4.200s4.400 1.500 4.400 4c0 4-7.300 6-8.900 11.300h9.200" fill="none" stroke="#fff" stroke-width="3.600" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+  <symbol id="i-logo" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" style="fill:var(--ouro)"/><path transform="translate(1.700 2.900) scale(.800)" d="M14 24.500V8L5.800 19.500h11.400M20.300 12.600c.200-2.700 2-4.200 4.500-4.200s4.400 1.500 4.400 4c0 4-7.300 6-8.900 11.300h9.200" fill="none" style="stroke:var(--ouro-texto)" stroke-width="3.600" stroke-linejoin="round" stroke-linecap="round"/></symbol>
 </svg>
 
 
 <a class="pular" href="#lista">Pular para a lista de provas</a>
 <div class="palco">
-  <div class="coluna">
-<header class="conteudo topo">
+<div class="mapa-caixa">
+  <canvas id="mapa-brasil" tabindex="0" role="application" aria-label="Mapa das provas. Setas movem, mais e menos aproximam."></canvas>
+  <div id="dica" class="dica" hidden></div>
+  <p id="convite" class="convite" aria-hidden="true">Toque no mapa</p>
+  <div class="mapa-botoes">
+    <button type="button" id="ver-area" class="botao" hidden></button>
+    <button type="button" id="ver-brasil" class="ver-brasil" hidden>Ver o Brasil todo</button>
+    <span class="zoom"><button type="button" id="mais-perto" aria-label="Aproximar o mapa">+</button><button type="button" id="mais-longe" aria-label="Afastar o mapa">−</button></span>
+  </div>
+  <section id="cartao" class="cartao" aria-live="polite" hidden></section>
+  <aside id="lado" class="lado" aria-label="Prova escolhida" hidden></aside>
+</div>
+
+<div class="alto">
+<header class="topo">
   <a class="marca" href="./" translate="no" aria-label="Corridas & Maratonas, início">
     <svg class="logo" aria-hidden="true"><use href="#i-logo"/></svg>Corridas &amp; Maratonas
   </a>
@@ -78,11 +91,8 @@
     <button id="tema" class="leve" type="button" aria-label="Usar tema escuro"><svg class="ic" aria-hidden="true"><use href="#i-lua"/></svg></button>
   </div>
 </header>
-
-
-    <main>
+<h1 class="chamada"><span>Onde você quer correr?</span></h1>
       <section id="achar" class="achar" aria-label="Achar uma prova">
-        <h1>Onde você quer correr?</h1>
     <div class="caixa-busca" role="search">
       <div class="campo-busca">
         <svg class="ic" aria-hidden="true"><use href="#i-busca"/></svg>
@@ -103,15 +113,22 @@
       <button type="button" class="numero" data-tipo="trail" aria-pressed="false"><strong>Trail</strong><span><small></small></span></button>
     </div>
     <div id="quando" class="quando" role="group" aria-label="Quando"></div>
-    <div id="semanas" class="semanas" role="group" aria-label="Fins de semana do mês" hidden></div>
 
       </section>
+</div>
+
+<main id="painel" class="painel">
+  <div id="puxador" class="puxador">
+    <h2 id="contagem" class="contagem" role="status">Carregando provas…</h2>
+    <button type="button" id="btn-lista" class="botao" aria-controls="resto" aria-expanded="false"><span>Ver lista</span><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></button>
+  </div>
+  <div id="rolagem" class="rolagem">
       <section id="varal" class="varal" aria-label="Medalhas das provas encontradas" hidden>
         <h2>Medalhas</h2>
         <ul id="medalhas" class="medalhas"></ul>
       </section>
+    <div id="resto">
       <div class="barra-lista">
-        <h2 id="contagem" class="contagem" role="status">Carregando provas…</h2>
         <div id="situacoes" class="situacoes" role="group" aria-label="Situação da prova">
           <button type="button" data-aba="abertas" aria-pressed="true"></button>
           <button type="button" data-aba="encerradas" aria-pressed="false"></button>
@@ -131,33 +148,23 @@
           <button type="button" class="chip" id="btn-vista" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-fotos"/></svg><span>Ver em fotos</span></button>
         </div>
       
+        <div id="semanas" class="semanas" role="group" aria-label="Fins de semana do mês" hidden></div>
         <div id="ativos" class="ativos" role="group" aria-label="Sua busca" hidden></div>
       </div>
       <div id="corpo" class="corpo"><div id="lista" class="lista" tabindex="-1"></div></div>
-    </main>
 <footer class="rodape">
   <div class="conteudo">
     <p class="rodape-aviso">Confirme data, valor e kit no site do organizador. <span id="coleta"></span></p>
     <p>Calendário: <a id="fonte" href="https://www.corridasbr.com.br/" rel="noopener noreferrer" target="_blank">CorridasBR</a> e sites de inscrição.
     Valores, kits e fotos: sites dos organizadores, lidos automaticamente (pode haver erro).
-    Fotos do Instagram: busca do Google (pode ter anúncios). Mapa: Google Maps. Previsão: Open-Meteo. Cidades: IBGE.</p>
+    Fotos do Instagram: busca do Google (pode ter anúncios). Mapas: IBGE e Google Maps. Previsão: Open-Meteo. Cidades: IBGE.</p>
     <p>Sua localização é usada só no seu aparelho.</p>
   </div>
 </footer>
-
-
+    </div>
   </div>
-  <div class="mapa-caixa">
-    <canvas id="mapa-brasil" role="img" aria-label="Mapa do Brasil com um ponto em cada cidade que tem prova"></canvas>
-    <div id="dica" class="dica" hidden></div>
-    <button type="button" id="ver-brasil" class="ver-brasil" hidden><svg class="ic" aria-hidden="true"><use href="#i-fechar"/></svg>Ver o Brasil todo</button>
-    <aside id="lado" class="lado" aria-label="Prova escolhida" hidden></aside>
-  </div>
+</main>
 </div>
-<div id="resumo" class="resumo"><div class="conteudo">
-  <p><b id="resumo-n"></b><span id="resumo-t"></span></p>
-  <button type="button" class="botao" id="btn-mudar"><svg class="ic" aria-hidden="true"><use href="#i-busca"/></svg>Mudar busca</button>
-</div></div>
 
 <dialog id="folha" class="folha" aria-labelledby="folha-titulo">
   <div class="folha-topo">
@@ -206,8 +213,8 @@
   <p class="nota" id="foto-nota"></p>
 </dialog>
 
-<script src="busca.js?v=24"></script>
-<script src="app.js?v=24"></script>
-<script src="mapa.js?v=24"></script>
+<script src="busca.js?v=27"></script>
+<script src="app.js?v=27"></script>
+<script src="mapa.js?v=27"></script>
 </body>
 </html>

@@ -45,14 +45,14 @@ const inteiro = new Intl.NumberFormat("pt-BR");
 const ordemAlfabetica = new Intl.Collator("pt-BR").compare; // criado uma vez só (rápido)
 
 // cada visual pode trocar peças da tela (linha da lista, aviso de redesenho) sem mexer na busca
-const Modelo = {};
+const Modelo = { fichaSobDemanda: true, modo() {} };
 const $ = (id) => document.getElementById(id);
 const el = {
   busca: $("f-busca"), sugestoes: $("sugestoes"), lugar: $("lugar"), perto: $("btn-perto"), msg: $("msg"),
   numeros: $("numeros"), quando: $("quando"), semanas: $("semanas"), raio: $("f-raio"), raioRotulo: $("raio-rotulo"),
   ordem: $("f-ordem"), contagem: $("contagem"), ativos: $("ativos"), situacoes: $("situacoes"), corpo: $("corpo"),
   lista: $("lista"), lado: $("lado"), tipo: $("f-tipo"), coleta: $("coleta"), tema: $("tema"),
-  folha: $("folha"), ficha: $("ficha"), foto: $("foto"), resumo: $("resumo"),
+  folha: $("folha"), ficha: $("ficha"), foto: $("foto"),
 };
 
 // lugar: null, { tipo: "uf", uf }, { tipo: "cidade", cidade, uf, lat, lon } ou { tipo: "perto", lat, lon }
@@ -115,7 +115,7 @@ function aplicarTema(t) {
   el.tema.replaceChildren(icone(escuro ? "sol" : "lua"));
   el.tema.setAttribute("aria-label", escuro ? "Usar tema claro" : "Usar tema escuro");
   document.querySelector('meta[name="theme-color"]').content =
-    getComputedStyle(document.documentElement).getPropertyValue("--fundo").trim();
+    getComputedStyle(document.documentElement).getPropertyValue("--mar").trim();
 }
 aplicarTema(document.documentElement.getAttribute("data-tema") || "claro");
 el.tema.addEventListener("click", () => {
@@ -599,7 +599,7 @@ function fatos(p, km) {
     dl.appendChild(d);
   };
   const lugar = (enderecoLimpo(p) || p.largada || "").replace(/,?\s*\d{5}-?\d{3}\b.*$/, "");
-  if (lugar || km) linha("local", lugar ? "Largada" : "Cidade", lugar || `${p.cidade} – ${p.uf}`,
+  if (lugar || km) linha("local", lugar ? "Local" : "Cidade", lugar || `${p.cidade} – ${p.uf}`,
     [lugar && !semAcento(lugar).includes(semAcento(p.cidade)) ? `${p.cidade} – ${p.uf}` : "", km ? `a ${Math.round(km)} km de ${estado.lugar && estado.lugar.cidade || "você"}` : ""].filter(Boolean).join(" · "));
   if (p.horario) linha("relogio", "Horário", p.horario);
   if (p.distancias && !(p.km || []).length) linha("numero", "Distâncias", p.distancias);
@@ -663,7 +663,7 @@ function abrirFicha(p, km, sozinha) {
   mapa.referrerPolicy = "no-referrer";
   const q = p.local_lat != null ? `${p.local_lat},${p.local_lon}` : onde;
   mapa.src = `https://maps.google.com/maps?q=${encodeURIComponent(q)}&z=${p.endereco || p.largada ? 15 : 12}&output=embed`;
-  partes.push(secao(p.endereco || p.largada ? "Mapa da largada" : "Mapa da cidade", mapa));
+  partes.push(secao("Onde fica", mapa));
 
   partes.push(provasPerto(p));
   const pag = linkSeguro(p.link, true);
@@ -767,6 +767,7 @@ function kmAte(p, l = estado.lugar) {
 function noLugar(p, l, raio) {
   if (!l) return true;
   if (l.tipo === "uf") return p.uf === l.uf;
+  if (l.tipo === "area") { const [a, b, c, d] = l.caixa; return p.lat != null && p.lon >= a && p.lat >= b && p.lon <= c && p.lat <= d; }
   if (l.tipo === "cidade" && p.uf === l.uf && p.cidade === l.cidade) return true;
   if (!raio && l.tipo === "cidade") return false;
   const km = kmAte(p, l);
@@ -816,7 +817,7 @@ function textoFds(sab) {
   return a.m === b.m ? `${a.d} e ${b.d} de ${MESES[a.m - 1]}` : `${a.d} de ${MESES[a.m - 1]} e ${b.d} de ${MESES[b.m - 1]}`;
 }
 function nomeLugar(l = estado.lugar) {
-  return !l ? "" : l.tipo === "uf" ? UF_NOMES[l.uf] : l.tipo === "cidade" ? `${l.cidade} – ${l.uf}` : "Perto de mim";
+  return !l ? "" : l.tipo === "uf" ? UF_NOMES[l.uf] : l.tipo === "cidade" ? `${l.cidade} – ${l.uf}` : l.tipo === "area" ? "Área do mapa" : "Perto de mim";
 }
 function textoQuando() {
   const q = estado.quando;
@@ -829,7 +830,7 @@ const NOME_FAIXA = { "5K": "5K", "10K": "10K", "21K": "21K", "42K": "42K", outra
 const NOME_SO = { medalha: "Com foto da medalha", valor: "Com valor", kit: "Com kit", favoritas: "Favoritas" };
 function escolhas() { // [texto, como tirar]
   const r = [];
-  if (estado.lugar) r.push([nomeLugar() + (estado.lugar.tipo !== "uf" && estado.raio ? ` e até ${estado.raio} km` : ""), () => tirarLugar()]);
+  if (estado.lugar) r.push([nomeLugar() + (estado.lugar.tipo !== "uf" && estado.lugar.tipo !== "area" && estado.raio ? ` e até ${estado.raio} km` : ""), () => tirarLugar()]);
   if (estado.texto) r.push([`“${estado.texto}”`, () => { estado.texto = ""; }]);
   for (const f of estado.faixas) r.push([NOME_FAIXA[f] || f, () => estado.faixas.delete(f)]);
   for (const t of estado.tipos) r.push([rotuloTipo[t] || t, () => estado.tipos.delete(t)]);
@@ -858,6 +859,8 @@ function lerEndereco() {
     estado.lugar = { tipo: "cidade", cidade, uf, lat: c ? c.lat : null, lon: c ? c.lon : null };
     estado.raio = [0, 25, 50, 100, 200].includes(Number(q.get("raio") || 0)) ? Number(q.get("raio") || 0) : 50;
   } else if (UF_NOMES[uf]) estado.lugar = { tipo: "uf", uf };
+  const area = (q.get("area") || "").split(",").map(Number);
+  if (area.length === 4 && area.every(Number.isFinite)) estado.lugar = { tipo: "area", caixa: area };
   if (/^\d{4}-\d\d$/.test(q.get("mes") || "")) estado.mes = q.get("mes");
   if (/^(fds|7|30|\d{4}-\d\d-\d\d)$/.test(q.get("quando") || "")) estado.quando = q.get("quando");
   estado.texto = (q.get("q") || "").slice(0, 80);
@@ -874,6 +877,7 @@ function gravarEndereco() {
   const q = new URLSearchParams(), l = estado.lugar;
   if (l && l.uf) q.set("uf", l.uf);
   if (l && l.tipo === "cidade") { q.set("cidade", l.cidade); if (estado.raio) q.set("raio", estado.raio); }
+  if (l && l.tipo === "area") q.set("area", l.caixa.join(","));
   if (estado.texto) q.set("q", estado.texto);
   if (estado.faixas.size) q.set("dist", [...estado.faixas].join(","));
   if (estado.tipos.size) q.set("tipo", [...estado.tipos].join(","));
@@ -979,7 +983,7 @@ function sugerir() {
       const itens = achadas.slice(0, 4).map((p) => {
         const { d, m } = partesData(p.data), s = situacao(p);
         return { ic: "medalha", titulo: p.nome, sub: `${d} ${MESES[m - 1].slice(0, 3)} · ${p.cidade} – ${p.uf}${s ? " · " + AVISO[s][1] : ""}`,
-          agir: () => { fecharSugestoes(); el.busca.value = ""; el.busca.blur(); abrirFicha(p, kmAte(p)); if (telaLarga.matches) irParaLista(); } };
+          agir: () => { fecharSugestoes(); el.busca.value = ""; el.busca.blur(); abrirFicha(p, kmAte(p)); } };
       });
       const nome = corrigido || texto, soAqui = { texto: nome, lugar: null, faixas: new Set(), tipos: new Set(), mes: "", quando: "" };
       const n = contarCom(soAqui);
@@ -1029,7 +1033,7 @@ el.busca.addEventListener("keydown", (ev) => {
     const antes = opcoes[escolhida]?.titulo;
     if (el.busca.value.trim() || !el.sugestoes.hidden) sugerir();
     const i = antes ? Math.max(0, opcoes.findIndex((o) => o.titulo === antes)) : 0;
-    if (el.busca.value.trim() && opcoes[i]) { opcoes[i].agir(); el.busca.blur(); irParaLista(); }
+    if (el.busca.value.trim() && opcoes[i]) { opcoes[i].agir(); el.busca.blur(); }
   } else if (ev.key === "Escape") { ev.preventDefault(); if (el.sugestoes.hidden) el.busca.value = ""; else fecharSugestoes(); }
   else if (ev.key === "Backspace" && !el.busca.value && estado.lugar) { tirarLugar(); mudou(); sugerir(); }
 });
@@ -1065,7 +1069,7 @@ function mostrarLugar() {
     el.lugar.replaceChildren(criar("span", "", nomeLugar()), b);
   }
   el.perto.hidden = !!l;
-  el.busca.placeholder = l ? "Nome da prova" : innerWidth < 760 ? "Cidade ou nome da prova" : "Cidade, estado ou nome da prova. Ex.: meia curitiba março";
+  el.busca.placeholder = l ? "Nome da prova" : "Cidade ou nome da prova";
   el.raioRotulo.hidden = !l || l.tipo === "uf" || l.lat == null;
   el.raio.value = String(estado.raio);
   el.raio.options[0].hidden = !!l && l.tipo === "perto";
@@ -1080,7 +1084,7 @@ function mostrarNumeros() {
   for (const p of estado.provas) if (tiposDa(p).includes("trail") && tt(p)) n.trail++;
   el.numeros.querySelectorAll(".numero").forEach((b) => {
     const { faixa, tipo } = b.dataset, q = n[faixa || tipo] || 0;
-    b.querySelector("small").textContent = telaLarga.matches ? nProvas(q) : inteiro.format(q);
+    b.querySelector("small").textContent = inteiro.format(q);
     b.setAttribute("aria-pressed", String(faixa ? estado.faixas.has(faixa) : estado.tipos.has(tipo)));
     b.setAttribute("aria-label", `${b.querySelector("strong").textContent}, ${nProvas(q)}`);
     b.classList.toggle("vaga", !q);
@@ -1328,6 +1332,7 @@ function semResultado() {
     saidas.appendChild(b);
   };
   if (l && l.lat != null) for (const r of [100, 200]) if (r > estado.raio && saidas.childElementCount < 1) por(`Até ${r} km de ${l.cidade || "você"}`, { raio: r });
+  if (l && l.tipo === "area") por("Todo o Brasil", { lugar: null });
   if (l && l.tipo === "cidade") por(`${UF_NOMES[l.uf]} inteiro`, { lugar: { tipo: "uf", uf: l.uf } });
   if (estado.mes || estado.quando) por("Em qualquer data", { mes: "", quando: "" });
   if (estado.faixas.size) por("Qualquer distância", { faixas: new Set() });
@@ -1362,10 +1367,7 @@ function desenhar() {
   if (fotos) r = r.filter((x) => fotosDa(x.p).length);
   const total = nProvas(r.length) + (fotos ? " com foto" : "");
   el.contagem.textContent = estado.so.has("favoritas") ? (r.length === 1 ? "1 favorita" : `${r.length} favoritas`) : total;
-  el.contagem.classList.toggle("sr", !estado.so.has("favoritas"));
   $("ver-provas").textContent = r.length ? `Ver ${total}` : "Nenhuma prova";
-  $("resumo-n").textContent = nProvas(r.length);
-  $("resumo-t").textContent = escolhas().map(([t]) => t).join(" · ") || "Todo o Brasil";
   const mostrar = r.slice(0, estado.mostrando);
   porMes = new Map();
   for (const { p } of r) porMes.set(p.data.slice(0, 7), (porMes.get(p.data.slice(0, 7)) || 0) + 1);
@@ -1391,10 +1393,7 @@ function desenhar() {
   }
 }
 function mudou() { estado.mostrando = POR_PAGINA; desenhar(); }
-function irParaLista() { // só rola se a lista estiver fora da vista
-  const y = (document.querySelector(".resultado") || el.lista).getBoundingClientRect().top;
-  if (y > innerHeight * 0.45 || y < 0) scrollTo({ top: y + scrollY - (Modelo.margem ? Modelo.margem() : 70), behavior: semMovimento.matches ? "auto" : "smooth" });
-}
+function irParaLista() { Modelo.modo("lista"); }
 
 // ---------- eventos ----------
 document.addEventListener("click", (ev) => {
@@ -1426,13 +1425,6 @@ $("favoritas").addEventListener("click", () => {
   mudou();
   if (estado.so.has("favoritas")) irParaLista();
 });
-$("btn-mudar").addEventListener("click", () => {
-  scrollTo({ top: 0, behavior: "auto" });
-  el.busca.focus({ preventScroll: true });
-});
-new IntersectionObserver(([e]) => el.resumo.classList.toggle("visivel", !e.isIntersecting && e.boundingClientRect.top < 0))
-  .observe($("achar"));
-
 // ---------- início ----------
 const lerJson = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); });
 const extras = Promise.all([lerJson("dados/vitrine.json").catch(() => null), lerJson("dados/cidades.json").catch(() => [])]);
