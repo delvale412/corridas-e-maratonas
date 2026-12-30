@@ -87,16 +87,18 @@ Modelo.semFoto = (p) => {
     Modelo.atual = m;
     corpo.dataset.modo = m;
     const lista = m === "lista";
-    resto.inert = !lista;
+    resto.inert = !lista && !telaLarga.matches; // no computador a lista está sempre aberta
     botao.setAttribute("aria-expanded", String(lista));
     botao.firstElementChild.textContent = lista ? "Ver mapa" : "Ver lista";
-    if (!lista) rolagem.scrollTop = 0;
+    if (!lista && !telaLarga.matches) rolagem.scrollTop = 0;
     if (Modelo.aoMudarModo) Modelo.aoMudarModo(m);
   };
-  resto.inert = true;
+  const acomodar = () => { resto.inert = !telaLarga.matches && Modelo.atual !== "lista"; };
+  acomodar();
+  telaLarga.addEventListener("change", acomodar);
   const alternar = () => {
     if (Modelo.atual === "lista") Modelo.modo("mapa");
-    else if (telaLarga.matches || !Modelo.listarArea()) Modelo.modo("lista");
+    else if (!Modelo.listarArea()) Modelo.modo("lista");
   };
   botao.addEventListener("click", alternar);
   document.querySelector(".pular").addEventListener("click", (ev) => { ev.preventDefault(); Modelo.modo("lista"); el.lista.focus(); });
@@ -112,7 +114,7 @@ Modelo.semFoto = (p) => {
     painel.style.translate = "";
     if (dy < -40 || vel < -0.4) { if (Modelo.atual !== "lista") alternar(); } else if (dy > 70 || vel > 0.5) { if (Modelo.atual === "lista") Modelo.modo("mapa"); }
   };
-  painel.addEventListener("touchstart", (ev) => { const t = ev.touches[0]; ini = ev.touches.length === 1 ? { x: t.clientX, y: t.clientY, t: ev.timeStamp, dy: 0, vel: 0, puxando: false, alca: puxador.contains(ev.target) } : null; }, { passive: true });
+  painel.addEventListener("touchstart", (ev) => { const t = ev.touches[0]; ini = ev.touches.length === 1 && !telaLarga.matches ? { x: t.clientX, y: t.clientY, t: ev.timeStamp, dy: 0, vel: 0, puxando: false, alca: puxador.contains(ev.target) } : null; }, { passive: true });
   painel.addEventListener("touchmove", (ev) => {
     if (!ini) return;
     const t = ev.touches[0], dx = t.clientX - ini.x, dy = t.clientY - ini.y;
@@ -130,23 +132,23 @@ Modelo.semFoto = (p) => {
   }, { passive: false });
   painel.addEventListener("touchend", soltar);
   painel.addEventListener("touchcancel", soltar);
-  painel.addEventListener("wheel", (ev) => { if (Modelo.atual !== "lista" && ev.deltaY > 20 && Math.abs(ev.deltaX) < ev.deltaY) alternar(); }, { passive: true });
+  painel.addEventListener("wheel", (ev) => { if (!telaLarga.matches && Modelo.atual !== "lista" && ev.deltaY > 20 && Math.abs(ev.deltaX) < ev.deltaY) alternar(); }, { passive: true });
   // escolha feita dentro da lista (raio, medalha, ordem) não derruba a lista
   for (const tipo of ["click", "change"]) document.addEventListener(tipo, (ev) => { Modelo.dentro = resto.contains(ev.target) || !!(ev.target.closest && ev.target.closest("dialog")); }, true);
   document.addEventListener("keydown", () => { Modelo.dentro = false; }, true);
 })();
 // ---------- o mapa ----------
 (() => {
-  const tela = $("mapa-brasil"), c = tela.getContext("2d"), dica = $("dica"), volta = $("ver-brasil"), cartao = $("cartao"), convite = $("convite");
+  const tela = $("mapa-brasil"), c = tela.getContext("2d"), dica = $("dica"), volta = $("ver-brasil"), cartao = $("cartao");
   const aux = document.createElement("canvas").getContext("2d");
   const px = (lon) => lon + 75, py = (lat) => (6 - lat) * 1.03, lonDe = (x) => x - 75, latDe = (y) => 6 - y / 1.03;
   const cam = { x: 20, y: 20, z: 10 }, alvo = { x: 20, y: 20, z: 10 };
-  const parado = semMovimento, estreito = () => W < 1100;
-  let voo = null, inercia = null, W = 0, H = 0, D = 1, terra = [], todas = [], cidades = [], porChave = new Map(), rodando = false, antes = 0, primeira = true;
-  let regioes = [], trama = null, sobre = null, linhaSobre = null, aberta = null, tocada = null, raio = { r: 0 }, ondas = [], livre = false, caixa = null, chave = null, chaveLugar = null, brasil = null, destaque = null;
+  const parado = semMovimento, estreito = () => !telaLarga.matches;
+  let voo = null, inercia = null, W = 0, H = 0, D = 1, todas = [], cidades = [], porChave = new Map(), rodando = false, antes = 0, primeira = true;
+  let regioes = [], nivel = null, sobreUf = null, sobre = null, linhaSobre = null, aberta = null, tocada = null, raio = { r: 0 }, ondas = [], livre = false, caixa = null, chave = null, chaveLugar = null, brasil = null, destaque = null;
   const malhas = new Map(); // contorno dos municípios de cada estado, carregado só quando a câmera chega perto
   let T = {}; // cores do tema, lidas do CSS
-  const lerCores = () => { const e = getComputedStyle(document.documentElement); for (const n of ["prova", "numero", "rotulo", "ponto", "cidade", "mar", "tinta", "terra", "relevo", "divisa", "municipio", "realce", "tom1", "tom2", "vizinha"]) T[n] = e.getPropertyValue("--" + n).trim(); };
+  const lerCores = () => { const e = getComputedStyle(document.documentElement); for (const n of ["prova", "numero", "rotulo", "cidade", "mar", "terra", "relevo", "divisa", "municipio", "realce", "tom1", "tom2", "vizinha"]) T[n] = e.getPropertyValue("--" + n).trim(); };
   lerCores();
 
   const tamanho = () => {
@@ -161,7 +163,7 @@ Modelo.semFoto = (p) => {
   // o que sobra do mapa em volta da busca, da lista e da ficha
   const folgas = () => {
     if (estreito()) return Modelo.atual === "inicio" ? { t: 290, b: 222, e: 14, d: 14 } : { t: 196, b: 92, e: 18, d: 18 };
-    return { t: 44, b: 44, e: 540, d: aberta ? 476 : 56 };
+    return { t: 40, b: 40, e: 40, d: aberta ? 470 : 40 };
   };
   const zMin = () => Math.min(W, H) / 60;
   const prender = (o) => { o.z = Math.min(3200, Math.max(zMin(), o.z)); o.x = Math.min(43, Math.max(-1, o.x)); o.y = Math.min(43, Math.max(-1, o.y)); return o; };
@@ -199,7 +201,6 @@ Modelo.semFoto = (p) => {
   const mexeu = () => { // a pessoa assumiu o mapa: nada sobe sozinho
     clearTimeout(Modelo.subida);
     livre = true;
-    convite.classList.add("visto");
     if (Modelo.atual === "inicio") Modelo.modo("mapa");
     volta.hidden = false;
   };
@@ -209,10 +210,42 @@ Modelo.semFoto = (p) => {
     for (const p of estado.provas) {
       if (p.lat == null) continue;
       const k = p.cidade + "|" + p.uf;
-      if (!porChave.has(k)) porChave.set(k, { x: px(p.lon), y: py(p.lat), nome: p.cidade, uf: p.uf, lat: p.lat, lon: p.lon, n: 0, fora: 0, r: 0, v: 0, alvo: 0, quando: 0 });
+      if (!porChave.has(k)) porChave.set(k, { x: px(p.lon), y: py(p.lat), nome: p.cidade, uf: p.uf, lat: p.lat, lon: p.lon, n: 0, fora: 0, r: 0, v: 0, alvo: 0, quando: 0, mx: 0, my: 0, soma: 0, lider: null, grupo: [] });
     }
     cidades = [...porChave.values()];
   }
+  // ---------- cidades vizinhas viram uma bolinha só, com a soma; ao aproximar, ela se abre ----------
+  const tamanhoDe = (n) => (n === 1 ? 6 : Math.min(27, 8.5 + Math.sqrt(n) * 1.15)) * (estreito() ? 0.72 : 1);
+  function agrupar(jogo) {
+    const z = voo && !voo.curto ? alvo.z : cam.z, novo = Math.round(Math.log2(z) * 2.5);
+    if (!jogo && novo === nivel) return;
+    nivel = novo;
+    // no Brasil inteiro, bolas reunidas; quanto mais perto, menos juntam, e os pontos menores aparecem
+    const f = folgas(), zg = 2 ** (novo / 2.5), longe = Math.min((W - f.e - f.d) / 40, (H - f.t - f.b) / 40);
+    const solto = Math.min(1, Math.max(0, Math.log2(zg / Math.max(4, longe)) / 1.8)), junta = ((estreito() ? 31 : 50) * (1 - solto) + 11 * solto) / zg, lideres = [];
+    for (const o of cidades.filter((q) => q.n).sort((a, b) => b.n - a.n)) {
+      let perto = null, menor = junta;
+      for (const l of lideres) { const d = Math.hypot(l.x - o.x, l.y - o.y); if (d < menor) { menor = d; perto = l; } }
+      if (perto) { perto.soma += o.n; perto.grupo.push(o); o.lider = perto; o.soma = 0; o.grupo = []; } else { lideres.push(o); o.lider = o; o.soma = o.n; o.grupo = [o]; }
+    }
+    for (let mexe = true; mexe;) { // bolinhas uma em cima da outra também se juntam
+      mexe = false;
+      lideres.sort((a, b) => b.soma - a.soma);
+      for (let i = 0; i < lideres.length; i++) for (let j = lideres.length - 1; j > i; j--) {
+        const a = lideres[i], b = lideres[j];
+        if (Math.hypot(a.x - b.x, a.y - b.y) * zg > (tamanhoDe(a.soma) + tamanhoDe(b.soma)) * (0.75 - 0.3 * solto)) continue;
+        a.soma += b.soma; a.grupo.push(...b.grupo);
+        for (const o of b.grupo) o.lider = a;
+        b.soma = 0; b.grupo = [];
+        lideres.splice(j, 1); mexe = true;
+      }
+    }
+    for (const o of cidades) { if (!o.n) { o.lider = null; o.soma = 0; o.grupo = []; } o.alvo = o.soma ? tamanhoDe(o.soma) : 0; }
+    if (parado.matches) for (const o of cidades) { o.r = o.alvo; o.v = 0; o.mx = o.my = 0; }
+  }
+  const cabeca = (o) => (o && o.lider) || o;
+  const ondeEsta = (o) => naTela({ x: o.x + o.mx, y: o.y + o.my });
+
   Modelo.aoDesenhar = (r) => {
     Modelo.varal(r);
     if (!cidades.length) montar();
@@ -223,9 +256,9 @@ Modelo.semFoto = (p) => {
     const mudou = nova !== chave, mudouLugar = novoLugar !== chaveLugar;
     chave = nova; chaveLugar = novoLugar;
     if (!mudou) return; // "mostrar mais", ordem ou fotos: o mapa fica como está
-    const ordem = new Map(), semLugar = criarTeste({ lugar: true });
+    const semLugar = criarTeste({ lugar: true });
     for (const o of cidades) o.n = o.fora = 0;
-    r.forEach(({ p }, i) => { const o = porChave.get(p.cidade + "|" + p.uf); if (o) { if (!o.n) ordem.set(o, i); o.n++; } });
+    for (const { p } of r) { const o = porChave.get(p.cidade + "|" + p.uf); if (o) o.n++; }
     if (l) for (const p of estado.provas) if (semLugar(p)) { const o = porChave.get(p.cidade + "|" + p.uf); if (o) o.fora++; }
     fecharCartao();
 
@@ -248,7 +281,6 @@ Modelo.semFoto = (p) => {
     primeira = false;
     let ms = 0;
     if (comeco && !tem) { livre = false; enquadrar(true); } else {
-      convite.classList.add("visto");
       livre = false;
       const direto = daArea && !comeco, naLista = Modelo.atual === "lista";
       if (!tem) { if (!naLista) Modelo.modo("inicio"); } else if (!naLista || (!dentro && !direto && (mudouLugar || estreito()))) Modelo.modo("mapa");
@@ -258,20 +290,20 @@ Modelo.semFoto = (p) => {
     }
     volta.hidden = !caixa && !livre;
 
-    // os pontos do filtro acendem do centro para fora, quando a câmera está chegando; na abertura, na ordem do calendário
+    // os pontos do filtro acendem do centro para fora, quando a câmera está chegando
+    agrupar(true);
     const agora = performance.now();
     for (const o of cidades) {
-      o.alvo = o.n ? 2.6 + Math.sqrt(o.n) * 1.55 : 0;
-      const atraso = comeco && !tem ? 150 + 1300 * Math.sqrt((ordem.get(o) || 0) / (r.length || 1)) : ms * 0.55 + Math.min(380, Math.hypot(o.x - cx, o.y - cy) * (caixa ? 380 / Math.max(0.6, caixa[2] - caixa[0]) : 12));
+      const atraso = comeco && !tem ? 80 + Math.hypot(o.x - 24, o.y - 22) * 16 : ms * 0.55 + Math.min(380, Math.hypot(o.x - cx, o.y - cy) * (caixa ? 380 / Math.max(0.6, caixa[2] - caixa[0]) : 12));
       o.quando = agora + (o.n ? atraso : 0);
-      if (parado.matches) { o.r = o.alvo; o.v = 0; } else if (o.n && ms) { o.r = Math.min(o.r, 1.2); o.v = 0; } // apaga antes de acender de novo
+      if (!parado.matches && o.n && ms) { o.r = Math.min(o.r, 1.2); o.v = 0; } // apaga antes de acender de novo
     }
     if (l && l.tipo === "cidade" && ms) { const o = porChave.get(l.cidade + "|" + l.uf); if (o && o.n) ondas.push({ o, t: agora + ms * 0.95 }, { o, t: agora + ms * 0.95 + 260 }); } // chegou
     raio.quando = agora + ms * 0.5;
     raio.r = mudouLugar ? 0 : raio.r;
     acordar();
   };
-  Modelo.aoMudarModo = (m) => { if (m !== "inicio") convite.classList.add("visto"); if (m === "lista") fecharCartao(); contarArea(); };
+  Modelo.aoMudarModo = (m) => { if (m === "lista") fecharCartao(); contarArea(); };
   Modelo.aoAbrir = (p) => {
     aberta = estreito() ? null : porChave.get(p.cidade + "|" + p.uf) || null; // no celular a ficha cobre o mapa
     if (!aberta) return;
@@ -300,8 +332,14 @@ Modelo.semFoto = (p) => {
       if (Math.hypot(inercia.x, inercia.y) < 12) { inercia = null; contarArea(); }
       vivo = true;
     }
+    agrupar();
+    const puxa = Math.min(1, dt * 11);
     for (const o of cidades) {
       if (t < o.quando) { if (o.r !== o.alvo) vivo = true; continue; }
+      const ax = o.lider ? o.lider.x - o.x : 0, ay = o.lider ? o.lider.y - o.y : 0; // quem entra no grupo anda até ele
+      if (o.mx !== ax || o.my !== ay) {
+        if (Math.hypot(ax - o.mx, ay - o.my) * cam.z < 0.4) { o.mx = ax; o.my = ay; } else { o.mx += (ax - o.mx) * puxa; o.my += (ay - o.my) * puxa; vivo = true; }
+      }
       const d = o.alvo - o.r, w = 17;
       if (Math.abs(d) < 0.03 && Math.abs(o.v) < 0.05) { o.r = o.alvo; o.v = 0; continue; }
       o.v += (d * w * w - 1.25 * w * o.v) * dt;
@@ -318,14 +356,6 @@ Modelo.semFoto = (p) => {
     desenho(t);
     if (vivo) requestAnimationFrame(quadro); else rodando = false;
   }
-  function fazerTrama() {
-    const q = document.createElement("canvas"), x = q.getContext("2d");
-    q.width = q.height = 64;
-    x.scale(2, 2); x.fillStyle = T.ponto;
-    for (const [a, b] of [[8, 8], [24, 24]]) { x.beginPath(); x.arc(a, b, 1.7, 0, 7); x.fill(); }
-    const p = c.createPattern(q, "repeat");
-    return p;
-  }
   const noMundo = (dy = 0) => c.setTransform(D * cam.z, 0, 0, D * cam.z, D * (W / 2 - cam.x * cam.z), D * (H / 2 - cam.y * cam.z + dy));
   const naFolha = () => c.setTransform(D, 0, 0, D, 0, 0);
   function desenho(t) {
@@ -335,9 +365,9 @@ Modelo.semFoto = (p) => {
     if (brasil) { // terra com relevo, divisas dos estados e, de perto, dos municípios; só o que está à vista
       const vx0 = cam.x - W / 2 / cam.z, vx1 = cam.x + W / 2 / cam.z, vy0 = cam.y - H / 2 / cam.z, vy1 = cam.y + H / 2 / cam.z;
       const aVista = (e) => e.x1 > vx0 && e.x0 < vx1 && e.y1 > vy0 && e.y0 < vy1, ufs = [...brasil.ufs].filter(([, e]) => aVista(e));
-      noMundo(Math.min(9, 3 + cam.z * 0.12)); c.fillStyle = T.relevo; for (const [, e] of ufs) c.fill(e.caminho);
-      noMundo(); c.fillStyle = T.terra; for (const [, e] of ufs) c.fill(e.caminho);
-      c.lineJoin = "round";
+      noMundo(); c.lineJoin = "round";
+      c.strokeStyle = T.relevo; c.lineWidth = 7 / cam.z; for (const [, e] of ufs) c.stroke(e.caminho); // a costa
+      c.fillStyle = T.terra; for (const [, e] of ufs) c.fill(e.caminho);
       if (perto > 0) {
         c.strokeStyle = T.municipio; c.lineWidth = 1 / cam.z;
         for (const [uf] of ufs) {
@@ -354,25 +384,11 @@ Modelo.semFoto = (p) => {
         if (destaque.cidade) { if (!destaque.caminho) destaque.caminho = acharMunicipio(destaque); if (destaque.caminho) { c.globalAlpha = destaque.a * 0.75; c.fill(destaque.caminho); } }
         c.globalAlpha = 1;
       }
-      if (perto > 0) {
-        trama = trama || fazerTrama();
-        const passo = 2 ** Math.ceil(Math.log2(15 / cam.z)), lado = passo * cam.z;
-        c.fillStyle = trama;
-        for (const [q, a] of [[passo, 1], [passo / 2, (lado - 15) / 15]]) {
-          if (a <= 0.02) continue;
-          trama.setTransform(new DOMMatrix([q / 64, 0, 0, q / 64, 0, 0]));
-          c.globalAlpha = perto * a; for (const [, e] of ufs) c.fill(e.caminho);
-        }
-        c.globalAlpha = 1;
-      }
       c.strokeStyle = T.divisa; c.lineWidth = Math.min(2.2, 0.9 + perto * 1.3) / cam.z; for (const [, e] of ufs) c.stroke(e.caminho);
+      const eleito = destaque && !destaque.cidade && brasil.ufs.get(destaque.uf), apontado = sobreUf && brasil.ufs.get(sobreUf);
+      if (apontado && apontado !== eleito) { c.fillStyle = T.realce; c.fill(apontado.caminho); c.strokeStyle = T.vizinha; c.lineWidth = 1.6 / cam.z; c.stroke(apontado.caminho); }
+      if (eleito) { c.globalAlpha = destaque.a; c.strokeStyle = T.prova; c.lineWidth = 2 / cam.z; c.stroke(eleito.caminho); c.globalAlpha = 1; }
       naFolha();
-    }
-    if (perto < 1) {
-      const rt = Math.max(0.9, Math.min(3, cam.z * 0.1));
-      c.fillStyle = T.ponto; c.globalAlpha = 1 - perto; c.beginPath();
-      for (const o of terra) { const [x, y] = naTela(o); if (x < -5 || y < -5 || x > W + 5 || y > H + 5) continue; c.moveTo(x + rt, y); c.arc(x, y, rt, 0, 7); }
-      c.fill();
     }
     if (cam.z > 110) {
       c.globalAlpha = Math.min(1, (cam.z - 110) / 60); c.fillStyle = T.cidade; c.beginPath();
@@ -392,46 +408,54 @@ Modelo.semFoto = (p) => {
       for (const o of cidades) { if (o.n || !o.fora) continue; const [x, y] = naTela(o), q = (1.8 + Math.sqrt(o.fora) * 0.9) * escala; if (x < -30 || y < -30 || x > W + 30 || y > H + 30) continue; c.moveTo(x + q, y); c.arc(x, y, q, 0, 7); }
       c.fill(); c.globalAlpha = 1;
     }
-    c.fillStyle = T.prova; c.strokeStyle = T.terra; c.lineWidth = 1;
+    c.fillStyle = T.prova; c.strokeStyle = T.realce; c.lineWidth = 1.5;
     const bola = (o, q) => {
-      const [x, y] = naTela(o);
+      const [x, y] = ondeEsta(o);
       if (q < 0.1 || x < -60 || y < -60 || x > W + 60 || y > H + 60) return;
-      c.beginPath(); c.arc(x, y, q * escala, 0, 7); c.fill(); c.stroke();
+      c.beginPath(); c.arc(x, y, q, 0, 7); c.fill(); c.stroke();
     };
     for (const o of cidades.filter((q) => q.r >= 0.1).sort((a, b) => a.r - b.r)) bola(o, o.r); // as maiores por cima, com o número limpo
     for (const q of ondas) {
       if (t < q.t) continue;
       const k = Math.max(0, t - q.t) / 1100, [x, y] = naTela(q.o), e = 1 - (1 - k) ** 3;
-      c.beginPath(); c.arc(x, y, q.o.r * escala + e * 46, 0, 7);
+      c.beginPath(); c.arc(x, y, q.o.r + e * 46, 0, 7);
       c.strokeStyle = T.prova; c.globalAlpha = 0.7 * (1 - k); c.lineWidth = 2.5; c.stroke(); c.globalAlpha = 1;
     }
-    const foco = linhaSobre || sobre || tocada || aberta;
-    if (foco) { const [x, y] = naTela(foco); c.beginPath(); c.arc(x, y, Math.max(5, foco.r * escala) + 5, 0, 7); c.strokeStyle = T.rotulo; c.lineWidth = 2; c.stroke(); }
-    rotulos(escala, foco);
+    const foco = cabeca(linhaSobre || sobre || tocada || aberta);
+    if (foco) { const [x, y] = naTela(foco); c.beginPath(); c.arc(x, y, Math.max(5, foco.r) + 4, 0, 7); c.strokeStyle = T.rotulo; c.lineWidth = 2; c.stroke(); }
+    rotulos(foco);
     if (tocada && !estreito()) porCartao();
   }
-  function rotulos(escala, foco) { // só as maiores, sem um nome por cima do outro; de perto, o número de provas no ponto
-    const f = folgas(), postos = [], numeros = [], max = W < 700 ? (cam.z < 30 ? 6 : 12) : cam.z < 30 ? 9 : 22, esq = estreito() ? 4 : f.e - 20, fim = W - (aberta && !estreito() ? 444 : 4), teto = estreito() ? f.t - 10 : 14;
+  function rotulos(foco) { // só as maiores, sem um nome por cima do outro; de perto, o número de provas no ponto
+    const f = folgas(), postos = [], numeros = [], max = W < 700 ? 16 : 34, esq = estreito() ? 4 : f.e - 20, fim = W - (aberta && !estreito() ? 444 : 4), teto = estreito() ? f.t - 10 : 14;
     const tam = W < 700 ? 13 : 15;
     c.textBaseline = "middle"; c.lineJoin = "round";
-    const lista = cidades.filter((o) => o.r > 0.6 || o === foco).sort((a, b) => (b === foco) - (a === foco) || b.n - a.n).slice(0, 160);
+    const aVista = (o) => { const [x, y] = ondeEsta(o); return x > -20 && y > -20 && x < W + 20 && y < H + 20; };
+    const lista = cidades.filter((o) => (o.r > 0.6 || o === foco) && aVista(o)).sort((a, b) => (b === foco) - (a === foco) || b.soma - a.soma).slice(0, 260);
+    const bolas = lista.map((o) => { const [x, y] = ondeEsta(o), q = o.r + 1; return { o, a: x - q, b: y - q, c: x + q, d: y + q }; });
+    const bate = (k, cx) => k.a < cx.c && k.c > cx.a && k.b < cx.d && k.d > cx.b;
     for (const o of lista) {
-      const [x, y] = naTela(o), q = o.r * escala;
+      const [x, y] = ondeEsta(o), q = o.r;
       if (x < -20 || y < -20 || x > W + 20 || y > H + 20) continue;
-      if (q > 10 && o.n > 1 && !numeros.some((k) => Math.hypot(k.x - x, k.y - y) < k.q * 0.6 + q * 0.6)) {
+      if (q > 7 && o.soma > 1 && !numeros.some((k) => Math.hypot(k.x - x, k.y - y) < k.q * 0.6 + q * 0.6)) {
         numeros.push({ x, y, q });
-        c.font = `650 ${Math.min(17, q * 0.95)}px "Instrument Sans", system-ui, sans-serif`; c.textAlign = "center"; c.fillStyle = T.numero; c.fillText(o.n, x, y + 1); c.textAlign = "left"; }
+        c.font = `650 ${Math.min(16, Math.max(11, q * 0.78))}px "Instrument Sans", system-ui, sans-serif`; c.textAlign = "center"; c.fillStyle = T.numero; c.fillText(o.soma, x, y + 1); c.textAlign = "left"; }
       if (postos.length >= max) continue;
       c.font = `600 ${tam}px "Instrument Sans", system-ui, sans-serif`;
-      const w = c.measureText(o.nome).width, x0 = x + q + 7, cx = { a: x0 - 3, b: y - 11, c: x0 + w + 3, d: y + 11 };
-      if (x < esq || cx.c > fim || y < teto || y > H - 14 || postos.some((k) => k.a < cx.c && k.c > cx.a && k.b < cx.d && k.d > cx.b)) continue;
+      const w = c.measureText(o.nome).width; // à direita, à esquerda, embaixo ou em cima da bola
+      const lugar = [[x + q + 7, y], [x - q - 7 - w, y], [x - w / 2, y + q + 11], [x - w / 2, y - q - 11], [x, y + q + 11], [x - w, y + q + 11], [x, y - q - 11], [x - w, y - q - 11]].find(([v, u]) => {
+        const cx = { a: v - 3, b: u - 8, c: v + w + 3, d: u + 8 };
+        return cx.a > esq && cx.c < fim && !postos.some((k) => bate(k, cx)) && !bolas.some((k) => k.o !== o && bate(k, cx));
+      });
+      if (!lugar || lugar[1] < teto || lugar[1] > H - 14) continue;
+      const [x0, y0] = lugar, cx = { a: x0 - 3, b: y0 - 10, c: x0 + w + 3, d: y0 + 10 };
       postos.push(cx);
       c.globalAlpha = o === foco ? 1 : Math.min(1, o.r / 4);
-      c.lineWidth = 4; c.strokeStyle = T.terra; c.strokeText(o.nome, x0, y);
-      c.fillStyle = T.rotulo; c.fillText(o.nome, x0, y);
+      c.lineWidth = 4; c.strokeStyle = T.terra; c.strokeText(o.nome, x0, y0);
+      c.fillStyle = T.rotulo; c.fillText(o.nome, x0, y0);
       c.globalAlpha = 1;
     }
-    for (const o of lista) { const [x, y] = naTela(o), q = o.r * escala + 2; postos.push({ a: x - q, b: y - q, c: x + q, d: y + q }); } // nome nenhum passa por baixo de um ponto
+    postos.push(...bolas); // nome nenhum passa por baixo de um ponto
     if (cam.z > 110) { // vizinhança: nome das outras cidades, bem claro
       c.font = `500 ${tam - 1}px "Instrument Sans", system-ui, sans-serif`;
       c.fillStyle = T.vizinha; c.globalAlpha = Math.min(1, (cam.z - 110) / 60);
@@ -537,7 +561,23 @@ Modelo.semFoto = (p) => {
     const [x, y] = naTela(tocada), f = folgas(), w = cartao.offsetWidth, h = cartao.offsetHeight, dir = x + 26 + w < W - f.d + 40;
     cartao.style.transform = `translate(${Math.round(Math.max(f.e - 20, Math.min(W - w - 20, dir ? x + 26 : x - 26 - w)))}px, ${Math.round(Math.max(16, Math.min(H - h - 16, y - h / 2)))}px)`;
   }
+  function abrirGrupo(o) { // várias cidades na mesma bolinha: aproxima até elas se separarem
+    mexeu(); fecharCartao();
+    if (aberta && !estreito()) fecharLado();
+    const xs = o.grupo.map((q) => q.x), ys = o.grupo.map((q) => q.y), f = folgas(), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+    const cabe = Math.min(Math.max(80, W - f.e - f.d) / Math.max(0.02, (x1 - x0) * 1.3), Math.max(80, H - f.t - f.b) / Math.max(0.02, (y1 - y0) * 1.3)), z = Math.min(3200, Math.max(cam.z * 1.8, cabe));
+    voar({ z, x: (x0 + x1) / 2 + (f.d - f.e) / 2 / z, y: (y0 + y1) / 2 + (f.b - f.t) / 2 / z });
+    contarArea();
+  }
+  // de longe, tocar em um estado (fora das bolinhas) vai até ele e lista as provas
+  function estadoEm(x, y) {
+    if (!brasil || cam.z > 62) return null;
+    const a = (x - W / 2) / cam.z + cam.x, b = (y - H / 2) / cam.z + cam.y;
+    for (const [uf, e] of brasil.ufs) if (a >= e.x0 && a <= e.x1 && b >= e.y0 && b <= e.y1 && aux.isPointInPath(e.caminho, a, b)) return uf;
+    return null;
+  }
   function tocar(o) {
+    if (o.grupo.length > 1) return abrirGrupo(o);
     mexeu();
     if (aberta && !estreito()) fecharLado();
     ondas.push({ o, t: performance.now() });
@@ -574,9 +614,8 @@ Modelo.semFoto = (p) => {
 
   // ---------- dedo, mouse e teclado ----------
   const debaixo = (x, y, mouse) => {
-    let melhor = null, dist = mouse ? 16 : 28;
-    const escala = Math.max(0.62, Math.min(2.4, 0.45 + cam.z / 42));
-    for (const o of cidades) { if (!o.n && !(estado.lugar && o.fora)) continue; const [a, b] = naTela(o), d = Math.hypot(a - x, b - y) - o.r * escala * 0.8 + (o.n ? 0 : 4); if (d < dist) { dist = d; melhor = o; } }
+    let melhor = null, dist = mouse ? 10 : 22;
+    for (const o of cidades) { if (!o.soma && (o.n || !(estado.lugar && o.fora))) continue; const [a, b] = naTela(o), d = Math.hypot(a - x, b - y) - o.r + (o.n ? 0 : 4); if (d < dist) { dist = d; melhor = o; } }
     return melhor;
   };
   function aproximar(fator, x = null, y = null, dura = 260) {
@@ -632,6 +671,8 @@ Modelo.semFoto = (p) => {
     const o = debaixo(g.x, g.y, ev.pointerType === "mouse"), agora = ev.timeStamp;
     if (o) { ultimoToque = null; tocar(o); return; }
     if (ultimoToque && agora - ultimoToque.t < 320 && Math.hypot(ultimoToque.x - g.x, ultimoToque.y - g.y) < 30) { ultimoToque = null; aproximar(2.2, g.x, g.y, 320); return; }
+    const uf = estadoEm(g.x, g.y);
+    if (uf && !(estado.lugar && estado.lugar.tipo === "uf" && estado.lugar.uf === uf)) { sobreUf = null; dica.hidden = true; aplicar({ lugar: { tipo: "uf", uf } }); return; }
     ultimoToque = { t: agora, x: g.x, y: g.y };
     fecharCartao();
     if (Modelo.atual === "lista" && estreito()) Modelo.modo("mapa");
@@ -646,11 +687,12 @@ Modelo.semFoto = (p) => {
     else if (ev.key === "-") aproximar(1 / 1.7);
   });
   function apontar(x, y) {
-    const o = debaixo(x, y, true);
-    if (o !== sobre) { sobre = o; tela.classList.toggle("mao", !!o); dica.hidden = !o || o === tocada; if (o) dica.replaceChildren(`${o.nome} – ${o.uf}`, criar("small", "", nProvas(o.n || o.fora))); acordar(); }
+    const o = debaixo(x, y, true), uf = o ? null : estadoEm(x, y);
+    if (uf !== sobreUf) { sobreUf = uf; tela.classList.toggle("mao", !!(o || uf)); acordar(); }
+    if (o !== sobre) { sobre = o; tela.classList.toggle("mao", !!(o || uf)); dica.hidden = !o || o === tocada; if (o) dica.replaceChildren(o.grupo.length > 1 ? `${o.nome} e mais ${o.grupo.length - 1} ${o.grupo.length > 2 ? "cidades" : "cidade"}` : `${o.nome} – ${o.uf}`, criar("small", "", nProvas(o.soma || o.fora))); acordar(); }
     if (o) { const [a, b] = naTela(o); dica.style.transform = `translate(${Math.min(W - dica.offsetWidth - 8, Math.max(8, a - dica.offsetWidth / 2))}px, ${Math.max(8, b - o.r - 58)}px)`; }
   }
-  tela.addEventListener("pointerleave", () => { sobre = null; dica.hidden = true; acordar(); });
+  tela.addEventListener("pointerleave", () => { sobre = sobreUf = null; dica.hidden = true; acordar(); });
   $("mais-perto").addEventListener("click", () => aproximar(1.9));
   $("mais-longe").addEventListener("click", () => aproximar(1 / 1.9));
   volta.addEventListener("click", () => {
@@ -664,11 +706,10 @@ Modelo.semFoto = (p) => {
   el.lista.addEventListener("pointerover", (ev) => {
     const li = ev.pointerType === "mouse" && ev.target.closest("[data-prova]"), p = li && estado.provas.find((x) => x.id === li.dataset.prova);
     const o = p ? porChave.get(p.cidade + "|" + p.uf) : null;
-    if (o !== linhaSobre) { linhaSobre = o; if (o && !parado.matches) ondas = [{ o, t: performance.now() }]; acordar(); }
+    if (o !== linhaSobre) { linhaSobre = o; if (o && !parado.matches) ondas = [{ o: cabeca(o), t: performance.now() }]; acordar(); }
   });
   el.lista.addEventListener("pointerleave", () => { linhaSobre = null; acordar(); });
 
-  lerJson("dados/brasil-pontos.json").then((l) => { terra = l.map(([lon, lat]) => ({ x: px(lon), y: py(lat) })); acordar(); });
   lerJson("dados/mapa/BR.json").then((l) => {
     brasil = { tudo: new Path2D(), ufs: new Map() };
     for (const [uf, aneis] of Object.entries(l)) { const e = tracar(aneis); brasil.ufs.set(uf, e); brasil.tudo.addPath(e.caminho); }
@@ -676,7 +717,7 @@ Modelo.semFoto = (p) => {
   });
   lerJson("dados/regioes.json").then((l) => { regioes = l.map(([nome, uf, lat, lon]) => ({ nome, uf, x: px(lon), y: py(lat) })); acordar(); }).catch(() => {});
   extras.then(([, l]) => { todas = l.map(([nome, uf, lat, lon]) => ({ nome, uf, x: px(lon), y: py(lat) })); acordar(); });
-  new MutationObserver(() => { lerCores(); trama = null; acordar(); }).observe(document.documentElement, { attributeFilter: ["data-tema"] });
+  new MutationObserver(() => { lerCores(); acordar(); }).observe(document.documentElement, { attributeFilter: ["data-tema"] });
   new ResizeObserver(tamanho).observe(tela.parentElement);
   document.fonts?.ready.then(acordar);
   tamanho();

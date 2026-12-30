@@ -26,6 +26,7 @@ const TIPOS = [
   ["revezamento", "Revezamento", /revezamento|\bduplas?\b|equipes?\b/],
   ["ultra", "Ultra", null],
 ];
+const TRIATLO = /triat|triath|triatl|duat[hl]|duath|aquat[hl]|aquarun|swim ?(?:and|&|e)? ?run|iron ?man|ironkids|\b70\.3\b|\btri ?day\b|trijipa/; // o mesmo teste do descobrir.py
 const KIT_ICONES = {
   "Camiseta": "camiseta", "Medalha": "medalha", "Número de peito": "numero", "Chip": "relogio",
   "Sacola/mochila": "sacola", "Boné/viseira": "bone", "Squeeze/garrafa": "garrafa",
@@ -203,10 +204,14 @@ function tiposDa(p) {
     if (re && re.test(nome)) t.push(id);
   }
   if ((p.km || []).some((k) => k > 42.5)) t.push("ultra");
+  if (p.modalidade === "triatlo" || TRIATLO.test(nome)) { // nado, bike e corrida: tem botão próprio, junto das distâncias
+    t.unshift("triatlo");
+    p.faixas = [...p.faixas.filter((f) => f !== "outras"), "triatlo", ...(/iron ?man|ironkids|\b70\.3\b/.test(nome) ? ["ironman"] : [])];
+  }
   p._tipos = t;
   return t;
 }
-const rotuloTipo = Object.fromEntries(TIPOS.map(([id, rot]) => [id, rot]));
+const rotuloTipo = { triatlo: "Triatlo", ...Object.fromEntries(TIPOS.map(([id, rot]) => [id, rot])) };
 
 // ---------- ações ----------
 function baixarAgenda(p) {
@@ -667,6 +672,7 @@ function abrirFicha(p, km, sozinha) {
 
   partes.push(provasPerto(p));
   const pag = linkSeguro(p.link, true);
+  if (pag && p.origem && !site) partes.push(linkExterno(pag, "fonte-link", "Ver no calendário"));
   if (pag && !p.origem) partes.push(linkExterno(pag, "fonte-link", site ? "Ver no CorridasBR" : "Página da prova"));
   corpo.replaceChildren(...partes.filter(Boolean));
 
@@ -677,7 +683,7 @@ function abrirFicha(p, km, sozinha) {
   const valor = criar("div", "pe-valor");
   if (preco) valor.append(criar("strong", "", preco));
   const obs = sit ? (sit === "cancelada" ? "" : AVISO[sit][1]) : p.inscricoes_ate ? textoPrazo(p)
-    : preco && p.preco_max && p.preco_max !== p.preco_min ? "Varia por distância, kit ou lote" : preco ? "" : "Valor no site da prova";
+    : preco && p.preco_max && p.preco_max !== p.preco_min ? "Varia por distância, kit ou lote" : preco ? "" : site ? "Valor no site da prova" : "Link de inscrição ainda não encontrado";
   if (obs) valor.append(criar("small", "", obs));
   pe.appendChild(valor);
   if (site) pe.appendChild(linkExterno(site, sit ? "botao claro" : "botao", sit ? "Página da prova" : "Inscrição"));
@@ -826,7 +832,7 @@ function textoQuando() {
   if (q) return textoFds(q);
   return estado.mes ? nomeMes(estado.mes) : "";
 }
-const NOME_FAIXA = { "5K": "5K", "10K": "10K", "21K": "21K", "42K": "42K", outras: "Outras distâncias" };
+const NOME_FAIXA = { "5K": "5K", "10K": "10K", "21K": "21K", "42K": "42K", triatlo: "Triatlo", ironman: "Ironman", outras: "Outras distâncias" };
 const NOME_SO = { medalha: "Com foto da medalha", valor: "Com valor", kit: "Com kit", favoritas: "Favoritas" };
 function escolhas() { // [texto, como tirar]
   const r = [];
@@ -907,7 +913,7 @@ function destacar(i) {
 }
 const nProvas = (n) => (n === 1 ? "1 prova" : `${inteiro.format(n)} provas`);
 function descrever(r) { // "Meia maratona · Curitiba – PR · março"
-  return [r.texto && `“${r.texto}”`, ...r.faixas.map((f) => ({ "21K": "Meia maratona", "42K": "Maratona" }[f] || f)), ...r.tipos.map((t) => rotuloTipo[t]),
+  return [r.texto && `“${r.texto}”`, ...r.faixas.map((f) => ({ "21K": "Meia maratona", "42K": "Maratona", triatlo: "Triatlo", ironman: "Ironman" }[f] || f)), ...r.tipos.map((t) => rotuloTipo[t]),
     r.gratis && "Grátis", r.lugar && nomeLugar(r.lugar), r.mes && nomeMes(r.mes), r.quando && "este fim de semana"].filter(Boolean).join(" · ");
 }
 function trocaDe(r) { // como o estado fica depois de aceitar a frase escrita
@@ -1218,7 +1224,7 @@ function placa(p, f) {
   return criar("span", "placa p" + CENTRO[f], km ? `${Math.floor(km + 0.25)}K` : f);
 }
 function casas(p) { // 5, 10, 21 e 42 sempre na mesma coluna
-  const c = criar("div", "casas"), boas = p.faixas.filter((f) => f !== "outras");
+  const c = criar("div", "casas"), boas = p.faixas.filter((f) => CENTRO[f]);
   if (!boas.length) {
     const km = (p.km || []).slice(0, 3).map(kmTexto);
     c.appendChild(criar("span", "outra", km.length ? km.join(" / ") + " km" : ""));

@@ -271,7 +271,11 @@ class Navegador:
                 c.esperar(urllib.parse.urlsplit(url).netloc)
                 try:
                     botao.first.click(timeout=8000)
-                    pag.wait_for_timeout(2500)
+                    try:  # espera a lista crescer (às vezes o site demora)
+                        pag.wait_for_function("n => document.querySelectorAll('a[href]').length > n", arg=agora, timeout=12000)
+                    except Exception:
+                        pass
+                    pag.wait_for_timeout(400)
                 except Exception:
                     break
             return pag.content()[:6_000_000], pag.url

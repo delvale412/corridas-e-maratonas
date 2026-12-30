@@ -117,6 +117,8 @@
         t[i] = null;
         if (/^maratonas?$/.test(t[i + 1] || "")) t[i + 1] = null;
       } else if (/^maratonas?$/.test(w)) { r.faixas.push("42K"); t[i] = null; }
+      else if (w === "ironman" || w === "70.3") { r.faixas.push("ironman"); t[i] = null; }
+      else if (/^(tria(?:tlo|tlon|thlon|tlos)|dua(?:tlo|thlon)|aqua(?:tlo|thlon)|natacao|bike|ciclismo)$/.test(w)) { r.faixas.push("triatlo"); t[i] = null; }
       else if (TIPOS[w]) { r.tipos.push(TIPOS[w]); t[i] = null; }
       else if (/^(gratis|gratuitas?|gratuitos?)$/.test(w)) { r.gratis = true; t[i] = null; }
     }

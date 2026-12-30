@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#c9ccd1">
-<meta name="description" content="Ache sua corrida: provas de rua, maratonas e trail em todo o Brasil, por cidade, distância e data, com medalha, valor, kit e mapa.">
+<meta name="theme-color" content="#dfe2e7">
+<meta name="description" content="Ache sua corrida: provas de rua, maratonas, trail e triatlo em todo o Brasil, por cidade, distância e data, com medalha, valor, kit e mapa.">
 <meta property="og:title" content="Corridas & Maratonas">
 <meta property="og:description" content="Medalha, valor, kit e local das corridas de rua do Brasil.">
 <meta property="og:image" content="https://delvale412.github.io/corridas-e-maratonas/icones/icone-512.png">
 <meta name="apple-mobile-web-app-title" content="Corridas">
 <title>Corridas & Maratonas</title>
-<link rel="icon" href="icones/logo.svg?v=28" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icones/icone-180.png?v=28">
+<link rel="icon" href="icones/logo.svg?v=30" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icones/icone-180.png?v=30">
 <link rel="manifest" href="site.webmanifest">
 <script>
 // tema antes de desenhar, para a página não piscar: abre claro; o botão guarda a escolha
@@ -26,8 +26,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" media="print" id="letra">
 <script>document.getElementById("letra").addEventListener("load", function () { this.media = "all"; });</script>
-<link rel="stylesheet" href="estilo.css?v=28">
-<link rel="stylesheet" href="mapa.css?v=28">
+<link rel="stylesheet" href="estilo.css?v=30">
+<link rel="stylesheet" href="mapa.css?v=30">
 </head>
 <body data-modo="inicio">
 <svg class="sprite" aria-hidden="true" focusable="false">
@@ -62,7 +62,6 @@
   <symbol id="i-gota" viewBox="0 0 24 24"><path d="M12 3.500s6 6.200 6 10.500a6 6 0 0 1-12 0c0-4.300 6-10.500 6-10.500z"/></symbol>
   <symbol id="i-fruta" viewBox="0 0 24 24"><path d="M12 8c-3-2-7-.500-7 4.500 0 4 2.500 8 5 8 1 0 1.300-.500 2-.500s1 .500 2 .500c2.500 0 5-4 5-8C19 7.500 15 6 12 8zM12 8c0-2 1-4 3-4.500"/></symbol>
   <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3.500 5 6v5.500c0 4.500 3 7.500 7 9 4-1.500 7-4.500 7-9V6z"/></symbol>
-  <symbol id="i-logo" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" style="fill:var(--ouro)"/><path transform="translate(1.700 2.900) scale(.800)" d="M14 24.500V8L5.800 19.500h11.400M20.300 12.600c.200-2.700 2-4.200 4.500-4.200s4.400 1.500 4.400 4c0 4-7.300 6-8.900 11.300h9.200" fill="none" style="stroke:var(--ouro-texto)" stroke-width="3.600" stroke-linejoin="round" stroke-linecap="round"/></symbol>
 </svg>
 
 
@@ -71,7 +70,6 @@
 <div class="mapa-caixa">
   <canvas id="mapa-brasil" tabindex="0" role="application" aria-label="Mapa das provas. Setas movem, mais e menos aproximam."></canvas>
   <div id="dica" class="dica" hidden></div>
-  <p id="convite" class="convite" aria-hidden="true">Toque no mapa</p>
   <div class="mapa-botoes">
     <button type="button" id="ver-area" class="botao" hidden></button>
     <button type="button" id="ver-brasil" class="ver-brasil" hidden>Ver o Brasil todo</button>
@@ -83,9 +81,7 @@
 
 <div class="alto">
 <header class="topo">
-  <a class="marca" href="./" translate="no" aria-label="Corridas & Maratonas, início">
-    <svg class="logo" aria-hidden="true"><use href="#i-logo"/></svg>Corridas &amp; Maratonas
-  </a>
+  <a class="marca" href="./" translate="no" aria-label="Corridas & Maratonas, início">Corridas &amp; Maratonas</a>
   <div class="topo-acoes">
     <button id="favoritas" class="leve" type="button" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-estrela"/></svg><span>Favoritas</span> <b id="n-favoritas"></b></button>
     <button id="tema" class="leve" type="button" aria-label="Usar tema escuro"><svg class="ic" aria-hidden="true"><use href="#i-lua"/></svg></button>
@@ -111,6 +107,8 @@
       <button type="button" class="numero" data-faixa="21K" aria-pressed="false"><strong>21K</strong><span>Meia<small></small></span></button>
       <button type="button" class="numero" data-faixa="42K" aria-pressed="false"><strong>42K</strong><span>Maratona<small></small></span></button>
       <button type="button" class="numero" data-tipo="trail" aria-pressed="false"><strong>Trail</strong><span><small></small></span></button>
+      <button type="button" class="numero" data-faixa="triatlo" aria-pressed="false"><strong>Triatlo</strong><span><small></small></span></button>
+      <button type="button" class="numero" data-faixa="ironman" aria-pressed="false"><strong>Ironman</strong><span><small></small></span></button>
     </div>
     <div id="quando" class="quando" role="group" aria-label="Quando"></div>
 
@@ -155,7 +153,7 @@
 <footer class="rodape">
   <div class="conteudo">
     <p class="rodape-aviso">Confirme data, valor e kit no site do organizador. <span id="coleta"></span></p>
-    <p>Calendário: <a id="fonte" href="https://www.corridasbr.com.br/" rel="noopener noreferrer" target="_blank">CorridasBR</a> e sites de inscrição.
+    <p>Calendário: <a id="fonte" href="https://www.corridasbr.com.br/" rel="noopener noreferrer" target="_blank">CorridasBR</a>, outros calendários e sites de inscrição.
     Valores, kits e fotos: sites dos organizadores, lidos automaticamente (pode haver erro).
     Fotos do Instagram: busca do Google (pode ter anúncios). Mapas: IBGE e Google Maps. Previsão: Open-Meteo. Cidades: IBGE.</p>
     <p>Sua localização é usada só no seu aparelho.</p>
@@ -213,8 +211,8 @@
   <p class="nota" id="foto-nota"></p>
 </dialog>
 
-<script src="busca.js?v=28"></script>
-<script src="app.js?v=28"></script>
-<script src="mapa.js?v=28"></script>
+<script src="busca.js?v=30"></script>
+<script src="app.js?v=30"></script>
+<script src="mapa.js?v=30"></script>
 </body>
 </html>

@@ -10,6 +10,7 @@ Uso:  python coletar.py            (coleta todos os estados)
 import csv
 import hashlib
 import html
+import http.client
 import io
 import json
 import os
@@ -66,6 +67,9 @@ def esperar(host):
         time.sleep(inicio - agora)
 
 
+SEM_RESPOSTA = set()  # sites que não responderam nesta rodada (não é o mesmo que proibir)
+
+
 def permitido(url):
     """Consulta o robots.txt do site (uma vez por site)."""
     partes = urllib.parse.urlsplit(url)
@@ -80,10 +84,19 @@ def _robots_de(raiz, partes):
     if raiz not in _robots:
         rp = urllib.robotparser.RobotFileParser()
         try:
-            esperar(partes.netloc)
             req = urllib.request.Request(raiz + "/robots.txt", headers={"User-Agent": USER_AGENT})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                rp.parse(r.read().decode("utf-8", "replace").splitlines())
+            for tentativa in (1, 2):
+                esperar(partes.netloc)
+                try:
+                    with urllib.request.urlopen(req, timeout=30) as r:
+                        rp.parse(r.read().decode("utf-8", "replace").splitlines())
+                    break
+                except urllib.error.HTTPError:
+                    raise
+                except Exception:  # a conexão caiu: mais uma chance
+                    if tentativa == 2:
+                        raise
+                    time.sleep(5)
         except urllib.error.HTTPError as e:
             # Amazon S3 e parecidos respondem 403 "AccessDenied" em XML quando o arquivo não existe
             deposito = e.code == 403 and b"<Code>AccessDenied</Code>" in e.read(2000)
@@ -94,6 +107,7 @@ def _robots_de(raiz, partes):
                 rp.parse(["User-agent: *", "Disallow: /"])
         except Exception as e:  # sem robots.txt legível: assume o mais cauteloso
             print(f"  aviso: não consegui ler {raiz}/robots.txt ({e}); não vou coletar", file=sys.stderr)
+            SEM_RESPOSTA.add(raiz)
             rp.parse(["User-agent: *", "Disallow: /"])
         _robots[raiz] = rp
     return _robots[raiz]
@@ -103,6 +117,19 @@ URL_FINAL = {}  # endereço pedido -> endereço depois dos redirecionamentos
 
 
 def baixar(url, codificacao=None, max_bytes=3_000_000):
+    """Texto da página. Se a conexão cair no meio, tenta mais uma vez."""
+    try:
+        return _baixar(url, codificacao, max_bytes)
+    except (ConnectionError, http.client.IncompleteRead):
+        pass
+    except urllib.error.URLError as e:
+        if isinstance(e, urllib.error.HTTPError) or not isinstance(e.reason, ConnectionError):
+            raise
+    time.sleep(4)
+    return _baixar(url, codificacao, max_bytes)
+
+
+def _baixar(url, codificacao, max_bytes):
     if not permitido(url):
         raise PermissionError(f"robots.txt não permite: {url}")
     host = urllib.parse.urlsplit(url).netloc
@@ -235,6 +262,24 @@ def ler_estado(uf):
         grupo += 1
         if not re.search(rf"porestado\.php\?uf={uf}&(?:amp;)?grupo={grupo}\b", texto):
             break
+    return provas
+
+
+# O mesmo calendário em outro endereço, com os mesmos códigos de prova. Só é lido quando o
+# CorridasBR está fora do ar.
+RESERVA = "https://corridasbrasil.com.br/calendario/?c="
+RE_LINHA_RESERVA = re.compile(
+    r'<span class="tabela">(\d\d)/(\d\d)/(\d\d)</span></td>.*?<span class="tabela">(.*?)</span></td>.*?'
+    r'mostra-prova/\?c=(\d+)[^>]*>(.*?)</a></td>.*?<span class="tabela">(.*?)</span>', re.S)
+
+
+def ler_estado_reserva(uf):
+    provas = []
+    for dia, mes, ano, cidade, codigo, nome, distancia in RE_LINHA_RESERVA.findall(baixar(RESERVA + uf)):
+        dist_txt, km = analisar_distancias(re.sub(r"\s+", " ", distancia))
+        provas.append({"id": f"{uf.lower()}-{codigo}", "nome": limpar(nome, 200), "data": f"20{ano}-{mes}-{dia}",
+                       "cidade": limpar(cidade), "uf": uf, "distancias": dist_txt, "km": km, "faixas": faixas(km),
+                       "link": f"{BASE}/desktop/corrida.php?codigo={codigo}"})
     return provas
 
 
@@ -1070,15 +1115,22 @@ def main():
     print("Baixando coordenadas dos municípios...")
     coords = carregar_coordenadas()
     gravar_cidades(coords)
-    todas, erros, vistos = [], [], set()
-    for tentativa in range(3):
-        if tentativa:  # o CorridasBR às vezes fica fora do ar por alguns minutos
-            print(f"Nada veio do CorridasBR; tentando de novo em 5 min ({tentativa}/2)...")
-            time.sleep(300)
-            erros.clear()
+    todas, erros, vistos, tentou = [], [], set(), False
+    for ler in (ler_estado, ler_estado, ler_estado_reserva):
+        if vistos:
+            break
+        if erros and any("HTTP Error 4" in e for e in erros):
+            break  # o site recusou a leitura: não insiste nem procura outro caminho
+        if ler is ler_estado_reserva:
+            print("O CorridasBR continua fora do ar; usando o endereço reserva.")
+        elif tentou:  # às vezes fica fora do ar por alguns minutos
+            print("Nada veio do CorridasBR; tentando de novo em 2 min...")
+            time.sleep(120)
+        tentou = True
+        erros.clear()
         for uf in ufs:
             try:
-                provas = ler_estado(uf)
+                provas = ler(uf)
             except Exception as e:
                 print(f"{uf}: falhou ({e})")
                 erros.append(f"{uf}: {e}")
@@ -1091,8 +1143,6 @@ def main():
                 c = coords.get((sem_acento(p["cidade"]), uf))
                 p["lat"], p["lon"] = c if c else (None, None)
                 todas.append(p)
-        if todas:
-            break
     if not todas:
         sys.exit("Nada coletado; mantendo o arquivo anterior.")
     todas.sort(key=lambda p: (p["data"], p["uf"], p["cidade"], p["nome"]))

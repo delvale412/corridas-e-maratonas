@@ -8,7 +8,7 @@ Página que lista corridas de rua e maratonas do Brasil.
   ("meia curitiba março", "10k campinas", "maratona sp"). Aceita qualquer
   cidade do Brasil (mostra as provas até 50 km, dá para mudar), apelidos
   (bh, floripa, sampa) e pequenos erros de digitação.
-- Distância (5K, 10K, 21K, 42K, trail) e data (fins de semana e meses)
+- Distância (5K, 10K, 21K, 42K), trail, triatlo e data (fins de semana e meses)
   sempre à vista, com a quantidade de provas em cada opção.
 - "Mais filtros": valor, com valor, com kit e tipo de prova.
 - Abas: Abertas, Encerradas e Já aconteceram.
@@ -72,11 +72,13 @@ rápidas, porque só abrem as páginas de provas novas ou antigas.
 O que tem aqui
 --------------
 index.html, estilo.css, app.js   A página. mapa.css e mapa.js: o visual e o
-                                 mapa do Brasil (dados/brasil-pontos.json).
+                                 mapa do Brasil. Provas próximas viram uma
+                                 bolinha só, com a soma; ao aproximar, abre.
                                  Ao mudar algum .css ou .js, aumente o
                                  número "?v=" no index.html (evita cache).
-                                 O mapa ocupa a tela toda: a busca leva a
-                                 câmera até a região e a lista sobe por cima.
+                                 No computador, a busca e a lista ficam numa
+                                 barra ao lado do mapa; no celular, a lista
+                                 sobe por cima dele.
 dados/mapa/, malhas.py           Contornos dos estados e municípios (API de
                                  malhas do IBGE) e o programa que os gerou.
 dados/regioes.json               Nomes das regiões do DF, só para ler o mapa.
@@ -90,7 +92,8 @@ coletar.py                       Coletor em Python puro (sem instalar nada).
 
 Como o coletor se comporta
 --------------------------
-- Calendário: página pública do CorridasBR (corridasbr.com.br).
+- Calendário: página pública do CorridasBR (corridasbr.com.br). Se ela estiver
+  fora do ar, a mesma lista é lida em corridasbrasil.com.br.
 - Valor, kit e foto da medalha: página de inscrição de cada prova
   (Even3, Ticket Sports, Sympla etc.), só quando o robots.txt do site
   permite.
@@ -161,8 +164,14 @@ PROVAS QUE NÃO ESTÃO NO CORRIDASBR (descobrir.py, grátis)
 Roda todo dia antes do crawler. Abre os calendários dos sites de inscrição
 que já aparecem nas provas (Chippower, Ticket Sports, Sympla e outros) e lê
 nome, data, cidade e distâncias das provas que faltam. Antes, testa cada
-site com provas já conhecidas: se errar, o site fica de fora. Uma prova
-nova só entra se não estiver repetida (mesmo dia, cidade e nome parecido).
+site com provas já conhecidas: se errar, o site fica de fora.
+Também lê calendários abertos (calendarios.py): running.life, gotrail.run,
+Maratonas do Brasil (só 21 e 42 km), Unlimited Sports (Ironman), Brasil Que
+Corre, Prefeitura de Porto Alegre e Federação Cearense de Atletismo. O botão
+Triatlo junta triatlo, duatlo e aquatlo (nado, bike e corrida); o Ironman
+tem botão próprio. Os sites de inscrição que os calendários citam entram na
+busca. Uma prova nova só entra se não estiver repetida (mesmo dia, cidade e
+nome parecido).
 Respeita o robots.txt e espera 3 s entre acessos a cada site.
 
 PUBLICAÇÃO DO INSTAGRAM COM A MEDALHA
