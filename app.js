@@ -44,6 +44,8 @@ const reais = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL
 const inteiro = new Intl.NumberFormat("pt-BR");
 const ordemAlfabetica = new Intl.Collator("pt-BR").compare; // criado uma vez só (rápido)
 
+// cada visual pode trocar peças da tela (linha da lista, aviso de redesenho) sem mexer na busca
+const Modelo = {};
 const $ = (id) => document.getElementById(id);
 const el = {
   busca: $("f-busca"), sugestoes: $("sugestoes"), lugar: $("lugar"), perto: $("btn-perto"), msg: $("msg"),
@@ -580,6 +582,19 @@ function abrirFicha(p, km, sozinha) {
   }
   corpo.scrollTop = 0;
   marcarEscolhida();
+  if (Modelo.aoAbrir) Modelo.aoAbrir(p);
+}
+// no computador, fechar a ficha que fica ao lado
+el.lado.addEventListener("click", (ev) => { if (ev.target.closest("[data-fechar]")) fecharLado(); });
+document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && Modelo.fichaSobDemanda && !el.lado.hidden && !document.querySelector("dialog[open]") && !ev.defaultPrevented) fecharLado(); });
+function fecharLado() {
+  el.lado.hidden = true;
+  el.corpo.classList.remove("com-prova");
+  const id = estado.escolhida;
+  estado.escolhida = null;
+  marcarEscolhida();
+  if (Modelo.aoFechar) Modelo.aoFechar();
+  el.lista.querySelector(`[data-prova="${CSS.escape(id || "")}"] .abrir`)?.focus({ preventScroll: true });
 }
 function marcarEscolhida() {
   el.lista.querySelectorAll("[data-prova]").forEach((li) => {
@@ -1133,6 +1148,7 @@ function linhaOnde(p, km, comData) {
   return o;
 }
 function linhaProva({ p, km }, comData) {
+  if (Modelo.linha) return Modelo.linha({ p, km }, comData);
   const sit = situacao(p), li = criar("li", "prova" + (sit ? " fechada" : ""));
   li.dataset.prova = p.id;
   const texto = criar("div", "texto");
@@ -1252,17 +1268,19 @@ function desenhar() {
     el.lista.querySelectorAll("a.abrir")[antes]?.focus({ preventScroll: true });
   }, "botao claro mais"));
   el.lista.replaceChildren(...blocos);
+  if (Modelo.aoDesenhar) Modelo.aoDesenhar(r, mostrar.length);
   // no computador, a ficha ao lado nunca fica vazia
   if (telaLarga.matches) {
-    if (!r.length) { el.lado.hidden = true; el.corpo.classList.remove("com-prova"); }
+    if (Modelo.fichaSobDemanda) marcarEscolhida();
+    else if (!r.length) { el.lado.hidden = true; el.corpo.classList.remove("com-prova"); }
     else if (el.lado.hidden || !r.some((x) => x.p.id === estado.escolhida)) abrirFicha(r[0].p, r[0].km, true);
     else marcarEscolhida();
   }
 }
 function mudou() { estado.mostrando = POR_PAGINA; desenhar(); }
 function irParaLista() { // só rola se a lista estiver fora da vista
-  const y = document.querySelector(".resultado").getBoundingClientRect().top;
-  if (y > innerHeight * 0.45 || y < 0) scrollTo({ top: y + scrollY - 70, behavior: semMovimento.matches ? "auto" : "smooth" });
+  const y = (document.querySelector(".resultado") || el.lista).getBoundingClientRect().top;
+  if (y > innerHeight * 0.45 || y < 0) scrollTo({ top: y + scrollY - (Modelo.margem ? Modelo.margem() : 70), behavior: semMovimento.matches ? "auto" : "smooth" });
 }
 
 // ---------- eventos ----------

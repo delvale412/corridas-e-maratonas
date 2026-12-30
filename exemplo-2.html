@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffd9b8">
+<meta name="description" content="Ache sua corrida: provas de rua, maratonas e trail em todo o Brasil, por cidade, distância e data, com medalha, valor, kit e mapa.">
+<meta property="og:title" content="Corridas & Maratonas">
+<meta property="og:description" content="Medalha, valor, kit e local das corridas de rua do Brasil.">
+<meta property="og:image" content="https://delvale412.github.io/corridas-e-maratonas/icones/icone-512.png">
+<meta name="apple-mobile-web-app-title" content="Corridas">
+<title>Exemplo 2 · Amanhecer</title>
+<link rel="icon" href="icones/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="manifest" href="site.webmanifest">
+<script>
+// tema antes de desenhar, para a página não piscar
+(function () {
+  var t = null;
+  
+  if (t !== "claro" && t !== "escuro") t = "claro";
+  document.documentElement.setAttribute("data-tema", t);
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&display=swap" media="print" id="letra">
+<script>document.getElementById("letra").addEventListener("load", function () { this.media = "all"; });</script>
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="exemplo-2.css">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-busca" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/></symbol>
+  <symbol id="i-filtros" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.500"/><circle cx="8" cy="17" r="2.500"/></symbol>
+  <symbol id="i-local" viewBox="0 0 24 24"><path d="M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+  <symbol id="i-mira" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path d="M12 2.500V6M12 18v3.500M2.500 12H6M18 12h3.500"/></symbol>
+  <symbol id="i-estrela" viewBox="0 0 24 24"><path d="m12 3.500 2.600 5.400 5.900.800-4.300 4.100 1 5.900-5.200-2.800-5.200 2.800 1-5.900L3.500 9.700l5.900-.800z"/></symbol>
+  <symbol id="i-agenda" viewBox="0 0 24 24"><rect x="4" y="5.500" width="16" height="15" rx="2.500"/><path d="M4 10.500h16M8.500 3v4M15.500 3v4"/></symbol>
+  <symbol id="i-enviar" viewBox="0 0 24 24"><path d="M12 15V3.500M8 7l4-3.500L16 7M5 12.500V18a2.500 2.500 0 0 0 2.500 2.500h9A2.500 2.500 0 0 0 19 18v-5.500"/></symbol>
+  <symbol id="i-sai" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></symbol>
+  <symbol id="i-fechar" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="m9 5.500 6.500 6.500L9 18.500"/></symbol>
+  <symbol id="i-cima" viewBox="0 0 24 24"><path d="M12 20V4.500M5.500 11 12 4.500 18.500 11"/></symbol>
+  <symbol id="i-cadeado" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9.500" rx="2.500"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-certo" viewBox="0 0 24 24"><path d="m4.500 12.500 5 5 10-11"/></symbol>
+  <symbol id="i-proibido" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2"/></symbol>
+  <symbol id="i-gente" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20a6.500 6.500 0 0 1 13 0M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.300A6.500 6.500 0 0 1 21.500 20"/></symbol>
+  <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.500V5M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300 7 7M17 17l1.700 1.700M18.700 5.300 17 7M7 17l-1.700 1.700"/></symbol>
+  <symbol id="i-lua" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/></symbol>
+  <symbol id="i-nuvem" viewBox="0 0 24 24"><path d="M7 18.500a4 4 0 0 1-.300-8 5.500 5.500 0 0 1 10.600-.500A4.300 4.300 0 0 1 17 18.500z"/></symbol>
+  <symbol id="i-chuva" viewBox="0 0 24 24"><path d="M7 15a4 4 0 0 1-.300-8 5.500 5.500 0 0 1 10.600-.500A4.300 4.300 0 0 1 17 15M8.500 18l-1 2.500M12.500 18l-1 2.500M16.500 18l-1 2.500"/></symbol>
+  <symbol id="i-lista" viewBox="0 0 24 24"><path d="M9 6.500h11M9 12h11M9 17.500h11M4.500 6.500h.01M4.500 12h.01M4.500 17.500h.01"/></symbol>
+  <symbol id="i-fotos" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="m4.500 17 4.500-5 3.500 3.500 2.500-2.500 4.500 4.500"/><circle cx="15" cy="8.800" r="1.300"/></symbol>
+  <symbol id="i-medalha" viewBox="0 0 24 24"><path d="M7 3l3.500 7M17 3l-3.500 7M10.500 3 12 6l1.500-3"/><circle cx="12" cy="15.500" r="5.500"/></symbol>
+  <symbol id="i-camiseta" viewBox="0 0 24 24"><path d="M8.500 4 3.500 7l2 4L8 10v10h8V10l2.500 1 2-4-5-3a3.500 3.500 0 0 1-7 0z"/></symbol>
+  <symbol id="i-numero" viewBox="0 0 24 24"><rect x="3.500" y="6" width="17" height="12.500" rx="2"/><path d="M7 9h.01M17 9h.01M10 10.500l2-1V15.500M10 15.500h4"/></symbol>
+  <symbol id="i-sacola" viewBox="0 0 24 24"><path d="M5.500 8.500h13l1 12h-15zM8.500 8.500V7a3.500 3.500 0 0 1 7 0v1.500"/></symbol>
+  <symbol id="i-bone" viewBox="0 0 24 24"><path d="M4 16a8 8 0 0 1 16 0zM12 16h9.500M12 8V6.500"/></symbol>
+  <symbol id="i-garrafa" viewBox="0 0 24 24"><path d="M10 3h4v3.500l2 3V19a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V9.500l2-3zM8 13h8"/></symbol>
+  <symbol id="i-gota" viewBox="0 0 24 24"><path d="M12 3.500s6 6.200 6 10.500a6 6 0 0 1-12 0c0-4.300 6-10.500 6-10.500z"/></symbol>
+  <symbol id="i-fruta" viewBox="0 0 24 24"><path d="M12 8c-3-2-7-.500-7 4.500 0 4 2.500 8 5 8 1 0 1.300-.500 2-.500s1 .500 2 .500c2.500 0 5-4 5-8C19 7.500 15 6 12 8zM12 8c0-2 1-4 3-4.500"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3.500 5 6v5.500c0 4.500 3 7.500 7 9 4-1.500 7-4.500 7-9V6z"/></symbol>
+  <symbol id="i-logo" viewBox="0 0 44 32"><rect width="44" height="32" rx="5" fill="var(--d42)"/><g fill="var(--fundo)"><circle cx="5" cy="5" r="1.500"/><circle cx="39" cy="5" r="1.500"/><circle cx="5" cy="27" r="1.500"/><circle cx="39" cy="27" r="1.500"/></g><path d="M18 24.500V8L9.800 19.500h11.400M24.800 12.600c.200-2.700 2-4.200 4.500-4.200s4.400 1.500 4.400 4c0 4-7.300 6-8.900 11.300h9.200" fill="none" stroke="#fff" stroke-width="3.400" stroke-linejoin="round"/></symbol>
+</svg>
+
+
+<a class="pular" href="#lista">Pular para a lista de provas</a>
+<div id="cena" class="cena">
+  <canvas id="relevo" aria-hidden="true"></canvas>
+  <header class="conteudo topo">
+  <a class="marca" href="./" translate="no" aria-label="Corridas & Maratonas, início">
+    <svg class="logo" aria-hidden="true"><use href="#i-logo"/></svg>Corridas &amp; Maratonas
+  </a>
+  <div class="topo-acoes">
+    <button id="favoritas" class="leve" type="button" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-estrela"/></svg><span>Favoritas</span> <b id="n-favoritas"></b></button>
+    <button id="tema" class="leve" type="button" aria-label="Usar tema escuro"><svg class="ic" aria-hidden="true"><use href="#i-lua"/></svg></button>
+  </div>
+</header>
+
+
+  <section id="achar" class="conteudo achar" aria-label="Achar uma prova">
+    <h1>Quando é a sua próxima largada?</h1>
+    <div class="caixa-busca" role="search">
+      <div class="campo-busca">
+        <svg class="ic" aria-hidden="true"><use href="#i-busca"/></svg>
+        <div id="lugar" class="lugar" hidden></div>
+        <label class="sr" for="f-busca">Cidade, estado ou nome da prova</label>
+        <input id="f-busca" type="search" role="combobox" aria-expanded="false" aria-controls="sugestoes" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+        <button id="btn-perto" type="button" class="perto"><svg class="ic" aria-hidden="true"><use href="#i-mira"/></svg><span>Perto de mim</span></button>
+      </div>
+      <ul id="sugestoes" class="sugestoes" role="listbox" aria-label="Sugestões" hidden></ul>
+    </div>
+    <p id="msg" class="nota" role="status"></p>
+
+    <div id="numeros" class="numeros" role="group" aria-label="Distância">
+      <button type="button" class="numero" data-faixa="5K" aria-pressed="false"><strong>5K</strong><span><small></small></span></button>
+      <button type="button" class="numero" data-faixa="10K" aria-pressed="false"><strong>10K</strong><span><small></small></span></button>
+      <button type="button" class="numero" data-faixa="21K" aria-pressed="false"><strong>21K</strong><span>Meia<small></small></span></button>
+      <button type="button" class="numero" data-faixa="42K" aria-pressed="false"><strong>42K</strong><span>Maratona<small></small></span></button>
+      <button type="button" class="numero" data-tipo="trail" aria-pressed="false"><strong>Trail</strong><span><small></small></span></button>
+    </div>
+  </section>
+  <div id="meses" class="meses" role="group" aria-label="Ir para o mês"></div>
+  <div id="placar" class="placar" aria-hidden="true" hidden></div>
+</div>
+<main class="conteudo">
+  <h2 id="contagem" class="contagem sr" role="status">Carregando provas…</h2>
+  <div class="barra-lista">
+    <div id="situacoes" class="situacoes" role="group" aria-label="Situação da prova">
+          <button type="button" data-aba="abertas" aria-pressed="true"></button>
+          <button type="button" data-aba="encerradas" aria-pressed="false"></button>
+          <button type="button" data-aba="realizadas" aria-pressed="false"></button>
+        </div>
+
+        <div class="controles">
+          <label id="raio-rotulo" class="escolha" hidden><span class="sr">Distância até a cidade</span>
+            <select id="f-raio">
+              <option value="0">só na cidade</option><option value="25">até 25 km</option><option value="50" selected>até 50 km</option>
+              <option value="100">até 100 km</option><option value="200">até 200 km</option>
+            </select><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></label>
+          <button type="button" class="chip" data-so="medalha" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-medalha"/></svg>Com foto da medalha</button>
+          <button type="button" class="chip" id="btn-filtros" aria-haspopup="dialog"><svg class="ic" aria-hidden="true"><use href="#i-filtros"/></svg><span>Mais filtros</span></button>
+          <label class="escolha"><span class="sr">Ordem</span>
+            <select id="f-ordem"><option value="data">Por data</option><option value="preco">Menor valor</option><option value="distancia" hidden>Mais perto</option></select><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></label>
+          <button type="button" class="chip" id="btn-vista" aria-pressed="false"><svg class="ic" aria-hidden="true"><use href="#i-fotos"/></svg><span>Ver em fotos</span></button>
+        </div>
+      </div>
+  <div id="ativos" class="ativos" role="group" aria-label="Sua busca" hidden></div>
+  <div id="corpo" class="corpo"><div id="lista" class="lista" tabindex="-1"></div></div>
+</main>
+<aside id="lado" class="lado" aria-label="Prova escolhida" hidden></aside>
+<footer class="rodape">
+  <div class="conteudo">
+    <p class="rodape-aviso">Confirme data, valor e kit no site do organizador. <span id="coleta"></span></p>
+    <p>Calendário: <a id="fonte" href="https://www.corridasbr.com.br/" rel="noopener noreferrer" target="_blank">CorridasBR</a> e sites de inscrição.
+    Valores, kits e fotos: sites dos organizadores, lidos automaticamente (pode haver erro).
+    Fotos do Instagram: busca do Google (pode ter anúncios). Mapa: Google Maps. Previsão: Open-Meteo. Cidades: IBGE.</p>
+    <p>Sua localização é usada só no seu aparelho.</p>
+  </div>
+</footer>
+
+
+<div hidden>    <div id="quando" class="quando" role="group" aria-label="Quando"></div>
+    <div id="semanas" class="semanas" role="group" aria-label="Fins de semana do mês" hidden></div>
+<div id="resumo"><b id="resumo-n"></b><span id="resumo-t"></span><button type="button" id="btn-mudar"></button></div></div>
+
+<dialog id="folha" class="folha" aria-labelledby="folha-titulo">
+  <div class="folha-topo">
+    <h2 id="folha-titulo">Mais filtros</h2>
+    <button type="button" class="redondo" data-fechar aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-fechar"/></svg></button>
+  </div>
+  <div class="folha-corpo" tabindex="-1" autofocus>
+    <fieldset><legend>Valor</legend><div class="chips">
+      <button type="button" class="chip" data-valor="0" aria-pressed="false">Grátis</button>
+      <button type="button" class="chip" data-valor="50" aria-pressed="false">Até R$ 50</button>
+      <button type="button" class="chip" data-valor="100" aria-pressed="false">Até R$ 100</button>
+      <button type="button" class="chip" data-valor="150" aria-pressed="false">Até R$ 150</button>
+      <button type="button" class="chip" data-valor="250" aria-pressed="false">Até R$ 250</button>
+    </div></fieldset>
+    <fieldset><legend>Mostrar só provas</legend><div class="chips">
+      <button type="button" class="chip" data-so="medalha" aria-pressed="false">Com foto da medalha</button>
+      <button type="button" class="chip" data-so="valor" aria-pressed="false">Com valor informado</button>
+      <button type="button" class="chip" data-so="kit" aria-pressed="false">Com kit informado</button>
+    </div></fieldset>
+    <fieldset><legend>Tipo</legend><div id="f-tipo" class="chips"></div></fieldset>
+  </div>
+  <div class="folha-pe">
+    <button type="button" class="botao claro" id="limpar-mais">Limpar</button>
+    <button type="button" class="botao" id="ver-provas" data-fechar>Ver provas</button>
+  </div>
+</dialog>
+
+<!-- a prova por inteiro: fica ao lado da lista no computador e sobe por cima no celular -->
+<dialog id="ficha" class="folha" aria-labelledby="ficha-titulo">
+  <div id="ficha-caixa">
+    <div class="folha-topo">
+      <p id="ficha-data" class="ficha-data"></p>
+      <button type="button" class="redondo" data-fechar aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-fechar"/></svg></button>
+    </div>
+    <div id="ficha-corpo" class="folha-corpo" tabindex="-1" autofocus></div>
+    <div id="ficha-pe" class="folha-pe"></div>
+  </div>
+</dialog>
+
+<dialog id="foto" class="foto-ampliada" aria-labelledby="foto-titulo">
+  <button type="button" class="redondo" data-fechar aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-fechar"/></svg></button>
+  <div id="foto-quadro"><img id="foto-img" alt="" width="800" height="800"></div>
+  <div id="foto-miniaturas" class="miniaturas"></div>
+  <h2 id="foto-titulo"></h2>
+  <p class="nota" id="foto-nota"></p>
+</dialog>
+
+<script src="busca.js"></script>
+<script src="app.js"></script>
+<script src="exemplo-2.js"></script>
+</body>
+</html>
