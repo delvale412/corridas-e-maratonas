@@ -78,22 +78,16 @@ function oQueVem(p) {
   s.append(criar("p", "vem-nota", "Pode mudar conforme o kit escolhido. Confira na inscrição."));
   return s;
 }
-// valor e link da inscrição, direto na lista
-function linhaCompra(p) {
-  const d = criar("div", "compra"), sit = situacao(p), site = linkSeguro(p.site), outro = linkSeguro(p.link, true);
-  const v = criar("p", "compra-valor");
+// valor na lista; o botão de inscrição fica só na ficha da prova
+function linhaValor(p) {
+  const v = criar("p", "valor-linha");
   if (p.preco_min) {
     if (p.preco_max && p.preco_max !== p.preco_min) v.append(criar("small", "", "a partir de "));
     v.append(criar("b", "", reais.format(p.preco_min).replace(/,00$/, "")));
   } else if (gratuita(p) || p.preco_min === 0) v.append(criar("b", "", "Grátis"));
-  else v.append(criar("small", "", sit ? "" : site ? "Valor na página da prova" : "Inscrição ainda não encontrada"));
-  d.append(v);
-  if (site || outro) {
-    const a = linkExterno(site || outro, site && !sit ? "botao" : "botao claro", site ? (sit ? "Página da prova" : "Inscrição") : "Mais detalhes");
-    a.setAttribute("aria-label", `${a.textContent}: ${p.nome} (abre em outra página)`);
-    d.append(a);
-  }
-  return d;
+  else if (!situacao(p) && linkSeguro(p.site)) v.append(criar("small", "", "Valor na página da prova"));
+  else return "";
+  return v;
 }
 const TEMPO_CODIGOS = [
   [0, "sol", "céu limpo"], [2, "sol", "poucas nuvens"], [3, "nuvem", "nublado"], [48, "nuvem", "neblina"],
@@ -1397,7 +1391,7 @@ function cartaoFoto({ p, km }) {
   li.append(miniatura(p), tituloCom(p, km), linhaOnde(p, km, true));
   const s = situacao(p);
   if (s) li.appendChild(comIcone("p", "aviso " + s, ...AVISO[s]));
-  li.append(casas(p), linhaCompra(p), estrelaDe(p));
+  li.append(casas(p), linhaValor(p), estrelaDe(p));
   return li;
 }
 let porMes = new Map();

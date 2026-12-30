@@ -416,11 +416,9 @@ body:not([data-modo="inicio"]) .chamada { grid-template-rows: 0fr; opacity: 0; }
 }
 
 /* ---------- valor e inscrição em cada prova; o que vem no kit ---------- */
-.compra { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; }
-.compra-valor { min-width: 0; line-height: 1.2; }
-.compra-valor b { font-size: 1.25rem; font-weight: 650; letter-spacing: -.025em; white-space: nowrap; }
-.compra-valor small { color: var(--suave); font-size: .9375rem; }
-.compra .botao { position: relative; z-index: 1; flex: none; min-height: 44px; padding: 0 18px; font-size: 1rem; }
+.valor-linha { margin-top: 8px; line-height: 1.2; }
+.valor-linha b { font-size: 1.25rem; font-weight: 650; letter-spacing: -.025em; white-space: nowrap; }
+.valor-linha small { color: var(--suave); font-size: .9375rem; }
 .vem-curto { margin-top: 5px; color: var(--suave); font-size: .9375rem; line-height: 1.35; }
 .vem-curto b { color: var(--tinta); font-weight: 600; }
 .vem h4 { margin: 16px 0 2px; color: var(--suave); font-size: .9375rem; font-weight: 550; }
@@ -431,7 +429,6 @@ body:not([data-modo="inicio"]) .chamada { grid-template-rows: 0fr; opacity: 0; }
 .vem-lista b { font-weight: 620; }
 .vem-lista small { margin-top: 1px; color: var(--suave); font-size: .9375rem; line-height: 1.3; }
 .vem-nota { margin-top: 10px; color: var(--suave); font-size: .9375rem; }
-.mural .compra { flex-wrap: wrap; margin-top: 10px; }
 
 /* ---------- nada pela metade: ficha, lista, fotos e meses ---------- */
 .lado { align-self: stretch; }
