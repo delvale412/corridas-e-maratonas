@@ -257,7 +257,7 @@ Modelo.semFoto = (p) => {
     const l = estado.lugar, dentro = Modelo.dentro;
     Modelo.dentro = false;
     const novoLugar = JSON.stringify([l && [l.tipo, l.uf, l.cidade, l.caixa], estado.raio, estado.texto]);
-    const nova = novoLugar + JSON.stringify([[...estado.faixas], [...estado.tipos], estado.mes, estado.quando, estado.valor, [...estado.so], estado.aba]);
+    const nova = novoLugar + JSON.stringify([[...estado.faixas], [...estado.tipos], estado.mes, estado.quando, estado.valor, estado.valorMin, estado.kmMin, estado.kmMax, [...estado.so], estado.aba]);
     const mudou = nova !== chave, mudouLugar = novoLugar !== chaveLugar;
     chave = nova; chaveLugar = novoLugar;
     if (!mudou) return; // "mostrar mais", ordem ou fotos: o mapa fica como está

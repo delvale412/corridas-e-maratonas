@@ -11,8 +11,8 @@
 <meta property="og:image" content="https://delvale412.github.io/corridas-e-maratonas/icones/icone-512.png">
 <meta name="apple-mobile-web-app-title" content="Corridas">
 <title>Corridas & Maratonas</title>
-<link rel="icon" href="icones/logo.svg?v=38" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icones/icone-180.png?v=38">
+<link rel="icon" href="icones/logo.svg?v=39" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icones/icone-180.png?v=39">
 <link rel="manifest" href="site.webmanifest">
 <script>
 // tema antes de desenhar, para a página não piscar: abre claro; o botão guarda a escolha
@@ -26,8 +26,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" media="print" id="letra">
 <script>document.getElementById("letra").addEventListener("load", function () { this.media = "all"; });</script>
-<link rel="stylesheet" href="estilo.css?v=38">
-<link rel="stylesheet" href="mapa.css?v=38">
+<link rel="stylesheet" href="estilo.css?v=39">
+<link rel="stylesheet" href="mapa.css?v=39">
 </head>
 <body data-modo="inicio">
 <svg class="sprite" aria-hidden="true" focusable="false">
@@ -45,6 +45,7 @@
   <symbol id="i-cadeado" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9.500" rx="2.500"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
   <symbol id="i-certo" viewBox="0 0 24 24"><path d="m4.500 12.500 5 5 10-11"/></symbol>
   <symbol id="i-proibido" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-comparar" viewBox="0 0 24 24"><rect x="4" y="4.500" width="6.500" height="15" rx="2"/><rect x="13.500" y="4.500" width="6.500" height="15" rx="2"/></symbol>
   <symbol id="i-relogio" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2"/></symbol>
   <symbol id="i-gente" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20a6.500 6.500 0 0 1 13 0M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.300A6.500 6.500 0 0 1 21.500 20"/></symbol>
   <symbol id="i-sol" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.500V5M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300 7 7M17 17l1.700 1.700M18.700 5.300 17 7M7 17l-1.700 1.700"/></symbol>
@@ -139,7 +140,7 @@
         <div class="controles">
           <label id="raio-rotulo" class="escolha" hidden><span class="sr">Distância até a cidade</span>
             <select id="f-raio">
-              <option value="0">só na cidade</option><option value="25">até 25 km</option><option value="50" selected>até 50 km</option>
+              <option value="0">só na cidade</option><option value="10">até 10 km</option><option value="25">até 25 km</option><option value="50" selected>até 50 km</option>
               <option value="100">até 100 km</option><option value="200">até 200 km</option>
             </select><svg class="ic" aria-hidden="true"><use href="#i-seta"/></svg></label>
           <button type="button" class="chip so-celular" data-so="favoritas" aria-pressed="false" aria-label="Favoritas"><svg class="ic" aria-hidden="true"><use href="#i-estrela"/></svg></button>
@@ -174,7 +175,18 @@
     <button type="button" class="redondo" data-fechar aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-fechar"/></svg></button>
   </div>
   <div class="folha-corpo" tabindex="-1" autofocus>
-    <fieldset><legend>Valor</legend><div class="chips">
+    <fieldset><legend>Data</legend><div class="faixa">
+      <label>De <input type="date" id="f-data-de" data-faixa-de="data"></label>
+      <label>Até <input type="date" id="f-data-ate" data-faixa-de="data"></label>
+    </div></fieldset>
+    <fieldset><legend>Distância, em km</legend><div class="faixa">
+      <label>De <input type="text" inputmode="numeric" autocomplete="off" id="f-km-de" data-faixa-de="kmMin" placeholder="0"></label>
+      <label>Até <input type="text" inputmode="numeric" autocomplete="off" id="f-km-ate" data-faixa-de="kmMax" placeholder="100"></label>
+    </div></fieldset>
+    <fieldset><legend>Valor, em R$</legend><div class="faixa">
+      <label>De <input type="text" inputmode="numeric" autocomplete="off" id="f-valor-de" data-faixa-de="valorMin" placeholder="0"></label>
+      <label>Até <input type="text" inputmode="numeric" autocomplete="off" id="f-valor-ate" data-faixa-de="valor" placeholder="500"></label>
+    </div><div class="chips">
       <button type="button" class="chip" data-valor="0" aria-pressed="false">Grátis</button>
       <button type="button" class="chip" data-valor="50" aria-pressed="false">Até R$ 50</button>
       <button type="button" class="chip" data-valor="100" aria-pressed="false">Até R$ 100</button>
@@ -191,6 +203,17 @@
   <div class="folha-pe">
     <button type="button" class="botao claro" id="limpar-mais">Limpar</button>
     <button type="button" class="botao" id="ver-provas" data-fechar>Ver provas</button>
+  </div>
+</dialog>
+
+<dialog id="comparar" class="folha" aria-labelledby="comparar-titulo">
+  <div class="folha-topo">
+    <h2 id="comparar-titulo">Comparar provas</h2>
+    <button type="button" class="redondo" data-fechar aria-label="Fechar"><svg class="ic" aria-hidden="true"><use href="#i-fechar"/></svg></button>
+  </div>
+  <div class="folha-corpo" tabindex="-1" autofocus>
+    <div id="comparar-escolha" class="chips" role="group" aria-label="Favoritas para comparar"></div>
+    <table id="comparar-tabela" role="table" aria-labelledby="comparar-titulo"></table>
   </div>
 </dialog>
 
@@ -215,8 +238,8 @@
   <p class="nota" id="foto-nota"></p>
 </dialog>
 
-<script src="busca.js?v=38"></script>
-<script src="app.js?v=38"></script>
-<script src="mapa.js?v=38"></script>
+<script src="busca.js?v=39"></script>
+<script src="app.js?v=39"></script>
+<script src="mapa.js?v=39"></script>
 </body>
 </html>

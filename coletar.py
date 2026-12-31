@@ -954,6 +954,7 @@ def completar_inscricoes(provas, limite=None):
         info = {"site": p["site"], "visto": hoje.isoformat(), "versao": _versao(p["nome"])}
         try:
             pagina = baixar(p["site"])
+            info["lido"] = hoje.isoformat()
             info.update(analisar_inscricao(pagina, URL_FINAL.get(p["site"], p["site"]), p["nome"], p["data"]))
             if not info.get("medalha_foto"):
                 # procura a medalha em até 2 subpáginas "kit"/"medalha"/"premiação" do mesmo site
@@ -1010,6 +1011,9 @@ def completar_inscricoes(provas, limite=None):
                 continue  # fotos do leitor antigo, que trocava medalha por cartaz e anúncio
             if campo in c:
                 p[campo] = c[campo]
+        lido = c.get("lido") or (None if c.get("erro") or c.get("bloqueado") else c.get("visto"))
+        if lido:
+            p["conferida"] = lido  # a página mostra quando os dados foram lidos
 
 # ---------- fotos de medalha: lista manual ----------
 FOTOS_MANUAIS = SAIDA.parent.parent / "fotos-medalhas.txt"

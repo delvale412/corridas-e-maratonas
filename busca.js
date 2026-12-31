@@ -79,7 +79,7 @@
   }
 
   function interpretar(texto, ind, hoje) {
-    const r = { lugar: null, faixas: [], tipos: [], mes: "", quando: "", valor: "", gratis: false, texto: "" };
+    const r = { lugar: null, faixas: [], tipos: [], mes: "", quando: "", valor: "", gratis: false, so: [], texto: "" };
     let t = palavras(dataEValor(norm(texto).replace(/\s+/g, " ").trim(), hoje, r));
     const tirar = (i, n) => t.splice(i, n, null);
 
@@ -152,6 +152,8 @@
       else if (w === "ironman" || w === "70.3") { r.faixas.push("ironman"); t[i] = null; }
       else if (/^(tria(?:tlo|tlon|thlon|tlos)|dua(?:tlo|thlon)|aqua(?:tlo|thlon)|natacao|bike|ciclismo)$/.test(w)) { r.faixas.push("triatlo"); t[i] = null; }
       else if (TIPOS[w]) { r.tipos.push(TIPOS[w]); t[i] = null; }
+      else if (/^medalhas?$/.test(w)) { r.so.push("medalha"); t[i] = null; if (/^(personalizad|especia|bonit|diferente)/.test(t[i + 1] || "")) t[i + 1] = null; }
+      else if (/^kits?$/.test(w)) { r.so.push("kit"); t[i] = null; }
       else if (/^(gratis|gratuitas?|gratuitos?)$/.test(w)) { r.gratis = true; t[i] = null; }
     }
     r.faixas = [...new Set(r.faixas)];
@@ -161,7 +163,7 @@
     if (!r.faixas.length && /^([35678]|1[0256]|18|21|25|30|42|50|100)$/.test(r.texto) && !/\d\s*[ªº°]/.test(texto)) { r.faixas.push(exata(+r.texto) || r.texto + "K"); r.texto = ""; }
     return r;
   }
-  const partes = (r) => (r.lugar ? 1 : 0) + r.faixas.length + r.tipos.length + (r.mes ? 1 : 0) + (r.quando ? 1 : 0) + (r.gratis ? 1 : 0) + (r.valor ? 1 : 0);
+  const partes = (r) => (r.lugar ? 1 : 0) + r.faixas.length + r.tipos.length + (r.mes ? 1 : 0) + (r.quando ? 1 : 0) + (r.gratis ? 1 : 0) + (r.valor ? 1 : 0) + r.so.length;
 
   // cada palavra precisa ser o começo de alguma palavra da prova
   function bate(textoNorm, termos) { return termos.every((w) => textoNorm.includes(" " + w)); }

@@ -485,3 +485,65 @@ body:not([data-modo="inicio"]) .chamada { grid-template-rows: 0fr; opacity: 0; }
 ::view-transition { pointer-events: none; }
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
 .trocando *, .trocando ::before, .trocando ::after { transition: none !important; }
+
+/* ações da prova: ícone em cima, nome embaixo, todas do mesmo tamanho */
+.acoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(58px, 1fr)); gap: 6px; }
+.acoes .acao, .acoes .estrela { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; width: auto; min-width: 0; min-height: 62px; padding: 8px 2px; border: 1px solid var(--linha-forte); border-radius: 16px; font-size: .8125rem; font-weight: 550; line-height: 1.1; text-align: center; white-space: normal; }
+.acoes .ic { width: 22px; height: 22px; }
+.acoes [aria-pressed="true"] { border-color: var(--mag); color: var(--mag); }
+.conferida { color: var(--suave); font-size: .9375rem; }
+
+/* faixas de data, distância e valor */
+.faixa { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.faixa + .chips { margin-top: 10px; }
+.faixa label { display: flex; align-items: center; gap: 8px; min-width: 0; min-height: 48px; padding: 0 12px; border: 1px solid var(--linha-forte); border-radius: 14px; color: var(--suave); font-size: .9375rem; }
+.faixa label:has([type="date"]) { flex-direction: column; align-items: stretch; gap: 0; padding-top: 7px; font-size: .8125rem; }
+.faixa [type="date"] { flex: none; height: 34px; }
+.faixa label:focus-within { border-color: var(--mag); box-shadow: 0 0 0 3px color-mix(in srgb, var(--mag) 22%, transparent); }
+.faixa input { flex: 1; width: 100%; min-width: 0; height: 46px; padding: 0; border: 0; outline: 0; background: none; color: var(--tinta); font-size: 1rem; }
+.faixa input::placeholder { color: var(--suave); opacity: .7; }
+
+/* favoritas */
+.falta { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 18px; margin-top: 18px; padding: 16px 18px; border-radius: 20px; background: var(--suave-fundo); text-decoration: none; }
+.falta-dias { display: grid; justify-items: center; line-height: 1; }
+.falta-dias b { color: var(--mag); font-size: 3.25rem; font-weight: 700; font-stretch: 78%; letter-spacing: -.02em; }
+.falta-dias b.dia { font-size: 1.625rem; }
+.falta small { color: var(--suave); font-size: .875rem; }
+.falta-prova { display: grid; gap: 3px; min-width: 0; }
+.falta-prova strong { font-size: 1.125rem; font-weight: 650; line-height: 1.2; overflow-wrap: anywhere; }
+.comparar-abre { margin-top: 12px; }
+.grupo-fav .mes-nome { border-bottom: 1px solid var(--linha); }
+.guardada { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; }
+.guardada b { display: block; font-weight: 620; }
+.guardada small { color: var(--suave); font-size: .9375rem; }
+
+/* comparar */
+#comparar-escolha { margin-bottom: 18px; }
+#comparar-escolha[hidden] { display: none; }
+#comparar-escolha .chip { max-width: 100%; padding-block: 8px; line-height: 1.2; text-align: left; white-space: normal; }
+#comparar-tabela, #comparar-tabela caption { display: block; }
+#comparar-tabela tr { display: grid; grid-template-columns: repeat(var(--colunas), minmax(0, 1fr)); gap: 4px 14px; padding: 12px 0; border-top: 1px solid var(--linha); }
+#comparar-tabela tr:first-child { padding-top: 14px; border-top: 0; }
+#comparar-tabela th { grid-column: 1 / -1; padding: 0; color: var(--suave); font-size: .875rem; font-weight: 500; text-align: left; }
+#comparar-tabela tr:first-child th { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#comparar-tabela td { min-width: 0; padding: 0; font-weight: 550; overflow-wrap: anywhere; }
+#comparar-tabela td > small { display: block; color: var(--suave); font-size: .875rem; font-weight: 450; }
+#comparar-tabela td > small.melhor { color: var(--mag); font-weight: 600; }
+#comparar-tabela .sem { color: var(--suave); font-weight: 450; }
+#comparar-tabela li { padding: 1px 0; font-size: .9375rem; font-weight: 450; }
+#comparar-tabela td > a { font-size: 1.0625rem; font-weight: 650; line-height: 1.2; }
+#comparar-tabela .foto-prova { width: 72px; height: 72px; margin-bottom: 10px; border-radius: 14px; overflow: hidden; }
+#comparar-tabela .foto-prova.de-medalha { border-radius: 50%; }
+#comparar-tabela .foto-prova.nada { display: none; }
+@media (max-width: 1099px) { #comparar-tabela td { hyphens: auto; } #comparar-tabela td > a { font-size: .9375rem; } }
+@media (max-width: 359px) {
+  .acoes { grid-template-columns: repeat(auto-fit, minmax(50px, 1fr)); gap: 4px; }
+  .acoes .acao, .acoes .estrela { padding-inline: 0; font-size: .75rem; }
+}
+@media (min-width: 1100px) {
+  #comparar { inset: 0; width: min(920px, calc(100vw - 80px)); height: fit-content; max-height: 88dvh; margin: auto; border-radius: 24px; }
+  #comparar .folha-topo::before { display: none; }
+  #comparar-tabela tr { grid-template-columns: 116px repeat(var(--colunas), minmax(0, 1fr)); }
+  #comparar-tabela th { grid-column: 1; }
+  #comparar-tabela tr:first-child th { position: static; width: auto; height: auto; clip-path: none; }
+}
