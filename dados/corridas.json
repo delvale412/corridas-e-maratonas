@@ -1,5 +1,5 @@
 {
- "coletado_em": "2026-12-31T04:23:45+00:00",
+ "coletado_em": "2026-12-31T04:29:07+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -13,12 +13,12 @@
  },
  "cobertura": {
   "com_link_inscricao": 3260,
-  "com_valor": 1997,
-  "com_kit": 2076,
-  "com_foto_medalha": 485,
+  "com_valor": 1998,
+  "com_kit": 2077,
+  "com_foto_medalha": 486,
   "com_foto_kit": 381,
   "com_cartaz": 1873,
-  "com_instagram": 1488
+  "com_instagram": 1493
  },
  "estados_com_erro": [],
  "provas": [
@@ -35206,8 +35206,8 @@
     "Camiseta",
     "Medalha"
    ],
-   "preco_max": 168.0,
-   "preco_min": 89.0
+   "preco_max": 178.0,
+   "preco_min": 99.0
   },
   {
    "id": "rj-66800",
@@ -39383,8 +39383,8 @@
    "instagram": [
     "https://www.instagram.com/crono_sport/"
    ],
-   "preco_max": 80.0,
-   "preco_min": 40.0
+   "preco_max": 85.0,
+   "preco_min": 42.5
   },
   {
    "id": "rn-65223",
@@ -50603,6 +50603,13 @@
    "lon": -42.5099,
    "instagram": [
     "https://www.instagram.com/esportecorrida/"
+   ],
+   "medalha_foto": "https://esportecorrida.com.br/upload_diversos/30_12_2026_13_09_51.jpeg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.429,
+    0.0,
+    0.196
    ]
   },
   {
@@ -50690,7 +50697,8 @@
     "Camiseta",
     "Medalha",
     "Boné/viseira",
-    "Squeeze/garrafa"
+    "Squeeze/garrafa",
+    "Toalha"
    ],
    "preco_max": 145.0,
    "preco_min": 20.0
@@ -52674,7 +52682,21 @@
    "lat": -3.1187,
    "lon": -60.0212,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/1X8XF9H3BCDJ62VBUC01CBT2OT56OOVDVECZ28Z3RP5KZDC7S1.png",
-   "endereco": "Manauara Shopping: Avenida Mario Ypiranga, 1300, Manaus, AM, Brasil"
+   "endereco": "Manauara Shopping: Avenida Mario Ypiranga, 1300, Manaus, AM, Brasil",
+   "inscricoes_ate": "2027-02-16",
+   "instagram": [
+    "https://www.instagram.com/ciaathleticamanaus/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila",
+    "Hidratação"
+   ],
+   "preco_max": 113.4,
+   "preco_min": 113.4
   },
   {
    "id": "ap-x92f41a5f",
@@ -54212,6 +54234,8 @@
    "kit": [
     "Camiseta",
     "Medalha",
+    "Copo",
+    "Meias",
     "Hidratação"
    ],
    "preco_max": 80.0,
@@ -59302,8 +59326,8 @@
    "kit": [
     "Medalha"
    ],
-   "preco_max": 95.0,
-   "preco_min": 95.0
+   "preco_max": 75.0,
+   "preco_min": 75.0
   },
   {
    "id": "ro-67356",
@@ -65097,7 +65121,16 @@
    "origem": "site",
    "site": "https://www.cronocorridas.com.br/evento/1312/2-corre-delas-studio-176-2027",
    "lat": -22.2125,
-   "lon": -49.6546
+   "lon": -49.6546,
+   "inscricoes_ate": "2027-03-03",
+   "instagram": [
+    "https://www.instagram.com/cronocorridas/"
+   ],
+   "kit": [
+    "Camiseta"
+   ],
+   "preco_max": 74.9,
+   "preco_min": 54.9
   },
   {
    "id": "sp-xc6e282b8",
@@ -67869,6 +67902,12 @@
    "cartaz": "https://zeniteesportes.com/image/cache/catalog/eventos2027/music27/1sambacard1site-800x800.webp",
    "instagram": [
     "https://www.instagram.com/adriannons/"
+   ],
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.042,
+    0.0,
+    0.0
    ]
   },
   {
@@ -71718,18 +71757,7 @@
    "lon": -55.7211,
    "largada": "Em frente à Seguros Matogrosso – Av Tancredo Neves",
    "organizador": "Seguros Matogrosso",
-   "site": "https://agitoesportes.com.br/event/4-desafio-passos-solidarios",
-   "inscricoes_ate": "2027-03-10",
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Hidratação",
-    "Seguro"
-   ],
-   "preco_max": 75.8,
-   "preco_min": 75.8
+   "site": "https://agitoesportes.com.br/event/4-desafio-passos-solidarios"
   },
   {
    "id": "pa-67099",
@@ -87731,17 +87759,7 @@
    "origem": "site",
    "site": "https://ticketez.com.br/events/corrida-da-fap-domingos-martins",
    "lat": -20.3603,
-   "lon": -40.6594,
-   "endereco": "China Park Eco Resort, Domingos Martins, ES",
-   "inscricoes_ate": "2027-01-31",
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Chip",
-    "Seguro"
-   ],
-   "preco_max": 129.0,
-   "preco_min": 64.5
+   "lon": -40.6594
   },
   {
    "id": "es-66797",
@@ -91150,7 +91168,11 @@
    "origem": "site",
    "site": "https://www.lmdeventosesportivos.com.br/evento/neon-night-run-2026",
    "lat": -29.1527,
-   "lon": -49.5841
+   "lon": -49.5841,
+   "inscricoes_ate": "2027-05-28",
+   "instagram": [
+    "https://www.instagram.com/lmdeventosesportivos/"
+   ]
   },
   {
    "id": "sp-65587",
@@ -93611,7 +93633,11 @@
    "origem": "site",
    "site": "https://www.lmdeventosesportivos.com.br/evento/meia-maratona-pe-na-estrada-2026",
    "lat": -29.108,
-   "lon": -49.6328
+   "lon": -49.6328,
+   "inscricoes_ate": "2027-06-18",
+   "instagram": [
+    "https://www.instagram.com/lmdeventosesportivos/"
+   ]
   },
   {
    "id": "sp-61469",
@@ -96289,7 +96315,17 @@
    "lat": -22.7858,
    "lon": -43.3049,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/JAJFIVT26G295HYVYI3QU05TGSET4K30VHKMLOI6652RDEHLY6.png",
-   "endereco": "Estrada Velha do Pilar s/N, Praça da Figueira, Figueira, Duque de Caxias, RJ, Duque de Caxias, RJ, Brasil"
+   "endereco": "Estrada Velha do Pilar s/N, Praça da Figueira, Figueira, Duque de Caxias, RJ, Duque de Caxias, RJ, Brasil",
+   "inscricoes_ate": "2027-06-04",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Hidratação"
+   ],
+   "preco_max": 200.0,
+   "preco_min": 70.0
   },
   {
    "id": "rn-x05826ace",
@@ -106457,7 +106493,11 @@
    "origem": "site",
    "site": "https://www.lmdeventosesportivos.com.br/evento/5-milhas-de-maria-2026",
    "lat": -29.108,
-   "lon": -49.6328
+   "lon": -49.6328,
+   "inscricoes_ate": "2027-10-15",
+   "instagram": [
+    "https://www.instagram.com/lmdeventosesportivos/"
+   ]
   },
   {
    "id": "sp-x066052eb",
