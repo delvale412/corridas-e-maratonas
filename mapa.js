@@ -735,7 +735,7 @@ Modelo.semFoto = (p) => {
   });
   lerJson("dados/regioes.json").then((l) => { regioes = l.map(([nome, uf, lat, lon]) => ({ nome, uf, x: px(lon), y: py(lat) })); acordar(); }).catch(() => {});
   extras.then(([, l]) => { todas = l.map(([nome, uf, lat, lon]) => ({ nome, uf, x: px(lon), y: py(lat) })); acordar(); });
-  new MutationObserver(() => { lerCores(); acordar(); }).observe(document.documentElement, { attributeFilter: ["data-tema"] });
+  new MutationObserver(() => { lerCores(); if (W) desenho(performance.now()); acordar(); }).observe(document.documentElement, { attributeFilter: ["data-tema"] });
   new ResizeObserver(tamanho).observe(tela.parentElement);
   document.fonts?.ready.then(acordar);
   tamanho();

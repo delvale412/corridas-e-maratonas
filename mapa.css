@@ -107,19 +107,19 @@ body { line-height: 1.45; }
   .dia { display: grid; padding: 0; grid-template-columns: 50px minmax(0, 1fr); }
   .dia-topo { display: block; padding: 18px 0; }
   .dia-topo span { margin-top: 4px; font-size: .8125rem; }
-  .p1 { grid-template-columns: minmax(0, 1fr) 72px; gap: 0 12px; padding: 16px 0 16px 4px; }
+  .p1 { grid-template-columns: minmax(0, 1fr) 72px; grid-template-rows: auto 1fr; align-items: start; gap: 0 12px; padding: 16px 0 16px 4px; }
+  .p1 .texto { grid-row: 1 / 3; }
   .p1 .foto-prova { width: 72px; height: 72px; }
   .p1 .foto-prova.nada { display: none; }
-  .p1 .estrela { position: relative; grid-column: 2; grid-row: 1; width: 34px; height: 34px; margin: 0; justify-self: end; translate: 8px -30px; border-radius: 50%; background: var(--fundo); z-index: 1; }
-  .p1 .estrela::after { content: ""; position: absolute; inset: -6px; }
+  .p1 .estrela { grid-column: 2; grid-row: 2; width: 44px; height: 44px; margin: 4px 0 -8px; justify-self: center; }
   .p1 h4 { font-size: 1.1875rem; }
-  .p1 .foto-prova.nada ~ .estrela { translate: 6px 0; background: none; }
+  .p1 .foto-prova.nada ~ .estrela { grid-row: 1; margin-top: -8px; }
 }
 .numero, .numero[data-faixa], .numero[data-tipo] { flex: 1 1 auto; justify-items: center; padding-inline: 8px; text-align: center; }
 .numero small { white-space: nowrap; }
 .numeros { margin-inline: 0; }
 @media (max-width: 1099px) {
-  .p1 .foto-prova { grid-column: 2; grid-row: 1; }
+  .p1 .foto-prova { grid-column: 2; grid-row: 1; margin-top: 6px; }
   .dia { grid-template-columns: 62px minmax(0, 1fr); }
 }
 
@@ -212,7 +212,6 @@ body { line-height: 1.45; }
   .medalhas { margin-inline: -20px; padding-inline: 14px; }
   .medalha { width: 132px; }
   .disco { width: 104px; height: 104px; }
-  .p1 .foto-prova.sem-foto ~ .estrela { translate: 8px -30px; }
   .molde b { font-size: 1.1875rem; }
 }
 #foto-post:not(:empty) { margin-top: 52px; }
@@ -482,3 +481,7 @@ body:not([data-modo="inicio"]) .chamada { grid-template-rows: 0fr; opacity: 0; }
 .fechadas h3 { padding-bottom: 8px; border-bottom: 1px solid var(--linha); font-size: 1.1875rem; font-weight: 650; letter-spacing: -.015em; }
 /* contagem comprida quebra em duas linhas em vez de empurrar o botão */
 @media (max-width: 1099px) { .contagem { min-width: 0; white-space: normal; line-height: 1.12; } .puxador .botao { flex: none; } }
+/* troca de tema: a página nova por cima da velha, sem as cores de cada botão mudarem por conta própria */
+::view-transition { pointer-events: none; }
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+.trocando *, .trocando ::before, .trocando ::after { transition: none !important; }

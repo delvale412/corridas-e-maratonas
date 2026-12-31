@@ -57,15 +57,16 @@ RE_CORRIDA = re.compile(r"corrid|corre\b|correr|correndo|wings for life|run\b|ru
 RE_OUTRO_ESPORTE = re.compile(r"\bxc[mo]\b|lancamento|livro|sensorial|weekend|\btour\b|trilha guiada|caminhada ecologica|mountain bike|gravel|murph\b|dance|\btreino\b|aulao|\baulas?\b|atelie|avaliac|biomecan|seminar|\bbike|bicicl|cicl(?:ismo|istic|otur)|pedal|\bmtb\b|biathl|natac|travessia(?! torres)|"
                               r"aquatic|swim|\bbar \d|maratona \| ?\w+ dia|\bsup\b|canoa|remo\b|futebol|futevol|volei|beach tennis|\btenis\b|crossfit|hyrox|jiu|judo|karate|"
                               r"muay|\bmma\b|boxe|motocross|enduro|rally|\bmoto|off.?road 4|jeep|cavalgad|xadrez|skate|patins|surf|"
-                              r"congresso|curso\b|workshop|palestra|\bshow\b|festival de (?!corrida)|camping|excurs|passeio|"
+                              r"congresso|curso\b|workshop|palestra|(?<!corrida )\bshow\b|festival de (?!corrida)|camping|excurs|passeio|"
                               r"teste\b|ingresso teste|vestibular|dancas?\b|yoga|palpite|bolao|corrida maluca|carrinho|kart|"
-                              r"orientacao|desafio virtual|corrida virtual|virtual run|\bvirtual\b|online")
+                              r"orientacao|desafio virtual|corrida virtual|virtual run|\bvirtual\b|online|"
+                              r"comedy|comedia|stand.?up|humorista|watch party|blogueiras|biblica|coloquio|simposio|registro federativo|filiacao")
 
 
 # triatlo, duatlo e aquatlo (nado, bike e corrida) entram; treino, curso e prova virtual deles não
 RE_TRIATLO = re.compile(r"triat|triath|triatl|duat(?:h|l)|duath|aquat(?:h|l)|aquarun|swim ?(?:and|&|e)? ?run|iron ?man|ironkids|\b70\.3\b|\btri ?day\b|trijipa")
 RE_NAO_PROVA = re.compile(r"lancamento|livro|\btreino|treinao|aulao|\baulas?\b|avaliac|biomecan|curso\b|workshop|palestra|seminar|congresso|"
-                          r"\bcamp\b|camping|teste\b|virtual|online|assessoria|consultoria|passeio|\bloja\b|camiseta")
+                          r"\bcamp\b|camping|teste\b|virtual|online|assessoria|consultoria|passeio|\bloja\b|camiseta|registro federativo|filiacao")
 
 
 def outro_esporte(alvo):
@@ -73,6 +74,16 @@ def outro_esporte(alvo):
     if RE_TRIATLO.search(alvo):
         return bool(RE_NAO_PROVA.search(alvo))
     return bool(RE_OUTRO_ESPORTE.search(alvo))
+
+
+def outra_categoria(t, nome, km):
+    """O Sympla diz a categoria do evento: teatro, música ou gastronomia com nome de corrida não é prova."""
+    m = re.search(r'"eventsCategory"\s*:\s*\{[^{}]*?"name"\s*:\s*"([^"]*)"[^{}]*?"vertical"\s*:\s*"([^"]*)"', t)
+    if not m or m.group(2) == "ESPORTIVO":
+        return False
+    if m.group(1).startswith("religiao") or m.group(2) == "ENTRETENIMENTO":
+        return not km
+    return not re.search(r"corr[ei]|run|maraton|trail|rustica", c.sem_acento(nome))  # "outro": passeio a pé
 
 
 def _texto(t):
@@ -755,7 +766,7 @@ def procurar_no_site(host, conhecidas, cache, cidades, fim, vagas):
                     item["motivo"] = "falta " + (falta[0] if falta else "?")
                 elif not hoje <= date.fromisoformat(r["data"]) <= hoje + timedelta(days=FUTURO_MAXIMO):
                     item["fora"] = "data " + r["data"]
-                elif not e_corrida(r["nome"], r["_plano"], r["km"]):
+                elif outra_categoria(t, r["nome"], r["km"]) or not e_corrida(r["nome"], r["_plano"], r["km"]):
                     item["fora"], item["regra"] = "outro esporte: " + r["nome"][:60], 1
                 else:
                     r.pop("_plano")

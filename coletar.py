@@ -640,6 +640,8 @@ def aplicar_crawler(provas):
         if not a or a.get("site") != p.get("site"):
             continue
         for k, v in a.get("campos", {}).items():
+            if k == "encerradas" and _ironman(p["nome"]):
+                continue  # Ironman é relido todo dia: vale a leitura de hoje, não a que o crawler guardou
             p.setdefault(k, v)
         # a página chamava de medalha, mas o reconhecimento olhou e não é (cartaz, tabela de medidas)
         if p.get("medalha_foto") and 0 < vistas.get(chave_imagem(p["medalha_foto"]), [0])[0] < 0.7:
@@ -1140,6 +1142,8 @@ def main():
         if p["id"] not in ids_agora and corte <= date.fromisoformat(p["data"]) <= limite_dia:
             todas.append(p)
     todas = [p for p in todas if date.fromisoformat(p["data"]) >= corte]
+    import descobrir  # show, palestra ou taxa que entrou antes de a regra existir sai também das que já passaram
+    todas = [p for p in todas if not (p.get("origem") and descobrir.outro_esporte(sem_acento(p["nome"])))]
     for p in todas:
         if date.fromisoformat(p["data"]) <= limite_dia:
             p["realizada"] = True

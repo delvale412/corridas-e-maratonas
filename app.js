@@ -176,10 +176,23 @@ function aplicarTema(t) {
 }
 aplicarTema(document.documentElement.getAttribute("data-tema") || "claro");
 el.tema.addEventListener("click", () => {
-  const novo = document.documentElement.getAttribute("data-tema") === "escuro" ? "claro" : "escuro";
-  aplicarTema(novo);
+  const agora = trocarTema.novo || document.documentElement.getAttribute("data-tema"), novo = trocarTema.novo = agora === "escuro" ? "claro" : "escuro";
   gravar("tema", novo);
+  trocarTema(novo);
 });
+// a cor nova se abre em círculo a partir do botão
+function trocarTema(novo) {
+  if (!document.startViewTransition || matchMedia("(prefers-reduced-motion: reduce)").matches) { aplicarTema(novo); return; }
+  const raiz = document.documentElement, b = el.tema.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2;
+  const longe = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+  raiz.classList.add("trocando");
+  const troca = document.startViewTransition(() => aplicarTema(novo));
+  trocarTema.atual = troca;
+  troca.ready.then(() => raiz.animate(
+    { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${longe}px at ${x}px ${y}px)`] },
+    { duration: 520, easing: "cubic-bezier(.65, 0, .35, 1)", fill: "both", pseudoElement: "::view-transition-new(root)" })).catch(() => { /* trocou de novo no meio */ });
+  troca.finished.finally(() => { if (trocarTema.atual === troca) raiz.classList.remove("trocando"); });
+}
 
 // ---------- datas e utilidades ----------
 const p2 = (n) => String(n).padStart(2, "0");
@@ -1294,6 +1307,8 @@ function estrelaDe(p) {
     salvarFavoritas();
     document.querySelectorAll(`[data-estrela="${CSS.escape(p.id)}"]`).forEach((x) => x.setAttribute("aria-pressed", String(estado.favoritas.has(p.id))));
     contarFavoritas();
+    if (estado.favoritas.has(p.id) && !matchMedia("(prefers-reduced-motion: reduce)").matches)
+      b.firstElementChild.animate({ scale: [.7, 1.18, 1] }, { duration: 260, easing: "cubic-bezier(.23, 1, .32, 1)" });
     if (estado.so.has("favoritas")) desenhar();
   });
   return b;
