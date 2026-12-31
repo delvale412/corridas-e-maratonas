@@ -371,20 +371,6 @@
 "versao": 7,
 "visto": "2026-12-30"
 },
-"al-66661": {
-"cartaz": "https://sportingcrono.com.br/wp-content/uploads/2026/11/IMG-20261202-WA0000.jpg",
-"instagram": [
-"https://www.instagram.com/sporting.crono/"
-],
-"kit": [
-"Medalha"
-],
-"preco_max": 33.0,
-"preco_min": 33.0,
-"site": "https://sportingcrono.com.br/evento/corrida-bom-jesus-dos-navegantes-2027-pao-de-acucar-al/",
-"versao": 8,
-"visto": "2026-12-30"
-},
 "al-66670": {
 "cartaz": "https://grcmlesydpcd.objectstorage.sa-saopaulo-1.oci.customer-oci.com/p/OQwcvnO-c63O08Gc2Kv4OTbJttj5ik60dguiDIyyQ0wuo5SWn-jHOLW9wNbylNqI/n/grcmlesydpcd/b/dtysppobjmntbkp01/o/media/doity/eventos/evento-308375-banner.jpeg",
 "endereco": "CONDOMÍNIO CAYMAN - BARRA DE SÃO MIGUEL ALAGOAS, ALTO DE SÃO MARCOS, Barra de São Miguel, AL",
@@ -593,6 +579,20 @@
 "preco_min": 95.0,
 "site": "https://www.chippower.com.br/evento.php?slug=21k-de-marechal-2027",
 "versao": 7,
+"visto": "2026-12-30"
+},
+"al-x266c385b": {
+"cartaz": "https://sportingcrono.com.br/wp-content/uploads/2026/11/IMG-20261202-WA0000.jpg",
+"instagram": [
+"https://www.instagram.com/sporting.crono/"
+],
+"kit": [
+"Medalha"
+],
+"preco_max": 33.0,
+"preco_min": 33.0,
+"site": "https://sportingcrono.com.br/evento/corrida-bom-jesus-dos-navegantes-2027-pao-de-acucar-al/",
+"versao": 8,
 "visto": "2026-12-30"
 },
 "al-x2bce7bf4": {
@@ -4603,12 +4603,6 @@
 "Hidratação"
 ],
 "site": "https://www.mksesportes.com.br/bsb-ultra",
-"versao": 8,
-"visto": "2026-12-30"
-},
-"df-65661": {
-"cartaz": "https://7a4b84bbecb651e655f4d605b8e4da45.cdn.bubble.io/cdn-cgi/image/f=auto,fit=contain,dpr=1/f1776361312635x958963270926625200/BANNER%20JAPAO.png",
-"site": "https://centraldacorrida.com.br/evento/corre-que-da-bom-pelo-mundo-etapa-japao",
 "versao": 8,
 "visto": "2026-12-30"
 },
@@ -13235,14 +13229,6 @@
 "versao": 7,
 "visto": "2026-12-26"
 },
-"pb-65579": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/thumb/BJD5LYQ92KQRDO5UVM0O2QKZLV302T9XG0DUNAZ8L1OBUV4630.png",
-"encerradas": true,
-"endereco": "Avenida Cabo Branco, 2970, João Pessoa, PB, Brasil",
-"site": "https://www.ticketsports.com.br/e/SOLARE+RUN+2026-89041",
-"versao": 8,
-"visto": "2026-12-30"
-},
 "pb-65582": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/6H2L8BBXYNJEWLZ63PEXRC7RQPQ6LVX9IZMS6K1FKA5E0700M3.png",
 "encerradas": true,
@@ -15202,14 +15188,6 @@
 "preco_min": 35.0,
 "site": "https://circuitoatleta.com.br/eventos/treinao-da-sobra-2027",
 "versao": 7,
-"visto": "2026-12-30"
-},
-"pi-x0b44a2b7": {
-"cartaz": "https://static.even3.com/ogimage/814645.png",
-"encerradas": true,
-"endereco": "Cocal, Piauí",
-"site": "https://www.even3.com.br/speed-run-814645/",
-"versao": 8,
 "visto": "2026-12-30"
 },
 "pi-x0fce3c6a": {
@@ -23778,20 +23756,6 @@
 "versao": 7,
 "visto": "2026-12-25"
 },
-"sc-x0c735a6a": {
-"encerradas": true,
-"instagram": [
-"https://www.instagram.com/mov_now/"
-],
-"kit": [
-"Camiseta"
-],
-"preco_max": 299.7,
-"preco_min": 89.9,
-"site": "https://www.movnow.com.br/eventos/392-wellness-day-rico-run",
-"versao": 8,
-"visto": "2026-12-30"
-},
 "sc-x11834202": {
 "encerradas": true,
 "instagram": [
@@ -24006,11 +23970,6 @@
 "site": "https://mi.minhasinscricoes.com.br/pt-br/ClickEventos/Redirecionar?origem=1&keycode=88da7d9b-c541-4b27-9aaa-dae72173ef13",
 "versao": 7,
 "visto": "2026-12-25"
-},
-"sc-x66fcde68": {
-"site": "https://app.sprinta.com.br/event/733996ab6c636ed3a9",
-"versao": 8,
-"visto": "2026-12-30"
 },
 "sc-x6af8f992": {
 "cartaz": "https://www.fccaventura.com.br/assets/compartilhar.jpg",
@@ -25684,14 +25643,6 @@
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/O9WZZ3F9EKTSS0AX5Z88QKYH7NS9Y8CJHEHB3NST548DA0DXQ7.png",
 "endereco": "Suzano  (a definir): Suzano, SP, Brasil",
 "site": "https://www.ticketsports.com.br/e/5%C2%BA+CORRIDA+ROGER%C2%B4S+FASTRUN+2027+-88896",
-"versao": 8,
-"visto": "2026-12-30"
-},
-"sp-65163": {
-"instagram": [
-"https://www.instagram.com/quantos.km/"
-],
-"site": "https://www.quantoskm.com.br/e/saomiguel-2026",
 "versao": 8,
 "visto": "2026-12-30"
 },
@@ -27633,15 +27584,6 @@
 "versao": 8,
 "visto": "2026-12-30"
 },
-"sp-66706": {
-"cartaz": "https://images.sympla.com.br/6b1abc670ccd3-lg.jpg",
-"endereco": "Carneada - Restaurante, bar Y parrila, Rua da Penha 1147, Sorocaba - SP",
-"local_lat": -23.5026,
-"local_lon": -47.46432,
-"site": "https://www.sympla.com.br/evento/udg-social-run-like-old-times/3680697",
-"versao": 8,
-"visto": "2026-12-30"
-},
 "sp-66707": {
 "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/A2AA3178-6BCB-4B82-959F-C3EC638CD905.jpg",
 "preco_max": 50.0,
@@ -27995,24 +27937,6 @@
 "preco_max": 159.9,
 "preco_min": 59.9,
 "site": "https://www.sympla.com.br/evento/circuito-verao-2027/3685309",
-"versao": 8,
-"visto": "2026-12-30"
-},
-"sp-66913": {
-"cartaz": "https://images.sympla.com.br/6b218d1007fba-lg.jpg",
-"encerradas": true,
-"endereco": "Praça 9 de Julho, Praça Nove de Julho 49, Fartura - SP",
-"inscricoes_ate": "2026-12-29",
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip",
-"Hidratação"
-],
-"local_lat": -23.38866,
-"local_lon": -49.51034,
-"site": "https://www.sympla.com.br/evento/1-corrida-de-fim-de-ano-fartura-2026/3684061",
 "versao": 8,
 "visto": "2026-12-30"
 },
@@ -29820,16 +29744,6 @@
 "preco_min": 11.99,
 "site": "https://runff.com.br/evento/475",
 "versao": 7,
-"visto": "2026-12-30"
-},
-"sp-x70d8e927": {
-"encerradas": true,
-"instagram": [
-"https://www.instagram.com/viaesporteoficial/"
-],
-"kit_foto": "https://viaesporte.com/assets/upload/blog/497161ab5c3dcbe1b193e27a3ffdaa6a-card.webp",
-"site": "https://viaesporte.com/evento/via-esporte/",
-"versao": 8,
 "visto": "2026-12-30"
 },
 "sp-x716ed38f": {

@@ -1,24 +1,24 @@
 {
- "coletado_em": "2026-12-30T18:04:36+00:00",
+ "coletado_em": "2026-12-31T03:41:46+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
  },
- "total": 4133,
- "dos_sites_de_inscricao": 1251,
+ "total": 4134,
+ "dos_sites_de_inscricao": 1252,
  "com_aviso": {
   "realizadas": 1023,
   "canceladas": 9,
-  "inscricoes_encerradas": 249
+  "inscricoes_encerradas": 256
  },
  "cobertura": {
-  "com_link_inscricao": 3236,
-  "com_valor": 1989,
-  "com_kit": 2065,
-  "com_foto_medalha": 484,
+  "com_link_inscricao": 3237,
+  "com_valor": 1990,
+  "com_kit": 2066,
+  "com_foto_medalha": 485,
   "com_foto_kit": 382,
-  "com_cartaz": 1858,
-  "com_instagram": 1474
+  "com_cartaz": 1859,
+  "com_instagram": 1475
  },
  "estados_com_erro": [],
  "provas": [
@@ -21805,7 +21805,8 @@
     "Sacola/mochila"
    ],
    "preco_max": 139.0,
-   "preco_min": 59.0
+   "preco_min": 59.0,
+   "encerradas": true
   },
   {
    "id": "sc-65988",
@@ -21902,7 +21903,8 @@
    "cartaz": "https://tvcomrunning.com.br/uploads/eventos/637/1198121122026142550.jpeg",
    "instagram": [
     "https://www.instagram.com/tvcomrunning/"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "sp-66064",
@@ -22426,7 +22428,8 @@
     "Hidratação"
    ],
    "preco_max": 79.99,
-   "preco_min": 79.99
+   "preco_min": 79.99,
+   "encerradas": true
   },
   {
    "id": "sp-65318",
@@ -22512,6 +22515,43 @@
     "https://www.instagram.com/doitybrasil/"
    ],
    "endereco": "PRAÇA PE. FRANCISCO, Ibateguara, AL"
+  },
+  {
+   "id": "al-x266c385b",
+   "nome": "Corrida Bom Jesus dos Navegantes - Pão de Açúcar",
+   "data": "2027-01-02",
+   "uf": "AL",
+   "cidade": "Pão de Açúcar",
+   "distancias": "10/5km",
+   "km": [
+    10.0,
+    5.0
+   ],
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://running.life/pt/event/corrida-bom-jesus-dos-navegantes-pao-de-acucar",
+   "origem": "site",
+   "site": "https://sportingcrono.com.br/evento/corrida-bom-jesus-dos-navegantes-2027-pao-de-acucar-al/",
+   "lat": -9.7403,
+   "lon": -37.4403,
+   "preco_min": 33.0,
+   "preco_max": 33.0,
+   "kit": [
+    "Medalha"
+   ],
+   "cartaz": "https://sportingcrono.com.br/wp-content/uploads/2026/11/IMG-20261202-WA0000.jpg",
+   "instagram": [
+    "https://www.instagram.com/sporting.crono/"
+   ],
+   "medalha_foto": "https://sportingcrono.com.br/wp-content/uploads/2026/11/IMG-20261202-WA0000.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.429,
+    0.429,
+    0.497
+   ]
   },
   {
    "id": "es-x6e26c993",
@@ -27704,7 +27744,8 @@
    "cartaz": "https://ulcmtb.com.br/app/images/configuracoes/61d5fc96e5c40.jpg",
    "instagram": [
     "https://www.instagram.com/ulcmtb/"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "sc-65612",
@@ -60425,7 +60466,8 @@
    "kit": [
     "Medalha",
     "Hidratação"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "mg-xc3eab5af",
@@ -71883,13 +71925,13 @@
    "site": "https://unlimitedsports.com.br/ironman-70-3-curitiba/",
    "lat": -25.4195,
    "lon": -49.2646,
+   "preco_min": 3200.0,
+   "preco_max": 5500.0,
+   "encerradas": true,
    "instagram": [
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/amopacoquita/"
-   ],
-   "preco_min": 3200.0,
-   "preco_max": 5500.0,
-   "encerradas": true
+   ]
   },
   {
    "id": "pr-66286",
@@ -76555,7 +76597,8 @@
    ],
    "instagram": [
     "https://www.instagram.com/mov_now/"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "pe-x8b499d47",
@@ -80970,6 +81013,9 @@
    "site": "https://unlimitedsports.com.br/ironman-70-3-brasilia/",
    "lat": -15.7795,
    "lon": -47.9297,
+   "preco_min": 3400.0,
+   "preco_max": 3400.0,
+   "encerradas": true,
    "instagram": [
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/amopacoquita/"
@@ -80980,10 +81026,7 @@
     1.989,
     0.989,
     0.779
-   ],
-   "preco_min": 3400.0,
-   "preco_max": 3400.0,
-   "encerradas": true
+   ]
   },
   {
    "id": "go-xbf44ba58",
@@ -92439,13 +92482,13 @@
    "site": "https://unlimitedsports.com.br/ironman-brasil-florianopolis/",
    "lat": -27.5945,
    "lon": -48.5477,
+   "preco_min": 4950.0,
+   "preco_max": 5050.0,
+   "encerradas": true,
    "instagram": [
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/amopacoquita/"
-   ],
-   "preco_min": 4950.0,
-   "preco_max": 5050.0,
-   "encerradas": true
+   ]
   },
   {
    "id": "sc-61794",
@@ -97150,12 +97193,13 @@
    "site": "https://unlimitedsports.com.br/ironman-70-3-goiania/",
    "lat": -16.6864,
    "lon": -49.2643,
+   "preco_min": 3650.0,
+   "preco_max": 3750.0,
    "instagram": [
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/amopacoquita/"
    ],
-   "preco_min": 3650.0,
-   "preco_max": 3750.0
+   "encerradas": true
   },
   {
    "id": "ma-xc5aff386",
@@ -99341,13 +99385,13 @@
    "site": "https://unlimitedsports.com.br/ironman-70-3-rio-de-janeiro/",
    "lat": -22.9129,
    "lon": -43.2003,
+   "preco_min": 3650.0,
+   "preco_max": 6500.0,
+   "encerradas": true,
    "instagram": [
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/amopacoquita/"
-   ],
-   "preco_min": 3650.0,
-   "preco_max": 6500.0,
-   "encerradas": true
+   ]
   },
   {
    "id": "rs-x33f4c08b",
@@ -103692,13 +103736,13 @@
    "site": "https://unlimitedsports.com.br/ironman-70-3-sao-paulo/",
    "lat": -23.5329,
    "lon": -46.6395,
+   "preco_min": 3650.0,
+   "preco_max": 3650.0,
+   "encerradas": true,
    "instagram": [
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/amopacoquita/"
-   ],
-   "preco_min": 3650.0,
-   "preco_max": 3650.0,
-   "encerradas": true
+   ]
   },
   {
    "id": "rj-xbb1e5147",
@@ -106616,13 +106660,13 @@
    "site": "https://unlimitedsports.com.br/ironman-70-3-florianopolis/",
    "lat": -27.5945,
    "lon": -48.5477,
+   "preco_min": 3650.0,
+   "preco_max": 3650.0,
+   "encerradas": true,
    "instagram": [
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/aguaotimista/"
-   ],
-   "preco_min": 3650.0,
-   "preco_max": 3650.0,
-   "encerradas": true
+   ]
   },
   {
    "id": "sc-64843",
@@ -108598,13 +108642,13 @@
    "site": "https://unlimitedsports.com.br/ironman-70-3-sergipe/",
    "lat": -10.9091,
    "lon": -37.0677,
+   "preco_min": 3200.0,
+   "preco_max": 3450.0,
+   "inscricoes_de": "2027-01-20",
    "instagram": [
     "https://www.instagram.com/unlimitedsportsbrasil/",
     "https://www.instagram.com/amopacoquita/"
-   ],
-   "preco_min": 3200.0,
-   "preco_max": 3450.0,
-   "inscricoes_de": "2027-01-20"
+   ]
   },
   {
    "id": "sp-65942",
