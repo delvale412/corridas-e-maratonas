@@ -1,5 +1,5 @@
 {
- "coletado_em": "2027-01-01T04:56:48+00:00",
+ "coletado_em": "2027-01-01T05:02:33+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -9,16 +9,16 @@
  "com_aviso": {
   "realizadas": 1081,
   "canceladas": 8,
-  "inscricoes_encerradas": 235
+  "inscricoes_encerradas": 238
  },
  "cobertura": {
   "com_link_inscricao": 3235,
-  "com_valor": 1997,
-  "com_kit": 2076,
-  "com_foto_medalha": 486,
-  "com_foto_kit": 381,
-  "com_cartaz": 1847,
-  "com_instagram": 1495
+  "com_valor": 2005,
+  "com_kit": 2085,
+  "com_foto_medalha": 488,
+  "com_foto_kit": 382,
+  "com_cartaz": 1849,
+  "com_instagram": 1499
  },
  "estados_com_erro": [],
  "provas": [
@@ -30427,7 +30427,10 @@
    "instagram": [
     "https://www.instagram.com/cronoschip/"
    ],
-   "conferida": "2027-01-01"
+   "conferida": "2027-01-01",
+   "encerradas": true,
+   "preco_max": 80.0,
+   "preco_min": 40.0
   },
   {
    "id": "ba-x417217a9",
@@ -34476,7 +34479,20 @@
    "site": "https://www.chipcarajas.com.br/evento/corridadesaosebastiao2027",
    "lat": -6.0678,
    "lon": -49.9037,
-   "conferida": "2027-01-01"
+   "conferida": "2027-01-01",
+   "inscricoes_ate": "2027-01-13",
+   "instagram": [
+    "https://www.instagram.com/chipcarajas/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Frutas/lanche"
+   ],
+   "preco_max": 100.0,
+   "preco_min": 50.0
   },
   {
    "id": "pr-66114",
@@ -34816,7 +34832,10 @@
    "instagram": [
     "https://www.instagram.com/cronoschip/"
    ],
-   "conferida": "2027-01-01"
+   "conferida": "2027-01-01",
+   "encerradas": true,
+   "preco_max": 185.0,
+   "preco_min": 93.0
   },
   {
    "id": "ce-66738",
@@ -36397,7 +36416,15 @@
    "origem": "site",
    "site": "https://sportgo.com.br/e/4272/multifla/9Nx1750",
    "lat": -3.1187,
-   "lon": -60.0212
+   "lon": -60.0212,
+   "cartaz": "https://efolia.com.br/upload/imagens/capa_4272.jpg?20270101",
+   "endereco": "Arena da Amazonia, Manaus, AM",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Squeeze/garrafa"
+   ]
   },
   {
    "id": "ap-x2a3f97c1",
@@ -42300,7 +42327,12 @@
    "lon": -38.5423,
    "largada": "Colosso Fortaleza",
    "organizador": "Social Sports",
-   "site": "https://sportic.com.br/e/4700/meia-maratona-de-verao-2027"
+   "site": "https://sportic.com.br/e/4700/meia-maratona-de-verao-2027",
+   "cartaz": "https://efolia.com.br/upload/imagens/capa_4700.jpg?20270101",
+   "endereco": "Colosso Fortaleza, Fortaleza, CE",
+   "kit": [
+    "Número de peito"
+   ]
   },
   {
    "id": "ce-66428",
@@ -45842,7 +45874,10 @@
    "instagram": [
     "https://www.instagram.com/cronoschip/"
    ],
-   "conferida": "2027-01-01"
+   "conferida": "2027-01-01",
+   "encerradas": true,
+   "preco_max": 99.0,
+   "preco_min": 50.0
   },
   {
    "id": "pe-xfa230550",
@@ -58975,7 +59010,15 @@
    "site": "https://cronusride.com.br/event/flow-run--1-edicao",
    "lat": -5.1677,
    "lon": -40.6536,
-   "conferida": "2027-01-01"
+   "conferida": "2027-01-01",
+   "inscricoes_ate": "2027-02-18",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Hidratação",
+    "Frutas/lanche"
+   ]
   },
   {
    "id": "ce-67063",
@@ -65771,7 +65814,10 @@
    "lon": -60.6753,
    "organizador": "Eventos Roraima",
    "site": "https://inscricoesroraima.com.br/corridas/mqi-2027",
-   "conferida": "2027-01-01"
+   "conferida": "2027-01-01",
+   "instagram": [
+    "https://www.instagram.com/inscricoesroraima/"
+   ]
   },
   {
    "id": "rs-x806caa6e",
@@ -77119,7 +77165,17 @@
    "origem": "site",
    "site": "https://a3eventosesportivos.com.br/eventos/night-run-spirit-1ace7c5a",
    "lat": -12.9614,
-   "lon": -39.2584
+   "lon": -39.2584,
+   "instagram": [
+    "https://www.instagram.com/a3eventosesportivos/"
+   ],
+   "kit": [
+    "Medalha",
+    "Número de peito",
+    "Seguro"
+   ],
+   "preco_max": 159.9,
+   "preco_min": 139.9
   },
   {
    "id": "go-65057",
@@ -87217,7 +87273,18 @@
    "organizador": "Equilibrio Esportes",
    "site": "https://sportpulse.pro/prova/15-corrida-de-santo-atanasio-2027",
    "cartaz": "https://sportpulse.pro/uploads/og/db7a5863f1e7fa2dd75961d843e73785.jpg",
-   "conferida": "2027-01-01"
+   "conferida": "2027-01-01",
+   "endereco": "Praça da Matriz, Macaubal, SP",
+   "inscricoes_ate": "2027-04-23",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Frutas/lanche"
+   ],
+   "preco_max": 109.0,
+   "preco_min": 8.81
   },
   {
    "id": "sp-65584",
@@ -89238,7 +89305,23 @@
    "lon": -51.1691,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/XAGYWXUQXZTRV2U326VTQT0HORCOBEF2V4I1H815Y747XOFDMX.png",
    "endereco": "Zerão : R. Prof Julio Estrela s/n, Londrina, PR, Brasil",
-   "conferida": "2027-01-01"
+   "conferida": "2027-01-01",
+   "inscricoes_ate": "2027-05-04",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Hidratação"
+   ],
+   "kit_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/89439/355a4c3f0b024239b8c5395b8634d1c8639343137891480787.jpg",
+   "preco_max": 149.9,
+   "preco_min": 115.9,
+   "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/89439/355a4c3f0b024239b8c5395b8634d1c8639343137891480787.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.984,
+    0.492,
+    0.852
+   ]
   },
   {
    "id": "rj-67400",
@@ -89264,7 +89347,21 @@
    "site": "https://www.ticketsports.com.br/e/NIT+ULTRA+RUN+2027-89493",
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/966WAE4SN31QPDQOF4O7NOXJVJIJM6U0UCMN7Q6EMUVDY2QYCX.png",
    "endereco": "Praia de Piratininga: Avenida Almirante Tamandaré, 756, Niterói, RJ, Brasil",
-   "conferida": "2027-01-01"
+   "conferida": "2027-01-01",
+   "inscricoes_ate": "2027-05-02",
+   "instagram": [
+    "https://www.instagram.com/pousadapiratininga/",
+    "https://www.instagram.com/mansaodepirah/"
+   ],
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Chip",
+    "Boné/viseira",
+    "Hidratação",
+    "Frutas/lanche"
+   ],
+   "medalha_foto": "https://storagefileta.blob.core.windows.net/ticketagora/arquivos/evento/88884/eb4c953386c6480da7a7546edc97ffd0639294952126966988.png"
   },
   {
    "id": "rj-66809",
@@ -100110,7 +100207,13 @@
    "largada": "Espaço Burle Marx",
    "organizador": "RC2 Eventos",
    "site": "https://gominhasinscricoes.com.br/evento/night-run-das-aguas-2027",
-   "conferida": "2027-01-01"
+   "conferida": "2027-01-01",
+   "kit": [
+    "Camiseta",
+    "Chip"
+   ],
+   "preco_max": 129.9,
+   "preco_min": 74.95
   },
   {
    "id": "al-x54b62fae",
