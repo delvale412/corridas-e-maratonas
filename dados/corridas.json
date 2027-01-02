@@ -1,24 +1,24 @@
 {
- "coletado_em": "2027-01-01T05:02:33+00:00",
+ "coletado_em": "2027-01-02T03:24:26+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
  },
- "total": 4132,
- "dos_sites_de_inscricao": 1209,
+ "total": 4158,
+ "dos_sites_de_inscricao": 1186,
  "com_aviso": {
-  "realizadas": 1081,
+  "realizadas": 1082,
   "canceladas": 8,
-  "inscricoes_encerradas": 238
+  "inscricoes_encerradas": 245
  },
  "cobertura": {
-  "com_link_inscricao": 3235,
+  "com_link_inscricao": 3236,
   "com_valor": 2005,
   "com_kit": 2085,
   "com_foto_medalha": 488,
   "com_foto_kit": 382,
-  "com_cartaz": 1849,
-  "com_instagram": 1499
+  "com_cartaz": 1848,
+  "com_instagram": 1498
  },
  "estados_com_erro": [],
  "provas": [
@@ -22532,7 +22532,8 @@
    "instagram": [
     "https://www.instagram.com/arenna_run/"
    ],
-   "conferida": "2027-01-01"
+   "conferida": "2027-01-01",
+   "realizada": true
   },
   {
    "id": "al-66914",
@@ -22825,7 +22826,8 @@
     3.475,
     1.083,
     0.136
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "sp-x226162f5",
@@ -25664,7 +25666,8 @@
     "Hidratação"
    ],
    "preco_max": 100.0,
-   "preco_min": 50.0
+   "preco_min": 50.0,
+   "encerradas": true
   },
   {
    "id": "ce-64784",
@@ -28155,7 +28158,8 @@
     "Squeeze/garrafa"
    ],
    "preco_max": 189.99,
-   "preco_min": 69.99
+   "preco_min": 69.99,
+   "encerradas": true
   },
   {
    "id": "sp-65681",
@@ -30180,7 +30184,8 @@
     "Chip",
     "Boné/viseira",
     "Hidratação"
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "ba-xa634436d",
@@ -31072,11 +31077,11 @@
    "conferida": "2026-12-30"
   },
   {
-   "id": "es-66147",
-   "nome": "Corrida das Estações Etapa Verão",
+   "id": "es-x403bf471",
+   "nome": "Corrida das Estações - Região 5 Vila Velha",
    "data": "2027-01-17",
-   "cidade": "Vila Velha",
    "uf": "ES",
+   "cidade": "Vila Velha",
    "distancias": "5km",
    "km": [
     5.0
@@ -31084,21 +31089,11 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=66147",
+   "link": "https://running.life/pt/event/corrida-das-estacoes-regiao-5-vila-velha/2027-01-17",
+   "origem": "site",
+   "site": "https://gominhasinscricoes.com.br/evento/regiao-5-vila-velha-corrida-das-estacoes-etapa-verao",
    "lat": -20.3417,
-   "lon": -40.2875,
-   "largada": "Rua Afonso Cláudio",
-   "site": "https://www.movnow.com.br/eventos/422-regiao-5-vila-velha-corrida-das-estacoes-etapa-verao",
-   "preco_min": 80.0,
-   "preco_max": 88.0,
-   "kit": [
-    "Medalha",
-    "Número de peito"
-   ],
-   "instagram": [
-    "https://www.instagram.com/mov_now/"
-   ],
-   "conferida": "2026-12-30"
+   "lon": -40.2875
   },
   {
    "id": "es-66306",
@@ -32037,7 +32032,8 @@
     "Frutas/lanche"
    ],
    "preco_max": 150.0,
-   "preco_min": 150.0
+   "preco_min": 150.0,
+   "encerradas": true
   },
   {
    "id": "pa-64329",
@@ -37599,6 +37595,23 @@
    "conferida": "2026-12-30"
   },
   {
+   "id": "go-67433",
+   "nome": "As Catraias Run",
+   "data": "2027-01-24",
+   "cidade": "Goiânia",
+   "uf": "GO",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67433",
+   "lat": -16.6864,
+   "lon": -49.2643
+  },
+  {
    "id": "go-65888",
    "nome": "1ª Corrida de Itaguari",
    "data": "2027-01-24",
@@ -37701,6 +37714,23 @@
     "Chip"
    ],
    "conferida": "2026-12-30"
+  },
+  {
+   "id": "ma-67434",
+   "nome": "1º Treinão NeivaRun",
+   "data": "2027-01-24",
+   "cidade": "Imperatriz",
+   "uf": "MA",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67434",
+   "lat": -5.5185,
+   "lon": -47.4777
   },
   {
    "id": "ma-66327",
@@ -40722,21 +40752,20 @@
    "conferida": "2026-12-30"
   },
   {
-   "id": "se-x535de05c",
-   "nome": "1ª Edição do CORRE, MENINA!",
+   "id": "se-67413",
+   "nome": "Corre, Menina",
    "data": "2027-01-24",
-   "uf": "SE",
    "cidade": "Aracaju",
+   "uf": "SE",
    "distancias": "",
    "km": [],
    "faixas": [
     "outras"
    ],
-   "link": "https://www.sympla.com.br/evento/1a-edicao-do-corre-menina/3692100",
-   "origem": "site",
-   "site": "https://www.sympla.com.br/evento/1a-edicao-do-corre-menina/3692100",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67413",
    "lat": -10.9091,
    "lon": -37.0677,
+   "site": "https://www.sympla.com.br/evento/1a-edicao-do-corre-menina/3692100",
    "kit": [
     "Hidratação"
    ],
@@ -41481,6 +41510,32 @@
    "conferida": "2026-12-30"
   },
   {
+   "id": "sp-67419",
+   "nome": "20ª Meia Maratona de São Paulo",
+   "data": "2027-01-24",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "distancias": "21/10/5km",
+   "km": [
+    21.0,
+    10.0,
+    5.0
+   ],
+   "faixas": [
+    "5K",
+    "10K",
+    "21K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67419",
+   "lat": -23.5329,
+   "lon": -46.6395,
+   "site": "https://ticketez.com.br/events/20-meia-maratona-internacional-de-sp",
+   "conferida": "2026-12-30",
+   "endereco": "Estacionamento do Shopping Metrô Itaquera, São Paulo, SP",
+   "preco_max": 450.0,
+   "preco_min": 52.5
+  },
+  {
    "id": "sp-67092",
    "nome": "6ª Marginal Pinheiros Run",
    "data": "2027-01-24",
@@ -41595,11 +41650,11 @@
    "medalha_origem": "reconhecida"
   },
   {
-   "id": "sp-x521720e2",
+   "id": "sp-67457",
    "nome": "Corrida Vibra Run",
    "data": "2027-01-24",
-   "uf": "SP",
    "cidade": "São Paulo",
+   "uf": "SP",
    "distancias": "3,5km",
    "km": [
     3.5
@@ -41607,43 +41662,15 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-vibra-run",
-   "origem": "site",
-   "site": "https://www.sympla.com.br/evento/corrida-vibra-run/3690656",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67457",
    "lat": -23.5329,
    "lon": -46.6395,
+   "site": "https://www.sympla.com.br/evento/corrida-vibra-run/3690656",
    "cartaz": "https://images.sympla.com.br/6b314545d0d15-lg.jpg",
    "endereco": "Av. do Cursino, 111, Avenida do Cursino 111, Ipiranga, São Paulo - SP",
    "local_lat": -23.6037,
    "local_lon": -46.61532,
    "conferida": "2026-12-30"
-  },
-  {
-   "id": "sp-xa9a2273b",
-   "nome": "Meia Maratona Internacional de São Paulo",
-   "data": "2027-01-24",
-   "uf": "SP",
-   "cidade": "São Paulo",
-   "distancias": "21/10/5km",
-   "km": [
-    21.0,
-    10.0,
-    5.0
-   ],
-   "faixas": [
-    "5K",
-    "10K",
-    "21K"
-   ],
-   "link": "https://running.life/pt/event/meia-maratona-internacional-de-sao-paulo",
-   "origem": "site",
-   "site": "https://ticketez.com.br/events/20-meia-maratona-internacional-de-sp",
-   "lat": -23.5329,
-   "lon": -46.6395,
-   "conferida": "2026-12-30",
-   "endereco": "Estacionamento do Shopping Metrô Itaquera, São Paulo, SP",
-   "preco_max": 450.0,
-   "preco_min": 52.5
   },
   {
    "id": "sp-x7bf58c41",
@@ -43364,24 +43391,22 @@
    "conferida": "2026-12-30"
   },
   {
-   "id": "sp-xbe759bf1",
-   "nome": "Corrida da Folia de Atibaia",
+   "id": "sp-67412",
+   "nome": "1ª Corrida da Folia de Atibaia",
    "data": "2027-01-30",
-   "uf": "SP",
    "cidade": "Atibaia",
-   "distancias": "5/3km",
+   "uf": "SP",
+   "distancias": "5km",
    "km": [
-    5.0,
-    3.0
+    5.0
    ],
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-da-folia-de-atibaia",
-   "origem": "site",
-   "site": "https://gominhasinscricoes.com.br/evento/1-corrida-da-folia-de-atibaia-2027",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67412",
    "lat": -23.1171,
    "lon": -46.5563,
+   "site": "https://gominhasinscricoes.com.br/evento/1-corrida-da-folia-de-atibaia-2027",
    "conferida": "2026-12-30",
    "kit": [
     "Camiseta",
@@ -43412,6 +43437,24 @@
    "organizador": "Palazzo Eventos",
    "site": "https://incentivoesporte.com.br/#/evento/corrida-dos-bares---barra-bonita",
    "conferida": "2026-12-30"
+  },
+  {
+   "id": "sp-67422",
+   "nome": "Corrida São Sebastião 2027",
+   "data": "2027-01-30",
+   "cidade": "Bom Jesus dos Perdões",
+   "uf": "SP",
+   "distancias": "6km",
+   "km": [
+    6.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67422",
+   "lat": -23.1356,
+   "lon": -46.4675,
+   "site": "https://gominhasinscricoes.com.br/evento/corrida-de-sao-sebastiao-2027"
   },
   {
    "id": "sp-66290",
@@ -44988,11 +45031,11 @@
    "site": "https://sporttimer.com.br/site/eventosel.php?ev=2814"
   },
   {
-   "id": "mg-x41bdf075",
+   "id": "mg-67437",
    "nome": "Corre Folia 2027",
    "data": "2027-01-31",
-   "uf": "MG",
    "cidade": "Juiz de Fora",
+   "uf": "MG",
    "distancias": "5km",
    "km": [
     5.0
@@ -45000,11 +45043,10 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://www.corridao.com.br/site/corrida/index/corre-folia-2027.html",
-   "origem": "site",
-   "site": "https://www.corridao.com.br/site/corrida/index/corre-folia-2027.html",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67437",
    "lat": -21.7595,
    "lon": -43.3398,
+   "site": "https://www.corridao.com.br/site/corrida/index/corre-folia-2027.html",
    "preco_min": 76.89,
    "preco_max": 76.89,
    "inscricoes_ate": "2027-01-28",
@@ -45913,11 +45955,11 @@
    ]
   },
   {
-   "id": "pe-xc560f160",
-   "nome": "FQA Run",
+   "id": "pe-67446",
+   "nome": "FQA Run - 3ª Edição",
    "data": "2027-01-31",
-   "uf": "PE",
    "cidade": "Recife",
+   "uf": "PE",
    "distancias": "10/5km",
    "km": [
     10.0,
@@ -45927,11 +45969,10 @@
     "5K",
     "10K"
    ],
-   "link": "https://running.life/pt/event/fqa-run",
-   "origem": "site",
-   "site": "https://www.sympla.com.br/evento/fqa-run-3a-edicao/3690671",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67446",
    "lat": -8.0467,
    "lon": -34.8771,
+   "site": "https://www.sympla.com.br/evento/fqa-run-3a-edicao/3690671",
    "preco_min": 79.9,
    "preco_max": 79.9,
    "cartaz": "https://images.sympla.com.br/6b315169ae847-lg.jpg",
@@ -45972,11 +46013,11 @@
    "preco_min": 35.0
   },
   {
-   "id": "pe-xc3443373",
-   "nome": "Corrida Papafigo 1° Edição",
+   "id": "pe-67450",
+   "nome": "Corrida Papafigo",
    "data": "2027-01-31",
-   "uf": "PE",
    "cidade": "São Lourenço da Mata",
+   "uf": "PE",
    "distancias": "5km",
    "km": [
     5.0
@@ -45984,11 +46025,10 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://www.sympla.com.br/evento/corrida-papafigo-1-edicao/3690945",
-   "origem": "site",
-   "site": "https://www.sympla.com.br/evento/corrida-papafigo-1-edicao/3690945",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67450",
    "lat": -8.0068,
    "lon": -35.0124,
+   "site": "https://www.sympla.com.br/evento/corrida-papafigo-1-edicao/3690945",
    "kit": [
     "Hidratação"
    ],
@@ -47359,24 +47399,24 @@
    ]
   },
   {
-   "id": "sp-x198214f2",
-   "nome": "Circuito Em Movimento - Etapa Atibaia",
+   "id": "sp-67411",
+   "nome": "Circuito em Movimento - Etapa Atibaia",
    "data": "2027-01-31",
-   "uf": "SP",
    "cidade": "Atibaia",
-   "distancias": "6/3,5km",
+   "uf": "SP",
+   "distancias": "8/4,5km",
    "km": [
-    6.0,
-    3.5
+    8.0,
+    4.5
    ],
    "faixas": [
-    "5K"
+    "5K",
+    "10K"
    ],
-   "link": "https://gotrail.run/pt/event/circuito-em-movimento-etapa-atibaia",
-   "origem": "site",
-   "site": "https://gominhasinscricoes.com.br/evento/circuito-em-movimento-etapa-atibaia",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67411",
    "lat": -23.1171,
    "lon": -46.5563,
+   "site": "https://gominhasinscricoes.com.br/evento/circuito-em-movimento-etapa-atibaia",
    "conferida": "2026-12-30",
    "kit": [
     "Camiseta",
@@ -47531,24 +47571,22 @@
    ]
   },
   {
-   "id": "sp-x09045cb0",
-   "nome": "Treinão Número 1 - Engenheiro Coelho",
+   "id": "sp-67430",
+   "nome": "Treinão Número 1",
    "data": "2027-01-31",
-   "uf": "SP",
    "cidade": "Engenheiro Coelho",
-   "distancias": "5/2,5km",
+   "uf": "SP",
+   "distancias": "5km",
    "km": [
-    5.0,
-    2.5
+    5.0
    ],
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/treinao-numero-1-engenheiro-coelho",
-   "origem": "site",
-   "site": "https://gominhasinscricoes.com.br/evento/treinao-numero-1-2027",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67430",
    "lat": -22.4836,
    "lon": -47.211,
+   "site": "https://gominhasinscricoes.com.br/evento/treinao-numero-1-2027",
    "conferida": "2026-12-30",
    "kit": [
     "Medalha"
@@ -48112,7 +48150,7 @@
   },
   {
    "id": "sp-62030",
-   "nome": "Corrida da diversidade",
+   "nome": "Corrida da Diversidade",
    "data": "2027-01-31",
    "cidade": "São Paulo",
    "uf": "SP",
@@ -50940,7 +50978,8 @@
    "conferida": "2026-12-31",
    "inscricoes_ate": "2027-01-01",
    "preco_max": 110.0,
-   "preco_min": 100.0
+   "preco_min": 100.0,
+   "encerradas": true
   },
   {
    "id": "pa-x82c16c01",
@@ -51977,6 +52016,23 @@
    "conferida": "2026-12-31"
   },
   {
+   "id": "sp-67421",
+   "nome": "Massa Bruta Run 2027",
+   "data": "2027-02-14",
+   "cidade": "Bragança Paulista",
+   "uf": "SP",
+   "distancias": "7km",
+   "km": [
+    7.0
+   ],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67421",
+   "lat": -22.9527,
+   "lon": -46.5419
+  },
+  {
    "id": "sp-65145",
    "nome": "Corrida 68 Anos de Embu das Artes",
    "data": "2027-02-14",
@@ -52261,6 +52317,23 @@
     "https://www.instagram.com/mov_now/"
    ],
    "conferida": "2026-12-31"
+  },
+  {
+   "id": "sp-67458",
+   "nome": "2ª Angels Run",
+   "data": "2027-02-14",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "distancias": "5,3km",
+   "km": [
+    5.3
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67458",
+   "lat": -23.5329,
+   "lon": -46.6395
   },
   {
    "id": "sp-67056",
@@ -53186,7 +53259,8 @@
    "conferida": "2026-12-31",
    "inscricoes_ate": "2027-01-01",
    "preco_max": 80.0,
-   "preco_min": 80.0
+   "preco_min": 80.0,
+   "encerradas": true
   },
   {
    "id": "rs-66029",
@@ -54078,26 +54152,26 @@
    "conferida": "2026-12-31"
   },
   {
-   "id": "go-x0f9d7523",
-   "nome": "Maratona Raras e Meia Maratona Contra o Câncer Infantil",
+   "id": "go-67432",
+   "nome": "1ª Maratona Raras e 3ª Meia Contra o Câncer Infantil",
    "data": "2027-02-21",
-   "uf": "GO",
    "cidade": "Goiânia",
-   "distancias": "42,195/21/7km",
+   "uf": "GO",
+   "distancias": "42/30/21/157km",
    "km": [
-    42.195,
-    21.0,
-    7.0
+    157.0,
+    42.0,
+    30.0,
+    21.0
    ],
    "faixas": [
     "21K",
     "42K"
    ],
-   "link": "https://running.life/pt/event/maratona-raras-e-meia-maratona-contra-o-cancer-infantil",
-   "origem": "site",
-   "site": "https://mi.minhasinscricoes.com.br/pt-br/ClickEventos/Redirecionar?origem=1&keycode=144ae1bb-1ebe-4a8f-9c97-4c77c2a322d8",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67432",
    "lat": -16.6864,
    "lon": -49.2643,
+   "site": "https://mi.minhasinscricoes.com.br/pt-br/ClickEventos/Redirecionar?origem=1&keycode=144ae1bb-1ebe-4a8f-9c97-4c77c2a322d8",
    "preco_min": 99.0,
    "preco_max": 110.0,
    "kit": [
@@ -56878,26 +56952,24 @@
    "preco_min": 119.9
   },
   {
-   "id": "sp-xe37c528b",
-   "nome": "Farm Run Fazenda Quilombo",
+   "id": "sp-67436",
+   "nome": "Farm Run 2ª Edição - Fazenda Quilombo",
    "data": "2027-02-21",
-   "uf": "SP",
    "cidade": "Limeira",
-   "distancias": "10/6/3km",
+   "uf": "SP",
+   "distancias": "10/6km",
    "km": [
     10.0,
-    6.0,
-    3.0
+    6.0
    ],
    "faixas": [
     "5K",
     "10K"
    ],
-   "link": "https://gotrail.run/pt/event/farm-run-fazenda-quilombo",
-   "origem": "site",
-   "site": "https://gominhasinscricoes.com.br/evento/farm-run-2a-edicao-fazenda-quilombo",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67436",
    "lat": -22.566,
    "lon": -47.397,
+   "site": "https://gominhasinscricoes.com.br/evento/farm-run-2a-edicao-fazenda-quilombo",
    "conferida": "2026-12-31",
    "inscricoes_ate": "2027-01-15",
    "kit": [
@@ -57165,25 +57237,22 @@
    "conferida": "2026-12-31"
   },
   {
-   "id": "sp-x91e13d83",
-   "nome": "Caveiras na Pedra do Elefante",
+   "id": "sp-67456",
+   "nome": "Caveiras na Pedra do Elefante - 2ª Edição",
    "data": "2027-02-21",
-   "uf": "SP",
    "cidade": "Suzano",
-   "distancias": "10,4/6km",
+   "uf": "SP",
+   "distancias": "6km",
    "km": [
-    10.4,
     6.0
    ],
    "faixas": [
-    "5K",
-    "10K"
+    "5K"
    ],
-   "link": "https://gotrail.run/pt/event/caveiras-na-pedra-do-elefante",
-   "origem": "site",
-   "site": "https://gominhasinscricoes.com.br/evento/caveiras-na-pedra-do-elefante-2-edicao",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67456",
    "lat": -23.5448,
    "lon": -46.3112,
+   "site": "https://gominhasinscricoes.com.br/evento/caveiras-na-pedra-do-elefante-2-edicao",
    "conferida": "2026-12-31",
    "kit": [
     "Camiseta",
@@ -57258,38 +57327,6 @@
    "preco_min": 89.0
   },
   {
-   "id": "sp-x716ed38f",
-   "nome": "A Corrida Dos Mutantes",
-   "data": "2027-02-21",
-   "uf": "SP",
-   "cidade": "São Paulo",
-   "distancias": "",
-   "km": [],
-   "faixas": [
-    "outras"
-   ],
-   "link": "https://oticketplay.com.br/event/a-corrida-dos-mutantes",
-   "origem": "site",
-   "site": "https://oticketplay.com.br/event/a-corrida-dos-mutantes",
-   "lat": -23.5329,
-   "lon": -46.6395,
-   "cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/1796394388153ACORRIDADOSMUTANTESappimage.jpeg",
-   "instagram": [
-    "https://www.instagram.com/oticketplay/"
-   ],
-   "conferida": "2026-12-31",
-   "endereco": "São Paulo, SP",
-   "inscricoes_ate": "2027-02-10",
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip"
-   ],
-   "preco_max": 129.98,
-   "preco_min": 49.99
-  },
-  {
    "id": "sp-63423",
    "nome": "Corrida Somos Um",
    "data": "2027-02-21",
@@ -57357,6 +57394,39 @@
     0.0,
     0.0
    ]
+  },
+  {
+   "id": "sp-67459",
+   "nome": "Meta Real Evolution - A Corrida dos Mutantes",
+   "data": "2027-02-21",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67459",
+   "lat": -23.5329,
+   "lon": -46.6395,
+   "site": "https://oticketplay.com.br/event/a-corrida-dos-mutantes",
+   "cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/1796394388153ACORRIDADOSMUTANTESappimage.jpeg",
+   "instagram": [
+    "https://www.instagram.com/oticketplay/"
+   ],
+   "conferida": "2026-12-31",
+   "endereco": "São Paulo, SP",
+   "inscricoes_ate": "2027-02-10",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip"
+   ],
+   "preco_max": 129.98,
+   "preco_min": 49.99
   },
   {
    "id": "sp-64982",
@@ -66561,7 +66631,8 @@
     1.984,
     0.0,
     0.852
-   ]
+   ],
+   "encerradas": true
   },
   {
    "id": "sp-67328",
@@ -67079,26 +67150,24 @@
    ]
   },
   {
-   "id": "sp-x6be870ce",
-   "nome": "Corrida Dahma",
+   "id": "sp-67449",
+   "nome": "Corrida Dahma 2027",
    "data": "2027-03-07",
-   "uf": "SP",
    "cidade": "São José do Rio Preto",
-   "distancias": "10/5/3km",
+   "uf": "SP",
+   "distancias": "10/5km",
    "km": [
     10.0,
-    5.0,
-    3.0
+    5.0
    ],
    "faixas": [
     "5K",
     "10K"
    ],
-   "link": "https://running.life/pt/event/corrida-dahma",
-   "origem": "site",
-   "site": "https://www.alcer.esp.br/events/corrida-dahma-2027",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67449",
    "lat": -20.8113,
    "lon": -49.3758,
+   "site": "https://www.alcer.esp.br/events/corrida-dahma-2027",
    "cartaz": "https://static.wixstatic.com/media/2055c6_468c37feae1f4a668682366673afa4b3~mv2.jpg/v1/fill/w_1080,h_1350,al_c,q_85/2055c6_468c37feae1f4a668682366673afa4b3~mv2.jpg",
    "instagram": [
     "https://www.instagram.com/alcer.oficial/"
@@ -67138,11 +67207,11 @@
    "preco_min": 69.99
   },
   {
-   "id": "sp-x2300d2f0",
-   "nome": "Corrida Mulher-Maravilha São Paulo",
+   "id": "sp-67416",
+   "nome": "Corrida Mulher Maravilha - São Paulo",
    "data": "2027-03-07",
-   "uf": "SP",
    "cidade": "São Paulo",
+   "uf": "SP",
    "distancias": "5km",
    "km": [
     5.0
@@ -67150,11 +67219,10 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-mulher-maravilha-sao-paulo",
-   "origem": "site",
-   "site": "https://yescom.com.br/corridamulhermaravilha/2027/sp/index.html",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67416",
    "lat": -23.5329,
    "lon": -46.6395,
+   "site": "https://yescom.com.br/corridamulhermaravilha/2027/sp/index.html",
    "preco_min": 189.0,
    "preco_max": 342.72,
    "kit": [
@@ -70013,11 +70081,11 @@
    "medalha_origem": "reconhecida"
   },
   {
-   "id": "rj-xde6849bf",
-   "nome": "Corrida Mulher-Maravilha Rio de Janeiro",
+   "id": "rj-67418",
+   "nome": "Corrida Mulher Maravilha - Rio de Janeiro",
    "data": "2027-03-14",
-   "uf": "RJ",
    "cidade": "Rio de Janeiro",
+   "uf": "RJ",
    "distancias": "5km",
    "km": [
     5.0
@@ -70025,11 +70093,10 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-mulher-maravilha-rio-de-janeiro",
-   "origem": "site",
-   "site": "https://yescom.com.br/corridamulhermaravilha/2027/rj/index.html",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67418",
    "lat": -22.9129,
    "lon": -43.2003,
+   "site": "https://yescom.com.br/corridamulhermaravilha/2027/rj/index.html",
    "preco_min": 189.0,
    "preco_max": 342.72,
    "kit": [
@@ -71575,6 +71642,35 @@
    "lat": -20.3417,
    "lon": -40.2875,
    "site": "https://sporttimer.com.br/site/eventosel.php?ev=2890"
+  },
+  {
+   "id": "es-66147",
+   "nome": "Corrida das Estações Etapa Verão",
+   "data": "2027-03-20",
+   "cidade": "Vila Velha",
+   "uf": "ES",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=66147",
+   "lat": -20.3417,
+   "lon": -40.2875,
+   "largada": "Rua Afonso Cláudio",
+   "site": "https://www.movnow.com.br/eventos/422-regiao-5-vila-velha-corrida-das-estacoes-etapa-verao",
+   "preco_min": 80.0,
+   "preco_max": 88.0,
+   "kit": [
+    "Medalha",
+    "Número de peito"
+   ],
+   "instagram": [
+    "https://www.instagram.com/mov_now/"
+   ],
+   "conferida": "2026-12-30"
   },
   {
    "id": "go-67350",
@@ -74153,26 +74249,26 @@
    ]
   },
   {
-   "id": "rj-xc1510afc",
-   "nome": "Desafio Pedra Selada",
+   "id": "rj-67447",
+   "nome": "Circuito Loucos por Montanha - Desafio Pedra Selada",
    "data": "2027-03-21",
-   "uf": "RJ",
    "cidade": "Resende",
-   "distancias": "18/12/6km",
+   "uf": "RJ",
+   "distancias": "21/12/6km",
    "km": [
-    18.0,
+    21.0,
     12.0,
     6.0
    ],
    "faixas": [
     "5K",
-    "10K"
+    "10K",
+    "21K"
    ],
-   "link": "https://gotrail.run/pt/event/desafio-pedra-selada",
-   "origem": "site",
-   "site": "https://gominhasinscricoes.com.br/evento/desfio-pedra-selada-vargem-grande-resende-rj",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67447",
    "lat": -22.4705,
    "lon": -44.4509,
+   "site": "https://gominhasinscricoes.com.br/evento/desfio-pedra-selada-vargem-grande-resende-rj",
    "conferida": "2026-12-31",
    "kit": [
     "Camiseta",
@@ -74987,6 +75083,23 @@
     "https://www.instagram.com/tvcomrunning/"
    ],
    "conferida": "2026-12-31"
+  },
+  {
+   "id": "sp-67423",
+   "nome": "Butterfly Family Run",
+   "data": "2027-03-21",
+   "cidade": "Bragança Paulista",
+   "uf": "SP",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67423",
+   "lat": -22.9527,
+   "lon": -46.5419
   },
   {
    "id": "sp-65722",
@@ -77739,6 +77852,21 @@
    "inscricoes_ate": "2027-03-01"
   },
   {
+   "id": "sp-67417",
+   "nome": "11ª Maratoninha de São Paulo",
+   "data": "2027-04-03",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "distancias": "",
+   "km": [],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67417",
+   "lat": -23.5329,
+   "lon": -46.6395
+  },
+  {
    "id": "sp-59976",
    "nome": "31ª Maratona Internacional de São Paulo - 5km",
    "data": "2027-04-03",
@@ -78461,6 +78589,23 @@
    ],
    "medalha_foto": "https://cdn.ticketsports.com.br/ticketagora/images/DEZ9NPKGX5W3V5A8B9GLWJ86JC0F8XR4D75EHD2RO4N8ENYNQM.png",
    "medalha_origem": "reconhecida"
+  },
+  {
+   "id": "mg-67454",
+   "nome": "Corrida Pace Life 2027",
+   "data": "2027-04-04",
+   "cidade": "Ubá",
+   "uf": "MG",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67454",
+   "lat": -21.1204,
+   "lon": -42.9359
   },
   {
    "id": "ms-66637",
@@ -79369,11 +79514,11 @@
    "preco_min": 75.0
   },
   {
-   "id": "sc-x1a1de5e1",
+   "id": "sc-67425",
    "nome": "Meia Maratona Ecológica de Camboriú",
    "data": "2027-04-04",
-   "uf": "SC",
    "cidade": "Camboriú",
+   "uf": "SC",
    "distancias": "21/5km",
    "km": [
     21.0,
@@ -79383,11 +79528,10 @@
     "5K",
     "21K"
    ],
-   "link": "https://running.life/pt/event/meia-maratona-ecologica-de-camboriu",
-   "origem": "site",
-   "site": "https://gominhasinscricoes.com.br/evento/meia-maratona-ecologica-de-camboriu-sc",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67425",
    "lat": -27.0241,
    "lon": -48.6503,
+   "site": "https://gominhasinscricoes.com.br/evento/meia-maratona-ecologica-de-camboriu-sc",
    "conferida": "2026-12-31",
    "kit": [
     "Camiseta",
@@ -82674,11 +82818,11 @@
    "site": "https://sporttimer.com.br/site/eventosel.php?ev=2743"
   },
   {
-   "id": "mg-x5ebd143a",
+   "id": "mg-67429",
    "nome": "Extrema Night Run",
    "data": "2027-04-17",
-   "uf": "MG",
    "cidade": "Extrema",
+   "uf": "MG",
    "distancias": "5km",
    "km": [
     5.0
@@ -82686,11 +82830,10 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/extrema-night-run",
-   "origem": "site",
-   "site": "https://mi.minhasinscricoes.com.br/pt-br/ClickEventos/Redirecionar?origem=1&keycode=eecadfb5-fbbc-4ff0-b4c4-9f6ec5970c8e",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67429",
    "lat": -22.854,
    "lon": -46.3178,
+   "site": "https://mi.minhasinscricoes.com.br/pt-br/ClickEventos/Redirecionar?origem=1&keycode=eecadfb5-fbbc-4ff0-b4c4-9f6ec5970c8e",
    "preco_min": 50.0,
    "preco_max": 149.0,
    "kit": [
@@ -84644,6 +84787,25 @@
     "https://www.instagram.com/activesports.com.br/"
    ],
    "conferida": "2027-01-01"
+  },
+  {
+   "id": "sp-67460",
+   "nome": "8ª Corrida Superman&Supergirl",
+   "data": "2027-04-18",
+   "cidade": "São Paulo",
+   "uf": "SP",
+   "distancias": "10/5km",
+   "km": [
+    10.0,
+    5.0
+   ],
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67460",
+   "lat": -23.5329,
+   "lon": -46.6395
   },
   {
    "id": "sp-66806",
@@ -87554,11 +87716,11 @@
    "inscricoes_ate": "2027-04-16"
   },
   {
-   "id": "sp-x6645d1cb",
-   "nome": "Corrida General Salgado",
+   "id": "sp-67455",
+   "nome": "XXXVIII Corrida General Salgado",
    "data": "2027-04-25",
-   "uf": "SP",
    "cidade": "Taubaté",
+   "uf": "SP",
    "distancias": "10/5km",
    "km": [
     10.0,
@@ -87568,11 +87730,10 @@
     "5K",
     "10K"
    ],
-   "link": "https://running.life/pt/event/corrida-general-salgado",
-   "origem": "site",
-   "site": "https://gominhasinscricoes.com.br/evento/corrida-general-salgado-2027",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67455",
    "lat": -23.0104,
    "lon": -45.5593,
+   "site": "https://gominhasinscricoes.com.br/evento/corrida-general-salgado-2027",
    "conferida": "2027-01-01",
    "kit": [
     "Medalha",
@@ -89393,11 +89554,11 @@
    ]
   },
   {
-   "id": "sp-x293521bf",
+   "id": "sp-67438",
    "nome": "UD Ultra Desafio - Morungaba",
    "data": "2027-05-08",
-   "uf": "SP",
    "cidade": "Morungaba",
+   "uf": "SP",
    "distancias": "50/25/11km",
    "km": [
     50.0,
@@ -89407,11 +89568,10 @@
    "faixas": [
     "10K"
    ],
-   "link": "https://gotrail.run/pt/event/ud-ultra-desafio-morungaba",
-   "origem": "site",
-   "site": "https://gominhasinscricoes.com.br/evento/ud-ultra-desafio-morungaba-2027",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67438",
    "lat": -22.8811,
    "lon": -46.7896,
+   "site": "https://gominhasinscricoes.com.br/evento/ud-ultra-desafio-morungaba-2027",
    "conferida": "2027-01-01",
    "preco_max": 529.0,
    "preco_min": 329.0
@@ -94084,11 +94244,11 @@
    "site": "https://rogeriocustela.com.br/produto/2a-corrida-cross-country-18o-gac/"
   },
   {
-   "id": "pe-xc2cc2dae",
-   "nome": "Corrida Jf na Serra Negra 2027",
+   "id": "pe-67420",
+   "nome": "Corrida JF na Serra Negra",
    "data": "2027-06-05",
-   "uf": "PE",
    "cidade": "Bezerros",
+   "uf": "PE",
    "distancias": "10/7/4km",
    "km": [
     10.0,
@@ -94099,11 +94259,10 @@
     "5K",
     "10K"
    ],
-   "link": "https://www.sympla.com.br/evento/corrida-jf-na-serra-negra-2027/3692464",
-   "origem": "site",
-   "site": "https://www.sympla.com.br/evento/corrida-jf-na-serra-negra-2027/3692464",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67420",
    "lat": -8.2328,
    "lon": -35.796,
+   "site": "https://www.sympla.com.br/evento/corrida-jf-na-serra-negra-2027/3692464",
    "preco_min": 15.0,
    "preco_max": 15.0,
    "kit": [
@@ -95687,11 +95846,11 @@
    "conferida": "2027-01-01"
   },
   {
-   "id": "sp-x3558b83a",
-   "nome": "Classic Run - São Paulo",
+   "id": "sp-67415",
+   "nome": "São Paulo Classic Run",
    "data": "2027-06-13",
-   "uf": "SP",
    "cidade": "São Paulo",
+   "uf": "SP",
    "distancias": "6/4km",
    "km": [
     6.0,
@@ -95700,11 +95859,10 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/classic-run-sao-paulo",
-   "origem": "site",
-   "site": "https://gominhasinscricoes.com.br/evento/3a-classic-run",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67415",
    "lat": -23.5329,
    "lon": -46.6395,
+   "site": "https://gominhasinscricoes.com.br/evento/3a-classic-run",
    "conferida": "2027-01-01",
    "preco_max": 75.0,
    "preco_min": 25.0
@@ -99298,6 +99456,23 @@
    "preco_min": 449.0
   },
   {
+   "id": "mg-67444",
+   "nome": "UAI - Ultra dos Anjos Internacional - 235km",
+   "data": "2027-07-08",
+   "cidade": "Passa Quatro",
+   "uf": "MG",
+   "distancias": "235km",
+   "km": [
+    235.0
+   ],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67444",
+   "lat": -22.3871,
+   "lon": -44.9709
+  },
+  {
    "id": "rs-x283e0820",
    "nome": "Carijós Expedition 450K",
    "data": "2027-07-08",
@@ -99314,6 +99489,91 @@
    "lat": -32.0151,
    "lon": -52.0331,
    "conferida": "2027-01-01"
+  },
+  {
+   "id": "mg-67440",
+   "nome": "UAI - Ultra dos Anjos Internacional - 170km",
+   "data": "2027-07-09",
+   "cidade": "Alagoa",
+   "uf": "MG",
+   "distancias": "170km",
+   "km": [
+    170.0
+   ],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67440",
+   "lat": -22.171,
+   "lon": -44.6413
+  },
+  {
+   "id": "mg-67439",
+   "nome": "UAI - Ultra dos Anjos Internacional - 140km",
+   "data": "2027-07-10",
+   "cidade": "Aiuruoca",
+   "uf": "MG",
+   "distancias": "140km",
+   "km": [
+    140.0
+   ],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67439",
+   "lat": -21.9736,
+   "lon": -44.6042
+  },
+  {
+   "id": "mg-67442",
+   "nome": "UAI - Ultra dos Anjos Internacional - 100km",
+   "data": "2027-07-10",
+   "cidade": "Baependi",
+   "uf": "MG",
+   "distancias": "100km",
+   "km": [
+    100.0
+   ],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67442",
+   "lat": -21.957,
+   "lon": -44.8874
+  },
+  {
+   "id": "mg-67443",
+   "nome": "UAI - Ultra dos Anjos Internacional - 25km",
+   "data": "2027-07-10",
+   "cidade": "Passa Quatro",
+   "uf": "MG",
+   "distancias": "25km",
+   "km": [
+    25.0
+   ],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67443",
+   "lat": -22.3871,
+   "lon": -44.9709
+  },
+  {
+   "id": "mg-67441",
+   "nome": "UAI - Ultra dos Anjos Internacional - 55km",
+   "data": "2027-07-10",
+   "cidade": "São Lourenço",
+   "uf": "MG",
+   "distancias": "55km",
+   "km": [
+    55.0
+   ],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67441",
+   "lat": -22.1166,
+   "lon": -45.0506
   },
   {
    "id": "ro-x8dabd1d0",
@@ -99777,11 +100037,11 @@
    "conferida": "2026-12-30"
   },
   {
-   "id": "es-xe67855ff",
-   "nome": "Corrida das Estações - Região 5 Vila Velha",
+   "id": "es-67451",
+   "nome": "Região 5 Vila Velha - Corrida das Estações - Etapa Outono",
    "data": "2027-07-13",
-   "uf": "ES",
    "cidade": "Vila Velha",
+   "uf": "ES",
    "distancias": "5km",
    "km": [
     5.0
@@ -99789,11 +100049,10 @@
    "faixas": [
     "5K"
    ],
-   "link": "https://running.life/pt/event/corrida-das-estacoes-regiao-5-vila-velha/2027-07-13",
-   "origem": "site",
-   "site": "https://gominhasinscricoes.com.br/evento/regiao-5-vila-velha-corrida-das-estacoes-etapa-outono",
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67451",
    "lat": -20.3417,
    "lon": -40.2875,
+   "site": "https://gominhasinscricoes.com.br/evento/regiao-5-vila-velha-corrida-das-estacoes-etapa-outono",
    "conferida": "2027-01-01",
    "kit": [
     "Camiseta",
@@ -99847,6 +100106,29 @@
     "Chip"
    ],
    "conferida": "2027-01-01"
+  },
+  {
+   "id": "go-67435",
+   "nome": "Ultramaratona Desafio do Araguaia - 5ª Edição",
+   "data": "2027-07-17",
+   "cidade": "Praça Getúlio Vargas",
+   "uf": "GO",
+   "distancias": "140/58/21/10/5km",
+   "km": [
+    140.0,
+    58.0,
+    21.0,
+    10.0,
+    5.0
+   ],
+   "faixas": [
+    "5K",
+    "10K",
+    "21K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67435",
+   "lat": null,
+   "lon": null
   },
   {
    "id": "mg-x8bf4bfc2",
@@ -99910,6 +100192,23 @@
    "local_lat": -21.3472238,
    "local_lon": -42.7474809,
    "conferida": "2026-12-30"
+  },
+  {
+   "id": "mg-67427",
+   "nome": "DTR 2027 - Circuito Desbravar - Corrida Noturna",
+   "data": "2027-07-17",
+   "cidade": "Catas Altas",
+   "uf": "MG",
+   "distancias": "7km",
+   "km": [
+    7.0
+   ],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67427",
+   "lat": -20.0734,
+   "lon": -43.4061
   },
   {
    "id": "mt-x6ab70cf5",
@@ -100443,6 +100742,25 @@
    "lat": -2.5387,
    "lon": -44.2825,
    "conferida": "2027-01-01"
+  },
+  {
+   "id": "mg-67426",
+   "nome": "DTR 2027 - Circuito Desbravar",
+   "data": "2027-07-18",
+   "cidade": "Catas Altas",
+   "uf": "MG",
+   "distancias": "25/15/4km",
+   "km": [
+    25.0,
+    15.0,
+    4.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67426",
+   "lat": -20.0734,
+   "lon": -43.4061
   },
   {
    "id": "pe-64012",
@@ -104467,6 +104785,27 @@
    ]
   },
   {
+   "id": "sp-67424",
+   "nome": "Ultramaratona de Campinas",
+   "data": "2027-08-28",
+   "cidade": "Campinas",
+   "uf": "SP",
+   "distancias": "24/12/6/3 Horas",
+   "km": [
+    24.0,
+    12.0,
+    6.0,
+    3.0
+   ],
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67424",
+   "lat": -22.9053,
+   "lon": -47.0659
+  },
+  {
    "id": "sp-67255",
    "nome": "Santander Night Run - Ribeirão Preto",
    "data": "2027-08-28",
@@ -106691,6 +107030,23 @@
    "conferida": "2026-12-30"
   },
   {
+   "id": "es-67453",
+   "nome": "Região 5 Vila Velha - Corrida das Estações - Etapa Inverno",
+   "data": "2027-09-19",
+   "cidade": "Vila Velha",
+   "uf": "ES",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67453",
+   "lat": -20.3417,
+   "lon": -40.2875
+  },
+  {
    "id": "mg-63940",
    "nome": "Corrida da Fé 2027",
    "data": "2027-09-19",
@@ -107931,6 +108287,27 @@
    ]
   },
   {
+   "id": "sp-67428",
+   "nome": "Cocoa International Half Marathon",
+   "data": "2027-09-26",
+   "cidade": "Flórida Paulista",
+   "uf": "SP",
+   "distancias": "21/10/5km",
+   "km": [
+    21.0,
+    10.0,
+    5.0
+   ],
+   "faixas": [
+    "5K",
+    "10K",
+    "21K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67428",
+   "lat": -21.6127,
+   "lon": -51.1724
+  },
+  {
    "id": "sp-65731",
    "nome": "Santander Track&Fields Run Series - Ribeirão Shopping II",
    "data": "2027-09-26",
@@ -108327,6 +108704,25 @@
    ],
    "endereco": "Dona Euzébia - MG, Brasil",
    "conferida": "2026-12-30"
+  },
+  {
+   "id": "mg-67445",
+   "nome": "9ª Corrida e Caminhada - Unidos Contra o Câncer",
+   "data": "2027-10-03",
+   "cidade": "Ouro Branco",
+   "uf": "MG",
+   "distancias": "10/5km",
+   "km": [
+    10.0,
+    5.0
+   ],
+   "faixas": [
+    "5K",
+    "10K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67445",
+   "lat": -20.5263,
+   "lon": -43.6962
   },
   {
    "id": "pb-xbd47dcf3",
@@ -108974,6 +109370,25 @@
     0.0,
     1.056
    ]
+  },
+  {
+   "id": "rj-67448",
+   "nome": "3ª Meia Maratona de Penedo",
+   "data": "2027-10-10",
+   "cidade": "Resende",
+   "uf": "RJ",
+   "distancias": "21/10km",
+   "km": [
+    21.0,
+    10.0
+   ],
+   "faixas": [
+    "10K",
+    "21K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67448",
+   "lat": -22.4705,
+   "lon": -44.4509
   },
   {
    "id": "rs-66882",
@@ -110916,35 +111331,6 @@
    ]
   },
   {
-   "id": "sp-65814",
-   "nome": "WTR Campos do Jordão",
-   "data": "2027-11-06",
-   "cidade": "Campos do Jordão",
-   "uf": "SP",
-   "distancias": "53/36/19/6km",
-   "km": [
-    53.0,
-    36.0,
-    19.0,
-    6.0
-   ],
-   "faixas": [
-    "5K"
-   ],
-   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=65814",
-   "lat": -22.7296,
-   "lon": -45.5833,
-   "largada": "Parque Capivari",
-   "site": "https://www.ticketsports.com.br/e/WTR+CAMPOS+DO+JORD%C3%83O+2027-88851",
-   "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/5MN5YUN897L9FTQQES2PS7LX2SNIDJP5SI1LAPRJAODXENB426.png",
-   "endereco": "Campos do Jordão: Campos do Jordão, SP, Brasil",
-   "conferida": "2026-12-30",
-   "inscricoes_ate": "2027-11-01",
-   "instagram": [
-    "https://www.instagram.com/worldtrailraces/"
-   ]
-  },
-  {
    "id": "sp-67084",
    "nome": "Ultramaratona Fênix 2027",
    "data": "2027-11-06",
@@ -111617,6 +112003,23 @@
    "local_lat": -13.00582,
    "local_lon": -41.37445,
    "conferida": "2026-12-30"
+  },
+  {
+   "id": "es-67452",
+   "nome": "Região 5 Vila Velha - Corrida das Estações - Etapa primavera",
+   "data": "2027-11-14",
+   "cidade": "Vila Velha",
+   "uf": "ES",
+   "distancias": "5km",
+   "km": [
+    5.0
+   ],
+   "faixas": [
+    "5K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67452",
+   "lat": -20.3417,
+   "lon": -40.2875
   },
   {
    "id": "ma-x4ac3af3b",
@@ -113242,6 +113645,23 @@
    "conferida": "2027-01-01"
   },
   {
+   "id": "mg-67414",
+   "nome": "28ª Volta Internacional da Pampulha",
+   "data": "2027-12-05",
+   "cidade": "Belo Horizonte",
+   "uf": "MG",
+   "distancias": "18km",
+   "km": [
+    18.0
+   ],
+   "faixas": [
+    "outras"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67414",
+   "lat": -19.9102,
+   "lon": -43.9266
+  },
+  {
    "id": "pe-67134",
    "nome": "Circuito das Estações - Verão",
    "data": "2027-12-05",
@@ -114010,6 +114430,29 @@
    "cartaz": "https://www.races.com.br/upload/bannerq/920_b241dcbd89f15a1916d4e9fb011fea8b.jpg",
    "endereco": "ILHEUS - BA, VILA DO RIO DO ENGENHO, ILHEUS, BA",
    "conferida": "2026-12-30"
+  },
+  {
+   "id": "go-67431",
+   "nome": "6ª Corrida Rosa Shock",
+   "data": "2027-12-19",
+   "cidade": "Goiânia",
+   "uf": "GO",
+   "distancias": "42/21/10/5km",
+   "km": [
+    42.0,
+    21.0,
+    10.0,
+    5.0
+   ],
+   "faixas": [
+    "5K",
+    "10K",
+    "21K",
+    "42K"
+   ],
+   "link": "https://www.corridasbr.com.br/desktop/corrida.php?codigo=67431",
+   "lat": -16.6864,
+   "lon": -49.2643
   },
   {
    "id": "rn-67271",

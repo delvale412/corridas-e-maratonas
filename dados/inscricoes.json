@@ -5186,25 +5186,6 @@
 "versao": 8,
 "visto": "2026-12-30"
 },
-"df-x90abe502": {
-"cartaz": "https://pub-846d1b3dd7f04978847a955037a94f59.r2.dev/events/ZmjPkypIaRyCNJPZlkqfQ7uTRkmU2jTLw5fK0IJQ.png",
-"encerradas": true,
-"instagram": [
-"https://www.instagram.com/arenna_run/"
-],
-"kit": [
-"Medalha",
-"Número de peito",
-"Sacola/mochila",
-"Hidratação"
-],
-"lido": "2027-01-01",
-"preco_max": 149.99,
-"preco_min": 50.0,
-"site": "https://arenna.run/event/combo-de-natal-arenna-run",
-"versao": 8,
-"visto": "2027-01-01"
-},
 "df-x9988d29b": {
 "site": "https://www.ticketsports.com.br/e/89077",
 "versao": 8,
@@ -5936,6 +5917,12 @@
 "versao": 8,
 "visto": "2027-01-01"
 },
+"es-67451": {
+"lido": "2027-01-01",
+"site": "https://gominhasinscricoes.com.br/evento/regiao-5-vila-velha-corrida-das-estacoes-etapa-outono",
+"versao": 8,
+"visto": "2027-01-01"
+},
 "es-x429c0640": {
 "site": "https://gominhasinscricoes.com.br/evento/corrida-das-cores-2026-vila-velha",
 "versao": 8,
@@ -6026,12 +6013,6 @@
 "preco_max": 499.9,
 "preco_min": 84.5,
 "site": "https://mi.minhasinscricoes.com.br/pt-br/ClickEventos/Redirecionar?origem=1&keycode=a7aee74c-c8a0-47ea-9004-d50f3141adad",
-"versao": 8,
-"visto": "2027-01-01"
-},
-"es-xe67855ff": {
-"lido": "2027-01-01",
-"site": "https://gominhasinscricoes.com.br/evento/regiao-5-vila-velha-corrida-das-estacoes-etapa-outono",
 "versao": 8,
 "visto": "2027-01-01"
 },
@@ -6692,16 +6673,7 @@
 "versao": 8,
 "visto": "2026-12-31"
 },
-"go-x08920740": {
-"cartaz": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/rascunhos/28d0b281-3fa6-478c-a360-751f8a699869/capa.jpg?v=1794363244926",
-"kit": [
-"Camiseta"
-],
-"site": "https://www.eunacorrida.com.br/evento.html?id=aa69d49b-62f5-4d10-b5bd-53993a6c2104",
-"versao": 8,
-"visto": "2026-12-31"
-},
-"go-x0f9d7523": {
+"go-67432": {
 "cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/7C5387E0-1AC9-447C-95A0-865BDC50EFB5.jpg",
 "kit": [
 "Camiseta",
@@ -6713,6 +6685,15 @@
 "preco_max": 110.0,
 "preco_min": 99.0,
 "site": "https://mi.minhasinscricoes.com.br/pt-br/ClickEventos/Redirecionar?origem=1&keycode=144ae1bb-1ebe-4a8f-9c97-4c77c2a322d8",
+"versao": 8,
+"visto": "2026-12-31"
+},
+"go-x08920740": {
+"cartaz": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/rascunhos/28d0b281-3fa6-478c-a360-751f8a699869/capa.jpg?v=1794363244926",
+"kit": [
+"Camiseta"
+],
+"site": "https://www.eunacorrida.com.br/evento.html?id=aa69d49b-62f5-4d10-b5bd-53993a6c2104",
 "versao": 8,
 "visto": "2026-12-31"
 },
@@ -10304,6 +10285,38 @@
 "versao": 8,
 "visto": "2027-01-01"
 },
+"mg-67429": {
+"cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/F94272BE-2FA9-42DD-BC9A-BC04F098B315.jpg",
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip"
+],
+"kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/3220/119727/imagem-b2dg41.jpg",
+"preco_max": 149.0,
+"preco_min": 50.0,
+"site": "https://mi.minhasinscricoes.com.br/pt-br/ClickEventos/Redirecionar?origem=1&keycode=eecadfb5-fbbc-4ff0-b4c4-9f6ec5970c8e",
+"versao": 8,
+"visto": "2026-12-31"
+},
+"mg-67437": {
+"cartaz": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1753_760534820261230_leve.jpg?v=1798658583",
+"inscricoes_ate": "2027-01-28",
+"instagram": [
+"https://www.instagram.com/corridaobr/"
+],
+"kit": [
+"Medalha",
+"Número de peito",
+"Copo"
+],
+"preco_max": 76.89,
+"preco_min": 76.89,
+"site": "https://www.corridao.com.br/site/corrida/index/corre-folia-2027.html",
+"versao": 8,
+"visto": "2026-12-31"
+},
 "mg-x02a3976a": {
 "cartaz": "https://images.sympla.com.br/6ac3bbb586880-lg.png",
 "endereco": "Pedra dos Sonhos, Pedra dos Sonhos Resort, Janaúba - MG",
@@ -10656,23 +10669,6 @@
 "versao": 8,
 "visto": "2027-01-01"
 },
-"mg-x41bdf075": {
-"cartaz": "https://www.corridao.com.br/arquivos/corridas/banner/2026/corrida_1753_760534820261230_leve.jpg?v=1798658583",
-"inscricoes_ate": "2027-01-28",
-"instagram": [
-"https://www.instagram.com/corridaobr/"
-],
-"kit": [
-"Medalha",
-"Número de peito",
-"Copo"
-],
-"preco_max": 76.89,
-"preco_min": 76.89,
-"site": "https://www.corridao.com.br/site/corrida/index/corre-folia-2027.html",
-"versao": 8,
-"visto": "2026-12-31"
-},
 "mg-x4289da50": {
 "cartaz": "https://www.corridao.com.br/assets/aguarde.png",
 "inscricoes_ate": "2027-08-10",
@@ -10815,21 +10811,6 @@
 "site": "https://mi.minhasinscricoes.com.br/pt-br/ClickEventos/Redirecionar?origem=1&keycode=e7bac8b1-284e-414f-a81f-8e765c11222e",
 "versao": 8,
 "visto": "2027-01-01"
-},
-"mg-x5ebd143a": {
-"cartaz": "https://mi-gerenciador.minhasinscricoes.com.br/Content/Images/Eventos/Capas/F94272BE-2FA9-42DD-BC9A-BC04F098B315.jpg",
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip"
-],
-"kit_foto": "https://mi-sites.minhasinscricoes.com.br/siteimages/3220/119727/imagem-b2dg41.jpg",
-"preco_max": 149.0,
-"preco_min": 50.0,
-"site": "https://mi.minhasinscricoes.com.br/pt-br/ClickEventos/Redirecionar?origem=1&keycode=eecadfb5-fbbc-4ff0-b4c4-9f6ec5970c8e",
-"versao": 8,
-"visto": "2026-12-31"
 },
 "mg-x60441c78": {
 "cartaz": "https://images.sympla.com.br/6b21d71e681dc-lg.jpg",
@@ -15130,6 +15111,48 @@
 "versao": 8,
 "visto": "2026-12-30"
 },
+"pe-67420": {
+"cartaz": "https://images.sympla.com.br/6b356aea2a63b-lg.jpg",
+"endereco": "Posto Serra Negra, Bezerros, PE, 55660, Bezerros - PE",
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Hidratação",
+"Frutas/lanche"
+],
+"kit_foto": "https://images.sympla.com.br/6b356a230e1fc.jpeg",
+"local_lat": -8.24165,
+"local_lon": -35.75349,
+"preco_max": 15.0,
+"preco_min": 15.0,
+"site": "https://www.sympla.com.br/evento/corrida-jf-na-serra-negra-2027/3692464",
+"versao": 8,
+"visto": "2026-12-31"
+},
+"pe-67446": {
+"cartaz": "https://images.sympla.com.br/6b315169ae847-lg.jpg",
+"endereco": "R. Cosme Viana, 1229, Rua Cosme Viana 1229, Afogados, Recife - PE",
+"local_lat": -8.06735,
+"local_lon": -34.90958,
+"preco_max": 79.9,
+"preco_min": 79.9,
+"site": "https://www.sympla.com.br/evento/fqa-run-3a-edicao/3690671",
+"versao": 8,
+"visto": "2026-12-30"
+},
+"pe-67450": {
+"cartaz": "https://images.sympla.com.br/6b327a17a1875-lg.png",
+"endereco": "Local a definir, São Lourenço da Mata - PE",
+"kit": [
+"Hidratação"
+],
+"local_lat": -7.99452,
+"local_lon": -35.04216,
+"site": "https://www.sympla.com.br/evento/corrida-papafigo-1-edicao/3690945",
+"versao": 8,
+"visto": "2026-12-30"
+},
 "pe-x003bff7d": {
 "cartaz": "https://images.even3.com/LHLfh-ODuQI8NSnrZ3RMJP_TTos=/1100x440/smart/https://static.even3.com/banner/Cartazda3.CorridadeSantagueda.e152fbab7b1f47a69ba0.png",
 "kit": [
@@ -15387,48 +15410,6 @@
 "site": "https://bigsbackyardultra.com/races/backyard-da-moda-s-c-c/",
 "versao": 8,
 "visto": "2026-12-31"
-},
-"pe-xc2cc2dae": {
-"cartaz": "https://images.sympla.com.br/6b356aea2a63b-lg.jpg",
-"endereco": "Posto Serra Negra, Bezerros, PE, 55660, Bezerros - PE",
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Hidratação",
-"Frutas/lanche"
-],
-"kit_foto": "https://images.sympla.com.br/6b356a230e1fc.jpeg",
-"local_lat": -8.24165,
-"local_lon": -35.75349,
-"preco_max": 15.0,
-"preco_min": 15.0,
-"site": "https://www.sympla.com.br/evento/corrida-jf-na-serra-negra-2027/3692464",
-"versao": 8,
-"visto": "2026-12-31"
-},
-"pe-xc3443373": {
-"cartaz": "https://images.sympla.com.br/6b327a17a1875-lg.png",
-"endereco": "Local a definir, São Lourenço da Mata - PE",
-"kit": [
-"Hidratação"
-],
-"local_lat": -7.99452,
-"local_lon": -35.04216,
-"site": "https://www.sympla.com.br/evento/corrida-papafigo-1-edicao/3690945",
-"versao": 8,
-"visto": "2026-12-30"
-},
-"pe-xc560f160": {
-"cartaz": "https://images.sympla.com.br/6b315169ae847-lg.jpg",
-"endereco": "R. Cosme Viana, 1229, Rua Cosme Viana 1229, Afogados, Recife - PE",
-"local_lat": -8.06735,
-"local_lon": -34.90958,
-"preco_max": 79.9,
-"preco_min": 79.9,
-"site": "https://www.sympla.com.br/evento/fqa-run-3a-edicao/3690671",
-"versao": 8,
-"visto": "2026-12-30"
 },
 "pe-xc66ff43a": {
 "site": "https://acessorun.com/eventos/AxionRun",
@@ -19040,6 +19021,27 @@
 "versao": 8,
 "visto": "2026-12-31"
 },
+"rj-67418": {
+"cartaz": "https://yescom.com.br/corridamulhermaravilha/2027/rj/assets/img/img06.png",
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Toalha"
+],
+"kit_foto": "https://yescom.com.br/corridamulhermaravilha/2027/rj/assets/img/kits/kit-mulhermaravilha.png",
+"preco_max": 342.72,
+"preco_min": 189.0,
+"site": "https://yescom.com.br/corridamulhermaravilha/2027/rj/index.html",
+"versao": 8,
+"visto": "2026-12-30"
+},
+"rj-67447": {
+"site": "https://gominhasinscricoes.com.br/evento/desfio-pedra-selada-vargem-grande-resende-rj",
+"versao": 8,
+"visto": "2026-12-31"
+},
 "rj-x0808d8e9": {
 "cartaz": "https://static.wixstatic.com/media/de786d_510eca5c22b94e9faca85628c4154e7a~mv2.png/v1/fill/w_1080,h_1350,al_c/de786d_510eca5c22b94e9faca85628c4154e7a~mv2.png",
 "endereco": "Praça Pintor Pedro Bruno - Paquetá, Rio de Janeiro - RJ, Brasil",
@@ -19617,11 +19619,6 @@
 "versao": 8,
 "visto": "2026-12-30"
 },
-"rj-xc1510afc": {
-"site": "https://gominhasinscricoes.com.br/evento/desfio-pedra-selada-vargem-grande-resende-rj",
-"versao": 8,
-"visto": "2026-12-31"
-},
 "rj-xc866ba70": {
 "cartaz": "https://bt25.org.br/og-bt25.png",
 "endereco": "Rio de Janeiro, RJ",
@@ -19679,22 +19676,6 @@
 "site": "https://www.movnow.com.br/eventos/406-brasil-ultra-tri",
 "versao": 8,
 "visto": "2026-12-31"
-},
-"rj-xde6849bf": {
-"cartaz": "https://yescom.com.br/corridamulhermaravilha/2027/rj/assets/img/img06.png",
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip",
-"Toalha"
-],
-"kit_foto": "https://yescom.com.br/corridamulhermaravilha/2027/rj/assets/img/kits/kit-mulhermaravilha.png",
-"preco_max": 342.72,
-"preco_min": 189.0,
-"site": "https://yescom.com.br/corridamulhermaravilha/2027/rj/index.html",
-"versao": 8,
-"visto": "2026-12-30"
 },
 "rj-xede0f885": {
 "cartaz": "https://images.sympla.com.br/6b2acd3f6513d-lg.jpg",
@@ -24218,6 +24199,11 @@
 "versao": 8,
 "visto": "2026-12-30"
 },
+"sc-67425": {
+"site": "https://gominhasinscricoes.com.br/evento/meia-maratona-ecologica-de-camboriu-sc",
+"versao": 8,
+"visto": "2026-12-31"
+},
 "sc-x00a7452e": {
 "cartaz": "https://img.atletis.com.br/800x800,fit/eventos/95a/46f/ee2/VHIENS6CPAF-VAKU.jpg",
 "endereco": "RUA BAGÉ, Laguna, Santa Catarina",
@@ -24293,11 +24279,6 @@
 "site": "https://www.fodaxman.com.br/prova",
 "versao": 8,
 "visto": "2026-12-30"
-},
-"sc-x1a1de5e1": {
-"site": "https://gominhasinscricoes.com.br/evento/meia-maratona-ecologica-de-camboriu-sc",
-"versao": 8,
-"visto": "2026-12-31"
 },
 "sc-x1cac16b9": {
 "kit": [
@@ -24952,6 +24933,18 @@
 "versao": 8,
 "visto": "2027-01-01"
 },
+"se-67413": {
+"cartaz": "https://images.sympla.com.br/6b345a02e7a99-lg.jpg",
+"endereco": "UBS José Quintiliano, Rua Santa Terezinha 422, cidade nova, Aracaju - SE",
+"kit": [
+"Hidratação"
+],
+"local_lat": -10.88915,
+"local_lon": -37.06771,
+"site": "https://www.sympla.com.br/evento/1a-edicao-do-corre-menina/3692100",
+"versao": 8,
+"visto": "2026-12-30"
+},
 "se-x0d6c96f6": {
 "cartaz": "https://static.wixstatic.com/media/1dfdbc_2d19fd34ac6045be96062040d3e33b4e~mv2.jpg/v1/fill/w_600,h_399,al_c/1dfdbc_2d19fd34ac6045be96062040d3e33b4e~mv2.jpg",
 "instagram": [
@@ -25070,18 +25063,6 @@
 "preco_max": 50.0,
 "preco_min": 50.0,
 "site": "https://inscricoes.com.br/eventos/treinao-senhor-do-bonfim-2027",
-"versao": 8,
-"visto": "2026-12-30"
-},
-"se-x535de05c": {
-"cartaz": "https://images.sympla.com.br/6b345a02e7a99-lg.jpg",
-"endereco": "UBS José Quintiliano, Rua Santa Terezinha 422, cidade nova, Aracaju - SE",
-"kit": [
-"Hidratação"
-],
-"local_lat": -10.88915,
-"local_lon": -37.06771,
-"site": "https://www.sympla.com.br/evento/1a-edicao-do-corre-menina/3692100",
 "versao": 8,
 "visto": "2026-12-30"
 },
@@ -27099,13 +27080,6 @@
 "visto": "2026-12-30"
 },
 "sp-65813": {
-"cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/5MN5YUN897L9FTQQES2PS7LX2SNIDJP5SI1LAPRJAODXENB426.png",
-"endereco": "Campos do Jordão: Campos do Jordão, SP, Brasil",
-"site": "https://www.ticketsports.com.br/e/WTR+CAMPOS+DO+JORD%C3%83O+2027-88851",
-"versao": 8,
-"visto": "2026-12-30"
-},
-"sp-65814": {
 "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/5MN5YUN897L9FTQQES2PS7LX2SNIDJP5SI1LAPRJAODXENB426.png",
 "endereco": "Campos do Jordão: Campos do Jordão, SP, Brasil",
 "site": "https://www.ticketsports.com.br/e/WTR+CAMPOS+DO+JORD%C3%83O+2027-88851",
@@ -29567,6 +29541,99 @@
 "versao": 8,
 "visto": "2027-01-01"
 },
+"sp-67411": {
+"site": "https://gominhasinscricoes.com.br/evento/circuito-em-movimento-etapa-atibaia",
+"versao": 8,
+"visto": "2026-12-30"
+},
+"sp-67412": {
+"site": "https://gominhasinscricoes.com.br/evento/1-corrida-da-folia-de-atibaia-2027",
+"versao": 8,
+"visto": "2026-12-30"
+},
+"sp-67415": {
+"lido": "2027-01-01",
+"site": "https://gominhasinscricoes.com.br/evento/3a-classic-run",
+"versao": 8,
+"visto": "2027-01-01"
+},
+"sp-67416": {
+"cartaz": "https://yescom.com.br/corridamulhermaravilha/2027/sp/assets/img/img06.png",
+"kit": [
+"Camiseta",
+"Medalha",
+"Número de peito",
+"Chip",
+"Toalha"
+],
+"kit_foto": "https://yescom.com.br/corridamulhermaravilha/2027/sp/assets/img/kits/kit-mulhermaravilha.png",
+"preco_max": 342.72,
+"preco_min": 189.0,
+"site": "https://yescom.com.br/corridamulhermaravilha/2027/sp/index.html",
+"versao": 8,
+"visto": "2026-12-31"
+},
+"sp-67419": {
+"cartaz": "https://ticketez.com.br/ticketez.png",
+"site": "https://ticketez.com.br/events/20-meia-maratona-internacional-de-sp",
+"versao": 8,
+"visto": "2026-12-30"
+},
+"sp-67430": {
+"site": "https://gominhasinscricoes.com.br/evento/treinao-numero-1-2027",
+"versao": 8,
+"visto": "2026-12-30"
+},
+"sp-67436": {
+"site": "https://gominhasinscricoes.com.br/evento/farm-run-2a-edicao-fazenda-quilombo",
+"versao": 8,
+"visto": "2026-12-31"
+},
+"sp-67438": {
+"lido": "2027-01-01",
+"site": "https://gominhasinscricoes.com.br/evento/ud-ultra-desafio-morungaba-2027",
+"versao": 8,
+"visto": "2027-01-01"
+},
+"sp-67449": {
+"cartaz": "https://static.wixstatic.com/media/2055c6_468c37feae1f4a668682366673afa4b3~mv2.jpg/v1/fill/w_1080,h_1350,al_c,q_85/2055c6_468c37feae1f4a668682366673afa4b3~mv2.jpg",
+"endereco": "Avenida Deputado Mário Eugênio, Av. Dep. Mário Eugênio - Res. Jardins, São José do Rio Preto - SP, Brasil",
+"instagram": [
+"https://www.instagram.com/alcer.oficial/"
+],
+"site": "https://www.alcer.esp.br/events/corrida-dahma-2027",
+"versao": 8,
+"visto": "2026-12-31"
+},
+"sp-67455": {
+"lido": "2027-01-01",
+"site": "https://gominhasinscricoes.com.br/evento/corrida-general-salgado-2027",
+"versao": 8,
+"visto": "2027-01-01"
+},
+"sp-67456": {
+"site": "https://gominhasinscricoes.com.br/evento/caveiras-na-pedra-do-elefante-2-edicao",
+"versao": 8,
+"visto": "2026-12-31"
+},
+"sp-67457": {
+"cartaz": "https://images.sympla.com.br/6b314545d0d15-lg.jpg",
+"endereco": "Av. do Cursino, 111, Avenida do Cursino 111, Ipiranga, São Paulo - SP",
+"local_lat": -23.6037,
+"local_lon": -46.61532,
+"site": "https://www.sympla.com.br/evento/corrida-vibra-run/3690656",
+"versao": 8,
+"visto": "2026-12-30"
+},
+"sp-67459": {
+"cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/1796394388153ACORRIDADOSMUTANTESappimage.jpeg",
+"instagram": [
+"https://www.instagram.com/oticketplay/"
+],
+"site": "https://oticketplay.com.br/event/a-corrida-dos-mutantes",
+"versao": 8,
+"visto": "2026-12-31"
+},
 "sp-x005f54ec": {
 "cartaz": "https://zona5esportes.com.br/static/events/farmais-2027-capa.webp",
 "endereco": "Av. Presidente Vargas, 400, Dracena, SP",
@@ -29633,11 +29700,6 @@
 "site": "https://pedragrandetrailrunners.com.br/pgutc",
 "versao": 8,
 "visto": "2027-01-01"
-},
-"sp-x09045cb0": {
-"site": "https://gominhasinscricoes.com.br/evento/treinao-numero-1-2027",
-"versao": 8,
-"visto": "2026-12-30"
 },
 "sp-x0a78ec6b": {
 "cartaz": "https://static.wixstatic.com/media/10094f_86bc9fc7a9d14a7a8228b8884d66687b%7Emv2.png/v1/fit/w_2500,h_1330,al_c/10094f_86bc9fc7a9d14a7a8228b8884d66687b%7Emv2.png",
@@ -29710,11 +29772,6 @@
 "preco_max": 76.9,
 "preco_min": 76.9,
 "site": "https://zona5esportes.com.br/eventos/big-farma-2027-panorama",
-"versao": 8,
-"visto": "2026-12-30"
-},
-"sp-x198214f2": {
-"site": "https://gominhasinscricoes.com.br/evento/circuito-em-movimento-etapa-atibaia",
 "versao": 8,
 "visto": "2026-12-30"
 },
@@ -29802,28 +29859,6 @@
 "preco_max": 85.0,
 "preco_min": 85.0,
 "site": "https://www.sportickets.com.br/pt/event/corrida-de-sao-paulo",
-"versao": 8,
-"visto": "2027-01-01"
-},
-"sp-x2300d2f0": {
-"cartaz": "https://yescom.com.br/corridamulhermaravilha/2027/sp/assets/img/img06.png",
-"kit": [
-"Camiseta",
-"Medalha",
-"Número de peito",
-"Chip",
-"Toalha"
-],
-"kit_foto": "https://yescom.com.br/corridamulhermaravilha/2027/sp/assets/img/kits/kit-mulhermaravilha.png",
-"preco_max": 342.72,
-"preco_min": 189.0,
-"site": "https://yescom.com.br/corridamulhermaravilha/2027/sp/index.html",
-"versao": 8,
-"visto": "2026-12-31"
-},
-"sp-x293521bf": {
-"lido": "2027-01-01",
-"site": "https://gominhasinscricoes.com.br/evento/ud-ultra-desafio-morungaba-2027",
 "versao": 8,
 "visto": "2027-01-01"
 },
@@ -29930,12 +29965,6 @@
 "site": "https://hakarace.com.br/evento/19",
 "versao": 8,
 "visto": "2026-12-30"
-},
-"sp-x3558b83a": {
-"lido": "2027-01-01",
-"site": "https://gominhasinscricoes.com.br/evento/3a-classic-run",
-"versao": 8,
-"visto": "2027-01-01"
 },
 "sp-x38e7268e": {
 "site": "https://hakarace.com.br/evento/27",
@@ -30126,15 +30155,6 @@
 "versao": 8,
 "visto": "2026-12-30"
 },
-"sp-x521720e2": {
-"cartaz": "https://images.sympla.com.br/6b314545d0d15-lg.jpg",
-"endereco": "Av. do Cursino, 111, Avenida do Cursino 111, Ipiranga, São Paulo - SP",
-"local_lat": -23.6037,
-"local_lon": -46.61532,
-"site": "https://www.sympla.com.br/evento/corrida-vibra-run/3690656",
-"versao": 8,
-"visto": "2026-12-30"
-},
 "sp-x530bb073": {
 "cartaz": "https://static.wixstatic.com/media/56228a_c9f3fab93c86435e86ba72755006de7c~mv2.jpg/v1/fill/w_2500,h_1406,al_c/56228a_c9f3fab93c86435e86ba72755006de7c~mv2.jpg",
 "instagram": [
@@ -30207,22 +30227,6 @@
 "versao": 8,
 "visto": "2026-12-31"
 },
-"sp-x6645d1cb": {
-"lido": "2027-01-01",
-"site": "https://gominhasinscricoes.com.br/evento/corrida-general-salgado-2027",
-"versao": 8,
-"visto": "2027-01-01"
-},
-"sp-x6be870ce": {
-"cartaz": "https://static.wixstatic.com/media/2055c6_468c37feae1f4a668682366673afa4b3~mv2.jpg/v1/fill/w_1080,h_1350,al_c,q_85/2055c6_468c37feae1f4a668682366673afa4b3~mv2.jpg",
-"endereco": "Avenida Deputado Mário Eugênio, Av. Dep. Mário Eugênio - Res. Jardins, São José do Rio Preto - SP, Brasil",
-"instagram": [
-"https://www.instagram.com/alcer.oficial/"
-],
-"site": "https://www.alcer.esp.br/events/corrida-dahma-2027",
-"versao": 8,
-"visto": "2026-12-31"
-},
 "sp-x6c733f70": {
 "cartaz": "https://images.sympla.com.br/6b293e8307eb4-lg.png",
 "endereco": "Kartódromo Aldeia da Serra, Estrada Doutor Yojiro Takaoka 210, Itapevi - SP",
@@ -30276,15 +30280,6 @@
 "site": "https://xkrsports.com.br/costanorte/",
 "versao": 8,
 "visto": "2027-01-01"
-},
-"sp-x716ed38f": {
-"cartaz": "https://img.oticketplay.com.br/unsafe/fit-in/400x400/filters:format(webp):quality(100)/event/1796394388153ACORRIDADOSMUTANTESappimage.jpeg",
-"instagram": [
-"https://www.instagram.com/oticketplay/"
-],
-"site": "https://oticketplay.com.br/event/a-corrida-dos-mutantes",
-"versao": 8,
-"visto": "2026-12-31"
 },
 "sp-x760e11b4": {
 "cartaz": "https://images.sympla.com.br/6b2f2939045f1-lg.jpg",
@@ -30413,11 +30408,6 @@
 "site": "https://www.ticketsports.com.br/e/blue-long-distance-abril-2027-89262",
 "versao": 8,
 "visto": "2026-12-30"
-},
-"sp-x91e13d83": {
-"site": "https://gominhasinscricoes.com.br/evento/caveiras-na-pedra-do-elefante-2-edicao",
-"versao": 8,
-"visto": "2026-12-31"
 },
 "sp-x91fead6a": {
 "lido": "2027-01-01",
@@ -30595,12 +30585,6 @@
 "versao": 8,
 "visto": "2027-01-01"
 },
-"sp-xa9a2273b": {
-"cartaz": "https://ticketez.com.br/ticketez.png",
-"site": "https://ticketez.com.br/events/20-meia-maratona-internacional-de-sp",
-"versao": 8,
-"visto": "2026-12-30"
-},
 "sp-xaa71aa0f": {
 "bloqueado": true,
 "site": "https://inscricoes.corridaeaventura.com.br/event/corrida-pedestre/1274-6-corrida-alpha-running-20261109211938",
@@ -30683,11 +30667,6 @@
 },
 "sp-xbb2e5e32": {
 "site": "https://bluesports.com.br/events/48",
-"versao": 8,
-"visto": "2026-12-30"
-},
-"sp-xbe759bf1": {
-"site": "https://gominhasinscricoes.com.br/evento/1-corrida-da-folia-de-atibaia-2027",
 "versao": 8,
 "visto": "2026-12-30"
 },
@@ -30896,11 +30875,6 @@
 "site": "https://inscricoes.corridaeaventura.com.br/event/corrida-pedestre/1268-2-desafio-da-cachoeira-do-pereque-peruibe-2027-20261021165714",
 "versao": 8,
 "visto": "2026-12-30"
-},
-"sp-xe37c528b": {
-"site": "https://gominhasinscricoes.com.br/evento/farm-run-2a-edicao-fazenda-quilombo",
-"versao": 8,
-"visto": "2026-12-31"
 },
 "sp-xe5f1af2c": {
 "cartaz": "https://cronoms.esp.br/uploads/eventos/26/953124122026151844.jpeg",
