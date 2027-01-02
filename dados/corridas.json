@@ -1,5 +1,5 @@
 {
- "coletado_em": "2027-01-02T03:52:05+00:00",
+ "coletado_em": "2027-01-02T04:02:22+00:00",
  "fonte": {
   "nome": "CorridasBR",
   "url": "https://www.corridasbr.com.br/"
@@ -9,15 +9,15 @@
  "com_aviso": {
   "realizadas": 1082,
   "canceladas": 8,
-  "inscricoes_encerradas": 247
+  "inscricoes_encerradas": 245
  },
  "cobertura": {
   "com_link_inscricao": 3262,
-  "com_valor": 2011,
-  "com_kit": 2091,
-  "com_foto_medalha": 490,
-  "com_foto_kit": 384,
-  "com_cartaz": 1848,
+  "com_valor": 2019,
+  "com_kit": 2099,
+  "com_foto_medalha": 495,
+  "com_foto_kit": 385,
+  "com_cartaz": 1849,
   "com_instagram": 1501
  },
  "estados_com_erro": [],
@@ -22789,10 +22789,7 @@
    "endereco": "LifeGuard Café - Pizza - Bar, Rua Nicolau João de Abreu 134, Florianópolis - SC",
    "local_lat": -27.66475,
    "local_lon": -48.47925,
-   "conferida": "2027-01-01",
-   "inscricoes_ate": "2027-01-02",
-   "preco_max": 44.0,
-   "preco_min": 5.29
+   "conferida": "2027-01-01"
   },
   {
    "id": "sp-65206",
@@ -23011,10 +23008,7 @@
    "endereco": "Adrianópolis, Centro 180, Adrianópolis, Granja - CE",
    "local_lat": -3.35231,
    "local_lon": -41.0097,
-   "conferida": "2027-01-02",
-   "inscricoes_ate": "2027-01-03",
-   "preco_max": 79.9,
-   "preco_min": 5.16
+   "conferida": "2027-01-02"
   },
   {
    "id": "ce-66073",
@@ -23522,6 +23516,7 @@
    "lat": -29.1897,
    "lon": -54.8666,
    "conferida": "2027-01-02",
+   "encerradas": true,
    "inscricoes_ate": "2027-01-02",
    "instagram": [
     "https://www.instagram.com/korremais/"
@@ -23950,11 +23945,7 @@
    "endereco": "Parque Ipanema, Av. Roberto Burle Marx s/n, Veneza, Ipatinga - MG",
    "local_lat": -19.47005,
    "local_lon": -42.5418,
-   "conferida": "2027-01-02",
-   "encerradas": true,
-   "inscricoes_ate": "2027-01-05",
-   "preco_max": 39.9,
-   "preco_min": 5.27
+   "conferida": "2027-01-02"
   },
   {
    "id": "pa-65331",
@@ -24077,10 +24068,7 @@
    "endereco": "Avenida José Pedro Vasconcelos, Avenida José Pedro Vasconcelos, Centro, Bom Jardim - MA",
    "local_lat": -3.53029,
    "local_lon": -45.62334,
-   "conferida": "2027-01-02",
-   "inscricoes_ate": "2027-01-08",
-   "preco_max": 80.0,
-   "preco_min": 9.1
+   "conferida": "2027-01-02"
   },
   {
    "id": "pe-64002",
@@ -24312,7 +24300,7 @@
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/R0975PWBD9143OM0X2S91OPYA5L84QGDW234ATNK2NMUNJIDCC.png",
    "endereco": "Caminho Niemeyer: R. Jorn. Rogério Coelho Neto, S/N, Niterói, RJ, Brasil",
    "conferida": "2027-01-02",
-   "inscricoes_ate": "2027-01-06",
+   "inscricoes_ate": "2027-01-08",
    "kit": [
     "Medalha"
    ]
@@ -24540,7 +24528,8 @@
    "kit": [
     "Camiseta",
     "Medalha",
-    "Número de peito"
+    "Número de peito",
+    "Copo"
    ],
    "preco_max": 120.0,
    "preco_min": 60.0
@@ -24771,9 +24760,7 @@
     "https://www.instagram.com/doitybrasil/"
    ],
    "endereco": "CONDOMÍNIO CAYMAN - BARRA DE SÃO MIGUEL ALAGOAS, ALTO DE SÃO MARCOS, Barra de São Miguel, AL",
-   "conferida": "2027-01-02",
-   "preco_max": 100.0,
-   "preco_min": 100.0
+   "conferida": "2027-01-02"
   },
   {
    "id": "al-x980b6e2c",
@@ -25052,9 +25039,7 @@
    "largada": "Praça dos Garimpeiros",
    "site": "https://ingressosmais.com.br/events/sim-bora-correr-andarai#/checkout",
    "cartaz": "https://ingressosmais.com.br/storage/events/December2026/1798635635QsOlsd0qSb.webp",
-   "conferida": "2027-01-02",
-   "preco_max": 50.0,
-   "preco_min": 50.0
+   "conferida": "2027-01-02"
   },
   {
    "id": "ba-67345",
@@ -25655,7 +25640,8 @@
    "largada": "Avenida Irmã Maria Da Graça",
    "site": "https://www.braziltiming.com.br/evento/1-corrida-de-rua-do-1-bpm-russas-2027",
    "conferida": "2027-01-02",
-   "inscricoes_ate": "2027-01-01",
+   "encerradas": true,
+   "inscricoes_ate": "2026-12-31",
    "instagram": [
     "https://www.instagram.com/wanbrazil48/"
    ],
@@ -25666,8 +25652,7 @@
     "Hidratação"
    ],
    "preco_max": 100.0,
-   "preco_min": 50.0,
-   "encerradas": true
+   "preco_min": 50.0
   },
   {
    "id": "ce-64784",
@@ -25726,7 +25711,7 @@
    "largada": "Em frente à Igreja Matriz",
    "site": "https://cronusride.com.br/event/ii-corridacaminhada-de-santo-anastacio",
    "conferida": "2027-01-02",
-   "inscricoes_ate": "2027-01-04",
+   "inscricoes_ate": "2027-01-07",
    "kit": [
     "Medalha",
     "Número de peito",
@@ -25790,10 +25775,7 @@
    "endereco": "Cine Brasília, SHCS EQS 106/107, Brasília - DF",
    "local_lat": -15.81313,
    "local_lon": -47.89605,
-   "conferida": "2027-01-02",
-   "inscricoes_ate": "2027-01-09",
-   "preco_max": 33.99,
-   "preco_min": 6.38
+   "conferida": "2027-01-02"
   },
   {
    "id": "df-58887",
@@ -25856,9 +25838,7 @@
    "endereco": "Praia de Meaípe, Guarapari, Avenida Manoel Santana, Meaípe, Guarapari - ES",
    "local_lat": -20.73802,
    "local_lon": -40.54042,
-   "conferida": "2027-01-02",
-   "preco_max": 63.72,
-   "preco_min": 6.59
+   "conferida": "2027-01-02"
   },
   {
    "id": "es-65577",
@@ -25950,9 +25930,7 @@
     "https://www.instagram.com/doitybrasil/"
    ],
    "endereco": "CAMPO DE ELDORADO, Avenida Martin Pescador, Serra, ES",
-   "conferida": "2027-01-02",
-   "preco_max": 110.0,
-   "preco_min": 10.0
+   "conferida": "2027-01-02"
   },
   {
    "id": "es-64183",
@@ -26010,15 +25988,7 @@
     "https://www.instagram.com/doitybrasil/"
    ],
    "endereco": "Avenida Alfredo Nascer, Avenida Alfredo Nasser, Aparecida de Goiânia, GO",
-   "conferida": "2027-01-02",
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Hidratação"
-   ],
-   "preco_max": 59.9,
-   "preco_min": 5.99
+   "conferida": "2027-01-02"
   },
   {
    "id": "go-xb49fe172",
@@ -26400,10 +26370,7 @@
    ],
    "cartaz": "https://storage.googleapis.com/amamoscorrer-3ad88.firebasestorage.app/events/9ea14d9e-4304-410b-8927-c52a0d10135f/home-banner/251f187047b24529b36a0fee7e59cc53.png",
    "endereco": "Pitangui, MG",
-   "conferida": "2027-01-02",
-   "inscricoes_ate": "2027-01-09",
-   "preco_max": 70.0,
-   "preco_min": 40.0
+   "conferida": "2027-01-02"
   },
   {
    "id": "mg-62980",
@@ -26493,11 +26460,7 @@
     "Camiseta"
    ],
    "cartaz": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/c594de7a-9f1a-47b3-9455-9fa147457951/capa.jpg?v=1792031819202",
-   "conferida": "2027-01-02",
-   "encerradas": true,
-   "kit_foto": "https://uctxqedrqamqojgpfrhe.supabase.co/storage/v1/object/public/eventos-imagens/c594de7a-9f1a-47b3-9455-9fa147457951/kit-8a1c1026-93fe-4e0c-afb3-17cb8ad17a22.jpg?v=1793576008847",
-   "preco_max": 120.0,
-   "preco_min": 120.0
+   "conferida": "2027-01-02"
   },
   {
    "id": "mg-x10f1fd1e",
@@ -26620,10 +26583,7 @@
    "endereco": "POSTO LITORAL SUL, Avenida Escritor Ramalho Leite, João Pessoa - PB",
    "local_lat": -7.22241,
    "local_lon": -34.82667,
-   "conferida": "2027-01-02",
-   "inscricoes_ate": "2027-01-07",
-   "preco_max": 110.0,
-   "preco_min": 7.96
+   "conferida": "2027-01-02"
   },
   {
    "id": "pb-66613",
@@ -26704,10 +26664,7 @@
    "endereco": "Pátio da Balsa de Costinha, Rua Desportista João Araújo Dantas, Costinha, Lucena - PB",
    "local_lat": -6.96781,
    "local_lon": -34.85626,
-   "conferida": "2027-01-02",
-   "inscricoes_ate": "2027-01-10",
-   "preco_max": 21.99,
-   "preco_min": 5.99
+   "conferida": "2027-01-02"
   },
   {
    "id": "pb-65553",
@@ -27219,10 +27176,7 @@
    "endereco": "Armazém do Coco - Steak House, Avenida Augusto Blitzkow 208, Matinhos - PR",
    "local_lat": -25.84585,
    "local_lon": -48.5383,
-   "conferida": "2027-01-02",
-   "inscricoes_ate": "2027-01-09",
-   "preco_max": 163.9,
-   "preco_min": 16.95
+   "conferida": "2027-01-02"
   },
   {
    "id": "pr-66527",
@@ -27480,7 +27434,10 @@
    "endereco": "Academia Panobianco Mariléia, Avenida Jane Maria Martins Figueira 1547, Mariléia, Rio das Ostras - RJ",
    "local_lat": -22.50037,
    "local_lon": -41.92279,
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "inscricoes_ate": "2027-01-04",
+   "preco_max": 55.0,
+   "preco_min": 5.69
   },
   {
    "id": "rj-x2635d45c",
@@ -27564,7 +27521,10 @@
    "endereco": "Quinta da Boa Vista, Parque Quinta da Boa Vista, Rio de Janeiro - RJ",
    "local_lat": -22.90685,
    "local_lon": -43.1729,
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "inscricoes_ate": "2027-01-10",
+   "preco_max": 87.89,
+   "preco_min": 9.09
   },
   {
    "id": "rj-x8c21bce5",
@@ -27590,7 +27550,10 @@
    "endereco": "Bossa Nova Mall, Avenida Almirante Silvio de Noronha 365, Rio de Janeiro - RJ",
    "local_lat": -22.91384,
    "local_lon": -43.16701,
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "inscricoes_ate": "2027-01-07",
+   "preco_max": 69.0,
+   "preco_min": 7.14
   },
   {
    "id": "rj-x76055a9c",
@@ -28146,20 +28109,7 @@
    "instagram": [
     "https://www.instagram.com/oticketplay/"
    ],
-   "conferida": "2027-01-02",
-   "endereco": "São Paulo, SP",
-   "inscricoes_ate": "2027-01-01",
-   "kit": [
-    "Camiseta",
-    "Medalha",
-    "Número de peito",
-    "Chip",
-    "Boné/viseira",
-    "Squeeze/garrafa"
-   ],
-   "preco_max": 189.99,
-   "preco_min": 69.99,
-   "encerradas": true
+   "conferida": "2027-01-02"
   },
   {
    "id": "sp-65681",
@@ -28420,9 +28370,7 @@
    "organizador": "Convida",
    "site": "https://ingressosmais.com.br/events/corrida-sagrada-2027#/checkout",
    "cartaz": "https://ingressosmais.com.br/storage/events/November2026/1794051743KC1Je4y2ZP.webp",
-   "conferida": "2027-01-02",
-   "preco_max": 160.0,
-   "preco_min": 160.0
+   "conferida": "2027-01-02"
   },
   {
    "id": "ba-66164",
@@ -28785,7 +28733,11 @@
    "endereco": "DURO BEACH, Rua Beatriz Corréa 64, Cumbuco, Caucaia - CE",
    "local_lat": -3.62632,
    "local_lon": -38.7265,
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "encerradas": true,
+   "inscricoes_ate": "2026-12-26",
+   "preco_max": 90.0,
+   "preco_min": 9.1
   },
   {
    "id": "ce-66997",
@@ -29038,7 +28990,10 @@
    "endereco": "ARENA ACE, Avenida Coronel Pacífico Pinto 710, Fausto Pinto da Fonseca 1, Nova Serrana - MG",
    "local_lat": -19.87492,
    "local_lon": -45.00229,
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "inscricoes_ate": "2027-01-14",
+   "preco_max": 139.0,
+   "preco_min": 11.37
   },
   {
    "id": "mg-63941",
@@ -29217,6 +29172,13 @@
    "conferida": "2027-01-02",
    "instagram": [
     "https://www.instagram.com/83race/"
+   ],
+   "medalha_foto": "https://www.race83.com.br/painel/upload/img/inscricao/thumb/img-007-0d85ed55706aae284a0bac9ad4e8b6b6.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.429,
+    0.0,
+    0.375
    ]
   },
   {
@@ -29385,7 +29347,10 @@
    "endereco": "Praça do Km 51, Estrada Rio D'ouro 199, Duque de Caxias - RJ",
    "local_lat": -22.59957,
    "local_lon": -43.32111,
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "inscricoes_ate": "2027-01-16",
+   "preco_max": 59.99,
+   "preco_min": 6.2
   },
   {
    "id": "rj-x34dcbe50",
@@ -29783,7 +29748,10 @@
    "endereco": "Garagem 88 - Bar & Petiscaria, Rua João Pulz 926, Jardim José Alves Carneiro, Artur Nogueira - SP",
    "local_lat": -22.58069,
    "local_lon": -47.1694,
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "inscricoes_ate": "2027-01-10",
+   "preco_max": 110.0,
+   "preco_min": 10.24
   },
   {
    "id": "sp-xf845f3b2",
@@ -30173,7 +30141,7 @@
    "lat": -11.81,
    "lon": -42.059,
    "conferida": "2027-01-02",
-   "inscricoes_ate": "2027-01-01",
+   "inscricoes_ate": "2027-01-06",
    "instagram": [
     "https://www.instagram.com/acbmrun/"
    ],
@@ -30184,8 +30152,7 @@
     "Chip",
     "Boné/viseira",
     "Hidratação"
-   ],
-   "encerradas": true
+   ]
   },
   {
    "id": "ba-xa634436d",
@@ -30496,7 +30463,9 @@
    "endereco": "Av. Tamburugy, 152, Avenida Tamburugy 152, Patamares, Salvador - BA",
    "local_lat": -12.95749,
    "local_lon": -38.4004,
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "preco_max": 140.0,
+   "preco_min": 14.79
   },
   {
    "id": "ba-64587",
@@ -31075,7 +31044,10 @@
    "endereco": "Farol Comunidade Cristã, Av. Meridional, Cidade Continental, Serra - ES",
    "local_lat": -20.21134,
    "local_lon": -40.22135,
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "inscricoes_ate": "2027-01-16",
+   "preco_max": 27.0,
+   "preco_min": 5.81
   },
   {
    "id": "es-x403bf471",
@@ -31095,7 +31067,15 @@
    "site": "https://gominhasinscricoes.com.br/evento/regiao-5-vila-velha-corrida-das-estacoes-etapa-verao",
    "lat": -20.3417,
    "lon": -40.2875,
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "encerradas": true,
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito"
+   ],
+   "preco_max": 100.0,
+   "preco_min": 30.0
   },
   {
    "id": "es-66306",
@@ -31325,9 +31305,7 @@
    "local_lat": -2.4880713,
    "local_lon": -44.2925227,
    "conferida": "2027-01-02",
-   "kit": [
-    "Medalha"
-   ]
+   "encerradas": true
   },
   {
    "id": "mg-x9d1055e3",
@@ -31616,7 +31594,10 @@
    "endereco": "Lagoa Beach Sports, Rua Doutor Rômulo Amorim 611, Lagoa da Prata - MG",
    "local_lat": -20.03251,
    "local_lon": -45.53934,
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "inscricoes_ate": "2027-01-16",
+   "preco_max": 55.0,
+   "preco_min": 5.69
   },
   {
    "id": "mg-66516",
@@ -32028,13 +32009,12 @@
    "lon": -59.3435,
    "cartaz": "https://i9cronometragem.com.br/og/events/485ea040-7eed-444e-a099-9292b8536150.jpg?v=1785790848564",
    "conferida": "2027-01-02",
-   "inscricoes_ate": "2027-01-01",
+   "inscricoes_ate": "2027-01-11",
    "kit": [
     "Frutas/lanche"
    ],
    "preco_max": 150.0,
-   "preco_min": 150.0,
-   "encerradas": true
+   "preco_min": 150.0
   },
   {
    "id": "pa-64329",
@@ -32120,8 +32100,8 @@
    "kit": [
     "Chip"
    ],
-   "preco_max": 89.9,
-   "preco_min": 44.95
+   "preco_max": 99.9,
+   "preco_min": 99.9
   },
   {
    "id": "pa-61877",
@@ -32370,7 +32350,7 @@
    "organizador": "Supermercado Nunes Peixoto",
    "site": "https://www.sportschrono.com.br/evento/2027/corrida-de-rua/corrida-da-amizade-11-edio",
    "conferida": "2027-01-02",
-   "inscricoes_ate": "2026-12-31",
+   "inscricoes_ate": "2027-01-15",
    "instagram": [
     "https://www.instagram.com/sportschrono/"
    ],
@@ -32378,8 +32358,7 @@
     "Chip"
    ],
    "preco_max": 169.9,
-   "preco_min": 84.95,
-   "encerradas": true
+   "preco_min": 84.95
   },
   {
    "id": "pb-60581",
@@ -34193,11 +34172,7 @@
     "https://www.instagram.com/oticketplay/",
     "https://www.instagram.com/jbx.sports/"
    ],
-   "conferida": "2027-01-02",
-   "endereco": "Ribeirão Preto, SP",
-   "inscricoes_ate": "2027-01-17",
-   "preco_max": 119.9,
-   "preco_min": 119.9
+   "conferida": "2027-01-02"
   },
   {
    "id": "sp-66834",
@@ -41566,7 +41541,14 @@
     "Hidratação"
    ],
    "kit_foto": "https://www.yescom.com.br/meiasp/2027/img/kit/basica-masc-fem-21k.png",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "medalha_foto": "https://www.yescom.com.br/meiasp/2027/img/kit/basica-masc-fem-21k.png",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.667,
+    0.0,
+    0.376
+   ]
   },
   {
    "id": "sp-67092",
@@ -43491,7 +43473,16 @@
    "lon": -46.4675,
    "organizador": "Prefeitura Municipal",
    "site": "https://gominhasinscricoes.com.br/evento/corrida-de-sao-sebastiao-2027",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Frutas/lanche"
+   ],
+   "preco_max": 50.0,
+   "preco_min": 50.0
   },
   {
    "id": "sp-66290",
@@ -51253,6 +51244,15 @@
    "site": "https://circuitoatleta.com.br/eventos/treinao-da-sobra-2027",
    "lat": -2.9059,
    "lon": -41.7754,
+   "cartaz": "https://circuitoatleta.com.br/og/evento/treinao-da-sobra-2027",
+   "endereco": "LAGOA DO BEBEDOURO, PARNAIBA, PI",
+   "kit": [
+    "Medalha"
+   ],
+   "local_lat": -2.928915,
+   "local_lon": -41.771364,
+   "preco_max": 35.0,
+   "preco_min": 35.0,
    "medalha_foto": "https://circuitoatleta.com.br/media/events/flyers/treinao-da-sobra-2027-banner.jpeg",
    "medalha_origem": "reconhecida",
    "medalha_recorte": [
@@ -52078,7 +52078,16 @@
    "lon": -46.5419,
    "largada": "Lago do Taboão",
    "site": "https://gominhasinscricoes.com.br/evento/massa-bruta-run-2027-2-edicao",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila"
+   ],
+   "preco_max": 115.0,
+   "preco_min": 72.0
   },
   {
    "id": "sp-65145",
@@ -52384,7 +52393,15 @@
    "lon": -46.6395,
    "largada": "Parque Ecológico do Tietê",
    "site": "https://gominhasinscricoes.com.br/evento/2-angels-run-2027-etapa-praca-dos-herois-da-feb",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "kit": [
+    "Camiseta",
+    "Número de peito",
+    "Frutas/lanche"
+   ],
+   "kit_foto": "https://api-portal.gominhasinscricoes.com.br/api/v1/event-info-images/9522fb7ee28dad0705327d9dd6aa08a52f1315c9.jpg",
+   "preco_max": 149.99,
+   "preco_min": 69.9
   },
   {
    "id": "sp-67056",
@@ -54224,7 +54241,17 @@
    "lon": -49.2643,
    "largada": "Parque Leolídio Di Ramos Caiado",
    "site": "https://gominhasinscricoes.com.br/evento/1-maratona-raras-e-3-meia-maratona-contra-o-cancer-infantil-2027",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "kit_foto": "https://api-portal.gominhasinscricoes.com.br/api/v1/event-info-images/a3fe494b89eb03dccd7419dfbf65fd1c109696d2.jpg",
+   "preco_max": 250.0,
+   "preco_min": 102.0,
+   "medalha_foto": "https://api-portal.gominhasinscricoes.com.br/api/v1/event-info-images/a3fe494b89eb03dccd7419dfbf65fd1c109696d2.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.989,
+    0.495,
+    0.541
+   ]
   },
   {
    "id": "go-66369",
@@ -57017,7 +57044,8 @@
    "kit": [
     "Camiseta",
     "Medalha",
-    "Número de peito"
+    "Número de peito",
+    "Copo"
    ],
    "preco_max": 149.9,
    "preco_min": 99.9
@@ -57457,7 +57485,16 @@
    "lon": -46.6395,
    "largada": "Parque Ecológico do Tietê",
    "site": "https://gominhasinscricoes.com.br/evento/meta-real-evolution-a-corrida-dos-mutantes",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "inscricoes_ate": "2027-01-10",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Chip",
+    "Toalha"
+   ],
+   "preco_max": 139.98,
+   "preco_min": 59.9
   },
   {
    "id": "sp-64982",
@@ -58593,7 +58630,9 @@
    "kit": [
     "Camiseta",
     "Medalha",
-    "Número de peito"
+    "Número de peito",
+    "Copo",
+    "Meias"
    ],
    "preco_max": 169.0,
    "preco_min": 39.0
@@ -67169,7 +67208,16 @@
    "largada": "Av. Dep Mario Eugênio",
    "organizador": "ALCER Eventos Esportivos",
    "site": "https://gominhasinscricoes.com.br/evento/corrida-dahma-2027",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Chip",
+    "Sacola/mochila"
+   ],
+   "preco_max": 119.0,
+   "preco_min": 49.5
   },
   {
    "id": "sp-65487",
@@ -77891,12 +77939,18 @@
     "Medalha",
     "Número de peito"
    ],
-   "medalha_foto": "https://www.yescom.com.br/maratoninha/2027/assets/img/toninho/toninho-correndo.png",
    "kit_foto": "https://www.yescom.com.br/maratoninha/2027/assets/img/kits/inscricao.png",
    "instagram": [
     "https://www.instagram.com/yescom/"
    ],
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "medalha_foto": "https://www.yescom.com.br/maratoninha/2027/assets/img/kits/inscricao.png",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.429,
+    0.0,
+    0.455
+   ]
   },
   {
    "id": "sp-59976",
@@ -82805,7 +82859,14 @@
    ],
    "cartaz": "https://www.races.com.br/upload/bannerq/929_9977a16374f1d573b3f79186bcc534df.jpg",
    "endereco": "Ilhéus - BA, Largada em frente ao Instituto Nossa Srª da Piedade, Ilhéus, BA",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "medalha_foto": "https://www.races.com.br/upload/bannerq/929_9977a16374f1d573b3f79186bcc534df.jpg",
+   "medalha_origem": "reconhecida",
+   "medalha_recorte": [
+    1.988,
+    0.988,
+    1.484
+   ]
   },
   {
    "id": "ba-64424",
@@ -82913,7 +82974,9 @@
    "lon": -46.3178,
    "largada": "Parque de Eventos",
    "site": "https://gominhasinscricoes.com.br/evento/extrema-night-run-2027",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "preco_max": 89.9,
+   "preco_min": 44.95
   },
   {
    "id": "mg-64528",
@@ -84877,7 +84940,9 @@
    "lon": -46.6395,
    "largada": "Campo de Marte",
    "site": "https://gominhasinscricoes.com.br/evento/8a-corrida-superman-e-supergirl",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "preco_max": 385.0,
+   "preco_min": 172.0
   },
   {
    "id": "sp-66806",
@@ -95995,7 +96060,8 @@
     "Chip"
    ],
    "medalha_foto": "https://www.yescom.com.br/classicrun/2027/assets/img/kits/inscr-promo.png",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "pr-x58660a14",
@@ -100272,7 +100338,13 @@
    "lon": null,
    "largada": "Praça do Cruzeiro",
    "site": "https://gominhasinscricoes.com.br/evento/uda-ultrarundan-desafio-do-araguaia-nacional-2027",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "kit": [
+    "Medalha",
+    "Hidratação"
+   ],
+   "preco_max": 490.0,
+   "preco_min": 85.0
   },
   {
    "id": "mg-x8bf4bfc2",
@@ -104957,7 +105029,9 @@
    "largada": "Parque Portugal (Lagoa do Taquaral)",
    "organizador": "Ultra Runner Eventos",
    "site": "https://gominhasinscricoes.com.br/evento/ultramaratona-de-campinas",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "preco_max": 759.0,
+   "preco_min": 299.0
   },
   {
    "id": "sp-67255",
@@ -105537,7 +105611,12 @@
    "lon": -43.7129,
    "cartaz": "https://cdn.ticketsports.com.br/ticketagora/images/9VB4HA860WRQ7RKLBM2VA6IB7P5CP6BNAN7F5C0JNIPUSXVA15.png",
    "endereco": "Pousada São Manoel, Valença, RJ, Brasil",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "inscricoes_ate": "2027-06-30",
+   "kit": [
+    "Medalha",
+    "Hidratação"
+   ]
   },
   {
    "id": "rs-x52215a49",
@@ -107221,7 +107300,15 @@
    "lon": -40.2875,
    "largada": "Ponta da Fruta",
    "site": "https://gominhasinscricoes.com.br/evento/regiao-5-vila-velha-corrida-das-estacoes-etapa-inverno",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito",
+    "Frutas/lanche"
+   ],
+   "preco_max": 100.0,
+   "preco_min": 30.0
   },
   {
    "id": "mg-63940",
@@ -108485,7 +108572,9 @@
    "lon": -51.1724,
    "organizador": "SBS Sports",
    "site": "https://gominhasinscricoes.com.br/evento/cocoa-international-half-marathon-5k-10k-21k-sun-september-26-2027",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "preco_max": 40.0,
+   "preco_min": 40.0
   },
   {
    "id": "sp-65731",
@@ -112198,7 +112287,14 @@
    "lon": -40.2875,
    "largada": "Barra do Jucu",
    "site": "https://gominhasinscricoes.com.br/evento/regiao-5-vila-velha-corrida-das-estacoes-etapa-primavera",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "kit": [
+    "Camiseta",
+    "Medalha",
+    "Número de peito"
+   ],
+   "preco_max": 100.0,
+   "preco_min": 30.0
   },
   {
    "id": "ma-x4ac3af3b",
@@ -113857,7 +113953,9 @@
    "instagram": [
     "https://www.instagram.com/voltadapampulha/"
    ],
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "medalha_foto": "https://www.yescom.com.br/voltadapampulha/2027/img/kits/promo.png",
+   "medalha_origem": "reconhecida"
   },
   {
    "id": "pe-67134",
@@ -114654,7 +114752,9 @@
    "largada": "Praça de Lourdes",
    "organizador": "Ice Sports",
    "site": "https://gominhasinscricoes.com.br/evento/rosa-chock-etapa-violencia-contra-a-mulher",
-   "conferida": "2027-01-02"
+   "conferida": "2027-01-02",
+   "preco_max": 250.0,
+   "preco_min": 102.0
   },
   {
    "id": "rn-67271",

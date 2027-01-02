@@ -71,6 +71,30 @@
 0.805,
 0
 ]
+},
+{
+"id": "sp-67415",
+"foto": "https://www.yescom.com.br/classicrun/2027/assets/img/kits/inscr-promo.png",
+"caixa": [
+0.1034,
+0.0,
+0.8966,
+0.985,
+0.7975,
+1
+]
+},
+{
+"id": "mg-67414",
+"foto": "https://www.yescom.com.br/voltadapampulha/2027/img/kits/promo.png",
+"caixa": [
+0.2275,
+0.0,
+0.775,
+0.84,
+1.1429,
+0
+]
 }
 ],
 "vistas": {
@@ -161,12 +185,28 @@
 "f1232d1aeb": null,
 "b7d4d1567d": null,
 "20338f9579": null,
+"8627444bef": [
+0.1034,
+0.0,
+0.8966,
+0.985,
+0.7975,
+1
+],
 "2df27ca75b": null,
 "291dcea9e7": null,
 "6c4c94e410": null,
 "2389d4ec70": null,
 "18cb93526b": null,
 "9ae445d9db": null,
-"10a25467e9": null
+"10a25467e9": null,
+"5636a2c5cf": [
+0.2275,
+0.0,
+0.775,
+0.84,
+1.1429,
+0
+]
 }
 }
