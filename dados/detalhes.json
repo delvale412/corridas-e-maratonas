@@ -143,13 +143,13 @@
 },
 "al-66660": {
 "site": "https://sportingcrono.com.br/evento/1a-jc-run-palmeira-dos-indios-al/",
-"visto": "2026-12-23"
+"visto": "2027-01-02"
 },
 "al-66670": {
 "largada": "Condomínio Cayman",
 "organizador": "FMX Sports",
 "site": "https://doity.com.br/corridacayman",
-"visto": "2026-12-23"
+"visto": "2027-01-02"
 },
 "al-66709": {
 "largada": "Praça dos Guerreiros",
@@ -674,7 +674,7 @@
 "largada": "Praia de Costa Dourada",
 "organizador": "Texas Sports",
 "site": "https://suainscricao.com/evento/1654",
-"visto": "2026-12-23"
+"visto": "2027-01-02"
 },
 "ba-66693": {
 "largada": "Em Frente Ao Colégio Modelo",
@@ -1748,7 +1748,7 @@
 "largada": "Campo Grande",
 "organizador": "IESV",
 "site": "https://www.sympla.com.br/evento/corrida-noturna-campo-grande-5-km/3679063",
-"visto": "2026-12-23"
+"visto": "2027-01-02"
 },
 "es-66720": {
 "largada": "Praia de Itaoca",
@@ -1873,6 +1873,21 @@
 "organizador": "Extreme Produções",
 "site": "https://pintickets.com.br/eventos/treinao-da-nacao",
 "visto": "2027-01-01"
+},
+"es-67451": {
+"largada": "Santa Paula",
+"site": "https://gominhasinscricoes.com.br/evento/regiao-5-vila-velha-corrida-das-estacoes-etapa-outono",
+"visto": "2027-01-02"
+},
+"es-67452": {
+"largada": "Barra do Jucu",
+"site": "https://gominhasinscricoes.com.br/evento/regiao-5-vila-velha-corrida-das-estacoes-etapa-primavera",
+"visto": "2027-01-02"
+},
+"es-67453": {
+"largada": "Ponta da Fruta",
+"site": "https://gominhasinscricoes.com.br/evento/regiao-5-vila-velha-corrida-das-estacoes-etapa-inverno",
+"visto": "2027-01-02"
 },
 "go-59124": {
 "largada": "Asa Seguros Veículo",
@@ -2183,12 +2198,12 @@
 "go-66665": {
 "largada": "Conveniência Dos Gaúchos",
 "site": "https://www.oxyscrono.com.br/evento/2-corrida-da-mercearia-e-conveniencia-dos-gauchos",
-"visto": "2026-12-23"
+"visto": "2027-01-02"
 },
 "go-66666": {
 "organizador": "Fernando Henrique Lima",
 "site": "https://www.oxyscrono.com.br/evento/corre-crixas",
-"visto": "2026-12-23"
+"visto": "2027-01-02"
 },
 "go-66667": {
 "largada": "Vila Boa Vista",
@@ -2336,6 +2351,28 @@
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2882",
 "visto": "2026-12-30"
 },
+"go-67431": {
+"largada": "Praça de Lourdes",
+"organizador": "Ice Sports",
+"site": "https://gominhasinscricoes.com.br/evento/rosa-chock-etapa-violencia-contra-a-mulher",
+"visto": "2027-01-02"
+},
+"go-67432": {
+"largada": "Parque Leolídio Di Ramos Caiado",
+"site": "https://gominhasinscricoes.com.br/evento/1-maratona-raras-e-3-meia-maratona-contra-o-cancer-infantil-2027",
+"visto": "2027-01-02"
+},
+"go-67433": {
+"largada": "Ponta de Pedras",
+"organizador": "As Catraias",
+"site": "https://www.sympla.com.br/evento/as-catraias-run/3691366?utm_campaign=race-as-catraias-run-2027",
+"visto": "2027-01-02"
+},
+"go-67435": {
+"largada": "Praça do Cruzeiro",
+"site": "https://gominhasinscricoes.com.br/evento/uda-ultrarundan-desafio-do-araguaia-nacional-2027",
+"visto": "2027-01-02"
+},
 "ma-62399": {
 "organizador": "Força Tática",
 "site": "https://www.topchip.com.br/forcatatica",
@@ -2445,6 +2482,11 @@
 "organizador": "Marauí Bike Park",
 "site": "https://agendaoffroad.com.br/maraui_race2027",
 "visto": "2026-12-30"
+},
+"ma-67434": {
+"largada": "Avenida Pedro Neiva",
+"site": "https://sporttimer.com.br/site/eventosel.php?ev=2910",
+"visto": "2027-01-02"
 },
 "mg-55557": {
 "largada": "Centro Comunitário",
@@ -3268,19 +3310,19 @@
 "largada": "Praça Central - Santana do Campestre",
 "organizador": "DSF Sports",
 "site": "https://keepsporting.com/cr/6b173d5a3619925b08740c99/",
-"visto": "2026-12-23"
+"visto": "2027-01-02"
 },
 "mg-66676": {
 "largada": "Em frente ao Mineirão",
 "organizador": "Corridas Beagá / Família Corredora",
 "site": "https://www.sympla.com.br/evento/bloco-do-corre-2027-carnaval-corrida/3676215",
-"visto": "2026-12-23"
+"visto": "2027-01-02"
 },
 "mg-66677": {
 "largada": "Lagoa da Pampulha",
 "organizador": "Respeita as Minas",
 "site": "https://www.sympla.com.br/evento/corre-e-treino-das-minas-belo-horizonte/3678209",
-"visto": "2026-12-23"
+"visto": "2027-01-02"
 },
 "mg-66680": {
 "largada": "Praça Central",
@@ -3297,18 +3339,18 @@
 "mg-66684": {
 "largada": "Praça Dr. Cipriano Chaves",
 "site": "https://www.corridao.com.br/site/corrida/index/rtr-1-etapa-cel-xavier-chaves.html",
-"visto": "2026-12-23"
+"visto": "2027-01-02"
 },
 "mg-66685": {
 "organizador": "Galdino Eventos",
 "site": "https://www.inscricaodecorrida.com.br/evento/2o-treinao-de-carnaval-em-conselheiro-lafaiete",
-"visto": "2026-12-23"
+"visto": "2027-01-02"
 },
 "mg-66688": {
 "largada": "Parque Ipanema",
 "organizador": "Allp Fit Cidade Nobre",
 "site": "https://www.sympla.com.br/evento/allp-fit-music-run-2/3681562",
-"visto": "2026-12-23"
+"visto": "2027-01-02"
 },
 "mg-66696": {
 "largada": "Lagoa Beach Sports",
@@ -3693,6 +3735,74 @@
 "site": "https://www.activesports.com.br/evento-detalhes/smile-kids-run-pocos-de-caldas-2027/217",
 "visto": "2027-01-01"
 },
+"mg-67414": {
+"largada": "Estádio Gov. Magalhães Pinto – Mineirão",
+"organizador": "Yescom",
+"site": "https://www.yescom.com.br/voltadapampulha/2027/index.html",
+"visto": "2027-01-02"
+},
+"mg-67426": {
+"organizador": "Juciney Trindade",
+"site": "https://www.inscricaodecorrida.com.br/evento/dtr-2027-circuito-desbravar",
+"visto": "2027-01-02"
+},
+"mg-67427": {
+"organizador": "Juciney Trindade",
+"site": "https://www.inscricaodecorrida.com.br/evento/dtr-2027-circuito-desbravar",
+"visto": "2027-01-02"
+},
+"mg-67429": {
+"largada": "Parque de Eventos",
+"site": "https://gominhasinscricoes.com.br/evento/extrema-night-run-2027",
+"visto": "2027-01-02"
+},
+"mg-67437": {
+"largada": "Tennisport - Rua das Rosas",
+"site": "https://www.corridao.com.br/site/corrida/index/corre-folia-2027.html",
+"visto": "2027-01-02"
+},
+"mg-67439": {
+"organizador": "Ultra Runner Eventos",
+"site": "https://gominhasinscricoes.com.br/evento/uai-ultramaratona-internacional-dos-anjos-2027",
+"visto": "2027-01-02"
+},
+"mg-67440": {
+"organizador": "Ultra Runner Eventos",
+"site": "https://gominhasinscricoes.com.br/evento/uai-ultramaratona-internacional-dos-anjos-2027",
+"visto": "2027-01-02"
+},
+"mg-67441": {
+"organizador": "Ultra Runner Eventos",
+"site": "https://gominhasinscricoes.com.br/evento/uai-ultramaratona-internacional-dos-anjos-2027",
+"visto": "2027-01-02"
+},
+"mg-67442": {
+"organizador": "Ultra Runner Eventos",
+"site": "https://gominhasinscricoes.com.br/evento/uai-ultramaratona-internacional-dos-anjos-2027",
+"visto": "2027-01-02"
+},
+"mg-67443": {
+"organizador": "Ultra Runner Eventos",
+"site": "https://gominhasinscricoes.com.br/evento/uai-ultramaratona-internacional-dos-anjos-2027",
+"visto": "2027-01-02"
+},
+"mg-67444": {
+"organizador": "Ultra Runner Eventos",
+"site": "https://gominhasinscricoes.com.br/evento/uai-ultramaratona-internacional-dos-anjos-2027",
+"visto": "2027-01-02"
+},
+"mg-67445": {
+"largada": "Avenida Mariza de Souza Mendes",
+"organizador": "Carol Personal",
+"site": "https://www.inscricaodecorrida.com.br/evento/9a-corrida-e-caminhada-unidos-contra-o-cancer-outubro-rosa-novembro",
+"visto": "2027-01-02"
+},
+"mg-67454": {
+"largada": "Praia Park",
+"organizador": "Victor Lincoln",
+"site": "https://www.inscricaodecorrida.com.br/evento/pace-life-2027",
+"visto": "2027-01-02"
+},
 "ms-57875": {
 "largada": "Pátio de Eventos de Bonito",
 "site": "https://www.chipower.com.br/evento/2027/trail-run/elements-trail-run-2027",
@@ -3947,7 +4057,7 @@
 },
 "mt-66683": {
 "site": "https://beta.runningland.com.br/event/ilumina-running-energisa-cuiaba-180/register",
-"visto": "2026-12-23"
+"visto": "2027-01-02"
 },
 "mt-66701": {
 "site": "https://beta.runningland.com.br/event/ilumina-running-energisa-rondonopolis-177/register",
@@ -4243,7 +4353,7 @@
 "largada": "Portal da Amazônia",
 "organizador": "Luciano Alma",
 "site": "https://centraldacorrida.com.br/evento/9%C2%B0corrida-lobos-da-amaz%C3%B4nia",
-"visto": "2026-12-23"
+"visto": "2027-01-02"
 },
 "pa-66726": {
 "largada": "Em frente ao Corpo de Bombeiros",
@@ -5202,6 +5312,24 @@
 "organizador": "Run Visão Nordeste",
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2897",
 "visto": "2026-12-30"
+},
+"pe-67420": {
+"largada": "Posto Serra Negra",
+"organizador": "JFfitness - Assessoria Esportiva",
+"site": "https://www.sympla.com.br/evento/corrida-jf-na-serra-negra-2027/3692464",
+"visto": "2027-01-02"
+},
+"pe-67446": {
+"largada": "R. Cosme Viana, 1229",
+"organizador": "Igreja Família que Ama",
+"site": "https://www.sympla.com.br/evento/fqa-run-3-edicao/3690671?utm_campaign=race-fqa-run-3-edicao-2027",
+"visto": "2027-01-02"
+},
+"pe-67450": {
+"largada": "Academia das Cidades",
+"organizador": "Kayque Olimpio",
+"site": "https://www.sympla.com.br/evento/corrida-papafigo-1-edicao/3690945",
+"visto": "2027-01-02"
 },
 "pi-64937": {
 "largada": "Queimada da Roça",
@@ -6808,6 +6936,24 @@
 "organizador": "Sportive Run",
 "site": "https://www.ticketsports.com.br/e/MEIA+MARATONA+DE+DUQUE+DE+CAXIAS-89488",
 "visto": "2027-01-01"
+},
+"rj-67418": {
+"largada": "Praça Mauá",
+"organizador": "Yescom",
+"site": "https://yescom.com.br/corridamulhermaravilha/2027/rj/index.html",
+"visto": "2027-01-02"
+},
+"rj-67447": {
+"largada": "Praça de Vargem Grande",
+"organizador": "Loucos por Montanhas",
+"site": "https://gominhasinscricoes.com.br/evento/desfio-pedra-selada-vargem-grande-resende-rj",
+"visto": "2027-01-02"
+},
+"rj-67448": {
+"largada": "Campo De Futebol do Fox",
+"organizador": "Loucos por Montanhas",
+"site": "https://gominhasinscricoes.com.br/evento/3-meia-maratona-de-penedo-penedo-rj",
+"visto": "2027-01-02"
 },
 "rn-54872": {
 "largada": "Praia de Pirangi do Norte",
@@ -8811,6 +8957,11 @@
 "site": "https://www.pfeventos.com.br/evento/sunset-run-unicooper",
 "visto": "2026-12-30"
 },
+"sc-67425": {
+"largada": "Ginásio Irineu Bornhausen",
+"site": "https://vemcorrer.com/evento/402-meia-maratona-ecologica-de-camboriu-sc-2027",
+"visto": "2027-01-02"
+},
 "se-61377": {
 "largada": "Parque dos Cajueiros",
 "organizador": "Go Bravos Gestão e Marketing Esportivo",
@@ -8878,6 +9029,12 @@
 "organizador": "Riane da Cruz Teixeira",
 "site": "https://viaesporte.com/evento/corrida-treino-malfeitas",
 "visto": "2027-01-01"
+},
+"se-67413": {
+"largada": "UBS José Quintiliano",
+"organizador": "Amanda Gabriela",
+"site": "https://www.sympla.com.br/evento/1-edicao-do-corre-menina/3692100",
+"visto": "2027-01-02"
 },
 "sp-54330": {
 "largada": "O Castelo",
@@ -11320,6 +11477,119 @@
 "site": "https://gominhasinscricoes.com.br/evento/night-run-das-aguas-2027",
 "visto": "2027-01-01"
 },
+"sp-67411": {
+"largada": "Roga Village",
+"site": "https://gominhasinscricoes.com.br/evento/circuito-em-movimento-etapa-atibaia",
+"visto": "2027-01-02"
+},
+"sp-67412": {
+"largada": "Alameda Araraquara",
+"site": "https://gominhasinscricoes.com.br/evento/1-corrida-da-folia-de-atibaia-2027",
+"visto": "2027-01-02"
+},
+"sp-67415": {
+"largada": "Vale do Anhangabaú",
+"organizador": "Yescom",
+"site": "https://www.yescom.com.br/classicrun/2027/index.html",
+"visto": "2027-01-02"
+},
+"sp-67416": {
+"largada": "Shopping Metrô Itaquera",
+"organizador": "Yescom",
+"site": "https://yescom.com.br/corridamulhermaravilha/2027/sp/index.html",
+"visto": "2027-01-02"
+},
+"sp-67417": {
+"largada": "Campo de Marte",
+"organizador": "Yescom",
+"site": "https://www.yescom.com.br/maratoninha/2027/index.html",
+"visto": "2027-01-02"
+},
+"sp-67419": {
+"largada": "Estacionamento do Shopping Metrô Itaquera",
+"organizador": "Yescom",
+"site": "https://www.yescom.com.br/meiasp/2027/index.asp",
+"visto": "2027-01-02"
+},
+"sp-67421": {
+"largada": "Lago do Taboão",
+"site": "https://gominhasinscricoes.com.br/evento/massa-bruta-run-2027-2-edicao",
+"visto": "2027-01-02"
+},
+"sp-67422": {
+"organizador": "Prefeitura Municipal",
+"site": "https://gominhasinscricoes.com.br/evento/corrida-de-sao-sebastiao-2027",
+"visto": "2027-01-02"
+},
+"sp-67423": {
+"largada": "Lago do Taboão",
+"site": "https://gominhasinscricoes.com.br/evento/butterfly-family-run-2027",
+"visto": "2027-01-02"
+},
+"sp-67424": {
+"largada": "Parque Portugal (Lagoa do Taquaral)",
+"organizador": "Ultra Runner Eventos",
+"site": "https://gominhasinscricoes.com.br/evento/ultramaratona-de-campinas",
+"visto": "2027-01-02"
+},
+"sp-67428": {
+"organizador": "SBS Sports",
+"site": "https://gominhasinscricoes.com.br/evento/cocoa-international-half-marathon-5k-10k-21k-sun-september-26-2027",
+"visto": "2027-01-02"
+},
+"sp-67430": {
+"largada": "Ginásio Poliesportivo Mario Covas",
+"organizador": "Winners Eventos",
+"site": "https://gominhasinscricoes.com.br/evento/treinao-numero-1-2027",
+"visto": "2027-01-02"
+},
+"sp-67436": {
+"site": "https://gominhasinscricoes.com.br/evento/farm-run-2a-edicao-fazenda-quilombo",
+"visto": "2027-01-02"
+},
+"sp-67438": {
+"largada": "Praça dos Italianos",
+"organizador": "Ultra Runner Eventos",
+"site": "https://gominhasinscricoes.com.br/evento/ud-ultra-desafio-morungaba-2027",
+"visto": "2027-01-02"
+},
+"sp-67449": {
+"largada": "Av. Dep Mario Eugênio",
+"organizador": "ALCER Eventos Esportivos",
+"site": "https://gominhasinscricoes.com.br/evento/corrida-dahma-2027",
+"visto": "2027-01-02"
+},
+"sp-67455": {
+"largada": "Centro de Eventos Taubateano",
+"site": "https://corridageneralsalgado.com/",
+"visto": "2027-01-02"
+},
+"sp-67456": {
+"largada": "Estrada dos Fernandes,10361",
+"organizador": "Izaque Cardoso de Jesus",
+"site": "https://gominhasinscricoes.com.br/evento/caveiras-na-pedra-do-elefante-2-edicao",
+"visto": "2027-01-02"
+},
+"sp-67457": {
+"largada": "Av. do Cursino",
+"site": "https://www.sympla.com.br/evento/corrida-vibra-run/3690656",
+"visto": "2027-01-02"
+},
+"sp-67458": {
+"largada": "Parque Ecológico do Tietê",
+"site": "https://gominhasinscricoes.com.br/evento/2-angels-run-2027-etapa-praca-dos-herois-da-feb",
+"visto": "2027-01-02"
+},
+"sp-67459": {
+"largada": "Parque Ecológico do Tietê",
+"site": "https://gominhasinscricoes.com.br/evento/meta-real-evolution-a-corrida-dos-mutantes",
+"visto": "2027-01-02"
+},
+"sp-67460": {
+"largada": "Campo de Marte",
+"site": "https://gominhasinscricoes.com.br/evento/8a-corrida-superman-e-supergirl",
+"visto": "2027-01-02"
+},
 "to-66370": {
 "site": "https://sporttimer.com.br/site/eventosel.php?ev=2846",
 "visto": "2027-01-01"
@@ -11363,7 +11633,7 @@
 "largada": "Em frente ao Supermercado Campelo",
 "organizador": "Instituto Agape",
 "site": "https://www.topchip.com.br/guara-run-2027",
-"visto": "2026-12-23"
+"visto": "2027-01-02"
 },
 "to-66776": {
 "largada": "Pista de Acesso Aeroporto Brig. Lysias Rodrigues",
